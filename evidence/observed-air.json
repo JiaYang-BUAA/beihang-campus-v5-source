@@ -1,0 +1,1086 @@
+{
+  "title": "学院路 · 航空航天博物馆南立面与屋顶",
+  "asOf": "2026-12-28",
+  "sources": {
+    "street": {
+      "title": "北航招生全景 · 学院路校区 · 航空航天博物馆门口",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "date": "拍摄时间未标注",
+      "note": "馆门正面全景。两侧石栏侧面呈卷形，坡道在石栏外。按背景石墙和两端长窗对位。",
+      "sha256": "033c03ae7e91da175603a04c60908b5867e1f3005cb58c1b5a4accb89e90f6d1"
+    },
+    "commons": {
+      "title": "Shujianyang · 北京航空航天博物馆南立面实拍",
+      "url": "https://commons.wikimedia.org/wiki/File:Beijing_Air_and_Space_Museum.jpg",
+      "date": "2016-03-21",
+      "note": "台阶分八级，两个卷起的石栏外有折返扶手。牌匾下可见两排小灯，四扇门外侧各有一扇固定玻璃。",
+      "sha256": "83ada947496e984613673ec0cdc81d49c361721776c17565bad6a4c91a9ac404"
+    },
+    "old": {
+      "title": "北航校园时光档案 · 航博落成时的南立面",
+      "url": "https://timecampus.asia/assets/PT101%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%8D%9A%E7%89%A9%E9%A6%86_2012_001-BAEL5y4k.jpg",
+      "date": "2012（文件名）",
+      "note": "用于交叉核对主楼比例、窗序、坡道折返位置。此照片中门头未见现有字样，字样采用较新的照片。",
+      "sha256": "e99814f4aab3c39ef5ab9b0de679c478c527307c0fb6b5614db78f18b4c726bc"
+    },
+    "bjd": {
+      "title": "北京日报 · 北京航空航天大学供图，航博主体建筑外观",
+      "url": "https://xinwen.bjd.com.cn/content/s69068d72e4b02424b0c26511.html",
+      "date": "2025-11-02",
+      "note": "门楣、台阶、两侧长窗序列均与全景相符。临路前场有石球和短柱。",
+      "sha256": "e5ef6a030a88862b13019771cf1f3c0ef6645c1caad1523d81a22f76e4ecabb9"
+    },
+    "overhead": {
+      "title": "Esri World Imagery Wayback · 航博与邻楼",
+      "url": "https://livingatlas.arcgis.com/wayback/",
+      "date": "2024-04-18、2025-04-23、2026-01-11",
+      "note": "按南、北屋面四角对位。南屋面有一组折线形矮墙和成排设备。北屋面能辨认两列各三处小投影，设备用途、形制和高度未核实。"
+    }
+  },
+  "views": [
+    {
+      "key": "front",
+      "title": "航博南门与两翼长窗",
+      "target": [
+        299.4,
+        9.445,
+        -11.65
+      ],
+      "eye": [
+        299.4,
+        3.42,
+        8.768
+      ],
+      "fov": 68.9,
+      "aspect": 1.412,
+      "description": "门前石阶两边各有一块卷形石栏。两翼各六扇长窗，楼下的小窗与上面逐一对应。",
+      "source": "street"
+    },
+    {
+      "key": "stairs",
+      "title": "卷形石栏与折返坡道",
+      "target": [
+        292.553,
+        1.634,
+        -7.996
+      ],
+      "eye": [
+        284.424,
+        2.822,
+        -0.738
+      ],
+      "fov": 51,
+      "aspect": 1.42,
+      "description": "卷起的石栏夹在台阶和坡道之间。门前的坡道到外侧平台折回，扶手顺着坡面转向。",
+      "source": "commons"
+    },
+    {
+      "key": "arch",
+      "title": "圆徽与双层拱窗",
+      "target": [
+        299.398,
+        11.429,
+        -11.9
+      ],
+      "eye": [
+        301.846,
+        3.345,
+        1.432
+      ],
+      "fov": 54,
+      "aspect": 1.1,
+      "description": "从门楣上方向上看，外圈石拱与内拱之间有五道放射状支撑。圆徽和金属窗格位于内侧。",
+      "source": "commons"
+    },
+    {
+      "key": "name",
+      "title": "弧形门楣下的灯",
+      "target": [
+        299.589,
+        4.481,
+        -11.179
+      ],
+      "eye": [
+        303.207,
+        2.614,
+        -3.88
+      ],
+      "fov": 47.6,
+      "aspect": 1.41,
+      "description": "四扇玻璃门两侧各有一块固定玻璃。铜色门楣略向外弯，下面有两排圆灯。",
+      "source": "commons"
+    },
+    {
+      "key": "roof",
+      "title": "南馆与北侧展厅屋面",
+      "target": [
+        299.4,
+        20.915,
+        -69.288
+      ],
+      "eye": [
+        365.34,
+        115.212,
+        -24.62
+      ],
+      "fov": 51.6,
+      "aspect": 1.52,
+      "description": "北展厅屋面较低，南馆屋顶的设备靠近西侧，浅色矮墙在设备旁拐弯。屋面细部按航片近似。",
+      "source": "overhead"
+    }
+  ],
+  "roof": [
+    {
+      "code": "32246",
+      "release": "World Imagery (Wayback 2026-06-30)",
+      "tiles": [
+        {
+          "row": 198519,
+          "col": 431582,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/32246/19/198519/431582",
+          "sha256": "b730a2aaffcfb3963ca19e5a1306de8e0154115066bdbd6bcfd08da2b98a6620"
+        },
+        {
+          "row": 198520,
+          "col": 431582,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/32246/19/198520/431582",
+          "sha256": "a4905f2ac8cf460960153a5b8513da26a3aadaee862fac190ad2fc8087d3b4df"
+        },
+        {
+          "row": 198521,
+          "col": 431582,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/32246/19/198521/431582",
+          "sha256": "042cdbe8a3299154f068273497b67b4db98f8e3a5630613af3a6a644e38fff8a"
+        },
+        {
+          "row": 198522,
+          "col": 431582,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/32246/19/198522/431582",
+          "sha256": "91354f0487b196b521ea1cc5fe5b04060df835b57fb9c85458528d8c3a0b1cf5"
+        },
+        {
+          "row": 198519,
+          "col": 431583,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/32246/19/198519/431583",
+          "sha256": "5c9ef395da0706c99275c10fef3563d31ab0551b2e964ec6c5f24f9260a6a453"
+        },
+        {
+          "row": 198520,
+          "col": 431583,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/32246/19/198520/431583",
+          "sha256": "0d975c1a2d7a139c04ee2462beb3467936a6d93933cfd359b7f21b0271280471"
+        },
+        {
+          "row": 198521,
+          "col": 431583,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/32246/19/198521/431583",
+          "sha256": "d0c7ba1b9726121bd0e543985580ac5750a0d392d5409062b05f6dd952556e22"
+        },
+        {
+          "row": 198522,
+          "col": 431583,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/32246/19/198522/431583",
+          "sha256": "64613c02ac24893c95d910e9dbdefface613b70cd2132fa214545725dca4ef7c"
+        }
+      ],
+      "metadataUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2026_r06/MapServer/5/query?geometry=116.3445797%2C39.9808690&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "data": [
+        {
+          "SRC_DATE2": 1768089600000,
+          "SRC_DATE": 20260111,
+          "NICE_DESC": "Vantor",
+          "SRC_DESC": "WV02",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 8.47
+        }
+      ]
+    },
+    {
+      "code": "49999",
+      "release": "World Imagery (Wayback 2025-07-31)",
+      "tiles": [
+        {
+          "row": 198519,
+          "col": 431582,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198519/431582",
+          "sha256": "5eae1eadf0489d8638518b312f0bf43bd5d8af473b4bc4e6d4e4343b0b34e9fb"
+        },
+        {
+          "row": 198520,
+          "col": 431582,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198520/431582",
+          "sha256": "0f19b5baeae833ad0d63144fe4eeec24345aab05f4a107145f01a50ec40b771f"
+        },
+        {
+          "row": 198521,
+          "col": 431582,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198521/431582",
+          "sha256": "134ff76e5cb27fe965c891b45a0cf77f2a51fd9d57738ae4fb463490ce6ccd60"
+        },
+        {
+          "row": 198522,
+          "col": 431582,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198522/431582",
+          "sha256": "0824d11479bcad17c91a46d836cb45f385e61f91e1cfb8d37b803e978c1c372d"
+        },
+        {
+          "row": 198519,
+          "col": 431583,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198519/431583",
+          "sha256": "1d9f146398990d32803bdd903b0dc091d76c2470ba79743babe39c6979661301"
+        },
+        {
+          "row": 198520,
+          "col": 431583,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198520/431583",
+          "sha256": "e3cffe922ca0deb3dce09e015316bf3d2f816342551a641cbe89dc7e929d3064"
+        },
+        {
+          "row": 198521,
+          "col": 431583,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198521/431583",
+          "sha256": "be917c4381299ee53ef54a23c95a507777c68abe128855c7315651b52b66efcc"
+        },
+        {
+          "row": 198522,
+          "col": 431583,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198522/431583",
+          "sha256": "8a37a182d561ad45ffb5a0d1fd1f7d0a42d84713d6c7f4caf3208a4519848f49"
+        }
+      ],
+      "metadataUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/5/query?geometry=116.3445797%2C39.9808690&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "data": [
+        {
+          "SRC_DATE2": 1745366400000,
+          "SRC_DATE": 20250423,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "LG02",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 8.47
+        }
+      ]
+    },
+    {
+      "code": "34007",
+      "release": "World Imagery (Wayback 2025-02-27)",
+      "tiles": [
+        {
+          "row": 198519,
+          "col": 431582,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/34007/19/198519/431582",
+          "sha256": "4c22d1292b7186e04e8effa68de63800d7951791918cbe8b274bc34664467a81"
+        },
+        {
+          "row": 198520,
+          "col": 431582,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/34007/19/198520/431582",
+          "sha256": "41dc97c4d2a72a6e56e277fa1c2f74e3394cd4e30be11983cfd12e4c5fac7289"
+        },
+        {
+          "row": 198521,
+          "col": 431582,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/34007/19/198521/431582",
+          "sha256": "befe5278645f51379b7a2321f5289aea0dbbb914cebb7e79ca6d30ecafd1d17d"
+        },
+        {
+          "row": 198522,
+          "col": 431582,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/34007/19/198522/431582",
+          "sha256": "ddcb3f79da735179187ebd282b286e54ea5c214a26df2b876900114f5a8bf8c2"
+        },
+        {
+          "row": 198519,
+          "col": 431583,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/34007/19/198519/431583",
+          "sha256": "1549d942d6680545a924d43a5126efc0032f2cae25360e257d05232487f56262"
+        },
+        {
+          "row": 198520,
+          "col": 431583,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/34007/19/198520/431583",
+          "sha256": "ed359c612cba79b8a06e332ffd3c9b1b11c28f324b34adc590434aacf7e78738"
+        },
+        {
+          "row": 198521,
+          "col": 431583,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/34007/19/198521/431583",
+          "sha256": "14857358ce562431d73cca990494a08c30fb012d3d53971bd966a9cff18268fd"
+        },
+        {
+          "row": 198522,
+          "col": 431583,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/34007/19/198522/431583",
+          "sha256": "a0db4a549752e64e72f70ca3fc3e1a16ecbbb64a8794947d57ebefe4590dbb00"
+        }
+      ],
+      "metadataUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r02/MapServer/5/query?geometry=116.3445797%2C39.9808690&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "data": [
+        {
+          "SRC_DATE2": 1713398400000,
+          "SRC_DATE": 20240418,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "WV03",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 8.47
+        }
+      ]
+    }
+  ],
+  "cameraFit": {
+    "cameras": [
+      [
+        -0.0027463778374990804,
+        3.2886944011988737,
+        16.20597487556505,
+        -13.076469209169204,
+        0.021864955485720938,
+        0.2787370382310308,
+        351.8516826931029
+      ],
+      [
+        -1.9200483028221487,
+        1.5552273170621975,
+        35.51134987403938,
+        -15.009945107580432,
+        5.098081351742222,
+        -1.0648577836486273,
+        1547.5587166064738
+      ]
+    ],
+    "parameters": {
+      "p0": 15.65618705784941,
+      "step": 3.114977143690229,
+      "sill": 5.15355335927431,
+      "top": 20.10835989011078,
+      "gap": 13.15515838183878,
+      "half": 9.622388191270618,
+      "proj": 1.0281683207073158,
+      "base": 1.6607700569826023,
+      "rad": 5.052064477902743,
+      "spring": 11.57854228609147,
+      "upper": 18.679345440948058,
+      "outer": 12.356483977661547,
+      "inner": 3.2124345072936915,
+      "setback": -0.4052242191438903,
+      "low": 5.241985299060487,
+      "lintel": 6.35398518333233,
+      "sign": 3.419186860287376,
+      "root": 3.3567275301042314,
+      "logo": 1.16880991717532
+    },
+    "keys": [
+      "window-top",
+      "window-bottom",
+      "window-top",
+      "window-bottom",
+      "window-top",
+      "window-bottom",
+      "window-top",
+      "window-bottom",
+      "window-top",
+      "window-bottom",
+      "window-top",
+      "window-bottom",
+      "edge",
+      "cornice",
+      "notch-top",
+      "notch-bottom",
+      "front-top",
+      "front-bottom",
+      "arch",
+      "inner",
+      "sign",
+      "frame-foot",
+      "window-top",
+      "window-bottom",
+      "window-top",
+      "window-bottom",
+      "window-top",
+      "window-bottom",
+      "window-top",
+      "window-bottom",
+      "window-top",
+      "window-bottom",
+      "window-top",
+      "window-bottom",
+      "edge",
+      "cornice",
+      "notch-top",
+      "notch-bottom",
+      "front-top",
+      "front-bottom",
+      "arch",
+      "inner",
+      "sign",
+      "frame-foot",
+      "apex",
+      "inner-apex",
+      "medal-centre",
+      "medal-top",
+      "sign-lower",
+      "course"
+    ],
+    "locations": [
+      [
+        -15.65618705784941,
+        20.10835989011078,
+        -0.28
+      ],
+      [
+        -15.65618705784941,
+        5.15355335927431,
+        -0.28
+      ],
+      [
+        -18.77116420153964,
+        20.10835989011078,
+        -0.28
+      ],
+      [
+        -18.77116420153964,
+        5.15355335927431,
+        -0.28
+      ],
+      [
+        -21.886141345229866,
+        20.10835989011078,
+        -0.28
+      ],
+      [
+        -21.886141345229866,
+        5.15355335927431,
+        -0.28
+      ],
+      [
+        -25.0011184889201,
+        20.10835989011078,
+        -0.28
+      ],
+      [
+        -25.0011184889201,
+        5.15355335927431,
+        -0.28
+      ],
+      [
+        -28.116095632610325,
+        20.10835989011078,
+        -0.28
+      ],
+      [
+        -28.116095632610325,
+        5.15355335927431,
+        -0.28
+      ],
+      [
+        -31.231072776300557,
+        20.10835989011078,
+        -0.28
+      ],
+      [
+        -31.231072776300557,
+        5.15355335927431,
+        -0.28
+      ],
+      [
+        -33,
+        20.10835989011078,
+        0
+      ],
+      [
+        -33.75,
+        23.5,
+        0.67
+      ],
+      [
+        -13.15515838183878,
+        20.10835989011078,
+        0
+      ],
+      [
+        -13.15515838183878,
+        5.15355335927431,
+        0
+      ],
+      [
+        -9.622388191270618,
+        18.679345440948058,
+        1.0281683207073158
+      ],
+      [
+        -9.622388191270618,
+        1.6607700569826023,
+        1.0281683207073158
+      ],
+      [
+        -5.052064477902743,
+        11.57854228609147,
+        1.0281683207073158
+      ],
+      [
+        -3.2124345072936915,
+        11.57854228609147,
+        -0.4052242191438903
+      ],
+      [
+        -3.419186860287376,
+        6.35398518333233,
+        1.0881683207073158
+      ],
+      [
+        -3.3567275301042314,
+        1.6607700569826023,
+        -0.4052242191438903
+      ],
+      [
+        15.65618705784941,
+        20.10835989011078,
+        -0.28
+      ],
+      [
+        15.65618705784941,
+        5.15355335927431,
+        -0.28
+      ],
+      [
+        18.77116420153964,
+        20.10835989011078,
+        -0.28
+      ],
+      [
+        18.77116420153964,
+        5.15355335927431,
+        -0.28
+      ],
+      [
+        21.886141345229866,
+        20.10835989011078,
+        -0.28
+      ],
+      [
+        21.886141345229866,
+        5.15355335927431,
+        -0.28
+      ],
+      [
+        25.0011184889201,
+        20.10835989011078,
+        -0.28
+      ],
+      [
+        25.0011184889201,
+        5.15355335927431,
+        -0.28
+      ],
+      [
+        28.116095632610325,
+        20.10835989011078,
+        -0.28
+      ],
+      [
+        28.116095632610325,
+        5.15355335927431,
+        -0.28
+      ],
+      [
+        31.231072776300557,
+        20.10835989011078,
+        -0.28
+      ],
+      [
+        31.231072776300557,
+        5.15355335927431,
+        -0.28
+      ],
+      [
+        33,
+        20.10835989011078,
+        0
+      ],
+      [
+        33.75,
+        23.5,
+        0.67
+      ],
+      [
+        13.15515838183878,
+        20.10835989011078,
+        0
+      ],
+      [
+        13.15515838183878,
+        5.15355335927431,
+        0
+      ],
+      [
+        9.622388191270618,
+        18.679345440948058,
+        1.0281683207073158
+      ],
+      [
+        9.622388191270618,
+        1.6607700569826023,
+        1.0281683207073158
+      ],
+      [
+        5.052064477902743,
+        11.57854228609147,
+        1.0281683207073158
+      ],
+      [
+        3.2124345072936915,
+        11.57854228609147,
+        -0.4052242191438903
+      ],
+      [
+        3.419186860287376,
+        6.35398518333233,
+        1.0881683207073158
+      ],
+      [
+        3.3567275301042314,
+        1.6607700569826023,
+        -0.4052242191438903
+      ],
+      [
+        0,
+        16.630606763994212,
+        1.0281683207073158
+      ],
+      [
+        0,
+        14.79097679338516,
+        -0.4052242191438903
+      ],
+      [
+        0,
+        11.528542286091469,
+        -0.1952242191438903
+      ],
+      [
+        0,
+        12.74735220326679,
+        -0.1952242191438903
+      ],
+      [
+        0,
+        5.241985299060487,
+        1.0881683207073158
+      ],
+      [
+        0,
+        12.356483977661547,
+        1.3081683207073158
+      ]
+    ],
+    "panorama": [
+      [
+        446,
+        202
+      ],
+      [
+        389,
+        467
+      ],
+      [
+        392,
+        202
+      ],
+      [
+        323,
+        467
+      ],
+      [
+        339,
+        203
+      ],
+      [
+        256,
+        467
+      ],
+      [
+        283,
+        203
+      ],
+      [
+        190,
+        467
+      ],
+      [
+        228,
+        202
+      ],
+      [
+        123,
+        467
+      ],
+      [
+        173,
+        202
+      ],
+      [
+        57,
+        467
+      ],
+      [
+        128,
+        200
+      ],
+      [
+        125,
+        138
+      ],
+      [
+        487,
+        201
+      ],
+      [
+        440,
+        469
+      ],
+      [
+        538,
+        204
+      ],
+      [
+        491,
+        550
+      ],
+      [
+        618,
+        338
+      ],
+      [
+        660,
+        342
+      ],
+      [
+        646,
+        436
+      ],
+      [
+        650,
+        549
+      ],
+      [
+        1003,
+        199
+      ],
+      [
+        1058,
+        465
+      ],
+      [
+        1057,
+        198
+      ],
+      [
+        1125,
+        463
+      ],
+      [
+        1113,
+        197
+      ],
+      [
+        1192,
+        462
+      ],
+      [
+        1167,
+        197
+      ],
+      [
+        1258,
+        461
+      ],
+      [
+        1223,
+        196
+      ],
+      [
+        1323,
+        460
+      ],
+      [
+        1277,
+        195
+      ],
+      [
+        1390,
+        460
+      ],
+      [
+        1316,
+        194
+      ],
+      [
+        1324,
+        132
+      ],
+      [
+        961,
+        198
+      ],
+      [
+        1008,
+        466
+      ],
+      [
+        912,
+        201
+      ],
+      [
+        961,
+        546
+      ],
+      [
+        830,
+        338
+      ],
+      [
+        790,
+        341
+      ],
+      [
+        803,
+        435
+      ],
+      [
+        800,
+        548
+      ],
+      [
+        725,
+        228
+      ],
+      [
+        725,
+        292
+      ],
+      [
+        725,
+        344
+      ],
+      [
+        725,
+        323
+      ],
+      [
+        725,
+        461
+      ],
+      [
+        725,
+        309
+      ]
+    ],
+    "commons": [
+      [
+        265,
+        175
+      ],
+      [
+        197,
+        790
+      ],
+      [
+        134,
+        170
+      ],
+      [
+        41,
+        789
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        367,
+        179
+      ],
+      [
+        301,
+        790
+      ],
+      [
+        505,
+        213
+      ],
+      [
+        449,
+        947
+      ],
+      [
+        686,
+        500
+      ],
+      [
+        773,
+        518
+      ],
+      [
+        752,
+        730
+      ],
+      [
+        751,
+        948
+      ],
+      [
+        1493,
+        223
+      ],
+      [
+        1550,
+        796
+      ],
+      [
+        1609,
+        227
+      ],
+      [
+        1683,
+        796
+      ],
+      [
+        1722,
+        229
+      ],
+      [
+        1807,
+        798
+      ],
+      [
+        1838,
+        232
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        1410,
+        219
+      ],
+      [
+        1448,
+        795
+      ],
+      [
+        1292,
+        240
+      ],
+      [
+        1339,
+        947
+      ],
+      [
+        1105,
+        515
+      ],
+      [
+        1038,
+        521
+      ],
+      [
+        1057,
+        730
+      ],
+      [
+        1049,
+        948
+      ],
+      [
+        907,
+        289
+      ],
+      [
+        905,
+        399
+      ],
+      [
+        903,
+        519
+      ],
+      [
+        903,
+        471
+      ],
+      [
+        904,
+        780
+      ],
+      [
+        904,
+        471
+      ]
+    ]
+  },
+  "scope": "仅按建筑照片可见形状重新建模。未将原图用作贴图。镜头参数用原模型两侧墙间距 66 米、台阶顶面 1.662 米和檐高 23.5 米作比例及标高参照，非实测尺寸。保留原有侧墙、后部展厅和主体位置。小字、圆徽造型、坡道长度、灯、屋顶设备数量与细部为示意。",
+  "methods": [
+    "两照片分别为 1450×850 与 1920×1080。取长窗顶、窗底、门框、拱顶、牌匾转角等同名特征，拟合两台相机的姿态、焦距和正面尺寸。相机顺序与点位名均保留在 cameraFit 中。",
+    "相对模型 (299.4,0,-12) 为原点，x 向东、y 向上、z 向外。相机记录依次是三个坐标、欧拉角 xyz 度数和焦距像素。",
+    "2012 正面照不参加两视角参数拟合。相片经过建筑透视校正，只用于相对构图核验。各年份屋顶四角与设备位置单独按航片归一，图幅整体偏移不作为建筑物的实测偏移。"
+  ]
+}

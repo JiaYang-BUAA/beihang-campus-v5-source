@@ -1,0 +1,280 @@
+{
+  "campus": "hangzhou",
+  "subject": "北区宿舍 D10、D11、D12 与二层连廊东侧庭院",
+  "updated": "2026-12-27",
+  "module": "tools/observed_dorm.py",
+  "base": "src/assets/models/hangzhou-lite.glb.gz",
+  "baseSHA256": "036077032a32fd85c2269f48e569b1e643cfa8dbea6b537730c7ac0342d4d351",
+  "frame": "模型以米为单位，x 向东，z 向南，y 为模型标高。",
+  "status": "依据公开照片和地图复核可见部位。没有使用施工图、地面测量或楼内实测。全景切片来自同一次校园漫游，不能视为多批独立拍摄。",
+  "sources": {
+    "map": {
+      "title": "北航 · 杭州国际校园地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "imageUrl": "https://www.buaa.edu.cn/images/e86f3a90-0fa3-42f.jpg",
+      "date": "查阅日 2026-12-24，图未标日期"
+    },
+    "panorama": {
+      "title": "北航招生网 · 杭州国际校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "linkedFrom": "https://zs.buaa.edu.cn/",
+      "date": "全景未标拍摄年月",
+      "route": "打开杭州国际校园的生活组团北区，分别选择北区二层连廊和北区教师公寓外景。"
+    },
+    "aerial": {
+      "title": "北航国新院 · 北岸向南航拍",
+      "url": "https://h3i.buaa.edu.cn/__local/7/BA/B1/437EC07A994F07327DE4D3AD66C_3F2205D8_4E8634.jpg",
+      "date": "2023-07-15",
+      "note": "按既有局部 northfr.jpg 复核北面楼列、两排青绿、两排蓝色楼和北向窗墙的大体走势，未以远景推断门洞。"
+    },
+    "satellite": {
+      "title": "Esri World Imagery · 北生活区",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.9726941%2C30.3647558%2C119.9755131%2C30.3670078&bboxSR=4326&imageSR=3857&size=675%2C625&format=jpg&f=image",
+      "date": "2026-12-27 取图，像片采集年代未核实。",
+      "note": "仅用于校核街区平面关系与路缘转弯。按既有校园控制点换算，图像坐标 u、v 对应 x 约 0.40u、z 约 0.40v−472，屋面透视和阴影可使落点偏移数米。"
+    },
+    "ground": {
+      "title": "北航杭州国际校园“学生之家”正式揭牌",
+      "url": "https://news.buaa.edu.cn/info/1004/65406.htm",
+      "date": "2025-04-07",
+      "note": "报道提到 D10 和宿舍一层公共空间，未给出外门的可核实坐标。没有由报道推定门店、房间或通行线路。"
+    }
+  },
+  "photos": {
+    "HZ.M": {
+      "source": "map",
+      "file": "hangzhou-map.jpg",
+      "size": [
+        3000,
+        3830
+      ],
+      "sha256": "801d45278d673a1ddedaaecfc938265c60f538ced27bb8de7a81a1e7968b43ea",
+      "note": "用于核对宿舍编号、联廊位置和教师发展中心朝向。",
+      "title": "北航 · 杭州国际校园地图"
+    },
+    "HZ.DN": {
+      "source": "panorama",
+      "file": "vr_0-2.jpg",
+      "size": [
+        1450,
+        850
+      ],
+      "sha256": "b6869490307891be1586238a8aac30d5d83930c95ad19f6b555240b7de971437",
+      "note": "朝北沿二层平台看，西侧橙色楼高区横带转向东面，灰色基座下有橙色折檐及玻璃门。东侧青绿色楼有白色山墙，朝西雨篷在树影中。",
+      "title": "北航招生网 · 杭州全景 / 北区二层连廊"
+    },
+    "HZ.EA": {
+      "source": "panorama",
+      "file": "vp_0-5.jpg",
+      "size": [
+        1450,
+        850
+      ],
+      "sha256": "0c84ff9d083dda7f90f3e1a1294d7a1a4f90c26aa5b313f684663b7609aa4bc7",
+      "note": "朝南看 D10 的东侧转角，蓝色窗间板、窄白边、带窗与临草地的百叶同框。",
+      "title": "北航招生网 · 杭州全景 / 北区教师公寓外景 · 朝南"
+    },
+    "HZ.EB": {
+      "source": "panorama",
+      "file": "vp_0-5_1.jpg",
+      "size": [
+        1450,
+        850
+      ],
+      "sha256": "9e4a009043c4991b6a6b4a44ce33bf69df4c9abedf3c07edd736169f897bedf9",
+      "note": "向西北看 D12，带窗绕转角，浅灰墙上有暗色竖向开口。近处可辨黄白路缘、排水口、黄线和消防车道四字。",
+      "title": "北航招生网 · 杭州全景 / 北区教师公寓外景 · 朝西北"
+    },
+    "HZ.EC": {
+      "source": "panorama",
+      "file": "vp_0-5_2.jpg",
+      "size": [
+        1450,
+        850
+      ],
+      "sha256": "11816b3752e50af9686f14a0bed1cece7f6d4874d85addb1a036a4b9b58ecae4",
+      "note": "回望 A5 西入口，核对南北窄步道与前庭铺装交接。",
+      "title": "北航招生网 · 杭州全景 / 北区教师公寓外景 · 朝东"
+    },
+    "south": {
+      "source": "panorama",
+      "file": "vp_0-5_3.jpg",
+      "size": [
+        1450,
+        850
+      ],
+      "sha256": "8b63904c6d46d718109aa23a1e3e1d3199be8a2493e523fa03207fdc83e4838a",
+      "note": "从同一位置转向南，复核左边教师公寓、右边蓝色 D10 及圆盘形路灯。"
+    },
+    "west": {
+      "source": "panorama",
+      "file": "vp_0-5_4.jpg",
+      "size": [
+        1450,
+        850
+      ],
+      "sha256": "a21ac5e9c35a7a3c987d6e2d1b935b7f4c967ad749135176dfcc1bca1418e0d9",
+      "note": "正对二层连廊，左边 D10 和右边 D12 的深色低百叶、双路之间绿篱、石座、地灯、撑木、白刷树干与两处雨水箅。"
+    },
+    "world": {
+      "source": "satellite",
+      "file": "dorm-20261227.jpg",
+      "size": [
+        675,
+        625
+      ],
+      "sha256": "d2ee5cdcd92a65a498199d6c14bf345ae975f90a89a84885cbcd6d722b7c281d",
+      "note": "院子内部存在两道浅色铺装及植物分隔，外围深色路面在东西两端转弯。未根据卫片中的暗块增加运动场地或停车位。"
+    }
+  },
+  "observations": {
+    "registration": {
+      "ids": [
+        "D11",
+        "D12",
+        "HZ-DN-LINK"
+      ],
+      "plan": "旧模型二层连廊在 x=102 左右，D11 在西侧，D12 在东侧。沿北向观察，先经过这两楼，再看到下一排同色组团。以现有门框轴线定位门廊，保留玻璃门、中框、拉手、原有栏杆和铺装。",
+      "limits": "东门、西门为入口的朝向说明。没有校方门名、开放时间或无障碍通行资料。D12 所在一侧树影较多，门框细节参考对面的同类入口。"
+    },
+    "d11": {
+      "before": "西山墙和东山墙过去均为白色实墙夹竖窗。",
+      "after": "西侧和既有 11 号标志保留。只移除东侧两块白色上墙和一条橙色腰板，靠二层步道的一端改为浅色挑框、橙色窗间板和深色带窗。",
+      "limits": "侧面照片可辨色带的转折。挂板宽度、窗扇和十行上部模块沿用相邻长立面的间距，不能据此推定真实层数。"
+    },
+    "courtyard": {
+      "ids": [
+        "D10",
+        "D12"
+      ],
+      "before": "旧地面由两块矩形铺装、两条草垫及一条横穿教师发展中心的悬高石板组成。",
+      "after": "保留旧石板西段，到环路前逐渐降至路面。东段接 final_hz 已有的南北步道与 A5 前庭。补庭院环路、双色边线、双路花带、两处排水箅、盘灯、树撑和石座，居住楼面向院子的墙脚加深色格栅。在 D10 转角将东侧白框下沿接到北侧原有约 9.5 m 的分界。D12 东面灰墙留竖向开口。",
+      "limits": "庭院弯道、花木、座凳、灯具数量及窗洞尺寸为近似。D12 端墙的深色标识受遮挡，未增写楼号。消防车道为图示路面文字，模型不提供车辆通行判定。"
+    },
+    "trees": {
+      "orphanXZ": [
+        [
+          21,
+          -286
+        ],
+        [
+          35,
+          -286
+        ],
+        [
+          49,
+          -286
+        ],
+        [
+          63,
+          -286
+        ],
+        [
+          77,
+          -286
+        ],
+        [
+          91,
+          -286
+        ],
+        [
+          105,
+          -286
+        ],
+        [
+          105,
+          -348
+        ],
+        [
+          245,
+          -348
+        ],
+        [
+          105,
+          -415
+        ],
+        [
+          210,
+          199
+        ],
+        [
+          210,
+          139
+        ],
+        [
+          210,
+          81
+        ]
+      ],
+      "change": "按旧底模材质和树心移除 13 组孤立树干及分枝，共 832 个三角面。其中北、南连廊各三组穿过平台，一组位于 A5 内。院内六棵高树与树冠成对移至南侧，28 个矮灌木实例调整高度或进深。"
+    }
+  },
+  "entrances": [
+    {
+      "id": "D11",
+      "code": "refine-obs-dorm-d11-east",
+      "level": 2,
+      "facing": "east",
+      "door": [
+        95.126,
+        5.93,
+        -375.29
+      ],
+      "landing": [
+        95.72,
+        4.427,
+        -375.29
+      ]
+    },
+    {
+      "id": "D12",
+      "code": "refine-obs-dorm-d12-west",
+      "level": 2,
+      "facing": "west",
+      "door": [
+        108.874,
+        5.92,
+        -375.29
+      ],
+      "landing": [
+        108.28,
+        4.427,
+        -375.29
+      ]
+    }
+  ],
+  "checks": {
+    "scope": "只装配杭州底模和本模块并对照已有 A5 与开窗组件。全站构建和浏览器近景由主程序复核。",
+    "removed": {
+      "1": 24,
+      "17": 24,
+      "21": 12,
+      "26": 832,
+      "70": 108
+    },
+    "oldTriangles": 1000,
+    "newStaticTriangles": 3413,
+    "newKits": {
+      "HZ dorm disc lamp": {
+        "triangles": 220,
+        "instances": 4
+      },
+      "HZ dorm supports": {
+        "triangles": 108,
+        "instances": 12
+      }
+    },
+    "isolatedGzipBytes": 53857,
+    "sizeNote": "单模块几何、两个网格及新增实例，gzip level 4。未扣减移除的旧面，也没有把现有共享网格再计入。",
+    "rays": "核过 6 个新相机和原连廊、A5 相机中心射线，两处入口落在中框，平台门前标高约 4.43 m。初选的两处转角机位受树冠遮挡，已在东侧通道内移位复验。",
+    "geometry": "新增静态面、实例原型无重复或退化三角形。检查轴对齐的局部同平面重叠，未发现面积超过 0.0004 平方米的重叠。既有冠干中心通过新路面避让测试。"
+  },
+  "viewCodes": [
+    "refine-obs-dorm-d11-east",
+    "refine-obs-dorm-d12-west",
+    "refine-obs-dorm-turn",
+    "refine-obs-dorm-court",
+    "refine-obs-dorm-blue",
+    "refine-obs-dorm-teal"
+  ]
+}

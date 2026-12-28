@@ -1,0 +1,606 @@
+{
+  "campus": "hangzhou",
+  "updated": "2026-12-27",
+  "module": "tools/refine_hz.py",
+  "base": "src/assets/models/hangzhou-lite.glb.gz",
+  "baseSHA256": "036077032a32fd85c2269f48e569b1e643cfa8dbea6b537730c7ac0342d4d351",
+  "frame": "V5 世界坐标，米。x 向东，z 向南，y 为模型标高。矩形顺序为西、北、东、南。",
+  "provenance": "沿用经核对的校图和原始照片文件。校方北区全景的多个方向共用一个入口，朝向由全景标题与原始帧区分。未把缩略图、裁切或转载算为独立证据。影像只用于比对，模型没有嵌入原图。",
+  "sources": {
+    "HZ.M": {
+      "file": "hangzhou-map.jpg",
+      "title": "北航 · 杭州国际校园地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "date": "查阅日 2026-12-24，图未标日期",
+      "imageUrl": "https://www.buaa.edu.cn/images/e86f3a90-0fa3-42f.jpg",
+      "sha256": "801d45278d673a1ddedaaecfc938265c60f538ced27bb8de7a81a1e7968b43ea"
+    },
+    "HZ.S": {
+      "file": "hangzhou-view.jpg",
+      "title": "Esri World Imagery · 杭州国际校园卫星俯视",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.9648060%2C30.3571586%2C119.9796940%2C30.3700414&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "影像范围对应 2025-02-24 和 2025-03-22 两景",
+      "sha256": "becfd13fbd916fa7bfe942e54b66cb283d31313d6ec0e92b419b225e4a2a194d"
+    },
+    "HZ.A": {
+      "file": "sbp_10.jpg",
+      "title": "结构设计方 sbp · 大屋盖垂直航拍",
+      "url": "https://www.sbp.de/en/project/hangzhou-international-innovation-institute/",
+      "date": "2025-09-06，图片文件名",
+      "imageUrl": "https://www.sbp.de/app/uploads/2026/06/DJI_20250906072732_0289_D_MAX-1920x1280.jpg.pagespeed.ce.4vcGXjDmwY.jpg",
+      "sha256": "daa0057d1b4fa4942e021ae7cede872681a13509958d35e206caedfab1a7d245"
+    },
+    "HZ.O": {
+      "file": "sbp_09.jpg",
+      "title": "结构设计方 sbp · 西侧鸟瞰",
+      "url": "https://www.sbp.de/en/project/hangzhou-international-innovation-institute/",
+      "date": "2025-09-07，图片文件名",
+      "imageUrl": "https://www.sbp.de/app/uploads/2026/06/DJI_20250907061112_0050_D_MAX-1920x1438.jpg.pagespeed.ce.CfsDm4wKmi.jpg",
+      "sha256": "5bd1b520f4cc6e6eecbace423c8667ea3506e1a038e35b31e97e2d948c81fbed"
+    },
+    "HZ.T": {
+      "file": "sbp_07.jpg",
+      "title": "结构设计方 sbp · 美育中心东入口侧",
+      "url": "https://www.sbp.de/en/project/hangzhou-international-innovation-institute/",
+      "date": "页面未标拍摄年月",
+      "imageUrl": "https://www.sbp.de/app/uploads/2026/06/DSCF2783_MAX-1920x1440.jpg.pagespeed.ce.GV1Ck9Cgb1.jpg",
+      "sha256": "249d4c43e42b45de11637fffaba86c9fec40d266034d2bcbdd88e80232595e50"
+    },
+    "HZ.Q": {
+      "file": "sbp_08.jpg",
+      "title": "结构设计方 sbp · 美育中心外墙转角",
+      "url": "https://www.sbp.de/en/project/hangzhou-international-innovation-institute/",
+      "date": "页面未标拍摄年月",
+      "imageUrl": "https://www.sbp.de/app/uploads/2026/06/DSCF2931_MAX-1920x1440.jpg.pagespeed.ce.hx4_xSc40c.jpg",
+      "sha256": "6d71cd2da7453e25d77a400de64a29323fbcdf33f00cef3531c7eeb86a2ef1f5"
+    },
+    "HZ.D9": {
+      "file": "vp_12-0_3.jpg",
+      "title": "北航招生网 · 杭州全景 / 实验组团北区 · 望东",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "9d29f53eb853f9f095355ade17371714c4b61b80880d84bc3338fceb15cfd6a2"
+    },
+    "HZ.D13": {
+      "file": "vp_12-0_2.jpg",
+      "title": "北航招生网 · 杭州全景 / 实验组团北区 · 望东北",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "0b93b79cf0e5d4fd07e88c4bba4c38b539484a3d18201d4da8670b9772163ba7"
+    },
+    "HZ.DN": {
+      "file": "vr_0-2.jpg",
+      "title": "北航招生网 · 杭州全景 / 北区二层连廊",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "b6869490307891be1586238a8aac30d5d83930c95ad19f6b555240b7de971437"
+    }
+  },
+  "crossChecks": [
+    {
+      "url": "https://www.sbp.de/en/news/hanging-roof-at-the-hangzhou-international-innovation-institute/",
+      "use": "结构设计方的悬挂段、双索及两端不同结构说明。"
+    },
+    {
+      "url": "https://www.henn.com/en/project/hangzhou-international-innovation-institute",
+      "use": "建筑师项目页，用于核对中央大屋顶与两端楼群的关系。"
+    }
+  ],
+  "observations": [
+    {
+      "ids": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "sourceIds": [
+        "HZ.M",
+        "HZ.S",
+        "HZ.A",
+        "HZ.O"
+      ],
+      "evidence": "sbp 垂直航片原图 1920×1280，北向右、东向下。最清楚的三处格栅分别在原图 (529,78)–(642,169)、(1281,76)–(1395,169)、(1219,1082)–(1331,1177) 附近。R1 集中出现大小不同的圆环，R2 有折线，R3 以矩形转角为主。密排构件沿东西向，两道长向构件穿过其下。其余四处按校图、配准影像与斜俯图核对位置。",
+      "change": "保留楼体原有七处格栅外框位置。R2 保留低板与角柱，R1/R3 切开原来紧贴格栅的五块实心顶板，接回四壁与低板，重排横杆、纵梁和柱间可见轮廓。",
+      "wells": [
+        {
+          "key": "R1-a",
+          "xz": [
+            -153.0,
+            97.0,
+            -128.0,
+            127.0
+          ],
+          "bars": 17,
+          "deckY": 21.64
+        },
+        {
+          "key": "R1-b",
+          "xz": [
+            -256.0,
+            174.0,
+            -229.0,
+            202.0
+          ],
+          "bars": 16,
+          "deckY": 21.64
+        },
+        {
+          "key": "R2-a",
+          "xz": [
+            -157.271,
+            -121.656,
+            -130.729,
+            -90.839
+          ],
+          "bars": 18,
+          "deckY": 21.665
+        },
+        {
+          "key": "R2-b",
+          "xz": [
+            -257.557,
+            -193.629,
+            -231.014,
+            -164.527
+          ],
+          "bars": 17,
+          "deckY": 21.665
+        },
+        {
+          "key": "R3-a",
+          "xz": [
+            132.0,
+            -99.0,
+            157.0,
+            -65.0
+          ],
+          "bars": 19,
+          "deckY": 21.64
+        },
+        {
+          "key": "R3-b",
+          "xz": [
+            232.0,
+            -169.0,
+            258.0,
+            -138.0
+          ],
+          "bars": 17,
+          "deckY": 21.64
+        },
+        {
+          "key": "R3-c",
+          "xz": [
+            234.0,
+            -99.0,
+            258.0,
+            -65.0
+          ],
+          "bars": 19,
+          "deckY": 21.64
+        }
+      ],
+      "confidence": "轮廓、七处范围、格栅方向较高。三处清晰区的下层花纹中等。远处四处花纹、各处梁柱截面和准确杆数较低。下层高度按 R2 的既有模型统一估算，未判定圆环用途。"
+    },
+    {
+      "ids": [
+        "ROOF"
+      ],
+      "sourceIds": [
+        "HZ.A",
+        "HZ.O",
+        "HZ.T",
+        "HZ.Q"
+      ],
+      "evidence": "航片能看清南六北七组采光区、深色阵列、端部边折和横杆之间的细纵线。自中庭仰拍可辨成对拉索与板缝。原模型已有十三组开口、三十九排宽度渐变横板、十八对索与侧向缝线。",
+      "change": "补采光区长向细杆、外缘压条、六组深色板的细分、两边折缝及悬挂板下表面分格和鞍座收边。沿用原顶曲线，未加整面玻璃。所有增加的部件随同大屋盖整体隐藏。",
+      "model": "Central_Canopy_HZ_detail",
+      "lamellae": 39,
+      "cablePairs": 18,
+      "lightGridStep": 4.2,
+      "rawLightGrid": [
+        [
+          -15,
+          29,
+          -9,
+          43
+        ],
+        [
+          -15,
+          19,
+          -9,
+          27
+        ],
+        [
+          -3,
+          33,
+          3,
+          39
+        ],
+        [
+          -3,
+          19,
+          3,
+          29
+        ],
+        [
+          9,
+          31,
+          15,
+          43
+        ],
+        [
+          9,
+          21,
+          15,
+          29
+        ],
+        [
+          -15,
+          -43,
+          -9,
+          -29
+        ],
+        [
+          -15,
+          -27,
+          -9,
+          -21
+        ],
+        [
+          -3,
+          -43,
+          3,
+          -39
+        ],
+        [
+          -3,
+          -35,
+          3,
+          -29
+        ],
+        [
+          -3,
+          -27,
+          3,
+          -19
+        ],
+        [
+          9,
+          -43,
+          17,
+          -29
+        ],
+        [
+          9,
+          -27,
+          17,
+          -19
+        ]
+      ],
+      "darkFields": [
+        [
+          -31.9,
+          89.0,
+          -17.1,
+          125.7
+        ],
+        [
+          17.1,
+          89.0,
+          31.9,
+          125.7
+        ],
+        [
+          -20.0,
+          126.0,
+          20.0,
+          129.4
+        ],
+        [
+          -31.9,
+          -115.6,
+          -17.1,
+          -80.2
+        ],
+        [
+          17.1,
+          -115.6,
+          31.9,
+          -80.2
+        ],
+        [
+          -20.0,
+          -119.6,
+          20.0,
+          -116.2
+        ]
+      ],
+      "confidence": "分区和双索结构较高。纵杆数、板缝转折处与鞍座压边尺寸按航片比例及原模型构造估算，近距离槽口未测绘。"
+    },
+    {
+      "ids": [
+        "D9",
+        "D11",
+        "D13"
+      ],
+      "sourceIds": [
+        "HZ.M",
+        "HZ.D9",
+        "HZ.D13"
+      ],
+      "evidence": "三张西端面均能识别楼号在靠北一侧的高位。D9、D13 的橙色横带折过端部，浅色基座上有窄窗。D11 是竖向玻璃贯穿白墙，基座上沿可见连续深色窗带。平台与短雨篷在各端面中部。D9 梯向南，D11 向北，D13 仅上段清楚可读。",
+      "change": "移去原偏南的三个旧楼号。D9 和 D13 局部重排浅色板缝，切入中央窄窗，补上部细栏杆。D11 将基座上缘原有横贯玻璃带的橙色收边分成两段浅色端边。各处补双门、雨篷、门外平台、栏杆与踏步。",
+      "ends": [
+        {
+          "id": "D9",
+          "westWallX": 14.583,
+          "z": [
+            -321.0,
+            -301.0
+          ],
+          "entryXZ": [
+            14.583,
+            -311.0
+          ],
+          "descends": "south",
+          "edgeY": 15.77
+        },
+        {
+          "id": "D11",
+          "westWallX": 15.111,
+          "z": [
+            -385.146,
+            -365.439
+          ],
+          "entryXZ": [
+            15.111,
+            -375.293
+          ],
+          "descends": "north",
+          "edgeY": 12.696
+        },
+        {
+          "id": "D13",
+          "westWallX": 15.012,
+          "z": [
+            -452.836,
+            -434.843
+          ],
+          "entryXZ": [
+            15.012,
+            -443.84
+          ],
+          "descends": "north",
+          "edgeY": 15.84
+        }
+      ],
+      "confidence": "三处端面、楼号所在一侧和平台位置较高。D9、D11 梯向较高。D13 下段被施工围挡挡住，按上段方向和 D11 细节推定。平台高 1.66、九级、踏步进深 0.305、栏杆高度与门扇划分均为视觉估算。"
+    },
+    {
+      "ids": [
+        "HZ-DN-LINK",
+        "D11",
+        "D12"
+      ],
+      "sourceIds": [
+        "HZ.M",
+        "HZ.DN"
+      ],
+      "evidence": "从北区二层连廊向北，可以分别看到左侧橙色窗间板、右侧青色窗间板及零星向外打开的窄窗。",
+      "change": "只在二层步道旁的两段立面按原有窗格加侧开扇。",
+      "confidence": "窗型与颜色可辨。开窗状态会随使用变化，具体窗位和角度只作示例。"
+    }
+  ],
+  "viewCodes": [
+    "refine-hz-r1",
+    "refine-hz-r2",
+    "refine-hz-r3",
+    "refine-hz-roof",
+    "refine-hz-soffit",
+    "refine-hz-d9",
+    "refine-hz-d11",
+    "refine-hz-d13",
+    "refine-hz-link"
+  ],
+  "validation": {
+    "scope": "只载入原版 Hangzhou lite 与本模块，检查导出、退化面、中心与邻近射线和轻量软件投影视图。未合入其他并行改动。",
+    "coplanar": "对新增三角形及其与保留的主网格比较，轴向同平面取 0.0001 m 级。投影交叠面积大于 0.00001 m² 的对数为 0。未穷举任意夹角的三维碰撞。",
+    "rayMethod": "镜头中心及相邻 3 × 3 射线，对原场景主网格、原有实例与新增构件检查。中心命中值为视点至交点距离除以目标距离，空值指 1.8 倍目标距离内未命中。各机位无 0.81 倍距离内提前遮挡。低层探测在各格栅内侧逐格分层随机取 19 × 19 点，向下投射，统计标高低于 23.5 的样本及是否还命中旧实心顶板。",
+    "standalone": {
+      "counts": {
+        "hz-refine-research-cap": 39,
+        "hz-refine-R1-a": 1126,
+        "hz-refine-R1-b": 914,
+        "hz-refine-R2-a": 948,
+        "hz-refine-R2-b": 900,
+        "hz-refine-R3-a": 978,
+        "hz-refine-R3-b": 954,
+        "hz-refine-R3-c": 978,
+        "hz-refine-dorm-D9": 2013,
+        "hz-refine-dorm-D11": 1426,
+        "hz-refine-dorm-D13": 2213,
+        "hz-refine-open-sashes-D11": 1350,
+        "hz-refine-open-sashes-D12": 1350,
+        "Central_Canopy_HZ_detail": 8408
+      },
+      "removed": [
+        {
+          "tag": "hz-research-grilles",
+          "mat": 8,
+          "removed": 408,
+          "primitive": 18
+        },
+        {
+          "tag": "hz-research-grilles",
+          "mat": 70,
+          "removed": 1593,
+          "primitive": 66
+        },
+        {
+          "tag": "hz-north-dorm-west-numerals",
+          "mat": 70,
+          "removed": 132,
+          "primitive": 66
+        },
+        {
+          "tag": "hz-north-dorm-faces",
+          "mat": 70,
+          "removed": 16,
+          "primitive": 66
+        }
+      ],
+      "groups": [
+        {
+          "name": "HZ",
+          "triangles": 15189,
+          "exported": 15189,
+          "minArea": 3.814697265625e-06,
+          "duplicates": 0
+        },
+        {
+          "name": "Central_Canopy_HZ_detail",
+          "triangles": 8408,
+          "exported": 8408,
+          "minArea": 0.0097017427906394,
+          "duplicates": 0
+        }
+      ],
+      "cameras": [
+        {
+          "code": "refine-hz-r1",
+          "centerHitBaseNewInstances": [
+            1.5126,
+            1.03753,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-r2",
+          "centerHitBaseNewInstances": [
+            1.03852,
+            1.03786,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-r3",
+          "centerHitBaseNewInstances": [
+            1.4648,
+            1.03319,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-roof",
+          "centerHitBaseNewInstances": [
+            1.00584,
+            null,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-soffit",
+          "centerHitBaseNewInstances": [
+            1.00273,
+            1.00195,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-d9",
+          "centerHitBaseNewInstances": [
+            1.03318,
+            1.0315,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-d11",
+          "centerHitBaseNewInstances": [
+            1.01152,
+            null,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-d13",
+          "centerHitBaseNewInstances": [
+            1.0202,
+            1.01859,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-link",
+          "centerHitBaseNewInstances": [
+            null,
+            null,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        }
+      ],
+      "apertures": [
+        {
+          "name": "R1-a",
+          "samples": 361,
+          "below21_55": 0,
+          "below23_5": 314,
+          "oldCap": 0
+        },
+        {
+          "name": "R1-b",
+          "samples": 361,
+          "below21_55": 0,
+          "below23_5": 313,
+          "oldCap": 0
+        },
+        {
+          "name": "R2-a",
+          "samples": 361,
+          "below21_55": 0,
+          "below23_5": 314,
+          "oldCap": 0
+        },
+        {
+          "name": "R2-b",
+          "samples": 361,
+          "below21_55": 0,
+          "below23_5": 316,
+          "oldCap": 0
+        },
+        {
+          "name": "R3-a",
+          "samples": 361,
+          "below21_55": 0,
+          "below23_5": 311,
+          "oldCap": 0
+        },
+        {
+          "name": "R3-b",
+          "samples": 361,
+          "below21_55": 0,
+          "below23_5": 315,
+          "oldCap": 0
+        },
+        {
+          "name": "R3-c",
+          "samples": 361,
+          "below21_55": 0,
+          "below23_5": 311,
+          "oldCap": 0
+        }
+      ],
+      "additionalGzipMeshBytesStandalone": 242692
+    }
+  }
+}

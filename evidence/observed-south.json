@@ -1,0 +1,127 @@
+{
+  "campus": "hangzhou",
+  "subject": "西看台、体育馆北端及东北转角",
+  "updated": "2026-12-27",
+  "module": "tools/observed_south.py",
+  "base": "src/assets/models/hangzhou-lite.glb.gz",
+  "baseSHA256": "036077032a32fd85c2269f48e569b1e643cfa8dbea6b537730c7ac0342d4d351",
+  "frame": "V5 坐标，x 向东，z 向南，y 为模型标高，单位米。",
+  "status": "按校园全景和校方照片复核外观。所有视图均来自校方同组相册或虚拟校园，不能视为多次独立测量。发布模型不含原图。",
+  "sources": {
+    "sport": {
+      "title": "北航中法航空校园体育馆首次启用",
+      "url": "https://h3i.buaa.edu.cn/info/1253/1509.htm",
+      "sameArticle": "https://zfai.buaa.edu.cn/info/1253/2465.htm",
+      "date": "2023-07-15",
+      "note": "校方说明室外西看台采用膜结构，约可容纳 1700 人。篮球馆、训练馆和游泳馆属于同一体育组团。"
+    },
+    "panorama": {
+      "title": "北航招生网 · 杭州国际校园全景南区体育场馆",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "linkedFrom": "https://zs.buaa.edu.cn/",
+      "date": "全景未标拍摄年月，沿用本地核查帧。"
+    }
+  },
+  "photos": {
+    "HZ.SS": {
+      "file": "vr_17-0.jpg",
+      "title": "北航招生网 · 杭州全景 / 南区体育馆航拍",
+      "sha256": "c6fb1d6753eddfc6db2ab72c8b3a3e68baa42f9632911d98c690596de428b4d2",
+      "size": [
+        1450,
+        850
+      ],
+      "note": "游泳馆北端内退玻璃、倾斜窗台的交叉板缝、左侧成排室外设备和机顶风口，首层部分被树及大挑檐遮挡。"
+    },
+    "HZ.SS2": {
+      "file": "vr_17-1.jpg",
+      "title": "北航招生网 · 杭州全景 / 南区运动场",
+      "sha256": "a993b6971c4eee933681a5ce7e5facef49ea4989c36b9563db61d00e58867bbf",
+      "size": [
+        1450,
+        850
+      ],
+      "note": "跑道向西正视看台。下部七个座席区和浅色登阶通道，上部中央留出双窗小室。靠两端座排缩短，亮色和蓝色座椅交错。"
+    },
+    "HZ3.SW": {
+      "file": "sport_2.jpg",
+      "title": "北航国新院 · 西南角斜航拍",
+      "sha256": "de4f0bb66a3a6d5a07e6fb73c71fc4b218e29c17e6cbee9c3beecdb787495a16",
+      "size": [
+        4000,
+        2667
+      ],
+      "note": "西南斜航照可辨连续折带、横向折线拼缝、两处小凸起以及西看台顶的斜拉支承。",
+      "url": "https://h3i.buaa.edu.cn/__local/B/2B/E0/7CF18E140D1FC588CCCC032E7E7_D4659B76_825FCF.jpg"
+    },
+    "HZ3.BANDS": {
+      "file": "sport_3.jpg",
+      "title": "北航国新院 · 体育馆东侧至北端夜间全景",
+      "sha256": "4d6c84ead6cf2f94909fe9983eec0fbef8f666294a51f68d06ce52e610e63160",
+      "size": [
+        4000,
+        2667
+      ],
+      "note": "夜间从东北看体育馆，斜框下面有通高玻璃，设备沿东侧紧贴馆外排列，仅用灯光辨别轮廓。",
+      "url": "https://h3i.buaa.edu.cn/__local/1/C7/D7/CD55AD420997B2C00C349EA86FA_85B24B5E_6E4EFD.jpg"
+    },
+    "HZ3.STAND": {
+      "file": "sport_7.jpg",
+      "title": "北航国新院 · 田径场看台正面",
+      "sha256": "b8e471139b74c5d8929ee9a0fc84b42973b9c2cf09c94964dee633089ebb31d2",
+      "size": [
+        4077,
+        2718
+      ],
+      "note": "中央两窗小室、侧端斜坡的浅色边线和膜篷下面的双层杆件。",
+      "url": "https://h3i.buaa.edu.cn/__local/0/FF/93/8182DAAB2CBB65CB2B114F20AD3_7CE0E922_417EC6.jpg"
+    }
+  },
+  "observations": {
+    "westStand": {
+      "id": "HZ-STAND",
+      "before": "模型原有八层独立薄板，最低板底 y=0.81。按独立组件核算，有 1038 个坐板和 1020 个靠背，部分座椅未配靠背。",
+      "photo": "西看台全景局部 stagemast.jpg 的蓝色像素条带，在画面中部偏左的下层约四排，上层约七排。前后两片分开，后排随端部斜坡收窄。",
+      "profile": "前区 7 个座席块，每块 4 排。后区围绕双窗小室分段，靠端部的排长逐行缩短。原有九处桅杆、膜篷、灯柱和双窗小室保留。",
+      "counts": {
+        "blue": 869,
+        "cyan": 521,
+        "white": 308,
+        "total": 1698
+      },
+      "limits": "1698 是模型实例数。校方约 1700 人为容量说明，不能据此认定准确座数。排距、色序、侧坡、钢架截面和通道宽度均为外观近似。"
+    },
+    "pool": {
+      "id": "S4",
+      "oldGrid": "保留原有 34 列、4 排退窗。",
+      "work": "补斜框转角、窗台、檐底压缝和首层玻璃竖梃。东北侧分两列放置带顶栅的室外设备，避开原有东侧门洞。",
+      "limits": "照片不足以确定北侧真实门洞、设备数量和具体尺寸。保留原有玻璃立面，不另开无依据的门。"
+    },
+    "roof": {
+      "change": "读取原有 67 个断面，每个断面 43 个顶点，沿屋面加轻细横向分板。",
+      "fit": "根据体育馆西南侧航拍的四角做平面透视近似，较明显的折线位于距北端约 0.39 倍纵长处。局部拼缝宽度和方向为近似。"
+    }
+  },
+  "checks": {
+    "scope": "底模局部装配、六面包围盒、几何去重、座椅支承、现有场地与四个机位中心射线抽查，未执行整站构建或浏览器渲染。",
+    "removed": {
+      "mat2": 96,
+      "mat15": 8208,
+      "mat32": 8244,
+      "mat33": 8244
+    },
+    "oldFaces": 24792,
+    "newStaticTriangles": 4306,
+    "seatTrianglesPerInstance": 20,
+    "seatMeshKinds": 3,
+    "condenserInstances": 6,
+    "isolatedGzipBytes": 67880,
+    "sizeNote": "仅将此模块新增几何和实例按 gzip level 4 单独估算。整站增量受网格合并及发布压缩影响。"
+  },
+  "viewCodes": [
+    "refine-obs-south-west",
+    "refine-obs-south-aisle",
+    "refine-obs-south-pool",
+    "refine-obs-south-east"
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "campus": "shahe",
+  "coordinates": "局部模型以米为单位，平面坐标顺序为 x、z，y 为相对高度。图上方向与地理正北有夹角。",
+  "sources": {
+    "SH-26": {
+      "title": "北京航空航天大学 · 沙河校区平面图",
+      "date": "2026-10-13（原图文件名）",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "observation": "一至四号楼、两道横向连桥与西侧裙房的平面关系。四号楼在组团东南角，位于三号楼以东。",
+      "image": "https://www.buaa.edu.cn/images/sh20261013.jpg"
+    },
+    "R14": {
+      "title": "北航总务部 · 沙河校区一至四号楼项目",
+      "date": "2023-06-26",
+      "url": "https://zwb.buaa.edu.cn/info/1398/4253.htm",
+      "observation": "2023 年 5 月完成验收。校方说明地下三层相连，环廊每层周长约 360 米，并公布下沉深度 15 米和庭院面积约 1270 平方米。末组竣工图可辨三段露天开口、折返楼梯、玻璃栏、横桥、院内灯具和地表绿化。",
+      "photographs": [
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/D/25/45/AA78DCC2C4246B11CD5F402BCCC_15F0AF79_C2537.jpg",
+          "sha256": "f6000b302d6a3871d6920c89983d33363ca12093d392c3faf25e21af56ea2faf"
+        },
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/0/E3/D3/9D21E52354586EB25C55CE56ED6_2EC5916A_97A7F.jpg",
+          "sha256": "8de0e5de84bb4b6fcb8241c25f04a7ed1139ca1f5754bd6ba7526fa94e4e1cb0"
+        },
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/8/F5/EC/793A99D5C3D310651AFEF7057A3_FEB01513_7A974.jpg",
+          "sha256": "5df897a0609c8a771f1b14a155c53272087cda1def1f1a733e9f468b6b323845"
+        }
+      ]
+    },
+    "SH-R14-FACE": {
+      "title": "北航工程实践与创新中心 · 一至四号楼与8号实验楼调度",
+      "date": "2024-06-04",
+      "url": "https://etc.buaa.edu.cn/info/1049/1841.htm",
+      "observation": "图集中庭照片左侧可读二号楼，院内白色高构件上可读 A。右侧为一号楼。近景可见门楣、玻璃基座、浅色院灯、低绿篱和木色坐凳。",
+      "photo": "https://etc.buaa.edu.cn/__local/C/30/61/09A8E5FE9E539C8901EC8FA04EC_C45B2E58_5CB12.jpeg",
+      "sha256": "05ded336f6663008dec3a6b108c068dba874ad6f3600a2e0bd3eef730f5c3180"
+    },
+    "SH-R4": {
+      "title": "北航官方澎湃号 · 北航建了座未来工厂",
+      "date": "2025-10-28",
+      "url": "https://m.thepaper.cn/newsDetail_forward_31850333",
+      "observation": "左楼铭牌为四号楼。指示牌把三、四号楼标在前方，二号楼在右。由校图核对二号楼在西北侧，照片由院中向南看，四号楼标牌应位于北面的西端。右侧连桥通向三号楼。",
+      "photo": "https://imagepphcloud.thepaper.cn/pph/image/361/169/707.jpg",
+      "sha256": "bb32e628a4342bfb2d4daf28a60fc6499a8fb593e28fe5fc1bdbf580eb564575"
+    },
+    "SH3.WORK": {
+      "title": "Esri World Imagery · Vantor · 西区一至七号楼",
+      "date": "2026-01-12",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.25822931%2C40.14867857%2C116.26249548%2C40.15193944&bboxSR=4326&imageSR=3857&size=1210%2C1210&format=jpg&f=image",
+      "observation": "冬季斜视影像用于定位庭院地面、两座过桥、步道与楼间空地。高塔轮廓有倾斜投影，不能按屋顶坐标直接放置地表构件。",
+      "sourceResolution_m": 0.34,
+      "nominalAccuracy_m": 8.47,
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.25822931%2C40.14867857%2C116.26249548%2C40.15193944&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "sha256": "162ad37e811092ea4c80daac255d2d7c30113ff3893a459e9691c14d9da829b3"
+    },
+    "R57": {
+      "title": "北航总务部 · 五至七号楼项目",
+      "date": "2025-11-14",
+      "url": "https://zwb.buaa.edu.cn/info/1508/5133.htm",
+      "observation": "该项目设计三栋独立楼，地上 10 层、高 45 米、地下 3 层，中央设采光院。文中计划竣工为 2027 年 11 月，效果图不能用于确认实际竣工外观。"
+    },
+    "R57-CAP": {
+      "title": "北航新闻网 · 沙河校区五六七号楼主体结构封顶",
+      "date": "2026-04-13",
+      "url": "https://news.buaa.edu.cn/info/1002/68625.htm",
+      "observation": "2026 年 4 月 13 日主体结构封顶。末张照片可见近处五号楼东面最北开间的蓝色施工设施、七号楼局部深色竖框、远处六号楼和中间未封闭的采光院。",
+      "photo": "https://news.buaa.edu.cn/__local/D/EB/97/CB9C545A349540ECF0834CC289B_61934827_25B4D4.jpg",
+      "sha256": "0cd758600e45c30c7fddc94f9b2b20eefbbb6a22966643b9286fcd9cdd01faa4"
+    },
+    "R57-DEC": {
+      "title": "北航总务部 · 五六七号楼临建设施拆除作业通知",
+      "date": "2026-12-03",
+      "url": "https://zwb.buaa.edu.cn/info/1192/5562.htm",
+      "observation": "12 月 5 日至 7 日安排临建设施拆除作业，公告说明当时的临时封闭范围，不能据此记录永久封路或竣工。"
+    },
+    "R57-BID": {
+      "title": "北航招标采购中心 · 沙河校区五至七号楼物业服务招标公告",
+      "date": "2026-11-17",
+      "url": "https://zbcg.buaa.edu.cn/info/1025/62876.htm",
+      "attachment": "https://zbcg.buaa.edu.cn/_mediafile/zbcg_new/2026/11/17/1fatdl7rdj.vsb",
+      "sha256": "b8d0c6973a5a8d4a1941e90fa8d06cc19ae942a6d2addd5f21133c972938132f",
+      "observation": "公开招标附件再次说明地上 10 层、地下 3 层、高 45 米和总建筑面积 92976 平方米，未提供竣工立面照片。"
+    },
+    "R57-AWARD": {
+      "title": "北航招标采购中心 · 沙河校区五至七号楼物业服务中标结果公告",
+      "date": "2026-12-10",
+      "url": "https://zbcg.buaa.edu.cn/info/1044/63170.htm",
+      "attachment": "https://zbcg.buaa.edu.cn/_mediafile/zbcg_new/2026/12/10/1jzugegvdj.vsb",
+      "observation": "确认完成物业服务采购评标。没有从中标日期推断搬入、开放或竣工时间。"
+    },
+    "R14-WB": {
+      "title": "World Imagery (Wayback 2025-07-31) · 科研院 L19",
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198199/431460",
+      "metadata": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.2606188%2C40.1497120&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=json",
+      "sourceResolution_m": 0.5,
+      "nominalAccuracy_m": 8.47,
+      "date": "2025-04-15",
+      "observation": "按庭院中心查询与图幅层级匹配的元数据。六张小图幅合计作一次影像观测，图幅发布日与拍摄日分开记录。能分辨两道浅色横桥、桥内缘的折梯及两座分列外侧的浅色竖井。",
+      "tiles": [
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198199/431460",
+          "pixels": [
+            256,
+            256
+          ],
+          "sha256": "674c911509c9ed40dadbef78183822c68a9331d4f9812cd839b051f9b595ea59"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198200/431460",
+          "pixels": [
+            256,
+            256
+          ],
+          "sha256": "300680a2637f15640d251a00d51abb504b164b7f22df3d372aefef598a996e55"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198199/431461",
+          "pixels": [
+            256,
+            256
+          ],
+          "sha256": "f11e6a77ff3e7f8d84e298f1a51682cecbadd730279ca6ced78763aa833e906c"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198200/431461",
+          "pixels": [
+            256,
+            256
+          ],
+          "sha256": "6c61537635aed78772b2510c8cd40304a96a54dd0f2c5a992268633c48adcd5b"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198198/431460",
+          "pixels": [
+            256,
+            256
+          ],
+          "sha256": "3568d68d1042a92e9d10222e67c6636c01ce4f3e66af613108d2df4672ad7cb2"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198198/431459",
+          "pixels": [
+            256,
+            256
+          ],
+          "sha256": "c1ed9d5e00de4e238b6612ba6aac9b1e94f5cc9968ef0a37c4d528348f519569"
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "ids": [
+        "JK218",
+        "JK219",
+        "JK220",
+        "JK221"
+      ],
+      "title": "科研院上口和三层立面",
+      "sources": [
+        "R14",
+        "R14-WB",
+        "SH3.WORK",
+        "SH-R14-FACE"
+      ],
+      "observed": "原几何仅为 21.8 × 58.3 米的暗色平板，未穿透共享地面。历史影像在 z 约 152 至 159 和 187 至 194 两段出现横向亮带，冬季影像可辨相同桥位。中央一段比南北两段长。",
+      "measurements": {
+        "previous": [
+          -410.3,
+          143.2,
+          -388.5,
+          201.5
+        ],
+        "outerBoundary": [
+          -386.64,
+          136.76,
+          -369.44,
+          210.62
+        ],
+        "outerArea_m2": 1270.392,
+        "orientation": "长轴沿 z，西侧为二号楼和裙房，北端为一号楼，东南角为四号楼",
+        "openings": [
+          [
+            -385.63,
+            137.25,
+            -370.45,
+            153.11
+          ],
+          [
+            -385.63,
+            159.34,
+            -370.45,
+            188.12
+          ],
+          [
+            -385.63,
+            194.37,
+            -370.45,
+            210.13
+          ]
+        ],
+        "upperCrossingsZ": [
+          [
+            153.11,
+            159.34
+          ],
+          [
+            188.12,
+            194.37
+          ]
+        ],
+        "grades": [
+          0.148,
+          -4.852,
+          -9.852,
+          -14.852
+        ],
+        "shafts": [
+          [
+            -377.37,
+            151.531
+          ],
+          [
+            -377.545,
+            195.949
+          ]
+        ],
+        "treadDepth_m": 0.2926
+      },
+      "work": "将原暗面和栏杆移除，裁开校园顶层以及原底板。复原地面开口、两处横桥、向内折返的楼梯、三层对院窗列、白色竖井、玻璃护栏、红褐色步道与花池。调整绿篱、铺地和长凳，并补充一、二号楼内院侧门厅。",
+      "confidence": "深度、总庭院面积和地下层数来自校方。面积约束用于庭院外包，计入横桥和围边，未将净采光开口面积写成 1270 平方米。各地下层按等高分配。两侧折梯细部按同型近似，未从可见横桥延伸到未知室内。竖井的具体功能与另一侧编号未确认。"
+    },
+    {
+      "ids": [
+        "JK220",
+        "JK221"
+      ],
+      "title": "四号楼北立面楼牌与两处较宽凹槽",
+      "sources": [
+        "SH-26",
+        "SH-R4",
+        "R14"
+      ],
+      "observed": "两组校方照片可交叉判定拍摄方向。旧模型把标有四号楼的墙放在南面，正对院内草坪的应为北面。竣工图另可辨四号楼东侧较长外墙和三号楼朝院一面的楼层带。",
+      "measurements": {
+        "previousNumberPanel": [
+          -330.09,
+          10.1,
+          248.195
+        ],
+        "correctedNumberPanel": [
+          -359.581,
+          10.181,
+          195.037
+        ],
+        "courtyardEye": [
+          -372.26,
+          1.72,
+          129.5
+        ],
+        "orientation": "图中左侧为四号楼，右侧为三号楼及连接体"
+      },
+      "work": "撤除南面号牌和错误窄槽，接回玻璃竖窗。在北立面西端建立实墙和窄槽并重新安放原楼名。按竣工近景增加四号楼东侧与三号楼北侧的宽凹槽、楼板边、横栏与玻璃。",
+      "confidence": "号牌面、相邻顺序和大体开窗方向较高，凹槽净宽与窗线深度按透视估计，未实测。"
+    },
+    {
+      "ids": [
+        "L205",
+        "L206",
+        "L207"
+      ],
+      "title": "五至七号楼封顶影像复核",
+      "sources": [
+        "R57",
+        "R57-CAP",
+        "R57-BID",
+        "R57-DEC",
+        "R57-AWARD",
+        "SH3.WORK"
+      ],
+      "observed": "东侧视角可见左侧五号楼、右侧七号楼和西侧六号楼。蓝色施工设施在五号楼东面四个开间的最北一间，采光院已露出一排七个竖向开口和下方立柱。",
+      "measurements": {
+        "hoistZBefore": 28.753,
+        "hoistZAfter": 9.203,
+        "aperture": [
+          -400.458,
+          -28.957,
+          -387.942,
+          -1.643
+        ],
+        "currentPhotograph": "2026-04-13",
+        "laterAdministrativeEvidence": "2026-12-10"
+      },
+      "work": "移回临时升降位置，补七号楼东面局部深色框，打开原平面示意的中心采光院，仅绘可见的上部窗列、柱间空口及侧面短阶。保留施工阶段表达。",
+      "confidence": "物业采购进展不作为竣工证据。未给本在建组团套用校方公布的一至四号楼 15 米深度。采光院下方深色遮挡面仅作视线终止，地面以下未能从图中读出的楼层、通行路线和尺寸未确认。"
+    }
+  ],
+  "catalogNote": "依据北航总务部竣工组照、校方院内照片和校图，四号楼楼牌从南墙修正至北墙靠西端。五至七号楼仍按 2026 年 4 月 13 日封顶照片呈现，不以 12 月物业中标替代竣工验收。",
+  "checks": {
+    "scope": "仅局部几何、地形裁切、观察样点与实例树遮挡测试。整站与设备渲染由集成阶段复核。",
+    "moduleSha256": "6e3febe10972bee3e7ee7efeeb4042db3d153c43bc89d82c4e57ff9c2af75ccb",
+    "afterWest": {
+      "addedTriangles": 25958,
+      "removedOriginalTriangles": 1838
+    },
+    "standalone": {
+      "addedTriangles": 25959,
+      "removedOriginalTriangles": 1839
+    },
+    "entryRecords": 7,
+    "oldSurfaceYs": [
+      -0.06,
+      -5.06
+    ],
+    "remainingCoverArea_m2": [
+      0.0,
+      0.0
+    ],
+    "clearCourtyardSamples": 21,
+    "walkSurfaceY": -14.831,
+    "bridgeSamples": [
+      [
+        156.0,
+        0.148,
+        -4.852,
+        -9.852
+      ],
+      [
+        191.55,
+        0.148,
+        -4.852,
+        -9.852
+      ]
+    ],
+    "degenerateTriangles": 0,
+    "oldSignTrianglesRemoved": 167
+  }
+}

@@ -1,0 +1,157 @@
+"""Verified links from a name or sub-building to an existing close-up.
+
+A shortcut selects a view, never a routable door. No nearest-wing assumption.
+Only an explicit list is used for blocks that share a footprint. Suppress a
+shortcut when the photo or diagram does not establish the side of the door.
+"""
+DEFAULT={'L101':'看北门','L102':'看北门','L103':'看南门','L104':'看南门',
+         'JK101':'看东门','JK103':'看西门','JK202':'看西门','JK203':'看西门',
+         'JK204':'看角厅','JK205':'看西廊','JK206':'看东廊','C3':'看大厅','C4':'看北门',
+         'C5':'看前庭','C7':'看入口','C9':'看前庭'}
+SINGLE={
+ 'L106':('看北门','refine-xy-office-north'),
+ 'G101':('看门厅','xy3inst'),'G103':('看门廊','refine-obs-north-west'),
+ 'JK109':('看南门','refine-obs-cottages-wood'),'JK110':('看南面','refine-obs-cottages-entry'),
+ 'G110':('看南门','refine-xy-irc-south'),
+ 'G112':('看东北门','refine-obs-annex-corner'),'G114':('看南门','refine-obs-annex-weimin'),
+ 'G116':('看南门','refine-xy-hall16-south'),'PT104':('下层入口','refine-xy-pool-front'),
+ 'PT107':('看北门','refine-siyuan-entrance'),'ST101':('看东门','refine-north-climb'),
+ 'ST102':('看入口','refine-heyi-door'),'SS112':('看南门','refine-xy-ss112-south'),
+ 'SS116':('看南门','refine-xy-ss116-south'),'KJ101':('旋转门','refine-obs-north-foyer'),
+ 'XY-BASKET':('看北门','refine-obs-athletics-gate'),'XY-SPORT':('看北侧','refine-obs-athletics-north'),
+ 'SS208':('看过厅','refine-obs-west-hall-eight'),
+ 'SH-TEACH-COURT':('看台阶','refine-obs-court-stairs'),
+ 'JK211':('看南廊','refine-sh-lab5'),'JK214':('看门廊','refine-sh-east-portal'),
+ 'JK215':('看西门','refine-obs-labs-nine-eave'),'JK216':('看北门','refine-obs-labs-ten-door'),
+ 'JK218':('看入口','refine-sh-research-front'),'SS210':('看南门','refine-sh-10-tip'),
+ 'ST202':('看西门','refine-sh-dining-west'),'SS201':('看西门','refine-dorm1'),
+ 'SS202':('看东门','refine-dorm2'),'SS204':('看入口','sh3dorm4'),
+ 'C2':('看大厅','refine-hz-library'),'R1':('看入口','hz3research'),
+ 'L5':('看东门','refine-hz-lab5'),'A5':('看西门','refine-hz-teacher-centre'),
+ 'D1':('二层西口','refine-hz-d1-west'),'D11':('二层东口','refine-obs-dorm-d11-east'),
+ 'D12':('二层西口','refine-obs-dorm-d12-west'),'D13':('看平台','refine-hz-d13')
+}
+GROUPS={
+ 'C2':[('看门后', 'refine-obs-studyhall-glass'), ('看挑檐', 'refine-obs-studyhall-canopy')],
+ 'C3':[('看门头', 'refine-obs-studyhall-names')],
+ 'C4':[('看窄窗', 'refine-obs-studyhall-lights')],
+ 'SS131':[('看屋顶', 'refine-obs-village-east-cap')],
+ 'SS133':[('看楼名', 'refine-obs-village-three-wall')],
+ 'SS134':[('看端墙', 'refine-obs-village-four-wall')],
+ 'SS135':[('看竖井', 'refine-obs-village-five-core')],
+ 'SS136':[('看屋顶', 'refine-obs-village-west-cap')],
+ 'SS137':[('看支撑', 'refine-obs-village-seven-eaves')],
+ 'SS138':[('看竖窗', 'refine-obs-village-eight-core')],
+ 'SS139':[('看天窗', 'refine-obs-village-nine-eye')],
+ 'SH-W1':[('看路口', 'refine-obs-crossings-west')],
+ 'SH-E2':[('看路口', 'refine-obs-crossings-east'), ('看转角', 'refine-obs-crossings-canteen')],
+ 'SS103':[('看折翼', 'refine-obs-quads-west-wing'), ('看南侧', 'refine-obs-quads-south-bays')],
+ 'SS107':[('看转角', 'refine-obs-quads-east-wing')],
+ 'SS120':[('看楼前', 'refine-obs-quads-west-court')],
+ 'SS121':[('看小路', 'refine-obs-quads-south-walk'), ('看绿岛', 'refine-obs-quads-inner-walk')],
+ 'JK202':[('看坡道', 'refine-obs-ramps-one')],
+ 'JK203':[('看坡道', 'refine-obs-ramps-two')],
+ 'HZ-CN-N':[('看大台阶', 'refine-obs-forum-north'), ('看平台', 'refine-obs-forum-well'), ('看扶梯', 'refine-obs-forum-bank')],
+ 'HZ-CN-S':[('看连廊', 'refine-obs-forum-north-court'), ('看转梯', 'refine-obs-forum-landing')],
+ 'HZ-CS-N':[('看中厅', 'refine-obs-forum-south-court')],
+ 'HZ-NG':[('看小院', 'refine-obs-northyard-court'), ('看雨篷', 'refine-obs-northyard-east')],
+ 'SS113':[('看平台', 'terrace'), ('看柱廊', 'arcade')],
+ 'SS115':[('看平台', 'terrace'), ('看柱廊', 'arcade')],
+ 'SS205':[('第一院', 'first'), ('看连廊', 'arcade')],
+ 'SS206':[('第一院', 'first'), ('看连廊', 'arcade')],
+ 'SS207':[('第二院', 'second'), ('看连廊', 'arcade')],
+ 'SS208':[('第三院', 'third'), ('看连廊', 'arcade')],
+ 'SS209':[('第四院', 'fourth'), ('看连廊', 'arcade')],
+ 'PT101':[('看南门','refine-obs-air-front'),('看坡道','refine-obs-air-stairs'),('看门楣','refine-obs-air-name')],
+ 'JK105':[('看南门','refine-obs-library-lobby'),('看坡道','refine-obs-library-arc')],
+ 'JK106':[('东侧门廊','refine-obs-library-east')],
+ 'JK107':[('看步道','refine-obs-library-west')],
+ 'JK108':[('看连廊','refine-obs-library-link'),('看内院','refine-obs-library-court')],
+ 'SH-SG':[('看草坪','refine-obs-gates-garden'),('看门墙','refine-obs-gates-screens')],
+ 'SH-N1':[('看街角','refine-obs-gates-north')], 'SH-E1':[('看东门','refine-obs-gates-east')],
+ 'SH-N2':[('看路口','refine-obs-gates-north2')], 'SH-S2':[('看路口','refine-obs-gates-south2')],
+ 'D3':[('看西角','refine-obs-residences-d3-turn')], 'D5':[('看连廊','refine-obs-residences-d5-west')],
+ 'D7':[('看雨篷','refine-obs-residences-d7-return'),('看北侧','refine-obs-residences-d7-garden')],
+ 'G109':[('看门廊','refine-xy-shaw-recess'),('看天井','refine-obs-history-relief'),('仰看天窗','refine-obs-history-vault')],
+ 'PT111':[('看北门','refine-obs-middle-gate'),('主楼东侧','refine-obs-middle-main')],
+ 'SH-WEST':[('第一院','first'),('第二院','second'),('第三院','third'),('第四院','refine-obs-west-pair','第四院全景'),('东梯','refine-obs-west-descent','第四院东梯'),('东廊','refine-obs-west-east-walk','地下东廊')],
+ 'XY-NORTH':[('东侧大台阶','refine-obs-newnorth-east'),('西侧楼梯','refine-obs-newnorth-gallery')],
+ 'L102':[('看南门','refine-obs-halls-south-doors')],
+ 'JK102':[('西端入口','refine-xy-north-wing-west'),('廊下入口','refine-xy-north-wing-link')],
+ 'JK104':[('西端入口','refine-xy-south-wing-west'),('廊下入口','refine-xy-south-wing-link')],
+ 'PT106':[('看南门','refine-nine-door'),('看西门','refine-nine-west'),('看东端','refine-nine-east')],
+ 'JK217':[('看西门','libdoor'),('看南门','refine-sh-library-south')],
+ 'C1':[('南侧门廊','refine-hz-conference'),('行政大厅','refine-hz-administration'),('看雨篷','refine-obs-studyhall-admin')],
+ 'C5':[('看东门','c5east')]
+}
+def options(n):
+ bid=n['id'];block=n.get('short','')
+ if bid=='JK112':
+  base='refine-obs-halls-';out=[]
+  if block in ('','A座'):out.append(('看北门','entrance'))
+  if block in ('','A座','H座'):out.append(('A/H门',base+'ah'))
+  if block in ('','G座','H座'):out.append(('G/H门',base+'gh'))
+  for a in 'BCDEFG':
+   if block in ('',a+'座'):
+    out.append(('看平台' if a=='D' else '看东门' if a in 'BC' else '看西门',base+a.lower()))
+  return out
+ if bid=='JK201-E' and block in ('','A座','B座'):
+  return [('看南门','refine-sh-main-ab','一期共用南门'),('看北门','refine-obs-guoshi-north-door','一期共用北门')]
+ if bid=='JK201-W':
+  if block=='C座':return [('看东侧','refine-sh-main-c')]
+  if block=='D座':return [('看转角','refine-obs-guoshi-c-south')]
+  if block=='E座':return [('看连廊','refine-obs-guoshi-e-passage')]
+  if block in ('DS座','FS座'):return [('看楼间','refine-obs-guoshi-low-wings')]
+ if bid=='NORTH-COMPLEX' and block=='北部院落':
+  return [('看庭院','sh3northyard')]
+ if bid=='NORTH-COMPLEX' and block=='学生11公寓':
+  return [('看南门','refine-sh-11-south'),('看东端','refine-sh-11-east')]
+ if bid=='PT201' and block=='综合体育馆':
+  return [('看北侧外阶','refine-obs-arena-stair'),('看西侧坡道','refine-obs-arena-porch'),('看转角','sh3gym'),('看东窗','refine-obs-arena-windows')]
+ if bid=='PT201' and block=='训练馆':
+  return [('看两座屋顶','refine-obs-arena-roofs')]
+ if block:return []
+ out=[]
+ if bid in SINGLE:out.append(SINGLE[bid])
+ if bid in DEFAULT:out.append((DEFAULT[bid],'entrance'))
+ return out+GROUPS.get(bid,[])
+
+TIPS={
+ 'G107':'这里是第七馆的档案外观。校图已标为规划区，请勿据此寻找现用入口。',
+ **{k:'下沉庭院和柱廊按实景与模型展示，通行按现场指引。'for k in ('SS113','SS115','SS205','SS206','SS207','SS208','SS209')},
+ 'PT101':'学院路馆的南门朝向校园南路，石阶两侧能看到卷形石栏和坡道。参观安排以馆方通知为准。',
+ 'JK106':'东配楼北段的门廊朝着晨读园。南段门位仅有地图点位，实际通行请看现场标识。',
+ 'SH-S2':'南2门在沙航中路南端。这里与南门是两个不同的路口，通行以现场标识为准。',
+ 'SH-N2':'北2门在沙航中路北端。与北门分开标注，通行以现场标识为准。',
+ 'G109':'校史馆在逸夫科学馆内，五层设有艺术馆。天井仅展示可见局部，参观请按现场指引。',
+ 'JK110':'南侧有门位记录，门面与台阶按邻楼估算。',
+ 'G108':'这里按旧照展示第八馆。校图已标为规划区域，请勿据此寻找现用入口。',
+ 'G102':'屋面和东侧小院参照俯视影像。门窗与屋高为估计。',
+ 'XY-NORTH':'东西两侧有大台阶，四个转角处设折梯。图中只展示室外可见部分。',
+ 'SH-WEST':'第四院在 8、9 公寓之间。具体通行情况请看现场指引。',
+ 'SH-TEACH-COURT':'J0-001 至 J0-004 都定位到下沉广场，具体教室请看现场门牌。',
+ 'SH-RES-12-17':'大爱广场旧址在公寓施工围挡内。图中标示的是工程用地。',
+ 'D11':'东侧入口位于二层连廊，正对 12 号楼。',
+ 'D12':'西侧入口位于二层连廊，正对 11 号楼。',
+ 'JK214':'这里是南区 8 号实验楼。学生 10 公寓旁的八号楼是另一栋建筑。',
+ 'XY-BASKET':'篮球城北侧有入口，东侧金属门按闭门展示。'
+}
+def attach(b,labels):
+ count=0
+ for n in labels:
+  item=b[n['id']]
+  if n['id'] in TIPS:n['hint']=TIPS[n['id']]
+  if n['id']=='PT201' and n.get('short')=='综合体育馆':n['hint']='咏曼剧场在北侧综合馆一层。近景展示馆外台阶和坡道，入场门请看活动通知。'
+  if n['id']=='JK201-E' and n.get('short')in ('A座','B座'):n['hint']='A、B 座共用一期南北门，南门朝向天空之镜。'
+  if n['id']=='JK112' and n.get('short')=='D座':n['hint']='D 座平台入口接二层步桥，与楼下道路有高差。'
+  views={v[3].get('code'):v[0] for v in item.get('near') or [] if len(v)>3 and v[3]}
+  entries=[]
+  for row in options(n):
+   label,code,*custom=row
+   if code not in views:continue
+   entries.append([label,code,custom[0] if custom else views[code]])
+  if entries:
+   assert len(entries)==len(set(t[1] for t in entries))
+   n['doors']=entries
+   count+=1
+ return count

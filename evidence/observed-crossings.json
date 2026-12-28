@@ -1,0 +1,252 @@
+{
+  "title": "沙河西门、东2门及东区食堂北侧道路",
+  "asOf": "2026-12-28",
+  "sources": {
+    "SH-26": {
+      "title": "北航官网 · 沙河校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "date": "2026-10-13（原文件名）",
+      "sha256": "950dfaa23c7fe1ef69e84b13c3f305932a6007b0c919f0774ddeaf4f36be9412",
+      "size": [
+        11118,
+        6299
+      ],
+      "cropXYWH": [
+        [
+          1185,
+          3490,
+          1112,
+          690
+        ],
+        [
+          5470,
+          2117,
+          1130,
+          717
+        ]
+      ],
+      "note": "西门位于沙航中街西端。东2门在食堂北侧，和更南面的东门分开标注。食堂北侧的短支路从学生4公寓东侧向东，转南至食堂和快递点之间。"
+    },
+    "SH3.WORK": {
+      "title": "Esri World Imagery · 北沙河西三路与沙航中街交会处",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.25822931%2C40.14867857%2C116.26249548%2C40.15193944&bboxSR=4326&imageSR=3857&size=1210%2C1210&format=jpg&f=image",
+      "date": "2026-01-12（SRC_DATE）",
+      "sha256": "162ad37e811092ea4c80daac255d2d7c30113ff3893a459e9691c14d9da829b3",
+      "size": [
+        1210,
+        1210
+      ],
+      "cropXYWH": [
+        66,
+        402,
+        380,
+        354
+      ],
+      "affineXZ": [
+        [
+          0.282376,
+          -0.09270695,
+          -492.749775
+        ],
+        [
+          0.09380295,
+          0.28341316,
+          -124.215747
+        ]
+      ],
+      "note": "南北车行道由中间窄带隔开，北端、南端和路口西侧可辨浅色横向条纹。东侧支路进入校内，阴影与施工使门体不可判读。"
+    },
+    "SH.CROSS.E2": {
+      "title": "Esri World Imagery · 北沙河中路和沙河东2门",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26756177%2C40.15448358%2C116.27052358%2C40.15674733&bboxSR=4326&imageSR=3857&size=840%2C840&format=jpg&f=image",
+      "date": "2026-01-12（同地区整图 SRC_DATE）",
+      "sha256": "91dda56865cea8c39969e52ac4bdffec6ec1453a5d8c681fc93b27281dff4005",
+      "size": [
+        840,
+        840
+      ],
+      "cropXYWH": [
+        276,
+        277,
+        275,
+        242
+      ],
+      "affineXZ": [
+        [
+          0.282376,
+          -0.09270695,
+          420.302456
+        ],
+        [
+          0.09380295,
+          0.28341316,
+          -381.612702
+        ]
+      ],
+      "note": "短横道位于校门和北沙河中路之间，路外侧有暖色铺地。图中较早的北侧顶盖不能代表十月校图中食堂东侧的新快递点。"
+    },
+    "SH-WI": {
+      "title": "Esri World Imagery · Vantor Vivid Advanced 沙河图幅",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.2554941%2C40.1456283%2C116.2730059%2C40.1590517&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "2026-01-12（SRC_DATE）",
+      "sha256": "a65d019034e271f0ecd0b467f38d6fe6a44924207274bcf6b45d020fced07bd0",
+      "note": "用于核对两条校外道路在模型边界内的延续。局部影像与整图为同一来源，不算作多期独立证据。"
+    }
+  },
+  "crossChecks": [
+    {
+      "url": "https://news.buaa.edu.cn/info/1010/50245.htm",
+      "note": "2019 年校门命名用于核对西门，东2门另外使用校图与后续校方通知。"
+    },
+    {
+      "url": "https://news.buaa.edu.cn/info/1010/56693.htm",
+      "note": "2022 年校方通知涉及东2门。历史通行安排不用于判断当前开放情况。"
+    }
+  ],
+  "method": "像素框按左上角和宽高记录。affineXZ 左乘列向量 [u,v,1] 回到现有三维模型 XZ；东2门局部按 SH3.ED 原图像素偏移 (434,-435) 换算。原始影像的标称分辨率约 0.34 米，标称水平精度约 8.47 米。推算位置只用于模型内部对照。",
+  "findings": [
+    {
+      "id": "SH-W1",
+      "oldTargetXZ": [
+        -486.73,
+        71.02
+      ],
+      "oldSchematicPortalXZ": [
+        -478.55,
+        70.62
+      ],
+      "newSchematicPortalXZ": [
+        -459.84,
+        69.305
+      ],
+      "westPixelsUV": {
+        "north": [
+          [
+            145,
+            540
+          ],
+          [
+            249,
+            497
+          ]
+        ],
+        "south": [
+          [
+            202,
+            685
+          ],
+          [
+            309,
+            642
+          ]
+        ],
+        "west": [
+          [
+            136,
+            557
+          ],
+          [
+            187,
+            681
+          ]
+        ],
+        "oldMarker": [
+          224,
+          615
+        ],
+        "oldPortal": [
+          249,
+          605
+        ]
+      },
+      "note": "旧门点和示意门架均投到西三路的车行交叉口。按校图、影像与保留的沙航中街中线，将标注、示意门架和拾取框一起移到路口东臂。移除穿过市政路口的旧虚线、短柱和直穿铺地，补三面横道、分隔带和街角。借用 V4 门架只表达大致位置，无法确认门额、立柱及高度。"
+    },
+    {
+      "id": "SH-E2",
+      "crossingPixelsUV": [
+        [
+          400,
+          409
+        ],
+        [
+          418,
+          403
+        ],
+        [
+          428,
+          435
+        ],
+        [
+          411,
+          441
+        ]
+      ],
+      "approximateXZ": [
+        495.34,
+        -228.18,
+        500.97,
+        -218.07
+      ],
+      "note": "保留门点，按同图幅放大的横道、转角与暖色路面重做门外短支路。北沙河中路只画原切片内的靠校一侧。未补建东2门门楼，也未沿用北侧旧快递点。"
+    },
+    {
+      "id": "ST201",
+      "mapCropXYWH": [
+        5470,
+        2117,
+        1130,
+        717
+      ],
+      "note": "接回校图中沿食堂北面向东转南的支路，接缝落在原两条车道端部。保留原餐厅和快递中心，转弯半径与铺地均为估计。"
+    }
+  ],
+  "limits": "外部道路只表示校园切片范围内的延续关系。沿用模型中的相邻道路与树排，车道宽度、条纹间距、转角、材料和门区位置为估计。资料不支持判断当前开放状态、实际可走路线及门楼正立面。",
+  "validation": {
+    "scope": "d5fb7cd 已发布模型中的两处路口及两侧切片，单独运行本次候选和上一版的校门铺地局部。未代替整站测试。",
+    "catalog": "只变更 SH-W1 和 SH-E2 条目。核对门区矩形、目标、视点距离与近景引用地址。三个近景中心射线在局部静态网格中无遮挡。",
+    "views": [
+      "refine-obs-crossings-west",
+      "refine-obs-crossings-east",
+      "refine-obs-crossings-canteen"
+    ],
+    "mesh": {
+      "newTriangles": 4290,
+      "retiredBaseTriangles": 528,
+      "retiredSiteTriangles": 182,
+      "retainedPortalTrianglesInNew": 96,
+      "netTriangles": 3580,
+      "degenerateTriangles": 0,
+      "overlap": "按相同坐标轴平面抽查新旧三角面及新增面之间的投影，未检出大于 0.000008 平方模型米的同平面重叠。小范围打包后回读顶点及索引正常。"
+    },
+    "centreline": [
+      {
+        "id": "SH-W1",
+        "samples": 225,
+        "surfaceY": [
+          0.106,
+          0.124
+        ],
+        "maxStep": 0.015
+      },
+      {
+        "id": "SH-E2",
+        "samples": 180,
+        "surfaceY": [
+          0.111,
+          0.129
+        ],
+        "maxStep": 0.014
+      },
+      {
+        "id": "ST201",
+        "samples": 212,
+        "surfaceY": [
+          0.106,
+          0.155
+        ],
+        "maxStep": 0.014
+      }
+    ],
+    "criteria": "在模型中沿三段中心线取 617 点垂直射线，均命中铺面或标线。maxStep 为相邻样点最大标高变化，包含路面标线，以模型米计。西门示意柱脚位置的硬铺地高 0.198，两根立柱均有接地。两侧边缘抽取 74 个树干、21 个路灯和 28 辆停放的两轮车定位点，无点落在新增车道保护范围内。107 组横道及停车线图形、946 组沿街分道标线图形都由路面支撑。上述模型检查无法证明现实道路尺寸或通行条件。"
+  }
+}

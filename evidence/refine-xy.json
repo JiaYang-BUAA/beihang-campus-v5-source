@@ -1,0 +1,465 @@
+{
+  "campus": "xueyuan",
+  "date": "2026-12-27",
+  "axes": "x向东，z向南，y向上，单位米。天际线和细部按公开照片对准原V5楼体，未作地籍测绘。",
+  "sources": {
+    "map": {
+      "title": "北京航空航天大学学院路校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/xylxq.htm",
+      "observed": "按校图楼号对回原模型，方位与编号沿用既有校园索引。"
+    },
+    "aerial": {
+      "title": "Esri World Imagery · Vantor Vivid Advanced · WV02",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "observed": "旧工程正射影像复查屋面、内院、东侧弧楼与建筑群轮廓。航片视差不足以直接求建筑高度。",
+      "date": "影像2026-01-11"
+    },
+    "campus": {
+      "title": "北京航空航天大学 · 学院路校区楼栋命名及配图",
+      "url": "https://www.thepaper.cn/newsDetail_forward_7564307",
+      "observed": "原图第十四、十五张分别为十二馆东北角和十四馆东南侧。按图片前后图注核对。",
+      "images": [
+        "https://imagepphcloud.thepaper.cn/pph/image/69/212/99.jpg",
+        "https://imagepphcloud.thepaper.cn/pph/image/69/212/102.jpg"
+      ],
+      "date": "2020-05-26"
+    },
+    "panorama": {
+      "title": "北航招生办 · 学院路校区校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "observed": "新主楼楼顶 B 向南的视野内有唯实、致真及南部科研楼，C 向西可见十二馆和十四馆内墙、十五馆上部。另核对航空航天博物馆门口场景。",
+      "sceneNames": [
+        "新主楼楼顶B",
+        "新主楼楼顶C",
+        "航空航天博物馆门口"
+      ]
+    },
+    "weimin": {
+      "title": "时光航迹 · G114 第十四馆正面",
+      "url": "https://timecampus.asia/assets/G114%E7%AC%AC%E5%8D%81%E5%9B%9B%E9%A6%86_001-Cbuj9Xtm.jpg",
+      "observed": "近正面照片确认三个金属字、窗列、浅色横带、雨篷斜拉与顶部横向挑檐。档案未注明日期。"
+    },
+    "is": {
+      "title": "北航国际学院 · 学院路校区国际学生公寓",
+      "url": "https://is.buaa.edu.cn/info/1055/2580.htm",
+      "observed": "地面照片、院内俯拍及全村远景。低翼端墙双窗、侧面窗外机罩、东弧楼柱廊及南排天际线。",
+      "images": [
+        "https://is.buaa.edu.cn/__local/6/8C/18/98F71577BC5B6BDF5B19F5FE184_6282CADA_2143C.jpg",
+        "https://is.buaa.edu.cn/__local/9/6F/33/C942591458C84B6A36F2D27C42E_E1D869E6_24A39.jpg",
+        "https://is.buaa.edu.cn/__local/B/39/F0/5854CA7A949EA15520284ACE67D_55CC21E3_23725.jpg"
+      ]
+    },
+    "property": {
+      "title": "北京中湾智地 · 北航大运村学生公寓",
+      "url": "https://zhongwan.buaa.edu.cn/info/1018/1282.htm",
+      "observed": "公寓长立面上有突出的浅色竖向楼梯窗带，侧墙有双竖窗。",
+      "images": [
+        "https://zhongwan.buaa.edu.cn/__local/B/53/99/4F2663D399D9944124DDE97698F_6E1085CA_E6F9.jpg"
+      ]
+    },
+    "daylight": {
+      "title": "时光航迹 · 大运村庭院",
+      "url": "https://timecampus.asia/assets/%E5%A4%A7%E8%BF%90%E6%9D%91_002-DTXwyUdC.jpg",
+      "observed": "内院低翼局部与东侧弧楼透空外廊、其后高楼浅墙和两端绿带。"
+    },
+    "night": {
+      "title": "时光航迹 · 大运村夜景",
+      "url": "https://timecampus.asia/assets/%E5%A4%A7%E8%BF%90%E6%9D%91_2018_001-B1uEA8wl.jpg",
+      "observed": "朝南可辨后排四楼楼梯窗的竖向亮带，与前排不同。",
+      "date": "2018"
+    },
+    "day10": {
+      "title": "北航总务部 · 大运村10号公寓装修改造项目介绍",
+      "url": "https://zwb.buaa.edu.cn/info/1468/4738.htm",
+      "observed": "保留原有十号公寓地上19层与62.45米。其他楼栋没有据此推算高度。"
+    },
+    "museum": {
+      "title": "北京日报 · 北京航空航天大学供图，北京航空航天博物馆主体建筑外观",
+      "url": "https://xinwen.bjd.com.cn/content/s69068d72e4b02424b0c26511.html",
+      "observed": "正面每翼六道竖长窗、下排六扇小窗、两重内拱和门楣。",
+      "date": "2025-11-02",
+      "images": [
+        "https://static.bjd.com.cn/dams-res/editing/image/202511/02/69068ad6d5de5f38d754bfa1.jpg"
+      ]
+    },
+    "museum2012": {
+      "title": "时光航迹 · 北京航空航天博物馆2012年正面",
+      "url": "https://timecampus.asia/assets/PT101%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%8D%9A%E7%89%A9%E9%A6%86_2012_001-BAEL5y4k.jpg",
+      "observed": "校核两组六扇竖向采光窗的分格及中央圆形徽饰。门眉题字采用后来的校方全景。",
+      "date": "2012"
+    },
+    "zhizhen": {
+      "title": "时光航迹 · 致真大厦朝北立面",
+      "url": "https://timecampus.asia/assets/KJ104%E8%87%B4%E7%9C%9F%E5%A4%A7%E5%8E%A6_2022_001-Bb4O0ib8.jpg",
+      "observed": "从唯实园看向南。图左为东侧后塔，英文 BEIHANG UNIVERSITY，图右后塔为 NATIONAL SCIENCE PARK，前排两端的长窗不贯通整幢。",
+      "date": "2022"
+    },
+    "tech": {
+      "title": "北京中湾智地 · 致真大厦",
+      "url": "https://zhongwan.buaa.edu.cn/info/1017/1152.htm",
+      "observed": "主体高99米，地上24层。仅用于复核原主塔高度，前排楼的高度仍为 V4 估计。"
+    },
+    "hotel": {
+      "title": "北京中湾智地 · 唯实大厦",
+      "url": "https://zhongwan.buaa.edu.cn/info/1017/1165.htm",
+      "observed": "连续蓝玻璃顶层、浅色方格窗网、折回西侧的突出玻璃横带。"
+    },
+    "hotelArchive": {
+      "title": "时光航迹 · 唯实大厦转角",
+      "url": "https://timecampus.asia/assets/KJ103%E5%94%AF%E5%AE%9E%E5%A4%A7%E5%8E%A6_2009_001-C0zzJq5v.jpg",
+      "observed": "用于比照方窗、转角蓝玻璃腰线与较低深色基座，不以旧照片确定当前商业字牌。",
+      "date": "2009"
+    }
+  },
+  "build": {
+    "module": "tools/refine_xy.py",
+    "retired": {
+      "G114": 206,
+      "PT101": 1200,
+      "KJ104": 1104
+    },
+    "notes": "仅按既有 V5 三角面材质、厚度、特定坐标剔除上述元素。十二、十三馆与大运村屋顶原结构保留。"
+  },
+  "groups": [
+    {
+      "ids": [
+        "G112",
+        "G113"
+      ],
+      "sourceIds": [
+        "campus",
+        "panorama",
+        "aerial",
+        "map"
+      ],
+      "observed": "削角朝东北，转折玻璃幕墙、银灰塔、斜拉挑檐、两翼格架与东面灰色带槽。",
+      "approximate": "保留楼层基准与墙线。门洞、塔宽、遮阳格架节距及斜杆长度为照片比例估计。转角上各使用单位的分界无法细分。",
+      "bounds": [
+        145,
+        248,
+        243,
+        324
+      ]
+    },
+    {
+      "ids": [
+        "G114"
+      ],
+      "sourceIds": [
+        "campus",
+        "weimin",
+        "panorama",
+        "aerial"
+      ],
+      "observed": "南面逐层挑檐、独立方窗、钢拉杆、为民楼三字、屋顶中央挑板和空架。北侧内院窗下有设备。",
+      "approximate": "窗与板材分缝按实景节奏近似。原有层数和基底不变，北面遮挡处的设备数量与房间开间未逐户核验。",
+      "bounds": [
+        145,
+        325,
+        243,
+        350
+      ]
+    },
+    {
+      "ids": [
+        "G115"
+      ],
+      "sourceIds": [
+        "map",
+        "panorama",
+        "aerial"
+      ],
+      "observed": "组团中央采光顶以西的短横窗与浅色墙体。",
+      "approximate": "按屋顶关系识别为十五馆内侧南段，上部三排仅作外观表达，西面临街墙和下部未获得近照，均保留。",
+      "bounds": [
+        145,
+        262.4,
+        157,
+        324
+      ]
+    },
+    {
+      "ids": [
+        "SS131",
+        "SS132",
+        "SS133",
+        "SS134",
+        "SS135",
+        "SS136",
+        "SS137",
+        "SS138",
+        "SS139",
+        "SS140"
+      ],
+      "sourceIds": [
+        "is",
+        "night",
+        "property",
+        "daylight",
+        "day10",
+        "aerial"
+      ],
+      "observed": "原有灰白弧顶、圆孔、短翼天台和成对竖窗保留。补南排朝内楼梯间大竖带、各组外机罩凹槽、低翼端墙和窗台。",
+      "approximate": "仅十号楼高度有公开依据。其他楼高、朝向及窗排沿用原模型。设备位置按既有机罩分组表现，未新增楼号。"
+    },
+    {
+      "ids": [
+        "西南生活区-25"
+      ],
+      "sourceIds": [
+        "is",
+        "daylight",
+        "aerial"
+      ],
+      "observed": "院落东部弧形低楼的深色横窗、浅色柱廊、屋面栏杆与其后高楼两端绿带。",
+      "approximate": "高楼窗数与栏杆节距按照片比例估计，不赋予具体楼号和用途。",
+      "bounds": [
+        -240,
+        390,
+        -161,
+        460
+      ]
+    },
+    {
+      "ids": [
+        "PT101"
+      ],
+      "sourceIds": [
+        "museum",
+        "museum2012",
+        "panorama"
+      ],
+      "observed": "原来每边五扇通高窗。两期正面影像均支持六扇，对齐下部六扇短窗。铜色门楣为“航空航天博物馆”。",
+      "approximate": "内拱曲率与窗台高度按影像相对既有正面宽度拟合。中部圆形装饰只表达圆环，不臆造图案。",
+      "bounds": [
+        266.4,
+        -62,
+        332.4,
+        -12
+      ]
+    },
+    {
+      "ids": [
+        "KJ103"
+      ],
+      "sourceIds": [
+        "hotel",
+        "hotelArchive",
+        "panorama",
+        "aerial"
+      ],
+      "observed": "北面浅色方窗、西侧横窗，玻璃腰带仅在西北端转角挑出。门前扁平雨篷连接于深色基座。",
+      "approximate": "沿用模型楼高。上、下带窗比例按实拍可读的上部7排和下部8排外窗处理，不折算楼层。南立面原有字样没有改动。",
+      "bounds": [
+        437,
+        298,
+        514,
+        332
+      ]
+    },
+    {
+      "ids": [
+        "KJ104"
+      ],
+      "sourceIds": [
+        "zhizhen",
+        "tech",
+        "panorama",
+        "aerial"
+      ],
+      "observed": "后排两塔的英文顶牌位于朝北立面，前排有局部退进玻璃间，低区连廊衔接。",
+      "approximate": "竖肋节距按2022年照片量取，地面以上外立面按既有四座塔楼高度和原始轮廓复原，后侧商业标牌未增补。",
+      "bounds": [
+        283,
+        433,
+        429,
+        502.5
+      ]
+    }
+  ],
+  "views": [
+    {
+      "id": "G112",
+      "code": "refine-xy-g112-corner",
+      "title": "十二馆东北角",
+      "description": "十二馆东北角的雨篷沿转角折向两侧。斜拉杆从绿色玻璃墙伸向雨篷，旁边立着银灰色竖塔。",
+      "source": "campus",
+      "eye": [
+        261.16,
+        12.987,
+        236.7
+      ],
+      "target": [
+        240.65,
+        11.91,
+        250.813
+      ],
+      "fov": 52
+    },
+    {
+      "id": "G113",
+      "code": "refine-xy-g113-east",
+      "title": "十三馆东立面",
+      "description": "从东侧看，绿色横窗一直延伸至南端浅色墙体，檐上方有一排透空格架。",
+      "source": "campus",
+      "eye": [
+        278.71,
+        10.97,
+        273.27
+      ],
+      "target": [
+        243.2,
+        13.12,
+        286.82
+      ],
+      "fov": 48
+    },
+    {
+      "id": "G114",
+      "code": "refine-xy-g114-front",
+      "title": "为民楼南立面",
+      "description": "入口上方的“为民楼”三字分列在浅色板面上。玻璃门前有钢索支撑的雨篷，窗下的浅色横带逐层挑出。",
+      "source": "weimin",
+      "eye": [
+        181,
+        8.61,
+        373.88
+      ],
+      "target": [
+        194,
+        8.6,
+        350.8
+      ],
+      "fov": 42,
+      "review": "调整至树冠外侧，原始位置保留于本轮相机对比记录。"
+    },
+    {
+      "id": "G115",
+      "code": "refine-xy-g115-court",
+      "title": "十五馆内院一侧",
+      "description": "从采光顶上方朝西看，十五馆上部是成排的短横窗，左侧接为民楼。西侧临街面的细节仍待近照核对。",
+      "source": "panorama",
+      "eye": [
+        205.211,
+        29.838,
+        278.627
+      ],
+      "target": [
+        157.215,
+        17.046,
+        310.772
+      ],
+      "fov": 47
+    },
+    {
+      "id": "SS132",
+      "code": "refine-xy-dy-wing",
+      "title": "大运村二公寓院内侧",
+      "description": "从院内看，白色端墙前是两列细窗，侧墙的浅色设备罩伸出窗边。上方格架围着开敞的屋顶。",
+      "source": "is",
+      "eye": [
+        -282.54,
+        15.829,
+        382.91
+      ],
+      "target": [
+        -251.73,
+        13.542,
+        363.209
+      ],
+      "fov": 49
+    },
+    {
+      "id": "SS140",
+      "code": "refine-xy-dy-steps",
+      "title": "大运村南排",
+      "description": "南排塔楼朝院内的一侧有连续的楼梯窗带。向上看，弧形顶棚支在钢架上。",
+      "source": "property",
+      "eye": [
+        -314.84,
+        34.75,
+        395.46
+      ],
+      "target": [
+        -288.21,
+        44.1,
+        473
+      ],
+      "fov": 48,
+      "review": "调整至树冠外侧，原始位置保留于本轮相机对比记录。"
+    },
+    {
+      "id": "西南生活区-25",
+      "code": "refine-xy-dy-podium",
+      "title": "大运村东侧弧楼",
+      "description": "沿院内绿地转弯的低楼有浅色立柱和深色玻璃，后方的高楼两端有绿色竖带。",
+      "source": "is",
+      "eye": [
+        -259.3,
+        16.2,
+        420.74
+      ],
+      "target": [
+        -239.5,
+        7.56,
+        416.28
+      ],
+      "fov": 53,
+      "review": "调整至树冠外侧，原始位置保留于本轮相机对比记录。"
+    },
+    {
+      "id": "PT101",
+      "code": "refine-xy-museum-south",
+      "title": "航博南立面",
+      "description": "圆拱两侧各有六扇通高窗，下方对应六扇小窗。拱下的铜色门楣上写着“航空航天博物馆”。",
+      "source": "museum",
+      "eye": [
+        299.4,
+        4.82,
+        32.8
+      ],
+      "target": [
+        299.4,
+        10.3,
+        -11.213
+      ],
+      "fov": 47
+    },
+    {
+      "id": "KJ103",
+      "code": "refine-xy-vision-nw",
+      "title": "唯实大厦西北角",
+      "description": "深蓝玻璃横带绕过西北转角，白色窗框在两侧形成不同宽度的方格。底层玻璃门厅前有外挑雨篷。",
+      "source": "panorama",
+      "eye": [
+        381.9,
+        34.25,
+        232.44
+      ],
+      "target": [
+        438.62,
+        43.81,
+        297.13
+      ],
+      "fov": 48
+    },
+    {
+      "id": "KJ104",
+      "code": "refine-xy-zhizhen-north",
+      "title": "致真大厦北立面",
+      "description": "从唯实园向南望，前排两座塔楼较矮，后排两座楼顶的英文标牌连起来是北航国家大学科技园。",
+      "source": "zhizhen",
+      "eye": [
+        356,
+        52.1,
+        237.6
+      ],
+      "target": [
+        356,
+        14.238,
+        438.605
+      ],
+      "fov": 49
+    }
+  ]
+}

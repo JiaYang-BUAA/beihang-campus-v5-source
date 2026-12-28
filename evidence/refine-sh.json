@@ -1,0 +1,390 @@
+{
+  "campus": "shahe",
+  "unit": "m",
+  "coordinates": "模型水平坐标为 x、z，图上向右、向下为正。y 为相对高度。坐标取值用于对接现有几何，不能当作现场测量或开放通行承诺。",
+  "sources": {
+    "SH-26": {
+      "title": "北京航空航天大学 · 沙河校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "date": "2026-10-13（原图文件名）",
+      "observed": "定位 1、2 公寓相向的院门，3、4 公寓内院的四个圆环与斜向支路，实验楼组两侧南北路及连廊下横路。",
+      "photo": "https://www.buaa.edu.cn/images/sh20261013.jpg",
+      "sha256": "950dfaa23c7fe1ef69e84b13c3f305932a6007b0c919f0774ddeaf4f36be9412",
+      "pixels": [
+        11118,
+        6299
+      ],
+      "transform_uv_to_xz": [
+        [
+          0.2016207885,
+          0.0005917932
+        ],
+        [
+          -9.60485e-05,
+          0.2009845383
+        ],
+        [
+          -754.8085336573,
+          -709.8441280756
+        ]
+      ],
+      "control_point_count": 25,
+      "registration_rms_m": 1.469
+    },
+    "SH3.ED": {
+      "title": "Esri World Imagery · Vantor · 东区生活建筑",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26603150%2C40.15274534%2C116.26973376%2C40.15557503&bboxSR=4326&imageSR=3857&size=1050%2C1050&format=jpg&f=image",
+      "date": "2026-01-12",
+      "observed": "两座偏在院内的门厅、两翼、弧形步道、食堂南端连桥与浅色前场。",
+      "imageProvider": "Esri World Imagery / Vantor",
+      "acquisition": "20260112",
+      "sourceResolution_m": 0.34,
+      "nominalAccuracy_m": 8.47,
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.26603150%2C40.15274534%2C116.26973376%2C40.15557503&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "sha256": "154f22a9747decb5316e0cd6ddf65fe7fd9ea3c4d1f2a655f4103a809b34f9ae"
+    },
+    "SH3.LAB": {
+      "title": "Esri World Imagery · Vantor · 一至七号实验楼",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26202274%2C40.14902709%2C116.26540747%2C40.15161423&bboxSR=4326&imageSR=3857&size=960%2C960&format=jpg&f=image",
+      "date": "2026-01-12",
+      "observed": "6 号实验楼西侧道路及停车带、7 号楼以东的成列车辆、三四号楼之间的地面通道与高架连廊。",
+      "imageProvider": "Esri World Imagery / Vantor",
+      "acquisition": "20260112",
+      "sourceResolution_m": 0.34,
+      "nominalAccuracy_m": 8.47,
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.26202274%2C40.14902709%2C116.26540747%2C40.15161423&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "sha256": "66004b77927090171b68867d54db0540db83b71f7a462ba4b901b4574a461419"
+    },
+    "SH-2020": {
+      "title": "北京航空航天大学官方澎湃号 · 校园建筑基础命名图集",
+      "url": "https://m.thepaper.cn/newsDetail_forward_7564307",
+      "date": "2020-05-26",
+      "observed": "图集“学生1公寓”原图。两侧长翼夹住中间的门厅，浅灰凸出面上能看到四道横窗、蓝色楼名和高出前院的台阶。照片未覆盖背面。",
+      "photo": "https://imagepphcloud.thepaper.cn/pph/image/69/212/218.jpg",
+      "sha256": "c08dc082716097b9fd0e2fe5e6865e24cc064474f3c6649a3dee5992115eeeba"
+    },
+    "SH-D12": {
+      "title": "北航总务部 · 学生1、2公寓改造",
+      "url": "https://zwb.buaa.edu.cn/info/1408/4322.htm",
+      "date": "2023-09-15",
+      "observed": "2023 年 8 月两座公寓移交。改造前后对照图用于墙面色彩、白框长窗及红棕窗下板。未用这张照片判断两座楼各自的门扇数量。",
+      "photo": "https://zwb.buaa.edu.cn/__local/A/63/EA/AE197EFD4D4EA4C2CA7A22BBF65_4B7E613C_25F161.png",
+      "sha256": "37de5f05d63d682b4f510e332ea73d69ca25b6789b31be662acb8e1ef558ed34"
+    },
+    "SH-D3": {
+      "title": "北航总务部 · 学生3公寓改造",
+      "url": "https://zwb.buaa.edu.cn/info/1498/4992.htm",
+      "date": "2024-12-10",
+      "observed": "2024 年 8 月移交。外立面改造前后的两张照片可见门口平台、林荫及浅色入口框。",
+      "photo": "https://zwb.buaa.edu.cn/__local/6/A2/09/97B6FE099DB0F5F8DE978BC3E64_459B8206_15902D.png",
+      "sha256": "a0763b7521348bf6029d53a1ac79d813907923a70707f988ce0a1b0d9b033234"
+    },
+    "SH-D4": {
+      "title": "北航总务部 · 学生4公寓改造",
+      "url": "https://zwb.buaa.edu.cn/info/1509/5142.htm",
+      "date": "2025-06-10",
+      "observed": "总务部报道已完成 1 至 4 公寓改造。第二张照片可辨“学生4公寓”楼名，主梯下有平台和短下阶，门前有成排树木。照片本身未标明拍摄日期。",
+      "photo": "https://zwb.buaa.edu.cn/__local/5/B5/D1/484552E2207F29F24544CAB2E0C_7F812353_CF709.jpeg",
+      "sha256": "aacdd7d15ec3ef5ada8db87c814d51a90cf536b7a2448b53fd3dbcbc0d058661"
+    },
+    "SH-VR": {
+      "title": "北航招生网公开导览 · 沙河校区全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "date": "无统一拍摄日期",
+      "observed": "生活区的“学生公寓”视角可以同时读到 1 和 2 号山墙小牌，画面显示米灰砖、红褐窗间墙、弧臂路灯与步道边线。实验楼场景用于路面与人行道颜色，楼号不清的入口未指定给单栋。",
+      "scene": "沙河校区 / 生活区 / 学生公寓",
+      "sha256": "15d9a0bba0db58d8ca6b2e5a86960f56a5a915d72374795fd888f6775689ea07"
+    },
+    "SH3.B": {
+      "title": "北航国际学院 · 沙河校区留学生手册",
+      "url": "https://global.buaa.edu.cn/__local/3/AC/4B/92F9D99881224EB99D3029CC236_9947A252_2EFC54.pdf",
+      "date": "手册照片，日期未标",
+      "observed": "手册第 5 页，食堂西南角照片由南面架空连桥定位，窗前是三层单列金色遮片，向南接连续灰墙，南侧转角仅见高处窄窗。照片未标拍摄时间。",
+      "page": 5,
+      "embedded_photo_sha256": "90ca5b8c31a3fc2e02f3cc3579fec928b3acec660b9b5b8da7525d955ec57340"
+    }
+  },
+  "findings": [
+    {
+      "ids": [
+        "SS201",
+        "SS202"
+      ],
+      "title": "相向的院内门厅",
+      "sources": [
+        "SH-26",
+        "SH3.ED",
+        "SH-2020",
+        "SH-D12",
+        "SH-VR"
+      ],
+      "observed": "校图中两个中部横厅的外突面朝向楼间路，两座院内场地在门前展开。2020 年一公寓正照的两侧长翼同时入镜，排除了原模型沿南侧外墙进入的布置。",
+      "measurements": {
+        "originalSouthGates": [
+          [
+            369,
+            10
+          ],
+          [
+            285,
+            11
+          ]
+        ],
+        "innerFrontAxes": [
+          [
+            358,
+            -21.5
+          ],
+          [
+            293,
+            -20
+          ]
+        ],
+        "doorPlanes": [
+          [
+            357.537,
+            -21.5
+          ],
+          [
+            293.463,
+            -20
+          ]
+        ],
+        "canopyEdges": [
+          [
+            355.292,
+            -21.5
+          ],
+          [
+            295.528,
+            -20
+          ]
+        ],
+        "signPlanes": [
+          [
+            355.373,
+            -21.5
+          ],
+          [
+            295.448,
+            -20
+          ]
+        ],
+        "westAndEast": [
+          "west",
+          "east"
+        ],
+        "photo_center_to_visible_width": [
+          101,
+          225
+        ]
+      },
+      "work": "拆除两处旧门、标牌、悬挑板和楼梯，在原南墙补回前两排漏设的窗和空调外机。按院内朝向恢复浅色突出面、横向窗带、架高玻璃门、门楣、踏步与护栏，并补楼间路两侧山墙的小号牌。",
+      "confidence": "入口朝向与大致位置较高。1 公寓横窗和楼名据实拍，2 公寓横窗、门扇、台阶数及遮棚尺寸按同组近似。2020 年门厅照片早于外墙改造。"
+    },
+    {
+      "ids": [
+        "SS203",
+        "SS204"
+      ],
+      "title": "北组公寓庭院与入口",
+      "sources": [
+        "SH-26",
+        "SH3.ED",
+        "SH-D3",
+        "SH-D4"
+      ],
+      "observed": "四座内院均有中心圆环和通向角部的支路。三、四公寓门前主路偏向四公寓。4 公寓照片可见两段高度明显不同的台阶。",
+      "measurements": {
+        "gardens": [
+          [
+            272.48,
+            -165.03
+          ],
+          [
+            272.48,
+            -115.74
+          ],
+          [
+            382.48,
+            -165.03
+          ],
+          [
+            382.48,
+            -115.74
+          ]
+        ],
+        "middleStreetX": 337.68,
+        "crossStreetsZ": [
+          -173.71,
+          -105.42
+        ],
+        "entrances": [
+          [
+            296,
+            -141
+          ],
+          [
+            360,
+            -139
+          ]
+        ]
+      },
+      "work": "补齐四个内院圆环、支路和 3 公寓门前的弧形绿篱。原有两片地坪在中央重叠，改为能衔接两栋偏移门轴的连续铺地。将 4 公寓的单跑楼梯拆分成长梯、宽平台和短下阶，增加栏杆。",
+      "confidence": "院落形状、分支及楼梯层次有图证。环路半径、净宽、花坛构造及踏步数属表现用估计。"
+    },
+    {
+      "ids": [
+        "ST201"
+      ],
+      "title": "东区食堂南端",
+      "sources": [
+        "SH3.B",
+        "SH3.ED",
+        "SH-26"
+      ],
+      "observed": "连桥旁原有双列百叶和重复通窗与手册实景不符。实景里宽窗及一组窄窗旁有三层上下叠置的金色遮片，转角为灰色实墙。",
+      "measurements": {
+        "westX": 443,
+        "terminalRangeZ": [
+          -85,
+          -68
+        ],
+        "turnZ": -68,
+        "exteriorWalkX": 421.22
+      },
+      "work": "只替换南端 17 米一段的通用窗格和南侧最西一列。保留主体、入口、两座连桥及楼面，补回灰色墙面、窄高窗、遮片、分缝、低矮绿篱和外场铺地。",
+      "confidence": "窗口与百叶组合、实墙和连桥关系有照片支持。金属叶片数量、墙体进深和铺砖分格按照片估计。"
+    },
+    {
+      "ids": [
+        "JK207",
+        "JK208",
+        "JK209",
+        "JK210",
+        "JK211",
+        "JK212",
+        "JK213"
+      ],
+      "title": "实验区道路归位",
+      "sources": [
+        "SH-26",
+        "SH3.LAB",
+        "SH-VR"
+      ],
+      "observed": "旧版残留的长条铺装和断续标线沿 x 约 −148 穿过实验楼基底，西侧真实车行线仍散布八组无支腿的旧座面与靠背。校图和航片显示应从实验楼两边通行，三、四号楼之间横路穿过连廊下方。",
+      "measurements": {
+        "removedPavingXZ": [
+          -155.55,
+          64.576,
+          -141.1,
+          307.724
+        ],
+        "markingX": [
+          -148.815,
+          -147.857
+        ],
+        "routes": [
+          {
+            "points": [
+              [
+                -177.84,
+                60.31
+              ],
+              [
+                -177.84,
+                303.63
+              ]
+            ],
+            "width": 5.84
+          },
+          {
+            "points": [
+              [
+                -79.58,
+                56.83
+              ],
+              [
+                -79.58,
+                214.4
+              ]
+            ],
+            "width": 5.73
+          },
+          {
+            "points": [
+              [
+                -177.84,
+                214.4
+              ],
+              [
+                -162.2,
+                214.4
+              ],
+              [
+                -158.7,
+                214.586
+              ],
+              [
+                -155.3,
+                215.178
+              ],
+              [
+                -152.3,
+                215.45
+              ],
+              [
+                -145.6,
+                215.45
+              ],
+              [
+                -142.3,
+                215.244
+              ],
+              [
+                -138.4,
+                214.642
+              ],
+              [
+                -133.75,
+                214.4
+              ],
+              [
+                -43.99,
+                214.4
+              ]
+            ],
+            "width": 5.3,
+            "adjustment": "校图桥下位置被连廊覆盖，在可辨的 z≈214.4 路线基础上局部向南偏 1.05 米，避开已有北侧柱脚。最小路面净距约 0.60 米。此处曲线为模型避让，不代表现场放样结果。"
+          }
+        ]
+      },
+      "work": "移除错位铺装、标线和悬空座面，按校图和停车带重设东西两路、连廊下横路与短支路。现有连廊保存。",
+      "confidence": "道路关系较高。车位尺寸和划线为航片近似，不表示真实车位总数。无楼牌的入口照片不能可靠归给某一栋，因此未据此改动 1 至 7 号实验楼的层数和门牌。"
+    }
+  ],
+  "checks": {
+    "scope": "以现有沙河 GLB 和新增静态几何作局部数值核验，未执行整站构建或浏览器运行。",
+    "moduleSha256": "3a53528af8985e1419da7806f345f5f049d525b3fd7429a468ca03e1f378ee89",
+    "addedTriangles": 15105,
+    "removedTriangles": 6345,
+    "removedByGroup": {
+      "relocatedEntrances": 3983,
+      "upperCourt": 792,
+      "dining": 1018,
+      "laboratoryRoad": 552
+    },
+    "degenerateTriangles": 0,
+    "entryRecords": 6,
+    "focusRaySamplesPerRecord": 54,
+    "focusRaysTotal": 324,
+    "earlyObstructions": 0,
+    "evidenceLimit": "视线以每组 9×6 个样点检查前方遮挡，不能替代手机与桌面实际渲染核验。",
+    "pierClearance_m": [
+      0.6,
+      1.52,
+      0.6,
+      1.52
+    ]
+  }
+}

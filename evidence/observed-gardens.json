@@ -1,0 +1,224 @@
+{
+  "campus": "hangzhou",
+  "subject": "印象园水岸、南生活组团联廊北口、科研三号楼南立面",
+  "updated": "2026-12-27",
+  "module": "tools/observed_gardens.py",
+  "base": "src/assets/models/hangzhou-lite.glb.gz",
+  "baseSHA256": "036077032a32fd85c2269f48e569b1e643cfa8dbea6b537730c7ac0342d4d351",
+  "status": "全景用于核对构件与视线，卫星图用于平面定位。桥跨、园路宽度、台阶数、杆件与石材分缝均按模型尺度估计。影像均未嵌入发布模型。",
+  "sources": {
+    "panorama": {
+      "title": "北航招生网 · 杭州国际校园三维全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "linkedFrom": "https://zs.buaa.edu.cn/",
+      "note": "第 23 处印象园全景的五个转向来自同一个全景点，日期未标。第 2 处高空视角另用于复查三座小桥、东端树坛和南宿舍北入口。VR 链接为整组全景的入口。",
+      "frames": [
+        {
+          "filename": "vp_23-0.jpg",
+          "size": [
+            1450,
+            850
+          ],
+          "sha256": "3bcc734dce885552f452b414c044163689cdd0d77bd9a1d84ba9452f00cf06f4",
+          "observation": "面向西侧的中央大屋顶，左侧蓝色宿舍，右侧黄色科研三号楼。园中有多条分汊小路，石径跨水处有细金属栏杆。"
+        },
+        {
+          "filename": "vp_23-0_1.jpg",
+          "size": [
+            1450,
+            850
+          ],
+          "sha256": "a2ddc6dabf34a4ce6502b7850dfc02870cb621b910a9913fbff9c377a52acfb4",
+          "observation": "朝科研三号楼东半段，三条长窗上下是连续黄色板带，低处有深色石材。画面右下角的圆形木铺地绕树，接弧形亲水台阶。"
+        },
+        {
+          "filename": "vp_23-0_2.jpg",
+          "size": [
+            1450,
+            850
+          ],
+          "sha256": "3fbc0d23c879a9f3efd098161cdb177d1529d6bf8b6748b7c2259c23514202b6",
+          "observation": "正对 6、7 号楼之间的条纹二层连廊，北端有下行楼梯。宿舍前有深浅两列步道和黄色框线。前景是东侧短桥和亲水台阶。"
+        },
+        {
+          "filename": "vp_23-0_3.jpg",
+          "size": [
+            1450,
+            850
+          ],
+          "sha256": "496f906fd7afe2cc2b88e475d6c60073c899063c19ff4fa4c4c7ea6730943e74",
+          "observation": "朝西看，近处两股水道各有小桥，左侧宿舍和园路间有细长水面，岸边可见成片浮叶、修剪过的花境和树木支撑。"
+        },
+        {
+          "filename": "vp_23-0_4.jpg",
+          "size": [
+            1450,
+            850
+          ],
+          "sha256": "29e7c713922c39aeca65785e1e97a54feed9a1b3757a788cdaac969b253d77ec",
+          "observation": "科研三号楼南立面西端和中段，米白竖框、连续暖黄色横带、退进窗带、石材下部和临园矮石墙。"
+        },
+        {
+          "filename": "vp_2-0_2.jpg",
+          "size": [
+            1450,
+            850
+          ],
+          "sha256": "bf6a8807b904f3c46e24c62702ed82cb599812070eaa9b18fef305137095493c",
+          "observation": "校区中心高空东望，能辨认印象园西圆台、分汊水道、短桥和临水步道的相对关系，D6、D7 夹住条纹连廊。"
+        }
+      ]
+    },
+    "orthophoto": {
+      "filename": "east-20261227.jpg",
+      "size": [
+        560,
+        280
+      ],
+      "sha256": "b00cb8c5642e24e931f31c5c57b460a6677cc7a403a1047bf0d7645419cb34c9",
+      "observation": "用东园局部导出交叉核对浅色西圆台、弧形水岸及三座桥的位置。南侧局部在宿舍投影内，按校方全景调整了连接方式。",
+      "title": "Esri World Imagery · 杭州国际校园印象园局部",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.9735397%2C30.3622617%2C119.9758366%2C30.3632527&bboxSR=4326&imageSR=3857&size=560%2C280&format=jpg&f=image",
+      "registeredCrop": {
+        "filename": "east.jpg",
+        "size": [
+          1026,
+          700
+        ],
+        "sha256": "21ee9e26f70feddd3eaf8fcfec5e39145a5ce516cef879a2bdf486135a2b1efa",
+        "observation": "原高分辨率全图的已配准局部。临水石阶和桥面中心采用近似值。"
+      },
+      "originalUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.9648060%2C30.3571586%2C119.9796940%2C30.3700414&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "originalSha256": "becfd13fbd916fa7bfe942e54b66cb283d31313d6ec0e92b419b225e4a2a194d"
+    },
+    "campusMap": {
+      "title": "北航 · 杭州国际校园地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "imageUrl": "https://www.buaa.edu.cn/images/e86f3a90-0fa3-42f.jpg",
+      "sha256": "801d45278d673a1ddedaaecfc938265c60f538ced27bb8de7a81a1e7968b43ea"
+    },
+    "layout": {
+      "title": "HENN · 总体规划设计",
+      "url": "https://www.henn.com/en/project/hangzhou-international-innovation-institute",
+      "note": "核对东西景观轴和南北两片生活区。以校方实景和卫星图作为竣工后细部依据。"
+    }
+  },
+  "registration": {
+    "frame": "V5 坐标，米，x 向东、z 向南。活动坐标为导览近似值。",
+    "localMap": "east-20261227.jpg 为 560×280 像素。x ≈ 80 + u×220/560，z ≈ −55 + v×110/280。相对校准轴有约 0.16° 的旋角，控制点约取。",
+    "existingMap": "site-hz/east.jpg 与 1800×2400 的全校已配准图经特征点复核，179 个筛选匹配中 172 个内点。x ≈ 80 + u/5，z ≈ −70 + v/5。",
+    "referencePixels": [
+      [
+        "西圆台",
+        300,
+        390
+      ],
+      [
+        "北侧小桥中部",
+        454,
+        379
+      ],
+      [
+        "南侧小桥中部",
+        546,
+        496
+      ],
+      [
+        "东侧小桥中部",
+        666,
+        469
+      ],
+      [
+        "东木铺地树池",
+        763,
+        359
+      ]
+    ]
+  },
+  "geometry": {
+    "impression": {
+      "id": "HZ-IMPRESSION",
+      "change": "旧模型的单根折线穿过两块水面。按航片与全景重画分岔水道、步道、东西两侧圆形铺地和东岸弧形台阶，乔木与灌木移到新岸线外，保留旧外围桥和既有两端接路。",
+      "bridgesXZWidth": [
+        [
+          [
+            171.66,
+            2.01
+          ],
+          [
+            170.48,
+            10.92
+          ],
+          2.35
+        ],
+        [
+          [
+            186.41,
+            24.19
+          ],
+          [
+            191.89,
+            34.19
+          ],
+          2.53
+        ],
+        [
+          [
+            210.52,
+            21.17
+          ],
+          [
+            215.51,
+            26.55
+          ],
+          2.36
+        ]
+      ],
+      "westCircleXZ": [
+        140.1,
+        8.24
+      ],
+      "eastTreeXZ": [
+        232.54,
+        1.72
+      ],
+      "stepCentreXZ": [
+        231.19,
+        24.69
+      ],
+      "limits": "水面曲线按航片描摹并为模型桥头、台阶和步行环路调整。树种、植株密度、水位和花期未核实。"
+    },
+    "south": {
+      "id": "HZ-DS-LINK",
+      "change": "既有联廊北口 z=47、顶面 y=4.395，原有楼梯仅在南端。按全景补北侧连续楼梯，向北落至 z=37.12、y=0.496。南端的绿槽和楼梯不变。",
+      "limits": "由现有模型高度推算 24 个踏步，栏杆、平台尺寸和车辆区域边界仅作外观示意。"
+    },
+    "laboratory": {
+      "id": "R3",
+      "change": "去除只在南立面误铺的 100 根竖肋及原窗带。沿 131 至 260 米的原轮廓，按两张正侧全景补三道长窗、黄色窗间墙、白色竖框、折边檐口和灰色基座，避开其他立面。",
+      "limits": "三条横向开窗按照片识别，窗扇与幕墙网格为近似分段，不直接用来认定建筑层数。"
+    }
+  },
+  "checks": {
+    "scope": "单独载入 V5 底模并接入原场地景观与本模块。执行几何、树木、目录和近景中心射线检查。未在此独立检查中运行整站构建和浏览器渲染。",
+    "masks": {
+      "V2-original-islands": 1494,
+      "V4-original-spine": 1596,
+      "R3-south": 1354,
+      "V2-local-tree-forks": 1024
+    },
+    "planting": {
+      "oldPairedTallTrees": 18,
+      "bracedTrees": 16,
+      "shrubs": 195
+    },
+    "views": [
+      "refine-obs-garden-overview",
+      "refine-obs-garden-bridge",
+      "refine-obs-garden-shore",
+      "refine-obs-garden-island",
+      "refine-obs-garden-stairs",
+      "refine-obs-garden-ribbons"
+    ]
+  }
+}

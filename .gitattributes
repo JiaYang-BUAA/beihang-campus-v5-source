@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.gz binary
+*.bin binary
+*.jpg binary
+*.svg text eol=lf
+src/assets/vendor/** linguist-vendored
+snapshot/** linguist-generated

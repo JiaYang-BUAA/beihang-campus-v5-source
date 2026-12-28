@@ -1,0 +1,483 @@
+{
+  "campus": "xueyuan",
+  "date": "2026-12-27",
+  "coordinates": "V5 校园场景米制单位，x 大体向东，z 大体向南。门位按所属墙段比例转移，并就近对齐现有开间，不作测绘精度承诺。",
+  "sources": {
+    "west": {
+      "title": "北航研究生招生信息网 · 2019 年考点教室示意图第 1 页",
+      "url": "https://yzb.buaa.edu.cn/kaochangjiaoshishiyi2019.pdf",
+      "observed": "图例将红色方块定义为一层入口。主北、主南两个西端及主 M、主楼分别有标记。"
+    },
+    "latest": {
+      "title": "北航研究生招生信息网 · 2027 年硕士初试学院路考点图",
+      "url": "https://yzb.buaa.edu.cn/info/1003/3716.htm",
+      "observed": "第 1 页标出两翼西端的回折关系。该次主楼群考务入口指向主楼东面、主 M 西面，不把历史入口当成现行指定考场通道。第 2 至 5 页为一至四层示意。",
+      "attachment": "https://yzb.buaa.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1403782683&wbfileid=1C36CEE55F14A04ACAD865CE8A873C67"
+    },
+    "northWest": {
+      "title": "OpenStreetMap 贡献者 · 主北西端",
+      "url": "https://www.openstreetmap.org/node/12672763795",
+      "observed": "核验建筑轮廓上的 entrance=yes 节点。按所在墙段的位置比例配准，节点不提供门扇、使用时间或开放权限。",
+      "way": "https://www.openstreetmap.org/way/265004778",
+      "position": [
+        116.3440683,
+        39.983148
+      ],
+      "date": "2026-12-24 查询",
+      "license": "https://www.openstreetmap.org/copyright"
+    },
+    "southWest": {
+      "title": "OpenStreetMap 贡献者 · 主南西端",
+      "url": "https://www.openstreetmap.org/node/12672763794",
+      "observed": "核验建筑轮廓上的 entrance=yes 节点。按所在墙段的位置比例配准，节点不提供门扇、使用时间或开放权限。",
+      "way": "https://www.openstreetmap.org/way/265004779",
+      "position": [
+        116.3441092,
+        39.9823175
+      ],
+      "date": "2026-12-24 查询",
+      "license": "https://www.openstreetmap.org/copyright"
+    },
+    "northLink": {
+      "title": "OpenStreetMap 贡献者 · 主北北侧连廊下",
+      "url": "https://www.openstreetmap.org/node/2706651513",
+      "observed": "核验建筑轮廓上的 entrance=yes 节点。按所在墙段的位置比例配准，节点不提供门扇、使用时间或开放权限。",
+      "way": "https://www.openstreetmap.org/way/265004778",
+      "position": [
+        116.3448936,
+        39.9833387
+      ],
+      "date": "2026-12-24 查询",
+      "license": "https://www.openstreetmap.org/copyright"
+    },
+    "southLink": {
+      "title": "OpenStreetMap 贡献者 · 主南南侧连廊下",
+      "url": "https://www.openstreetmap.org/node/12132469309",
+      "observed": "核验建筑轮廓上的 entrance=yes 节点。按所在墙段的位置比例配准，节点不提供门扇、使用时间或开放权限。",
+      "way": "https://www.openstreetmap.org/way/265004779",
+      "position": [
+        116.3449506,
+        39.982202
+      ],
+      "date": "2026-12-24 查询",
+      "license": "https://www.openstreetmap.org/copyright"
+    },
+    "ircDoor": {
+      "title": "OpenStreetMap 贡献者 · 第十馆南侧",
+      "url": "https://www.openstreetmap.org/node/12674461585",
+      "observed": "核验建筑轮廓上的 entrance=yes 节点。按所在墙段的位置比例配准，节点不提供门扇、使用时间或开放权限。",
+      "way": "https://www.openstreetmap.org/way/190406471",
+      "position": [
+        116.343516,
+        39.9784418
+      ],
+      "date": "2026-12-24 查询",
+      "license": "https://www.openstreetmap.org/copyright"
+    },
+    "sixteen": {
+      "title": "OpenStreetMap 贡献者 · 第十六馆南侧",
+      "url": "https://www.openstreetmap.org/node/12674461577",
+      "observed": "核验建筑轮廓上的 entrance=yes 节点。按所在墙段的位置比例配准，节点不提供门扇、使用时间或开放权限。",
+      "way": "https://www.openstreetmap.org/way/370806847",
+      "position": [
+        116.3424218,
+        39.9770069
+      ],
+      "date": "2026-12-24 查询",
+      "license": "https://www.openstreetmap.org/copyright"
+    },
+    "old": {
+      "title": "一栋楼·一生情——主楼群（主楼、主南、主北）改造项目介绍-北京航空航天大学总务部",
+      "url": "https://zwb.buaa.edu.cn/info/1244/3982.htm",
+      "observed": "校方介绍主楼群改造及檐下装饰恢复，正面窗套、浅色饰面可参照。未直接展示两翼所有端门。"
+    },
+    "history": {
+      "title": "北航总务部 · 主楼群改造工程项目介绍",
+      "url": "https://zwb.buaa.edu.cn/info/1244/3656.htm",
+      "observed": "主楼群历史斜视照片和改造前影像，可见主楼和两侧翼楼有高差。"
+    },
+    "irc": {
+      "title": "招生办 720°全景 · 学院路 · 新主楼 → 新主楼楼顶C",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "observed": "从新主楼楼顶 C 朝西看。体育馆南侧为一组浅色双坡屋面和较暗的平屋面，东端面蓝灰有梯和设备，平屋面有三道重复的折面。截取两个观察方向交叉比对。"
+    },
+    "map": {
+      "title": "北京航空航天大学 学院路校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/xylxq.htm",
+      "observed": "核对教学楼群、科研楼名称和相邻建筑。"
+    },
+    "winter": {
+      "title": "Esri World Imagery Wayback · 2022-02-05",
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99258/215791",
+      "observed": "四个点各自查询元数据日期。可比对主楼两翼回折、十馆房顶分界与十六馆南北两部分。",
+      "tiles": [
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99258/215791",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99259/215791",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99262/215790",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99262/215791",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99263/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99264/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99263/215790",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99264/215790"
+      ],
+      "points": {
+        "JK102": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3441152%2C39.9831235&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1644019200000,
+          "SRC_DATE": 20220205,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "WV03",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 5
+        },
+        "JK104": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3441702%2C39.9822868&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1644019200000,
+          "SRC_DATE": 20220205,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "WV03",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 5
+        },
+        "G110": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3431655%2C39.9785775&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1644019200000,
+          "SRC_DATE": 20220205,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "WV03",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 5
+        },
+        "G116": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3424145%2C39.9772201&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1644019200000,
+          "SRC_DATE": 20220205,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "WV03",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 5
+        }
+      }
+    },
+    "spring": {
+      "title": "Esri World Imagery Wayback · 2025-04-23",
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99258/215791",
+      "observed": "四个点各自查询元数据日期。可比对主楼两翼回折、十馆房顶分界与十六馆南北两部分。",
+      "tiles": [
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99258/215791",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99259/215791",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99262/215790",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99262/215791",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99263/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99264/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99263/215790",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99264/215790"
+      ],
+      "points": {
+        "JK102": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.3441152%2C39.9831235&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1745366400000,
+          "SRC_DATE": 20250423,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "LG02",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 8.47
+        },
+        "JK104": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.3441702%2C39.9822868&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1745366400000,
+          "SRC_DATE": 20250423,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "LG02",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 8.47
+        },
+        "G110": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.3431655%2C39.9785775&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1745366400000,
+          "SRC_DATE": 20250423,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "LG02",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 8.47
+        },
+        "G116": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.3424145%2C39.9772201&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1745366400000,
+          "SRC_DATE": 20250423,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "LG02",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 8.47
+        }
+      }
+    },
+    "aerial": {
+      "title": "Esri World Imagery · Vantor Vivid Advanced · WV02",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "observed": "2026 年 1 月 11 日校区影像用于核对屋面的相对位置及进退。",
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?where=1%3D1&geometry=116.34096%2C39.98016&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=json"
+    }
+  },
+  "groups": [
+    {
+      "ids": [
+        "JK102"
+      ],
+      "sourceIds": [
+        "west",
+        "latest",
+        "old",
+        "history",
+        "map",
+        "winter",
+        "spring",
+        "aerial",
+        "northWest",
+        "northLink"
+      ],
+      "observed": "主北西端在三期影像上向南折回，西端一层入口有旧考场简图与开放地图相互印证，另一外门落在二层连廊下。修正西端回折、屋面分段、四层窗套、檐线和两段进门铺面。",
+      "approximate": "外门落点对齐既有开间和桥下中线。玻璃门、框料、四层逐窗分格及檐饰间距借用同组建筑比例，屋面设备仅按影像外包络概化。可见门位不等于常态开放。",
+      "entranceXZ": [
+        [
+          274.8,
+          -326.7
+        ],
+        [
+          337.8,
+          -343.2
+        ]
+      ]
+    },
+    {
+      "ids": [
+        "JK104"
+      ],
+      "sourceIds": [
+        "west",
+        "latest",
+        "old",
+        "history",
+        "map",
+        "winter",
+        "spring",
+        "aerial",
+        "southWest",
+        "southLink"
+      ],
+      "observed": "主南西端在三期影像上向北折回，西端一层入口有旧考场简图与开放地图相互印证，另一外门落在二层连廊下。修正西端回折、屋面分段、四层窗套、檐线和两段进门铺面。",
+      "approximate": "外门落点对齐既有开间和桥下中线。玻璃门、框料、四层逐窗分格及檐饰间距借用同组建筑比例，屋面设备仅按影像外包络概化。可见门位不等于常态开放。",
+      "entranceXZ": [
+        [
+          274.8,
+          -232.5
+        ],
+        [
+          337.8,
+          -214.8
+        ]
+      ]
+    },
+    {
+      "ids": [
+        "G110"
+      ],
+      "sourceIds": [
+        "irc",
+        "ircDoor",
+        "map",
+        "winter",
+        "spring",
+        "aerial"
+      ],
+      "observed": "改掉两块等高平顶和可见东墙的通长条窗。东半部为带浅色屋脊的缓双坡，西侧平顶有三道折面，东端蓝灰实墙前可见梯和外置设备。南门在南侧边线由西向东约 64% 处。",
+      "approximate": "南门形制、东侧设备尺寸、采光罩高度按同组影像尺度估计。北立面缺正面照片，窗格参照西段和既有高度。硬地只补入口及相邻通道，不划定停车位。",
+      "entranceXZ": [
+        [
+          200.739,
+          190.5
+        ]
+      ]
+    },
+    {
+      "ids": [
+        "G116"
+      ],
+      "sourceIds": [
+        "sixteen",
+        "map",
+        "winter",
+        "spring",
+        "aerial"
+      ],
+      "observed": "既有南门罩棚宽度覆盖开放地图所标入口，保留原台基、立柱、雨棚和门位。只细化门扇、框料和门前铺面。屋面保留原中央凹口及南段矩形突出部分。",
+      "approximate": "没有清晰的正立面整照。屋面小构件和门栏间距只按现有比例，暗色区不推断内部用途，不加题字和新出入口。",
+      "entranceXZ": [
+        [
+          107.0,
+          345.0
+        ]
+      ]
+    }
+  ],
+  "unchanged": [
+    "主楼和主 M 既有门廊、各连廊、晨读园、体育馆西南棚位不移动。",
+    "没有校方现时开放信息的入口不标注通行时间、室内路线或无障碍等级。"
+  ],
+  "geometry": {
+    "added": 12780,
+    "retired": 236,
+    "JK102": 3850,
+    "JK104": 4094,
+    "G110": 4124,
+    "G116": 632,
+    "approaches": 80,
+    "removed": {
+      "twoWingRoofPieces": 48,
+      "ircLidsAndGlazing": 188
+    }
+  },
+  "views": [
+    {
+      "id": "JK102",
+      "title": "主北西端入口",
+      "description": "从晨读园一侧看主北，西端向南折回。西门位置可对照历年考场图，门扇和檐下线脚按同组建筑估绘。",
+      "source": "west",
+      "eye": [
+        261.148,
+        3.889,
+        -330.946
+      ],
+      "target": [
+        274.546,
+        4.071,
+        -326.675
+      ],
+      "fov": 52,
+      "code": "refine-xy-north-wing-west"
+    },
+    {
+      "id": "JK104",
+      "title": "主南连廊下的入口",
+      "description": "从校园中路沿连廊可以看见主南外侧的门，楼的另一端朝向晨读园。门位依据公开地图标注，实际开放情况以现场为准。",
+      "source": "southLink",
+      "eye": [
+        337.635,
+        2.957,
+        -201.661
+      ],
+      "target": [
+        337.812,
+        2.441,
+        -214.322
+      ],
+      "fov": 47,
+      "code": "refine-xy-south-wing-link"
+    },
+    {
+      "id": "G110",
+      "title": "第十馆两段屋面",
+      "description": "东半部是浅色双坡顶，西半部的平顶上能看到三道折面采光罩。东端蓝灰色墙面外侧有一排风机。",
+      "source": "irc",
+      "eye": [
+        244.639,
+        38.807,
+        210.781
+      ],
+      "target": [
+        196.228,
+        21.622,
+        175.91
+      ],
+      "fov": 46,
+      "code": "refine-xy-irc-roofs"
+    },
+    {
+      "id": "G116",
+      "title": "第十六馆南侧门厅",
+      "description": "第十六馆也叫曾宪梓科教楼。公开地图标出的入口位于南面，门前铺面向西延伸。门扇和窗框按原模型细化。",
+      "source": "sixteen",
+      "eye": [
+        106.314,
+        2.618,
+        356.721
+      ],
+      "target": [
+        107.222,
+        1.97,
+        345.394
+      ],
+      "fov": 49,
+      "code": "refine-xy-hall16-south"
+    },
+    {
+      "id": "JK102",
+      "title": "主北连廊下的入口",
+      "description": "北侧外门位于连廊下，隔校园北路便是三号楼与四号楼。公开地图标有门位，现场开放情况可能变化。",
+      "source": "northLink",
+      "eye": [
+        337.62,
+        2.807,
+        -356.293
+      ],
+      "target": [
+        337.821,
+        2.046,
+        -343.704
+      ],
+      "fov": 48,
+      "code": "refine-xy-north-wing-link"
+    },
+    {
+      "id": "JK104",
+      "title": "主南西端入口",
+      "description": "从西端看，主南的短翼向北伸进庭院。旧考场图在西墙标出一层入口，门框和踏步是按现有楼体比例补绘的。",
+      "source": "west",
+      "eye": [
+        261.189,
+        3.132,
+        -234.956
+      ],
+      "target": [
+        274.163,
+        3.752,
+        -232.5
+      ],
+      "fov": 51,
+      "code": "refine-xy-south-wing-west"
+    },
+    {
+      "id": "G110",
+      "title": "第十馆南侧入口",
+      "description": "公开地图在第十馆南边偏东处标出入口。从门前看过去，对面是几栋蓝色弧顶附楼。门扇和门框的样式为估绘。",
+      "source": "ircDoor",
+      "eye": [
+        200.847,
+        2.493,
+        200.27
+      ],
+      "target": [
+        200.739,
+        2.071,
+        191.181
+      ],
+      "fov": 50,
+      "code": "refine-xy-irc-south"
+    }
+  ],
+  "validation": {
+    "scope": "模块局部网格，含 V5 原有网格和实例的中心射线检查。",
+    "degenerate": 0,
+    "duplicates": 0,
+    "centerRatio": {
+      "refine-xy-north-wing-west": 1.019,
+      "refine-xy-south-wing-link": 0.999,
+      "refine-xy-irc-roofs": 0.983,
+      "refine-xy-hall16-south": 1.008,
+      "refine-xy-north-wing-link": 1.001,
+      "refine-xy-south-wing-west": 0.984,
+      "refine-xy-irc-south": 0.995
+    },
+    "surfaceCheck": "局部既有模型与增补网格的轴对齐平面交叠筛查，阈值 0.012 平方米和 0.8 毫米平面间距。"
+  }
+}

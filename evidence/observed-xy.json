@@ -1,0 +1,132 @@
+{
+  "title": "学院路校区主楼东侧中轴与绿园荷花池",
+  "asOf": "2026-12-27",
+  "coordinates": "采用网站模型局部坐标，米。x 向东，z 向南，y 为高程。位置和尺寸均为影像配准估计，不能用于现场测绘。",
+  "viewKeys": [
+    "tablet",
+    "approach",
+    "motto",
+    "seal",
+    "flag",
+    "promenade",
+    "lotus"
+  ],
+  "sources": [
+    {
+      "id": "axis",
+      "date": "2022-10-13",
+      "url": "https://zwb.buaa.edu.cn/info/1368/3986.htm",
+      "title": "北航总务部《星空之路》主楼群室外景观工程项目介绍",
+      "images": [
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/F/D0/22/FCFDE2F3236CFA4430801F858EF_698D8F69_17B1BB.png",
+          "observation": "自东向西可以看到草坪内校风石朝东的斜面、两排题词、右下落款和底部横灯槽，两排树木在石碑两边延伸。"
+        },
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/A/A2/35/8C5B4B452AB8AE3A1AA163F41B9_4FC39189_16607B.png",
+          "observation": "柱廊下玻璃门、石柱、红色横匾和靠主门左侧的一块深色竖牌。竖牌上部是圆徽，下有主楼二字。"
+        },
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/D/C6/08/D6D58A31D7BE81DCA0C6A718040_3C6B0071_C5309.png",
+          "observation": "自地徽向主楼看，外环圈住中英文校名，内环中有校徽图案和 1952 年份。环外有铺装和纵向灯槽。"
+        },
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/5/D1/28/64368F0B1D7F00097F0DFF51ADD_9AF05219_DC5F1.png",
+          "observation": "由主楼向东看到浅色旗台和两侧石沿、两片草坪中间的横向铺装、透光校徽、两侧成排的嵌地灯、路灯和投影区。"
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "url": "https://zwb.buaa.edu.cn/info/1244/3982.htm",
+      "title": "北航总务部《一栋楼·一生情》主楼群改造项目介绍",
+      "photo": "https://zwb.buaa.edu.cn/__local/E/A8/0B/C46AC9D1D7CF4EDF5BD84A006F0_A5488A02_4CF5C8.png",
+      "observation": "修缮后主楼正门台阶、石栏和两翼树篱，保留现有门、牌匾和校名字形。"
+    },
+    {
+      "id": "map",
+      "url": "https://www.buaa.edu.cn/images/xylxq20261013.jpg",
+      "title": "北航学院路校区平面图",
+      "observation": "绿园的东侧湖体向西南伸出一个小水湾，细线在湾口横过。桥址按这段局部地形及原环湖路配准，未获得测绘坐标。"
+    },
+    {
+      "id": "pond",
+      "date": "2026-11-06",
+      "url": "https://xinwen.bjd.com.cn/content/s6aed3ea0e4b0e42f8f028a56.html",
+      "title": "北京日报《还记得母校的秋天吗｜北京航空航天大学》",
+      "photo": "https://static.bjd.com.cn/dams-res/editing/image/202611/06/emhcba0g6ot0afn3awrcqry6_m.jpg",
+      "observation": "绿园荷花池实拍有白色单拱桥、向桥心抬升的栏板、方柱和顶端小装饰。桥台旁露出成层的岩石。桥心题额字样无法读取。"
+    },
+    {
+      "id": "aerial",
+      "date": "2026-01-11",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "tiles": [
+        "19/198517/431584",
+        "19/198517/431585",
+        "19/198517/431586"
+      ],
+      "observation": "用既有 World Imagery 的冬季底图和本次同景瓦片复核主楼至东门中轴。三张瓦片属同一景影像，不能算三次独立测量。"
+    },
+    {
+      "id": "old-pond",
+      "url": "https://news.buaa.edu.cn/info/1009/38966.htm",
+      "title": "北航新闻网《童年记忆里的荷花池》",
+      "observation": "校史回忆中提及旧时木桥和南北两个湖面。现状桥形和湖岸以近期实景、校图为准。"
+    }
+  ],
+  "registration": [
+    {
+      "feature": "旗杆与透光校徽",
+      "oldX": [
+        398.58,
+        463.7
+      ],
+      "newX": [
+        408.25,
+        450.35
+      ],
+      "z": -279.6,
+      "method": "由影像中旗台、圆形铺装、主楼和东门的相对位置得到初值。原网格配准后影像上两点在 x 约 412 和 453.9，按附近台阶与门内构筑物残差整体西移约 3.6 米，沿用已有中轴方向。绝对位置可能相差数米。"
+    },
+    {
+      "feature": "草坪与铺地",
+      "lawnsX": [
+        [
+          406.31,
+          445.8
+        ],
+        [
+          454.9,
+          493.5
+        ]
+      ],
+      "halfWidth": 5.955,
+      "crossingWidth": 9.1,
+      "method": "按冬季影像亮暗边界取约 12 米宽。校方俯拍中同一横截面地徽亮环直径约为草坪宽度的一半。亮环约 5.72 米，最外缘石圈约 6.87 米。"
+    },
+    {
+      "feature": "校风石",
+      "x": 487.72,
+      "width": 10.25,
+      "height": 2.14,
+      "method": "按白天照片里碑座宽度与草坪余量估计。沿用题字及落款的原始矢量轮廓和相对位置。"
+    },
+    {
+      "feature": "白石拱桥",
+      "centerXZ": [
+        3.04,
+        -231.66
+      ],
+      "estimatedSpan": 3.96,
+      "estimatedPavedWidth": 2.49,
+      "method": "从校图与原模型的圆场、湖岸、步道交点推定小水湾。影像可辨的桥孔宽度约占主体外形长度的 0.36。桥向顺原步道旋转约 15 度。实际长度、坡度、台阶级数、栏杆间距和湾岸弯折均不确定。"
+    }
+  ],
+  "omissions": [
+    "未投射夜间的蓝色光斑，日间只保留地灯和灯槽。",
+    "没有重绘不可辨认的桥匾题字。",
+    "未将历史木桥与当前实拍的石桥并存，也未把桥作为已核实的无障碍路线。",
+    "外部照片和影像均只作核对，不内嵌网站。"
+  ]
+}

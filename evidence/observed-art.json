@@ -1,0 +1,134 @@
+{
+  "title": "学院路雕塑与场地小品",
+  "coordinates": "模型坐标采用米制，Y 向上。位置延用已核查的底模，细部参考下列实景。",
+  "sources": {
+    "sp1284-1": {
+      "page": "https://xcb.buaa.edu.cn/info/1032/1284.htm",
+      "photo": "https://xcb.buaa.edu.cn/__local/A/F3/36/25598A9BFFA2AD024DDA59BEB91_5E462405_D6309.jpg",
+      "dimensions": [
+        1038,
+        745
+      ],
+      "sha256": "80f936c3aa2b52bc004cb04ab4bc58b8c143ad556f50e660fff37b6b767bcc15"
+    },
+    "sp1303-1": {
+      "page": "https://xcb.buaa.edu.cn/info/1032/1303.htm",
+      "photo": "https://xcb.buaa.edu.cn/__local/F/EB/BC/F90645B27302EE613A44648F134_14EE3726_24C4A.jpg",
+      "dimensions": [
+        1024,
+        682
+      ],
+      "sha256": "9760ad11a451d66ad98f603de670b74189b92b6cb9988bb8ec3827ef45ded14c"
+    },
+    "sp1302-1": {
+      "page": "https://xcb.buaa.edu.cn/info/1032/1302.htm",
+      "photo": "https://xcb.buaa.edu.cn/__local/6/E8/17/F00BC09C1F9D356B85BBDF39086_501909B1_17B76.jpg",
+      "dimensions": [
+        532,
+        768
+      ],
+      "sha256": "7aff45484dbae23c220bed75f614b03e2dfcd85ca9f5120f822be70dffcebc97"
+    },
+    "sp1283-1": {
+      "page": "https://xcb.buaa.edu.cn/info/1032/1283.htm",
+      "photo": "https://xcb.buaa.edu.cn/__local/D/8D/4D/4F945604834D2DD1728E14F7F56_73129D69_25ACD.jpg",
+      "dimensions": [
+        1024,
+        731
+      ],
+      "sha256": "e8817b37a4371667bcb58a2b0d1b4f0afc3735722d75cc292a0d88db16c2b703"
+    },
+    "sina-14": {
+      "page": "https://k.sina.com.cn/article_3160452480_pbc60ad80001009bmx.html",
+      "photo": "https://n.sinaimg.cn/sinacn22/99/w1600h899/20180607/6996-hcscwwz9829473.jpg",
+      "dimensions": [
+        1600,
+        899
+      ],
+      "sha256": "047b9a489663cfec232cb24a2e629ca29b4052fc84a7652c714d89ea0424115b"
+    },
+    "sina-15": {
+      "page": "https://k.sina.com.cn/article_3160452480_pbc60ad80001009bmx.html",
+      "photo": "https://n.sinaimg.cn/sinacn22/100/w1600h900/20180607/8fe0-hcscwwz9830495.jpg",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "sha256": "4ef4b10de6b23aa29d22a412c98376887d81dc7c48fec5a7d7b631ac131bea7d"
+    },
+    "sina-16": {
+      "page": "https://k.sina.com.cn/article_3160452480_pbc60ad80001009bmx.html",
+      "photo": "https://n.sinaimg.cn/sinacn22/399/w1199h1600/20180607/c427-hcscwwz9832724.jpg",
+      "dimensions": [
+        1199,
+        1600
+      ],
+      "sha256": "0dcc30feb7c0a46f4cb7034b036254f0f714c81879439bc0a47407b7120f8b14"
+    },
+    "sina-18": {
+      "page": "https://k.sina.com.cn/article_3160452480_pbc60ad80001009bmx.html",
+      "photo": "https://n.sinaimg.cn/sinacn22/399/w1199h1600/20180607/81fa-hcscwwz9834542.jpg",
+      "dimensions": [
+        1199,
+        1600
+      ],
+      "sha256": "945b3c3c552384a7132ef5114c23e08b76fb08da03a28d02b8d23ff178d5971d"
+    }
+  },
+  "objects": {
+    "XY-MING": {
+      "source": [
+        "sp1284-1"
+      ],
+      "before": "浅色平底座封住铜带下方，原铭牌在柱的向外一面，铜带只有一个铭字。",
+      "observed": "校方照片从两个方向展现铜带的收尾、条石与卵石拼缝、柱子内侧以及弧带上的四印。校方正文可核印文。",
+      "limits": "弯曲小径只补照片所见附近一段。印文字形、印面外轮廓和灯距为意译，未杜撰校友人名。"
+    },
+    "XY-FIT": {
+      "source": [
+        "sp1302-1",
+        "sina-14"
+      ],
+      "before": "两根均匀管状件交叠，孔洞贯通。",
+      "observed": "以校方记载的 2.2 米主体高度定标。轮廓自下而上先鼓后收，顶端为有圆凹的石唇，中央和侧面有深浅不同的刻痕。",
+      "limits": "正面照片约束轮廓和切口，实际深度与背面弧形未测量。"
+    },
+    "XY-WHEEL": {
+      "source": [
+        "sp1303-1"
+      ],
+      "before": "轮面接近一半规则分区，背面缺少辐条。",
+      "observed": "校方记载直径 2 米。轮毂中空，外层轮廓不规则，两侧向外微凸，凹陷处可见不同深度的带数字条块。",
+      "limits": "放射条数、倾角、数字次序和背面分缝依照正面图估计。"
+    },
+    "XY-BELL": {
+      "source": [
+        "sp1283-1"
+      ],
+      "observed": "校方记载高 3.1 米，两侧是办学理念和校训。保留原北面，补另一面的起伏文字、底边饰纹及旁边庭灯。",
+      "limits": "采用常用字形示意原作大篆，文字朝向按原模型保留。"
+    },
+    "XY-POD": {
+      "source": [
+        "sina-15"
+      ],
+      "observed": "圆舷窗、周圈小紧固点、细支腿、矮灯、浅色铺地和修剪过的绿篱。",
+      "limits": "下缘、支腿与紧固点数量为近似，牌上未编造说明文字。"
+    },
+    "XY-GLOBE": {
+      "source": [
+        "sina-16"
+      ],
+      "observed": "金属掌面包着小球，球下有很细的竖杆，底座三叠书的书脊、页边与上方弧带可以分辨。",
+      "limits": "以正面照片修正轮廓和明暗带，手掌的截面和上部切口间距为估计。"
+    },
+    "XY-ORBIT": {
+      "source": [
+        "sina-18"
+      ],
+      "observed": "三道前后错开的金属环带和四角星。左上方有带折痕的箭头。",
+      "limits": "照片没有侧视与尺寸，星体数量、厚度及环带的空间扭转按可见部分拟合。"
+    }
+  },
+  "materials": "网页使用程序化材质模拟花岗岩晶粒、铜色和金属反射。实景资料只作核对，未嵌入发布模型。"
+}

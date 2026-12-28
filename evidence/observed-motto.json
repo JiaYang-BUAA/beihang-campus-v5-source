@@ -1,0 +1,176 @@
+{
+  "sources": {
+    "front": {
+      "title": "BoyuZhang1998 · 沙河校训树正面",
+      "url": "https://commons.wikimedia.org/wiki/File:School_Motto_Tree_BUAA_Shahe.jpg",
+      "view": "2018-01-12",
+      "observation": "上方并列卷云、下部透孔与两行小字，底座背后有两级低阶，侧方可见地灯。",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/School_Motto_Tree_BUAA_Shahe.jpg",
+      "sha256": "fcf394d4575f6fe7330d2761c8c79d8c0a67fc65ec6ad61410631e3484a0ec3e",
+      "sizePx": [
+        2976,
+        3968
+      ]
+    },
+    "campus": {
+      "title": "北航党委宣传部 · 校训主题雕塑",
+      "url": "https://xcb.buaa.edu.cn/info/1032/1633.htm",
+      "view": "沙河校区（第二张）",
+      "observation": "从西侧向湖面观察，树冠两端展开。只按沙河的独立圆柱建模。",
+      "image": "https://xcb.buaa.edu.cn/__local/D/2E/56/53387EA94FDEFEE24A08746794C_09EE8945_C660.jpg?e=.jpg",
+      "sha256": "9f2b23478ca897a9879f3f7332237f959279b6a1e75d9fbcd138fab1dd245b16",
+      "sizePx": [
+        472,
+        336
+      ]
+    },
+    "back": {
+      "title": "陈立群 · 北京航空航天大学沙河校区掠影",
+      "url": "https://blog.sciencenet.cn/blog-220220-1483560.html",
+      "view": "2025-04-26，图 8",
+      "observation": "镜头向湖面。柱面有少量深浅变化，靠下位置有小铭牌。",
+      "image": "http://image.sciencenet.cn/home/202504/26/214733bgbbd966y1rynvyr.jpg",
+      "sha256": "e09068be99f3daa0680bdc9c7e5a9f2587eb4ca40140df0b55a12c933c2e3b65",
+      "sizePx": [
+        543,
+        732
+      ]
+    },
+    "tree": {
+      "title": "北航招办 · 沙河全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "view": "校训树",
+      "observation": "金属弯脚、浅色条板、台阶和铺装边带，树后是林间步道。",
+      "image": "校训树",
+      "sha256": "570f17b276eaaaf420f01e80fcc75604d263418db5fc967d8ba6a0982bb3cb8a",
+      "sizePx": [
+        1450,
+        850
+      ]
+    },
+    "stone": {
+      "title": "北航招办 · 沙河全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "view": "校训石",
+      "observation": "浅粉色台基、深色校训板、连续铺地、斑马线、垃圾箱、树穴与立杆的关系。",
+      "image": "校训石",
+      "sha256": "3dcd90ab91019387946f131d68b67ac8593480de6f822704ee41fe09ce248ef3",
+      "sizePx": [
+        1450,
+        850
+      ]
+    },
+    "map": {
+      "title": "北航沙河校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "view": "2026-10-13",
+      "observation": "采用已配准的地标中心，两者分处南湖西侧与沙河馆北侧。",
+      "image": "https://www.buaa.edu.cn/images/sh20261013.jpg",
+      "sha256": "950dfaa23c7fe1ef69e84b13c3f305932a6007b0c919f0774ddeaf4f36be9412",
+      "sizePx": [
+        11118,
+        6299
+      ]
+    },
+    "day": {
+      "title": "北京航空航天大学 · 71 周年校庆打卡路线",
+      "url": "https://www.thepaper.cn/newsDetail_forward_25041175",
+      "observation": "校方沙河篇章，校训石在单层贴面台基上，正面朝北的红色嵌板竖排四列，背后有盘灯。",
+      "view": "2023 年 10 月",
+      "image": "https://imagepphcloud.thepaper.cn/pph/image/275/408/248.jpg",
+      "sha256": "da5dbc8d37e7d4421f4b246559ce0784ed29df8817439e6b4ca8f92c803fc4c7",
+      "sizePx": [
+        640,
+        427
+      ]
+    },
+    "record": {
+      "title": "北航分析测试中心 · 沙河馆活动",
+      "url": "https://fxcs.buaa.edu.cn/info/1032/2452.htm",
+      "observation": "展区改造后校训石正面和两侧的常绿树仍在，树冠与展机背景用于比对。",
+      "view": "2025 年",
+      "image": "https://fxcs.buaa.edu.cn/__local/E/7A/CD/04C6428D6B8866DCED1FA84F100_BFF98686_40A6D.png",
+      "sha256": "303dfe9a23f4db1c773e2d3dc0b6e0465cd8f84a0a4383c3705feedd8c298e74",
+      "sizePx": [
+        499,
+        309
+      ]
+    },
+    "carving": {
+      "title": "石艺张 · 北京航空航天大学校训石正面",
+      "url": "https://www.shiyizhang.com/shiyiwenhua/318.shtml",
+      "observation": "逐列从右至左读作德才、兼备、知行、合一，顶部有两个起伏，石板嵌入红底边饰。仅仿照排版和笔意。",
+      "view": "2025-06-25",
+      "image": "https://www.shiyizhang.com/d/file/175083622754.jpg",
+      "sha256": "5a99890c7a60969679c0bd3cff9d785687da139259f671ab8640cfa33f327137",
+      "sizePx": [
+        667,
+        500
+      ]
+    },
+    "side": {
+      "title": "石艺张 · 校训石斜侧面",
+      "url": "https://www.shiyizhang.com/shiyiwenhua/318.shtml",
+      "observation": "一层花岗岩台座与前后转折，两侧为常绿树。",
+      "view": "2025-06-25",
+      "image": "https://www.shiyizhang.com/d/file/175083624459.jpg",
+      "sha256": "c966d45155a8a619a2399ddd586e9f0e988bd35863d6ae828e54e0eef8231ea7",
+      "sizePx": [
+        640,
+        411
+      ]
+    }
+  },
+  "anchors": {
+    "SH-TREE": [
+      -38.84,
+      112.68
+    ],
+    "SH-STONE": [
+      319.87,
+      50.42
+    ]
+  },
+  "profile": {
+    "image": "front",
+    "thumbnailWidth": 649,
+    "centerU": 330,
+    "columnWidthPixels": 220,
+    "crownTopY": 49,
+    "cylinderTopY": 375,
+    "rootHoleCenter": [
+      334,
+      298
+    ],
+    "estimatedCylinderHeight": 2.36,
+    "estimatedDiameter": 1.298,
+    "checks": "对照背面图，柱高约为可见直径的两倍。近大远小的投影不能直接用于求柱锥度。"
+  },
+  "limits": "实际位置由校图与影像推断。树根、云头、地灯及树池数量和石材色调为近似，后方铭牌未写内容。全景中早期绿化与现展区不同。过街线仅供场景辨认，不提供步行或无障碍指引。",
+  "stone": {
+    "localWidth": 4.088,
+    "columnsRightToLeft": [
+      "德才",
+      "兼备",
+      "知行",
+      "合一"
+    ],
+    "relief": "四列按左右顺序排列，另排右侧小字。书法以近似字体表示，不描摹签名。",
+    "referencePixels": {
+      "file": "carving",
+      "plaque": [
+        225,
+        197,
+        457,
+        354
+      ],
+      "block": [
+        39,
+        149,
+        642,
+        386
+      ]
+    },
+    "navigable": false
+  }
+}

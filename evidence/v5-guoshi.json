@@ -1,0 +1,122 @@
+[
+  {
+    "id": "JK201-E",
+    "label": "A座",
+    "x": 58.78,
+    "z": -158,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图17号一期中轴东侧高楼，模型取 A 翼屋面中心。"
+  },
+  {
+    "id": "JK201-E",
+    "label": "B座",
+    "x": -68.78,
+    "z": -158,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图17号一期中轴西侧高楼，模型取 B 翼屋面中心。"
+  },
+  {
+    "id": "JK201-E",
+    "label": "AS座",
+    "x": 127.1,
+    "z": -145.3,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图17号 A 座东端低裙房，模型取东端主体屋面中心。"
+  },
+  {
+    "id": "JK201-W",
+    "label": "C座",
+    "x": -101.2,
+    "z": -57.5,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图17号二期东侧沿天空之镜的纵向高翼。"
+  },
+  {
+    "id": "JK201-W",
+    "label": "D座",
+    "x": -128.17,
+    "z": -10.5,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图17号二期南排东段，位于玻璃连廊东侧。"
+  },
+  {
+    "id": "JK201-W",
+    "label": "E座",
+    "x": -179.31,
+    "z": -10.345,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图17号二期南排中央，D 座与 F 座之间的架空玻璃连廊。"
+  },
+  {
+    "id": "JK201-W",
+    "label": "F座",
+    "x": -234.64,
+    "z": -10.5,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图17号二期南排西段，位于玻璃连廊西侧。"
+  },
+  {
+    "id": "JK201-W",
+    "label": "DS座",
+    "x": -140.37,
+    "z": -57.5,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图17号二期 D 座北侧低裙房，位于 C 座以西。"
+  },
+  {
+    "id": "JK201-W",
+    "label": "FS座",
+    "x": -234.64,
+    "z": -57.5,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图17号二期 F 座北侧低裙房。"
+  },
+  {
+    "id": "NORTH-COMPLEX",
+    "label": "学生11公寓",
+    "x": -284.3,
+    "z": -331.825,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图学生生活区11号，北部院落南侧独立长翼。"
+  },
+  {
+    "id": "NORTH-COMPLEX",
+    "label": "沙河唯实（西楼）",
+    "x": -309.15,
+    "z": -390.8,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图校区配套服务区01号，北部院落西侧。"
+  },
+  {
+    "id": "NORTH-COMPLEX",
+    "label": "沙河唯实（北楼）",
+    "x": -232.5,
+    "z": -410.3,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图校区配套服务区02号，北部院落北侧。"
+  },
+  {
+    "id": "NORTH-COMPLEX",
+    "label": "学术会议中心",
+    "x": -198.75,
+    "z": -339.4,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图校区配套服务区03号，北部院落东南侧会议厅。"
+  },
+  {
+    "id": "PT201",
+    "label": "综合体育馆",
+    "x": 262.715,
+    "z": 307.695,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图文娱活动区08号，北侧主馆包含文艺馆和咏曼剧场。"
+  },
+  {
+    "id": "PT201",
+    "label": "训练馆",
+    "x": 278.34,
+    "z": 366.2,
+    "source": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+    "note": "校图文娱活动区08号，综合体育馆南侧独立屋面的南馆。"
+  }
+]

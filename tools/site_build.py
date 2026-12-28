@@ -1,0 +1,21 @@
+"""Rebuild site details from the immutable TD revision. Works one campus at a time."""
+from sitekit import *
+import site_sports,importlib
+def build(c):
+ site=Site(c)
+ site_sports.build(site)
+ # The observed passes consume the surveyed buildings and landscaped ground.
+ refinements={'xy':['observed_lotus','observed_north','observed_halls','observed_annex','observed_athletics','observed_newnorth','observed_institutes','observed_art','observed_middle','observed_cottages','observed_history','observed_library','observed_air','observed_quads','observed_planting','observed_waterhall','observed_village'],
+              'sh':['observed_school','observed_park','observed_labs','observed_motto','observed_guoshi','observed_court','observed_exhibits','observed_west','observed_term','observed_arena','observed_gates','observed_ramps','observed_crossings'],
+              'hz':['observed_gardens','observed_south','observed_dorm','observed_dormlinks','observed_faculty','observed_residences','observed_forum','observed_northyard','observed_planting','observed_studyhall']}
+ for name in ['site_landscape','site_courts','site_southwest','site_workshop_edges','site_residence','site_dining','entry_'+site.short,'refine_'+site.short,'second_'+site.short,'final_'+site.short,'extra_'+site.short,'site_waterfront','site_bridges','site_gates','site_mobility','closing_'+site.short,'site_north_lane','site_entrance_paths','site_academic','site_siyuan','observed_'+site.short,*refinements[site.short]]:
+  if (ROOT/'tools'/(name+'.py')).exists():
+   g=site.static if name.startswith('entry_') else site
+   entries=importlib.import_module(name).build(g)
+   if entries:site.entries.extend(entries)
+ clear_trees(site)
+ import observed_verges
+ observed_verges.build(site)
+ return site.finish()
+if __name__=='__main__':
+ for c in sys.argv[1:] or KEYS:build(c)

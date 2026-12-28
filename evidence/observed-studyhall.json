@@ -1,0 +1,771 @@
+{
+  "campus": "hangzhou",
+  "subject": "杭州国际校园图书馆和行政中心的相对门厅、师生服务大厅三语题字、教学二号楼北立面",
+  "reviewed": "2026-12-28",
+  "module": "tools/observed_studyhall.py",
+  "buildAfter": "observed_planting",
+  "base": "src/assets/models/hangzhou-lite.glb.gz",
+  "baseSHA256": "036077032a32fd85c2269f48e569b1e643cfa8dbea6b537730c7ac0342d4d351",
+  "referenceSite": {
+    "revision": "d5fb7cd + forum + northyard + planting",
+    "file": "src/assets/models/hangzhou-site.glb.gz",
+    "gzipSHA256": "1de9b4fabd599681f0eb2e2f83aee2bcf27685c1c905fe5e923acd90e1247043"
+  },
+  "frame": "模型中 x 向东，z 向南，y 向上，单位为米。图书馆在中央大厅东侧，行政中心在西侧。朝南看教学二号楼时，东端出现在照片左边。",
+  "sourceScope": "一张北航地图、招生网杭州全景的五幅取景及一张 HENN 公开摄影。全景资料来自同一套漫游，网址相同，按标题选择机位。直接核对已存原件与 SHA256，未把照片嵌入模型。图书馆和行政中心的门口各有一幅正面取景，不能据此测定室内进深。",
+  "sources": {
+    "HZ.M": {
+      "title": "北航 · 杭州国际校园地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "date": "查阅日 2026-12-24，图未标日期",
+      "imageUrl": "https://www.buaa.edu.cn/images/e86f3a90-0fa3-42f.jpg",
+      "file": "hangzhou-map.jpg",
+      "pixels": [
+        3000,
+        3830
+      ],
+      "sha256": "801d45278d673a1ddedaaecfc938265c60f538ced27bb8de7a81a1e7968b43ea",
+      "observation": "按校图定位中央组团南区 C1、C2、C3、C4 及相对朝向。楼号和功能以原图为准，未据此认定某扇门的开放状态。"
+    },
+    "HZ.C2": {
+      "title": "北航招生网 · 杭州全景 / 图书馆入口",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "linkedFrom": "https://zs.buaa.edu.cn/",
+      "file": "vr_7-0.jpg",
+      "pixels": [
+        1450,
+        850
+      ],
+      "sha256": "8d137ebde4c14410371c1a97c2f652a6af178f1350e5355e22ec27a8d6e1d5fe",
+      "observation": "图书馆外正面。三行银色馆名立在金属挑檐前缘，檐下有六段深色面板。门框两侧有短蓝带，门楣上还有一排窄玻璃。透过门口可以看见蓝色球体、相交的窄白弧和更宽的白色弧带，后排仍有玻璃分格。"
+    },
+    "HZ.CA": {
+      "title": "北航招生网 · 杭州全景 / 行政中心入口",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "linkedFrom": "https://zs.buaa.edu.cn/",
+      "file": "vr_6-0.jpg",
+      "pixels": [
+        1450,
+        850
+      ],
+      "sha256": "24165d2dbd58f50cae01dea342e60ff78b99e83fedad151b396c3f0bfaae7170",
+      "observation": "图书馆对面行政中心入口。浅色细框内是四组双扇门，蓝带横贯玻璃。外挑雨篷前半部透光，后半部深色。门后有竖向窗格。"
+    },
+    "HZ.C1": {
+      "title": "北航招生网 · 杭州全景 / 会议中心入口",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "linkedFrom": "https://zs.buaa.edu.cn/",
+      "file": "vr_5-0.jpg",
+      "pixels": [
+        1450,
+        850
+      ],
+      "sha256": "a94ba8fa22016e70f7cce1f2f25991e243d876d2ed8a7c9456e9e9fc6dd58e43",
+      "observation": "南侧会议中心另一处门厅。与面向图书馆的行政中心分开辨认，此处保持原有模型及镜头。"
+    },
+    "HZ.C3": {
+      "title": "北航招生网 · 杭州全景 / 师生服务大厅入口",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "linkedFrom": "https://zs.buaa.edu.cn/",
+      "file": "vr_14-0.jpg",
+      "pixels": [
+        1450,
+        850
+      ],
+      "sha256": "191ce8667aa37f290dee2facee7cae4e6ba586df79a644114c7b22e71d20c7ca",
+      "observation": "教学一号楼北侧，师生服务大厅三行中、法、英题字集中在短檐上方。外文比中文宽，三行在正看时彼此分开。"
+    },
+    "HZ.C4": {
+      "title": "北航招生网 · 杭州全景 / 美育中心 · 望南",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "linkedFrom": "https://zs.buaa.edu.cn/",
+      "file": "vp_15-0_2.jpg",
+      "pixels": [
+        1450,
+        850
+      ],
+      "sha256": "cc39b642a48a3d1c8de6d3e1f6fd4970f45029eaf9235222bce1973accadd607",
+      "observation": "从科教美育中心向南观察，D6 在左，右侧为教学二号楼。北面最下段主玻璃高于上面几段。端部为浅色窗格，靠中间一端有宽暖色板。"
+    },
+    "HZ.C4b": {
+      "title": "HENN · 中部屋架下方的教学楼",
+      "url": "https://www.henn.com/en/project/hangzhou-international-innovation-institute",
+      "date": "页面未标拍摄年月",
+      "imageUrl": "https://www.henn.com/sites/default/files/styles/content__zoomed/public/images/2025-11/1548_img_tf_251013_n25_website.jpg?itok=cGbC9rHl",
+      "file": "henn_07.jpg",
+      "pixels": [
+        1600,
+        1200
+      ],
+      "sha256": "f97a7984b5cd14bc4eb601372f6091c7698a7ccf16794766b48cd7772991094c",
+      "observation": "设计单位正面摄影。由东向西，窄端格后约有 36 个常规格，东端四列窗框有成对短横边。下方挑出的门厅、草坪和围栏已有细节，本次不改。"
+    }
+  },
+  "observations": {
+    "C2": {
+      "sourceIds": [
+        "HZ.C2",
+        "HZ.M"
+      ],
+      "highConfidence": "三语字与挑檐、退后窗框、蓝色球体及环带在不同深度。门后能看到背景窗格。原模型的门后深色封片距离玻璃约 1.06 米，球体是夹在其中的扁椭球。",
+      "change": "切开原立面三层墙片，重接玻璃框，把球体和宽窄白弧放到门后。保留原有题字和两根支架，去掉题字背后的深色矩形板。门侧保留短蓝带和金属边。",
+      "model": {
+        "datumX": 20.57,
+        "doorCenterZ": 156.6,
+        "openingWidth": 6.93,
+        "globeXYZ": [
+          23.49,
+          7.95,
+          156.6
+        ],
+        "globeRadius": 0.674,
+        "backDepth": 5.66
+      },
+      "inferred": "照片中四组玻璃门的边框分别靠拢，开合角仅作拍摄瞬间示意。球体半径、弧带背面、门后空间和背景位置为外观近似，不还原室内交通与楼层。"
+    },
+    "C1": {
+      "sourceIds": [
+        "HZ.CA",
+        "HZ.C1",
+        "HZ.M"
+      ],
+      "highConfidence": "行政中心和会议中心是同一栋的两处不同门厅。行政中心与图书馆相对，浅色竖框、玻璃雨篷和门扇蓝条可区分。",
+      "change": "保留原行政中心三语题字及会议中心入口，改行政中心门洞、四组双扇玻璃、外沿透光的短篷与门后的竖向窗格。",
+      "model": {
+        "datumX": -19.71,
+        "doorCenterZ": 156.6,
+        "openingWidth": 7.16,
+        "backDepth": 4.93
+      },
+      "inferred": "门后只给出从外面能够看到的层次。背墙位置和灯具尺寸按照片估计。"
+    },
+    "C3": {
+      "sourceIds": [
+        "HZ.C3",
+        "HZ.M"
+      ],
+      "highConfidence": "原模型中文在 z=49.53，两行外文在 z=48.487，前后错开约一米。正面实景中的三行字集中在同一位置。",
+      "change": "将原有三行文字统一挂在 z=49.347 的支架上。保留原玻璃门、短檐、栏杆、铺装和草坡。",
+      "model": {
+        "lineCentersY": [
+          5.843,
+          5.329,
+          4.937
+        ],
+        "lineHeights": [
+          0.447,
+          0.243,
+          0.235
+        ]
+      },
+      "inferred": "支杆和文字高度按照片比例估计。未据单一斜视移动门洞或改变门厅进深。"
+    },
+    "C4": {
+      "sourceIds": [
+        "HZ.C4b",
+        "HZ.C4",
+        "HZ.M"
+      ],
+      "highConfidence": "下排玻璃明显高于上面三排。东侧浅色窗格中有四列短横边，约每隔三格重复。原模型四排等高，零散外挑窗与照片的列序不符。",
+      "measurement": {
+        "source": "HZ.C4b",
+        "pixels": [
+          1600,
+          1200
+        ],
+        "description": "图像左上为原点。玻璃范围取 x 约 460 至 1062，第一道内竖框在 x 约 468，其后竖框间距约 16.5 像素。",
+        "horizontalEdgesY": [
+          675,
+          728,
+          781,
+          834,
+          914
+        ],
+        "courseHeightsPx": [
+          53,
+          53,
+          53,
+          80
+        ],
+        "eastShortBarsCenterX": [
+          493,
+          542,
+          592,
+          641
+        ]
+      },
+      "change": "移除旧玻璃、分格、五处零散外挑窗和原有的水平框。替换为尽端窄格和三十六个常规格，重排横框和东端四列成对短横边。",
+      "model": {
+        "glassY": [
+          4.75,
+          10.41,
+          14.16,
+          17.91,
+          21.66
+        ],
+        "narrowWindowColumnsFromEast": [
+          2,
+          5,
+          8,
+          11
+        ],
+        "indexing": "自东向西，端窄格编号为零。"
+      },
+      "inferred": "色泽和开启角度无法从反光中判断，只表达可见的窗框。保留原楼高、主体、下部门厅和草坪边界。门头文字较小，未补写。"
+    }
+  },
+  "validation": {
+    "scope": "只提取图书馆、行政中心相对的两处门厅及教学楼近区三角面。用实际 sitekit.Geometry 和已有 entry_hz、second_hz 局部门组检查衔接，独立编码到内存。没有运行全站构建或渲染。近景按相机几何投影核验，不包含最终材质、光照、实例树和浏览器遮挡。",
+    "removedByBaseMaterial": {
+      "3": 4,
+      "8": 291,
+      "15": 24,
+      "22": 36,
+      "44": 120,
+      "70": 756,
+      "71": 398
+    },
+    "baseRemoved": 1629,
+    "staticRemovedByItem": {
+      "C2": 2158,
+      "C1": 1074,
+      "C3": 1027
+    },
+    "unchangedSignTriangles": {
+      "C2": 1092,
+      "C1": 1510
+    },
+    "addedBySection": {
+      "hz-studyhall-C2-portal": 2194,
+      "hz-studyhall-C1-portal": 1708,
+      "hz-studyhall-C3-name": 2804,
+      "hz-studyhall-C4-glazing": 2338
+    },
+    "removedTotal": 5888,
+    "added": 9044,
+    "net": 3156,
+    "preserved": "保留原有 C1、C2 题字和全部原始机位。不改两侧连廊、屋盖、两组中庭楼梯、草坡、前广场大台阶及平台。没有新增建筑、导航点和通行方向。",
+    "checks": {
+      "throughWallSamples": 50,
+      "zeroAreaTriangles": 0,
+      "repeatedTriangles": 0,
+      "localMeshEncoded": true,
+      "featureSamples": 22,
+      "oldLibraryView": "原图书馆取景的球体中心射线先穿过透明玻璃，再到达蓝色球体。两个门厅共 50 条短射线均未在门洞内遇到原实心封墙和原整段横竖框。",
+      "overlap": "逐坐标平面检查，未发现本次新加门框与原立面之间超过 0.001 平方米的共面三角形交叠。旧有教学楼低窗、草坡与踏步的接触面未改。",
+      "c3TextProjection": "三行文字的投影框在原镜头和新增镜头里均互不接触。高度按可用画面宽 340 像素估算，为整行包围框高度，不代表实际字体像素。",
+      "c3CloseProjection": [
+        {
+          "y": 5.843,
+          "bbox": [
+            -0.52097,
+            0.23589,
+            0.50489,
+            0.37637
+          ],
+          "heightPxOn340": 28.66
+        },
+        {
+          "y": 5.329,
+          "bbox": [
+            -0.71997,
+            0.11671,
+            0.69177,
+            0.19002
+          ],
+          "heightPxOn340": 14.96
+        },
+        {
+          "y": 4.937,
+          "bbox": [
+            -0.64005,
+            0.00878,
+            0.6177,
+            0.09026
+          ],
+          "heightPxOn340": 16.62
+        }
+      ],
+      "c3PreviousCameraProjection": [
+        {
+          "y": 5.843,
+          "bbox": [
+            -0.28909,
+            0.32265,
+            0.28908,
+            0.39509
+          ],
+          "heightPxOn340": 14.9
+        },
+        {
+          "y": 5.329,
+          "bbox": [
+            -0.39385,
+            0.25588,
+            0.39385,
+            0.29526
+          ],
+          "heightPxOn340": 8.1
+        },
+        {
+          "y": 4.937,
+          "bbox": [
+            -0.34885,
+            0.19298,
+            0.34885,
+            0.23107
+          ],
+          "heightPxOn340": 7.84
+        }
+      ]
+    },
+    "rays": "uv 为以画面中心为零的归一化位置。centralRay 和 nearestOfNine 分别是中心及九条采样视线中最近的首交距离除以目标距离。hit 跳过透明片，等于交点距离除以特征点距离。22 个特征点均在画面内，距离比与 1 相差不超过 1.5%。",
+    "confirmedPublicDoors": []
+  },
+  "views": [
+    {
+      "id": "C2",
+      "code": "refine-obs-studyhall-glass",
+      "title": "图书馆 · 玻璃门后的蓝色球体",
+      "eye": [
+        14.37,
+        7.86,
+        157.49
+      ],
+      "target": [
+        23.49,
+        7.95,
+        156.6
+      ],
+      "fov": 44,
+      "aspect": 1.33,
+      "centralRay": 0.92746,
+      "nearestOfNine": 0.5626,
+      "featureSamples": [
+        {
+          "test": "sphere",
+          "uv": [
+            -0.0143,
+            0.0019
+          ],
+          "point": [
+            22.816,
+            7.95,
+            156.6
+          ],
+          "hit": 1.0,
+          "material": "glint:#2776aa"
+        },
+        {
+          "test": "band",
+          "uv": [
+            0.1629,
+            0.1846
+          ],
+          "point": [
+            22.64,
+            8.556,
+            157.408
+          ],
+          "hit": 0.99995,
+          "material": "#eeeee8"
+        },
+        {
+          "test": "transom",
+          "uv": [
+            0.0666,
+            0.4276
+          ],
+          "point": [
+            20.224,
+            8.932,
+            157.13
+          ],
+          "hit": 0.99462,
+          "material": "steel:#b9c4c5"
+        },
+        {
+          "test": "sidelight",
+          "uv": [
+            0.8762,
+            -0.2541
+          ],
+          "point": [
+            20.374,
+            7.325,
+            159.63
+          ],
+          "hit": 1.0,
+          "material": "#1f5590"
+        }
+      ],
+      "sourceIds": [
+        "HZ.C2"
+      ]
+    },
+    {
+      "id": "C2",
+      "code": "refine-obs-studyhall-canopy",
+      "title": "图书馆 · 挑檐下的金属分格",
+      "eye": [
+        12.2,
+        7.64,
+        150.34
+      ],
+      "target": [
+        19.08,
+        9.39,
+        156.38
+      ],
+      "fov": 51,
+      "aspect": 1.27,
+      "centralRay": 1.17834,
+      "nearestOfNine": 0.82253,
+      "featureSamples": [
+        {
+          "test": "lip",
+          "uv": [
+            0.1497,
+            0.1546
+          ],
+          "point": [
+            17.925,
+            9.87,
+            156.4
+          ],
+          "hit": 0.99904,
+          "material": "#dce1e0"
+        },
+        {
+          "test": "jamb",
+          "uv": [
+            -0.5353,
+            -0.1162
+          ],
+          "point": [
+            18.76,
+            8.551,
+            153.15
+          ],
+          "hit": 0.99146,
+          "material": "#dce1e0"
+        },
+        {
+          "test": "letter",
+          "uv": [
+            0.1453,
+            0.4481
+          ],
+          "point": [
+            18.101,
+            11.251,
+            156.584
+          ],
+          "hit": 1.0,
+          "material": "#ecebe2"
+        },
+        {
+          "test": "soffit",
+          "uv": [
+            0.0165,
+            0.1396
+          ],
+          "point": [
+            18.421,
+            9.821,
+            155.916
+          ],
+          "hit": 0.99977,
+          "material": "#67737a"
+        }
+      ],
+      "sourceIds": [
+        "HZ.C2"
+      ]
+    },
+    {
+      "id": "C1",
+      "code": "refine-obs-studyhall-admin",
+      "title": "行政中心 · 玻璃雨篷与窄门框",
+      "eye": [
+        -12.24,
+        7.75,
+        162.06
+      ],
+      "target": [
+        -18.75,
+        9.02,
+        156.67
+      ],
+      "fov": 54,
+      "aspect": 1.31,
+      "centralRay": 1.10707,
+      "nearestOfNine": 0.73245,
+      "featureSamples": [
+        {
+          "test": "lamp",
+          "uv": [
+            0.108,
+            0.193
+          ],
+          "point": [
+            -17.923,
+            9.733,
+            156.6
+          ],
+          "hit": 1.0005,
+          "material": "#fff1cb"
+        },
+        {
+          "test": "jamb",
+          "uv": [
+            -0.5728,
+            -0.1261
+          ],
+          "point": [
+            -17.86,
+            8.222,
+            160.161
+          ],
+          "hit": 0.99715,
+          "material": "#dce1e0"
+        },
+        {
+          "test": "film",
+          "uv": [
+            -0.4684,
+            -0.4084
+          ],
+          "point": [
+            -19.39,
+            7.335,
+            159.087
+          ],
+          "hit": 1.0,
+          "material": "#1f5590"
+        },
+        {
+          "test": "lintel",
+          "uv": [
+            -0.1784,
+            -0.0099
+          ],
+          "point": [
+            -19.36,
+            8.97,
+            157.478
+          ],
+          "hit": 0.99614,
+          "material": "steel:#b9c4c5"
+        }
+      ],
+      "sourceIds": [
+        "HZ.CA"
+      ]
+    },
+    {
+      "id": "C3",
+      "code": "refine-obs-studyhall-names",
+      "title": "教学一号楼 · 师生服务大厅门头",
+      "eye": [
+        -35.37,
+        3.55,
+        40.72
+      ],
+      "target": [
+        -35.9,
+        4.77,
+        49.37
+      ],
+      "fov": 43,
+      "aspect": 1.2,
+      "centralRay": 1.0526,
+      "nearestOfNine": 0.98413,
+      "featureSamples": [
+        {
+          "test": "title",
+          "uv": [
+            -0.118,
+            0.3049
+          ],
+          "point": [
+            -35.404361724853516,
+            5.8354902267456055,
+            49.34700012207031
+          ],
+          "hit": 1.0,
+          "material": "#eeeee8"
+        },
+        {
+          "test": "french",
+          "uv": [
+            -0.1256,
+            0.1605
+          ],
+          "point": [
+            -35.376800537109375,
+            5.3224101066589355,
+            49.34700012207031
+          ],
+          "hit": 1.0,
+          "material": "#eeeee8"
+        },
+        {
+          "test": "english",
+          "uv": [
+            -0.13,
+            0.0526
+          ],
+          "point": [
+            -35.36167907714844,
+            4.94474983215332,
+            49.34700012207031
+          ],
+          "hit": 1.0,
+          "material": "#eeeee8"
+        },
+        {
+          "test": "lip",
+          "uv": [
+            -0.1211,
+            -0.122
+          ],
+          "point": [
+            -35.4,
+            4.265,
+            48.497
+          ],
+          "hit": 0.99807,
+          "material": "#dce1e0"
+        }
+      ],
+      "sourceIds": [
+        "HZ.C3"
+      ]
+    },
+    {
+      "id": "C4",
+      "code": "refine-obs-studyhall-lights",
+      "title": "教学二号楼 · 东端四列窄窗",
+      "eye": [
+        62.61,
+        11.49,
+        44.52
+      ],
+      "target": [
+        70.67,
+        12.59,
+        65.17
+      ],
+      "fov": 57,
+      "aspect": 1.2,
+      "centralRay": 1.00455,
+      "nearestOfNine": 0.83748,
+      "featureSamples": [
+        {
+          "test": "east pair #1",
+          "uv": [
+            -0.3788,
+            -0.0272
+          ],
+          "point": [
+            77.11055,
+            12.341,
+            65.081
+          ],
+          "hit": 1.0,
+          "material": "#43545c"
+        },
+        {
+          "test": "east pair #2",
+          "uv": [
+            -0.16,
+            -0.0232
+          ],
+          "point": [
+            73.21137,
+            12.341,
+            65.081
+          ],
+          "hit": 1.0,
+          "material": "#43545c"
+        },
+        {
+          "test": "east pair #3",
+          "uv": [
+            0.0876,
+            -0.0188
+          ],
+          "point": [
+            69.31219,
+            12.341,
+            65.081
+          ],
+          "hit": 1.0,
+          "material": "#43545c"
+        },
+        {
+          "test": "east pair #4",
+          "uv": [
+            0.3698,
+            -0.0137
+          ],
+          "point": [
+            65.41301,
+            12.341,
+            65.081
+          ],
+          "hit": 1.0,
+          "material": "#43545c"
+        },
+        {
+          "test": "mullion",
+          "uv": [
+            0.1325,
+            -0.1857
+          ],
+          "point": [
+            68.65,
+            10.404,
+            65.035
+          ],
+          "hit": 0.99944,
+          "material": "#dce1e0"
+        },
+        {
+          "test": "lowest",
+          "uv": [
+            0.0634,
+            -0.6346
+          ],
+          "point": [
+            69.75,
+            5.134,
+            65.264
+          ],
+          "hit": 1.0,
+          "material": "#78909c"
+        }
+      ],
+      "sourceIds": [
+        "HZ.C4b",
+        "HZ.C4"
+      ]
+    }
+  ],
+  "publicationFraming": {
+    "code": "refine-obs-studyhall-admin",
+    "target": [
+      -18.75,
+      9.86,
+      156.67
+    ],
+    "fov": 59,
+    "reason": "原镜头的上沿会切到行政中心的馆名。发布机位向上移，扩大视角，原视线样本保留在 views。"
+  }
+}

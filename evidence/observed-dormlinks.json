@@ -1,0 +1,108 @@
+{
+  "subject": "杭州蓝色宿舍立面和二层连廊",
+  "sources": {
+    "HZ.M": {
+      "title": "北航 · 杭州国际校园地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "date": "查阅日 2026-12-24，图未标日期",
+      "observation": "三语图。按北箭头向上，核对每组编号、功能、位置与两条校内轴线。只把实色标块作为功能分区依据。"
+    },
+    "HZ3.WALK": {
+      "title": "北航招生网 · 南北生活区与二层步道",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄日",
+      "observation": "切换北区二层连廊、生活组团南区、北区教师公寓外景。对看中间条纹、灰砖底、短雨篷、端墙和窗带。"
+    },
+    "HZ.DM": {
+      "title": "北航国新院 · 大美校园，南向北鸟瞰",
+      "url": "https://h3i.buaa.edu.cn/zjgxy/dmxy.htm",
+      "date": "页面未标拍摄年月",
+      "observation": "正南朝北。可见南门轴线、大屋盖、体育馆条纹、南实验楼屋顶与南生活区七栋颜色。"
+    },
+    "HZ.C4b": {
+      "title": "HENN · 中部屋架下方的教学楼",
+      "url": "https://www.henn.com/en/project/hangzhou-international-innovation-institute",
+      "date": "页面未标拍摄年月",
+      "observation": "东侧蓝色宿舍与 C4 入口处的玻璃门廊、细格横竖框、幕墙上沿深色设备格栅。"
+    },
+    "HZ3.NORTH": {
+      "title": "北航国新院 · 北岸向南航拍",
+      "url": "https://h3i.buaa.edu.cn/__local/7/BA/B1/437EC07A994F07327DE4D3AD66C_3F2205D8_4E8634.jpg",
+      "date": "2023-07-15",
+      "observation": "5059×2846。可读北排宿舍、教师公寓的立面，L6 横窗、北门与西北白色附楼，后排可见范围较小。"
+    },
+    "HZ.NC": {
+      "title": "北航招生网 · 杭州全景 / 北区食堂航拍",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "observation": "北区食堂的白壳、斜切、褐色竖片、绿色条带、白色室外梯及屋顶设备。"
+    }
+  },
+  "localReview": {
+    "studentSouth.jpg": {
+      "sha256": "c467837a72abd8d81f12f2329628c8ebb0338af0de87e586fe65d9d0ada44aa6",
+      "pixels": [
+        997,
+        350
+      ]
+    },
+    "studentNorth.jpg": {
+      "sha256": "ccb24e16cee10106874a30a44e105a67e2680bfe9991507ba7b355bc3140a8d1",
+      "pixels": [
+        992,
+        332
+      ]
+    },
+    "studentNorthEnd.jpg": {
+      "sha256": "5c33b3ad7f9dd532bdc76980b1d1bfe01a147c5beeff958fc35c31d15971c795",
+      "pixels": [
+        777,
+        290
+      ]
+    },
+    "northfr.jpg": {
+      "sha256": "76b28fdbd30d798708d3c2604e8f24816371451be871ae5a55700a58b40b4992",
+      "pixels": [
+        1419,
+        556
+      ]
+    }
+  },
+  "buildings": {
+    "D2": {
+      "visibleRowsWestEast": [
+        4,
+        6
+      ],
+      "visible": "食堂以北，短墙的上半部蓝色横带绕向校园东路，框下是暖灰面和竖窗。",
+      "limits": "下部遮挡处按斜视图估算。"
+    },
+    "D4": {
+      "visibleRowsWestEast": [
+        7,
+        5
+      ],
+      "visible": "西侧的两片白墙中间夹有窄竖窗。北侧两段白框下沿错开两排。",
+      "limits": "南面以北面为参照。"
+    },
+    "D8": {
+      "visibleRowsWestEast": [
+        8,
+        6
+      ],
+      "visible": "西端白墙靠南角显示小块蓝色楼号牌，南侧两段白框的高差约两排。",
+      "limits": "北面下部、标志高度和门框退距为推定，平台仅根据模型中现有门槛接齐。"
+    }
+  },
+  "note": "排数指白色外框内的深色横窗带，不作为建筑层数。生活组团南区、校园全景望南、北区食堂航拍与校园全景望东北属于同一组线上漫游。按校图定位楼号，结合不同视角对照白框及竖窗，保留原有总高。",
+  "modelChecks": {
+    "existingCladdingRemoved": {
+      "70": 5744,
+      "71": 1168,
+      "72": 360
+    },
+    "D8landing": "二层连廊原板中心约在 z=-252，门中心约在 z=-250，南侧下方约差 1.26 米。用连接板接至原步道，门位沿用原模型，不新增已核实的入口标记。",
+    "pairedTrees": "树干和树冠同时移到 D8 南侧路缘旁的绿地。"
+  },
+  "reviewed": "2026-12-28"
+}

@@ -1,0 +1,46 @@
+# 建模与复现
+
+## 两条构建路径
+
+| 目的 | 输入 | 命令 | 输出 |
+| --- | --- | --- | --- |
+| 修改前端、尝试导览 | 当前网页源码和已打包的场景快照 | `npm run build` | `dist/` |
+| 修改模型、资料或入口 | 三个底模、标注、建模脚本、字体 | `python -X utf8 tools/rebuild.py` | `site-rebuild/` 和离线 ZIP |
+
+两条路径都从 [rebuild.py](../tools/rebuild.py) 进入。前端路径使用 [snapshot](../snapshot) 的模型和楼栋信息。完整重建不读取这份快照。修改了模型后，请预览 `site-rebuild/` 里的结果。前端路径始终保留发布时的场景。
+
+## 完整重建
+
+参考环境为 Windows x64、Python 3.14.2、Node.js 24.18.0、esbuild 0.28.2。Python 包版本在 [requirements.txt](../requirements.txt)，Node.js 依赖在 [package-lock.json](../package-lock.json)。完整路径需要 Node.js 的 Zstandard 支持、可用的中文字体和一份独立工作目录。
+
+在源码根目录打开 PowerShell。示例使用虚拟环境，不需要更改全局 Python 包。
+
+~~~powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+npm ci --ignore-scripts
+.\.venv\Scripts\python.exe -X utf8 tools/rebuild.py --verify
+.\.venv\Scripts\python.exe -m http.server 8000 --bind 127.0.0.1 --directory site-rebuild
+~~~
+
+打开 [本机网站](http://127.0.0.1:8000/)。离线文件在项目根目录的「北航三校区导览-V5离线包.zip」，解压到同一目录后打开其中的三维页面或平面图。
+
+**字体**　原版标牌取自 Noto Sans SC Bold，部分题字取自华文行楷。脚本默认从 Windows 字体目录读取，仓库不含字体文件。其他路径可通过环境变量指定，例如在运行脚本前设置 `$env:CAMPUS_FONT` 和 `$env:CAMPUS_MOTTO_FONT`，值为你有权使用且覆盖所需汉字的字体文件绝对路径。字体变化会影响轮廓和三角面，可能需要调整几何检查。只调试网页时，运行前端构建即可。
+
+**核对原版**　`--verify` 适用于未修改的源码。脚本按 [expected.json](../expected.json) 核对参考字体、12 个生成文件、10 个网站文件和离线包内的 3 个条目。参考值来自 [c50b1c7](https://github.com/JiaYang-BUAA/beihang-campus-v5/commit/c50b1c782acfa8896ac8080a7952bf3c5f182a2f)。系统、压缩库或字体版本变化都可能影响摘要。自行修改后去掉 `--verify`，几何、可达性和无损解码检查仍会运行。不要禁用 Python 断言。
+
+## 以沙河 8 号实验楼为例
+
+1. [资料记录](../evidence/site-sw-height.json)对照校图、俯视影像和斜向照片，估算各翼楼的相对高度。位置和高度均有误差。
+2. [门廊对位](../tools/portal_register.py)用正面的 10 个读图点拟合相机，再用后排窗带的位置比较布局方案。原始照片的公开地址和误差保留在[对位记录](../evidence/site-eight-alignment.json)。像素偏差只能说明这个视角的吻合程度。
+3. [楼体](../tools/site_southwest.py)、[灰砖门廊](../tools/site_east_portico.py)和[实验楼细节](../tools/observed_labs.py)按局部坐标生成几何。更多地标可以沿 [site_build.py](../tools/site_build.py) 中的校区列表查找。
+4. 重新构建后打开 [本机的门廊机位](http://127.0.0.1:8000/#shahe/JK214?view=refine-sh-east-portal)，从同一视角检查门廊与后排窗格的前后关系。
+
+## 模型与文件
+
+- **底模**　学院路和沙河从 [evidence/td-base](../evidence/td-base) 开始，杭州从 [hangzhou-lite.glb.gz](../src/assets/models/hangzhou-lite.glb.gz) 开始。这里沿用项目之前的 V4 精校几何。解开 gzip 后是 glTF 二进制文件。仓库从这些底模重建 V5，未包含早期 Blender 工程。
+- **标注**　[evidence](../evidence) 保留校区资料、图像来源链接、楼栋标注和参数记录。名称按楼体、分座与入口整理。模型空间使用局部米制坐标，Y 轴向上。
+- **检查**　脚本回读导出的三角面，抽查楼梯、庭院、道路、植栽及门窗。记录写入 `qa/`。结果说明模型几何与指定参考的关系，无法证明地下通道当前开放。
+- **发布文件**　[三维打包](../tools/pack_geometry.py) 对顶点和索引分块编码，再用 [Zstandard](../tools/pack-zstd.mjs) 压缩并[解码复核](../tools/check-lossless.mjs)。[平面图](../tools/plan_surfaces.py) 从几何提取轮廓，访问平面图无需下载三维场景。只将网站输出目录用于静态托管，保留署名和许可证。
+
+资料及权利说明见 [NOTICE.md](../NOTICE.md)。

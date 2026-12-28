@@ -1,0 +1,225 @@
+{
+  "title": "学院路图书馆及配楼外观对照",
+  "asOf": "2026-12-28",
+  "axes": "沿用现有导览局部模型坐标，x 向东、z 向南、y 向上，单位米。照片和地图只用于核对，不嵌入模型。",
+  "sources": {
+    "front": {
+      "title": "北京航空航天大学官方图集 · 图书馆南面",
+      "url": "https://www.thepaper.cn/newsDetail_forward_7564307",
+      "photo": "https://imagepphcloud.thepaper.cn/pph/image/69/212/114.jpg",
+      "date": "2020-05-26",
+      "observation": "正面照片可分辨玻璃门厅两侧错开的一对深灰色外墙、斜顶蓝玻璃窗、宽柱脚、雨棚、台阶及东侧坡道，中央题名石仍用原位置。"
+    },
+    "day": {
+      "title": "时光航迹 · 图书馆日景",
+      "url": "https://timecampus.asia/assets/JK105%E5%9B%BE%E4%B9%A6%E9%A6%86_2019_001-BV6De-Mz.jpg",
+      "date": "2019 年档案",
+      "observation": "扩大日景正面图后看到三组各有三个圆口的浅色底板，中间穿插两列金属分格与透光顶。玻璃幕墙的交叉处有小金属夹具。"
+    },
+    "night": {
+      "title": "时光航迹 · 图书馆夜景",
+      "url": "https://timecampus.asia/assets/JK105%E5%9B%BE%E4%B9%A6%E9%A6%86_006-BKwMec0E.jpg",
+      "date": "档案照片，拍摄时间不详",
+      "observation": "夜间透光位置表明深灰墙内还有两层侧向玻璃，上边呈斜线。弧形墙有两个错开的转折，雨棚下的宽灰柱在两根细钢柱外侧。"
+    },
+    "panorama": {
+      "title": "北航招生办 · 图书馆与晨读园校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "date": "公开全景，拍摄时间不详",
+      "observation": "图书馆视角能看到入口两侧的内收弧面。晨读园视角能看到东配楼的横向浅色窗台板、深色立框、成组机箱和北端门廊。"
+    },
+    "frontPoint": {
+      "title": "OpenStreetMap 贡献者 · 图书馆南门",
+      "url": "https://www.openstreetmap.org/node/12672763750",
+      "observation": "记录学院路图书馆主入口位于南翼，沿用既有门组中线及朝向。"
+    },
+    "map": {
+      "title": "北京航空航天大学 · 学院路校区平面图第15至18项",
+      "url": "https://www.buaa.edu.cn/images/xylxq20261013.jpg",
+      "date": "2026-10",
+      "observation": "主馆在南，东、西配楼南北向布置，北配楼与档案馆及学术交流厅分区，四者中间留有内院。西侧有南北向步道。"
+    },
+    "aerial": {
+      "title": "Esri World Imagery · 学院路校区冬季影像",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "2026-01-11",
+      "observation": "对照两翼短平顶和北配楼南侧的两处凸出，核实主馆退台、内院及东侧道路方向。院内有阴影，不能由影像确定廊道门窗或地面出入口。"
+    },
+    "archive": {
+      "title": "北航档案馆 · 本馆地址与导航图",
+      "url": "https://archives.buaa.edu.cn/info/1013/1004.htm",
+      "photo": "https://archives.buaa.edu.cn/__local/B/96/67/2EEB6BC79C2EFFE6BBCF659BFC8_692B2E8E_21216.jpg?e=.jpg",
+      "observation": "档案馆在学术交流厅以南，历史导航图还标有国际空间教育中心。仅用来核对相对区位，未将整个北配楼当成档案馆。"
+    },
+    "west": {
+      "title": "北航马克思主义学院 · 西配楼会议室实景",
+      "url": "https://ipth.buaa.edu.cn/info/1072/3642.htm",
+      "photo": "https://ipth.buaa.edu.cn/__local/E/7E/0A/2B8E9E725FAC140D489C0BDBACF_2E126901_1829D.jpg",
+      "date": "2019-09",
+      "observation": "照片左侧可辨认浅色三分格窗扇和窗台。只取分格与窗台的构造，开间仍按原有外墙，未根据室内照片推断西门方位。"
+    },
+    "westWorks": {
+      "title": "北航招标采购中心 · 图书馆西配楼等馆舍改造工程",
+      "url": "https://zbcg.buaa.edu.cn/info/1047/60317.htm",
+      "date": "2025-12-02",
+      "observation": "仅能确认存在馆舍改造项目，公告不包含外立面竣工照片，未据此绘制新入口。"
+    },
+    "westPath": {
+      "title": "OpenStreetMap 贡献者 · 西配楼外侧步行线",
+      "url": "https://www.openstreetmap.org/way/1368356831",
+      "observation": "步行线位于校园东路与西配楼之间，南侧转向主馆广场。只取图书馆旁的一段。"
+    },
+    "eastOutline": {
+      "title": "OpenStreetMap 贡献者 · 东配楼沿街轮廓与两处门位",
+      "url": "https://www.openstreetmap.org/way/1368356830",
+      "observation": "东墙北、南各有一处门位节点。按东侧轮廓北端和原开间间距放置，未以旧地图单位名称取代校图楼名。"
+    },
+    "eastNorth": {
+      "title": "OpenStreetMap 贡献者 · 东配楼北端门位",
+      "url": "https://www.openstreetmap.org/node/12672763790",
+      "observation": "东配楼东墙北端有入口节点，和晨读园视角可见的浅色玻璃门相合。"
+    },
+    "eastSouth": {
+      "title": "OpenStreetMap 贡献者 · 东配楼南段门位",
+      "url": "https://www.openstreetmap.org/node/12672763791",
+      "observation": "另一处入口节点位于沿街面南段。未找到正面近照，只标示开口和门框，不复制北端门罩。"
+    },
+    "eastPath": {
+      "title": "OpenStreetMap 贡献者 · 东侧广场接路",
+      "url": "https://www.openstreetmap.org/way/1368356828",
+      "observation": "主馆门前向东有一段步行线接到晨读园一侧的道路，铺装位置参考原有广场边缘及现有树列。"
+    }
+  },
+  "registration": {
+    "main": "保留主入口 x=143、z=-229 的基准、原题名石和门组。以原雨棚约 24.94 米宽为参照，在夜景照片 903 像素宽的局部裁切中量得中轴约 460，雨棚两端约 177 和 743，内侧玻璃窗横坐标约为 218 至 271、646 至 702。换算后两侧各约 2.5 米宽，模型按弯曲表面和保留的门厅宽度拟合。三个圆口组与两个透光格交替，孔径、曲率和灯槽深度均为图像估算。",
+    "east": "开放地图的东配楼轮廓相对模型向东偏约 6 米。以北端为基准，北入口约在向南 8.9 米，两处入口相隔约 27.9 米。以现有 5.46 米开间为约束，分别拟合到 z=-287.10 及 -259.80。门位是近似值，南侧只做简化表示。",
+    "eastEntryXZ": [
+      [
+        195.6,
+        -287.1
+      ],
+      [
+        195.6,
+        -259.8
+      ]
+    ],
+    "westAndNorth": "保留西配楼原有外墙及未被主馆挡住的内院楼面 160 个开间、北配楼南向 80 个既有开间。新增分格比例为示意。两处连廊保留原高度、长度及支承位置，新增收边与细梃。未增加西、北配楼出入口，也未改变学术交流厅或档案馆。",
+    "limits": "暂缺西配楼改造后的整面实拍、北配楼院面近照及连廊竣工图。门位、开间、台阶高差与坡度均不作为通行或无障碍条件保证。公开地图点位来自 OpenStreetMap 贡献者，按 ODbL 授权。"
+  },
+  "views": [
+    {
+      "id": "JK105",
+      "key": "lobby",
+      "title": "图书馆入口与透光雨棚",
+      "source": "day",
+      "target": [
+        143.04,
+        3.507,
+        -227.87
+      ],
+      "eye": [
+        140.617,
+        1.654,
+        -217.729
+      ],
+      "fov": 54,
+      "aspect": 1.284,
+      "description": "雨棚底部有三组浅色板，每组各有三个圆形凹槽，中间夹着两列玻璃格。宽柱后方还能看到两根细立柱。"
+    },
+    {
+      "id": "JK105",
+      "key": "arc",
+      "title": "斜顶侧窗与入口坡道",
+      "source": "night",
+      "target": [
+        153.72,
+        7.986,
+        -226.49
+      ],
+      "eye": [
+        160.778,
+        3.371,
+        -208.839
+      ],
+      "fov": 53,
+      "aspect": 1.382,
+      "description": "玻璃门厅两旁的深色墙面分两段向前弯出，侧窗上沿朝门厅中间降低。入口东侧的坡道沿着墙前伸向广场。"
+    },
+    {
+      "id": "JK106",
+      "key": "east",
+      "title": "晨读园对面的门廊",
+      "source": "panorama",
+      "target": [
+        196.043,
+        2.574,
+        -287.101
+      ],
+      "eye": [
+        210.645,
+        2.301,
+        -282.994
+      ],
+      "fov": 46,
+      "aspect": 1.311,
+      "description": "从晨读园一侧望向东配楼，浅色窗下板穿过深色竖框，门廊位于靠北的开间。门牌内容未作推断。"
+    },
+    {
+      "id": "JK107",
+      "key": "west",
+      "title": "西配楼窗列和步道",
+      "source": "westPath",
+      "target": [
+        89.923,
+        4.106,
+        -262.173
+      ],
+      "eye": [
+        78.686,
+        2.779,
+        -262.11
+      ],
+      "fov": 49,
+      "aspect": 1.285,
+      "description": "校园东路的树列与西配楼之间有步道，向南转入图书馆前的广场。窗位沿用原模型，浅色分格参考室内照片。"
+    },
+    {
+      "id": "JK108",
+      "key": "link",
+      "title": "西配楼与北配楼之间",
+      "source": "map",
+      "target": [
+        109.102,
+        5.238,
+        -288.63
+      ],
+      "eye": [
+        114.152,
+        3.413,
+        -275.683
+      ],
+      "fov": 48,
+      "aspect": 1.26,
+      "description": "从内院向西北看，可以分清西配楼的北端、北配楼朝南伸出的短翼和两者间的架空连廊。廊道细节沿用模型尺度拟合。"
+    },
+    {
+      "id": "JK108",
+      "key": "court",
+      "title": "北配楼的内院一侧",
+      "source": "aerial",
+      "target": [
+        141.829,
+        9.404,
+        -289.01
+      ],
+      "eye": [
+        134.505,
+        21.349,
+        -257.044
+      ],
+      "fov": 51,
+      "aspect": 1.414,
+      "description": "从主馆上方向北看，北配楼两段短翼伸向内院，中间一段向后退，北面再接向档案馆。"
+    }
+  ]
+}

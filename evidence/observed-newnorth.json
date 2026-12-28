@@ -1,0 +1,323 @@
+{
+  "campus": "xueyuan",
+  "module": "tools/observed_newnorth.py",
+  "updated": "2026-12-27",
+  "subject": "新北学生 13、15 公寓与共享下沉庭院",
+  "model": "src/assets/models/xueyuan-lite.glb.gz",
+  "baseSHA256": "c2bb4d0b9d06fc7bf7738ae9566b55ddcf39ec49fade75441b24c052525c3280",
+  "positionNote": "模型米制，x 向东，z 向南，y 为模型标高。西侧为北区食堂，南侧为 13 公寓。沿用原有定位点、地面层标高和地下一层标高。内部通路与出入权限不在本次可核范围内。",
+  "sources": {
+    "album": {
+      "title": "北航总务部 · 前进中的北航，新北区由图纸到建成过程",
+      "url": "https://zwb.buaa.edu.cn/info/1308/3500.htm",
+      "date": "2019-07-05",
+      "note": "图文说明食堂和两栋公寓地下空间相通。草坡、侧阶、柱廊和庭院立面以 2019 年 5 月的现场照片为主，照片编号采用项目既有的零起点图像索引。多张相片来自同一组资料。"
+    },
+    "pano": {
+      "title": "北航招生网 · 学院路生活区北区学生公寓全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "linkedFrom": "https://zs.buaa.edu.cn/",
+      "date": "拍摄日期未统一标注",
+      "note": "分别核对北区学生公寓、北区学生公寓 2、北区学生公寓 3 的夏季、冬季和平台视线。"
+    },
+    "steps": {
+      "title": "北航总务部 · 学院路校区咖啡饮品服务商遴选",
+      "date": "2024-01-26",
+      "url": "https://zwb.buaa.edu.cn/info/1193/4622.htm",
+      "note": "文件将北区店面描述为下沉广场东侧大台阶下，用于确认东侧台阶方位和高差关系。未用来确定店面立面。"
+    },
+    "directory": {
+      "title": "北航官网 · 咖啡厅",
+      "url": "https://www.buaa.edu.cn/info/1065/1758.htm",
+      "note": "同一区域的校方名录给出下沉广场东南角。未凭这两条文字指定店门或悬挂品牌。"
+    },
+    "map": {
+      "title": "北航官网 · 学院路校区平面图",
+      "url": "https://www.buaa.edu.cn/images/xylxq20261013.jpg",
+      "note": "用于确认北侧 15、南侧 13 和两者之间的草坡步道。"
+    },
+    "sat": {
+      "title": "既有影像与院落范围",
+      "source": "evidence/site-xy.json → newNorth",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "note": "使用项目已有的带坐标局部图 newnorth.png。两侧暗色开口与地面平面位置可以互校。照片中的直梯和总务部资料用于确定用途。"
+    }
+  },
+  "images": {
+    "84": {
+      "file": "north84.jpg",
+      "size": [
+        750,
+        1000
+      ],
+      "sha256": "b49f5863a276e3bda634463235819731883117012e9ee3bf0f8bdb817088e28f",
+      "source": "album",
+      "observed": "夏季草坡及支撑树，下层架空圆柱、深色玻璃和局部弧形边界。",
+      "url": "https://zwb.buaa.edu.cn/__local/A/CD/10/B9A9627F651CDAE03B3953576AB_A4CD33C7_2C507.jpg?e=.jpg-mobile"
+    },
+    "85": {
+      "file": "north85.jpg",
+      "size": [
+        750,
+        1000
+      ],
+      "sha256": "c2bbab9fbbabe1667dca3c2e99ae0bd66ae94010e7ab2ddd7906b702b4f27ec6",
+      "source": "album",
+      "observed": "断续石板两旁有低矮折头灯，院子左右两边能辨认楼梯。",
+      "url": "https://zwb.buaa.edu.cn/__local/7/82/83/61FDE858032B22771D08AA08206_AC484042_2B996.jpg?e=.jpg-mobile"
+    },
+    "86": {
+      "file": "north86.jpg",
+      "size": [
+        750,
+        1000
+      ],
+      "sha256": "520767c87913e9cae527a71a1ab4aac5f62e98774ad715c587c05e702baa1d81",
+      "source": "album",
+      "observed": "两块平台之间可见转折的楼梯侧边，庭院上部开口、浅灰色板带和柱廊同框。",
+      "url": "https://zwb.buaa.edu.cn/__local/9/92/50/49E694B0F0387B30DFA8DD95708_93A23BD1_236EF.jpg?e=.jpg-mobile"
+    },
+    "87": {
+      "file": "north87.jpg",
+      "size": [
+        750,
+        1000
+      ],
+      "sha256": "a95798ed7decbd059b5aa6603717d2ce09e62b1f757d08ba9a1350a54a37e3d7",
+      "source": "album",
+      "observed": "从草坡近处看，踏步两边有低灯和暗红、褐绿相间的低矮植被。",
+      "url": "https://zwb.buaa.edu.cn/__local/D/69/6F/57E4E472388F0963F49F243C3CA_D7AB7C30_20124.jpg?e=.jpg-mobile"
+    },
+    "88": {
+      "file": "north88.jpg",
+      "size": [
+        750,
+        1000
+      ],
+      "sha256": "f8bab9816cf487940f5ac2e0f039647318d77be9fc072ea52dad485f4cb6fa26",
+      "source": "album",
+      "observed": "同一画面左侧可见从侧面开口降至柱廊的直梯，远处有贴墙折梯、中部平台、开方孔的墙面与玻璃栏杆。近处排水带与圆柱平行。",
+      "url": "https://zwb.buaa.edu.cn/__local/6/AA/ED/F5D7B260080E8E3E665421E61F4_79C8618D_1A08E.jpg?e=.jpg-mobile"
+    },
+    "89": {
+      "file": "north89.jpg",
+      "size": [
+        750,
+        1000
+      ],
+      "sha256": "2ccac2f6097699a6a34fa8940b2134f72ee27c15d7dca48ca9bf11f65350e7d2",
+      "source": "album",
+      "observed": "以食堂攀岩墙定位西侧。平台中间可以看到正对庭院的直梯，左边另有转角楼梯，中央为跨越草坡的石板。",
+      "url": "https://zwb.buaa.edu.cn/__local/F/DC/7A/9FAF63033EAB1BF1AF7F4C76F43_BDAE0B1D_14680.jpg?e=.jpg-mobile"
+    },
+    "90": {
+      "file": "north90.jpg",
+      "size": [
+        750,
+        1000
+      ],
+      "sha256": "1c90d0d95cbab6d29ee108c1413c96a1d9f2a2875ecaf7e55dd9d1bd15494696",
+      "source": "album",
+      "observed": "直梯的侧挡和转角梯的护栏分属两处。外侧可见弧形平台与深灰金属扶手。",
+      "url": "https://zwb.buaa.edu.cn/__local/2/70/B3/9855ADDF7E9A4CE5767AE4EC0DF_72746D3F_15BD7.jpg?e=.jpg-mobile"
+    },
+    "91": {
+      "file": "north91.jpg",
+      "size": [
+        750,
+        1000
+      ],
+      "sha256": "be99671719e4c412f275f25aec54db5d26ab1cdf495802dd96f421f5ff24a9af",
+      "source": "album",
+      "observed": "对侧平台中部有台阶。近景玻璃护栏沿弧形转角连续布置。",
+      "url": "https://zwb.buaa.edu.cn/__local/6/BB/0E/19E1EB829477D3564AF82B1DD7A_BC38C557_130CE.jpg?e=.jpg-mobile"
+    },
+    "92": {
+      "file": "north92.jpg",
+      "size": [
+        750,
+        1000
+      ],
+      "sha256": "b2840a55b4392a11c5a54b008878f6589da491c677f20bb2a65b3a55bdeda616",
+      "source": "album",
+      "observed": "平台开口边缘为圆角，矮石基座、上栏和铺地齐全，右侧可见下层玻璃门廊。",
+      "url": "https://zwb.buaa.edu.cn/__local/5/37/9A/0A25746FA29CAE912605667646C_BD864834_12CCC.jpg?e=.jpg-mobile"
+    },
+    "93": {
+      "file": "north93.jpg",
+      "size": [
+        750,
+        1000
+      ],
+      "sha256": "95abbb21637ad746fc66cfca044e3746b2898790e056e6369a9f89a7f4729a9d",
+      "source": "album",
+      "observed": "两翼靠近侧院的玻璃入口和无横挡的到达空间，不能据此认定某个未标注的门就是主入口。",
+      "url": "https://zwb.buaa.edu.cn/__local/4/C6/DD/13A630122D145C545A34E4C5C05_B2FCD541_17592.jpg?e=.jpg-mobile"
+    },
+    "98": {
+      "file": "north98.jpg",
+      "size": [
+        750,
+        1000
+      ],
+      "sha256": "99566e444185296371f9c43b20af44c2e92fa7ae9d80814bbff32ba69108dab9",
+      "source": "album",
+      "observed": "宿舍院落一侧的板缝、开敞前庭和上部挑檐。",
+      "url": "https://zwb.buaa.edu.cn/__local/6/F5/B9/2718E4F2D3F86E598235A2EC2DC_D2F8210F_23F67.jpg?e=.jpg-mobile"
+    },
+    "pano0": {
+      "file": "pnb-10-0.jpg",
+      "size": [
+        1450,
+        850
+      ],
+      "sha256": "3b302f8425efc86efaddceb90c304ca5746dab52626081358d21b7ff82ddb606",
+      "source": "pano",
+      "observed": "朝向 13 公寓一侧，柱间可见白色边框、深色竖饰面与玻璃门。门前可见台阶和草地小径，仅按可见分格建外部。"
+    },
+    "pano1": {
+      "file": "pnb-10-1.jpg",
+      "size": [
+        1450,
+        850
+      ],
+      "sha256": "9958b8bec62f94533460b1ce52411f68119ee302f8c2f9c8382be6e371762f61",
+      "source": "pano",
+      "observed": "西侧尽头为攀岩墙。左右角处可辨带开孔石墙的上下两跑、弧形转折及蓝色 A 和反向所见的粉色 D。"
+    },
+    "pano3": {
+      "file": "pnb-10-3.jpg",
+      "size": [
+        1450,
+        850
+      ],
+      "sha256": "d2337569b2598204c9a638242436b7e36a55754a91da8c174453375425aa7fd1",
+      "source": "pano",
+      "observed": "临路一侧可见 15 公寓端墙、玻璃围栏以及平台与道路衔接。"
+    },
+    "map": {
+      "file": "newnorth-map.png",
+      "size": [
+        923,
+        471
+      ],
+      "sha256": "373c830e7a2229e84fc14725a595283cf32a641f92df7fd5f73b0b7b358afda6",
+      "source": "map",
+      "observed": "已存校图局部，核对楼号和庭院方向。"
+    },
+    "sat": {
+      "file": "newnorth.png",
+      "size": [
+        1162,
+        536
+      ],
+      "sha256": "887c0e2c9482c925a64f10bfac445a8b316c9042e1d14607141d99b1ef506d3f",
+      "source": "sat",
+      "observed": "既有东北、西北翼及两处长方形开口的位置参照，不据此推定室内边界。"
+    }
+  },
+  "changes": {
+    "access": {
+      "before": "旧版在两处平台开口放置矮墩、浅条，四周栏杆没有上楼通道。西侧柱廊旧实渲看不到总务部照片中斜向上升的梯跑。",
+      "after": "保留东西开口的外包位置，在各自的平台外侧留梯口，设置中部大台阶和金属扶手。转角按照片改为绕中隔墙折返的双跑梯，墙上开方孔，扶手随圆弧转折。仅在全景可辨的西侧恢复两处字母。",
+      "geometry": {
+        "upperY": 0.219,
+        "lowerY": -3.25,
+        "midY": -1.5155,
+        "risesPerFlight": 11,
+        "cornerRun": 3.017,
+        "sideRun": 3.064,
+        "sideClearWidthApprox": 4.012,
+        "sideOpeningsXZ": [
+          [
+            -133.0,
+            -430.0,
+            -120.0,
+            -422.0
+          ],
+          [
+            -46.0,
+            -430.0,
+            -33.0,
+            -422.0
+          ]
+        ]
+      },
+      "limits": "一层高差和井口根据原模型，挡板厚度、级数、平台半径、窄梯回转方向和东西两侧细节根据外观估算。东侧遮挡较多的转角沿用可见西侧的构造比例。"
+    },
+    "portico": {
+      "before": "两处旧栏杆中央段与新建门厅叠在一起，横挡从 x 约 −104.87 连到 −61.02，每座门前另有一根居中的圆柱。15 公寓台面留有一块过时的草坡。",
+      "after": "仅删除穿过门前的两组旧栏段、正对门把手的两根柱和露出台面的旧草坡。15 公寓上部补齐约 2.85 米宽的平台接缝。下沉庭院南侧在原圆柱和玻璃立面的范围内补门、侧窗和上沿。",
+      "limits": "保留既有上层门厅轴线。南侧地下一层门厅的位置由全景与现有柱距拟合。没有在暗处新增室内空间、穿行指引、店招或门禁信息。"
+    },
+    "garden": {
+      "before": "一棵树的树心距汀步边缘约 0.42 米，原树穴半径约 0.53 米。两簇草的中心位于石板内。",
+      "after": "原树连树穴沿 x 移动 1.8 米，重新跟随原草坡标高。移开两簇草，补小径旁的折头矮灯和粉褐色花丛。植株密度和颜色采用照片估算。"
+    },
+    "interaction": {
+      "id": "XY-NORTH",
+      "kept": [
+        "terrace",
+        "arcade",
+        "stairs",
+        "stones"
+      ],
+      "added": [
+        "refine-obs-newnorth-west",
+        "refine-obs-newnorth-east",
+        "refine-obs-newnorth-gallery",
+        "refine-obs-newnorth-court",
+        "refine-obs-newnorth-path"
+      ],
+      "note": "点击范围仅从原中央庭院延伸到两侧梯口，锚点、既有机位和地下范围不变。"
+    }
+  },
+  "checks": {
+    "scope": "本次局部核查仅装配学院路底模、原新北庭院与公寓生成层和本模块。未构建整站，未启动浏览器。",
+    "originalSubgrade": [
+      [
+        -140,
+        -459,
+        -26,
+        -390,
+        -3.25
+      ]
+    ],
+    "staticFacesReplaced": 5572,
+    "addedStaticTriangles": 12904,
+    "sourceRemovals": [
+      {
+        "tag": "xy-newnorth-door-obstruction",
+        "mat": 22,
+        "removed": 480,
+        "primitive": 22
+      },
+      {
+        "tag": "xy-newnorth-lawn-above-paving",
+        "mat": 11,
+        "removed": 231,
+        "primitive": 13
+      }
+    ],
+    "geometry": "新增几何及局部装配中未检测到重复或退化三角形。已移除旧门窗横档内部重复端面。金属件小面积嵌接和装饰暗部保留。",
+    "samples": {
+      "positions": 1296,
+      "wideStairs": 324,
+      "cornerFlights": 768,
+      "upperApproaches": 132,
+      "lowerApproach": 72,
+      "maxVerticalGapTestM": 0.045,
+      "checkBandM": [
+        0.073,
+        1.89
+      ],
+      "failed": 0,
+      "scope": "在模型两侧和中线采样，检查踏步、平台是否存在及上方有无横挡。只验证模型外观与连续性，不能据此推断现场净空、通道许可或无障碍条件。"
+    },
+    "rays": "5 个新镜头及 4 个原庭院镜头、13 与 15 公寓原有近景中心射线抽查。原柱廊视线中段的圆柱仍在原位。",
+    "hitTest": "运行 src/app.js 中的 lookup，东西大台阶、四个转角和院心 7 处均返回 XY-NORTH。",
+    "sameOldViews": true,
+    "isolatedGzipBytes": 149118,
+    "sizeNote": "仅统计新增与重排的几何和花丛实例，gzip level 4。尚未抵减旧网格或计入整站压缩。"
+  }
+}

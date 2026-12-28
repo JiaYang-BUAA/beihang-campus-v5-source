@@ -1,0 +1,17 @@
+{
+  "name": "beihang-campus-v5-source",
+  "version": "5.0.0",
+  "private": true,
+  "description": "北航三校区 V5 非官方三维导览与建模工具",
+  "license": "MIT",
+  "repository": "github:JiaYang-BUAA/beihang-campus-v5-source",
+  "scripts": {
+    "build": "python -X utf8 tools/rebuild.py --web",
+    "verify": "python -X utf8 tools/rebuild.py --web --verify",
+    "serve": "python -m http.server 8000 --bind 127.0.0.1 --directory dist"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "type": "module"
+}

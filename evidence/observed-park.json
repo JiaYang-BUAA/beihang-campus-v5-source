@@ -1,0 +1,297 @@
+{
+  "campus": "shahe",
+  "subject": "航空航天博物馆沙河馆室外展区",
+  "model": "V5",
+  "module": "tools/observed_park.py",
+  "baseGlbSha256": "22b1bf2a92fdc811533100a9ac34029f7bfc5408926c6c7314788e47f5a342f5",
+  "mapping": "沿用 V5 校园模型的局部米制坐标。X 近似向东，Z 近似向南，Y 向上。照片用于辨识外形和相对位置，不提供厘米级或米级定位精度。",
+  "photos": [
+    {
+      "title": "北航新闻网 · 沙河馆室外展区",
+      "page": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "frames": [
+        {
+          "url": "https://news.buaa.edu.cn/__local/7/01/87/DF6A3312F8BF367A5A557B36914_C74C9C69_67510.jpg",
+          "size": [
+            1269,
+            760
+          ],
+          "sha256": "cac0ee38d204664445f93be7e3686c3f9e54beecd3e6ddecaa74b4ac1e8706f8",
+          "read": "自北向南看，左侧四发展机有环路，右侧大展机停在普通草坪上。"
+        },
+        {
+          "url": "https://news.buaa.edu.cn/__local/A/14/E9/1F33F9E10C5CDD3F0E2FA89DC90_18D7D4C2_533AB.jpg",
+          "size": [
+            1269,
+            846
+          ],
+          "sha256": "d04cb38011a3e32879bc91a94238a73b6260db136e45ed1e3b879afaf16cd71a",
+          "read": "银色展机为尾轮着地，四个小舷窗和黄尾纹清晰。蓝绿色双尾展机的侧面与尾部也可见。"
+        },
+        {
+          "url": "https://news.buaa.edu.cn/__local/D/9A/6E/E7DB63F879336AE7FAC6A4719F6_833DD15C_46B38.jpg",
+          "size": [
+            1269,
+            846
+          ],
+          "sha256": "44a0e92c043fbb0f9ac5441b89dd65e0443a27988c6b707405602cc9ecb6e899",
+          "read": "直升机前窗较高、桨叶略向下垂。草坪里能看到展板和低位灯。"
+        },
+        {
+          "url": "https://news.buaa.edu.cn/__local/8/2B/F5/47737D05531BE78A99A2027E70C_251036B2_5068F.jpg",
+          "size": [
+            1269,
+            846
+          ],
+          "sha256": "a279c743e9bb86b640ad0fc6129663bb05c83edea1edeacb0f22a7e8c31a0a56",
+          "read": "运八机头玻璃分格、绿色轮罩、蓝色折线与环形步道。"
+        },
+        {
+          "url": "https://news.buaa.edu.cn/__local/D/77/55/850D810A079D14F8954473B6350_5A970F91_5B95D.jpg",
+          "size": [
+            1269,
+            846
+          ],
+          "sha256": "2223c0767fd0bf8b739d7aebf843aa742a57946fbca702aefd5bb9bf5d9e7c1d",
+          "read": "蓝绿色双尾展机正面两具四叶桨，红色桨毂、黄色桨尖和向上倾斜的展板。"
+        }
+      ]
+    },
+    {
+      "title": "“空天报国，敢为人先”——航空科学与工程学院党委开展传承“北京一号”精神主题党日活动-新闻网",
+      "page": "https://news.buaa.edu.cn/info/1004/65397.htm",
+      "frames": [
+        {
+          "url": "https://news.buaa.edu.cn/__local/7/22/EB/7E3C638E07C0F312E0D61EB707A_5876B827_2CF167.png",
+          "size": [
+            1271,
+            848
+          ],
+          "sha256": "b44c3fa773705eb2da231a6226d8c40a087a43b72f851297dc22b29618402ae1",
+          "read": "北京一号机头与红色窗带，机腹下方为浅色植草砖，背景是宿舍。"
+        },
+        {
+          "url": "https://news.buaa.edu.cn/__local/F/8D/D0/416C9FC3A912A14D56877DB90FE_D32B5CEC_7E1AF.jpeg",
+          "size": [
+            1244,
+            829
+          ],
+          "sha256": "fdddbd6f8138de7e44306b0fd485bfc434b3e7902c07394a720eeafa8b0b60ee",
+          "read": "从北京一号一端向东看向大型展机，验证前后关系。"
+        }
+      ]
+    },
+    {
+      "title": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "page": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "frames": [
+        {
+          "url": "https://n.sinaimg.cn/spider20250509/18/w1080h538/20250509/0b92-04b22a6562cb2963a0a11d2a51b95130.jpg",
+          "size": [
+            1080,
+            538
+          ],
+          "sha256": "b1fd14d2f41973df63ef41a9eb68b4e32ce43ddcf67d32f43d1560bbaa666f19",
+          "read": "室外展区远景。此角度与校方航片相似，不另计独立方向。"
+        },
+        {
+          "url": "https://n.sinaimg.cn/spider20250509/307/w1290h617/20250509/bebe-72c7af4b90c652fb05da90b24ae06e89.jpg",
+          "size": [
+            1290,
+            617
+          ],
+          "sha256": "0018444028d5b01f5d62563c29821cb175e1f5f34d2ae17d8bb966ca674de061",
+          "read": "银灰色展机正面的深色玻璃、窗格和地面支撑。"
+        },
+        {
+          "url": "https://n.sinaimg.cn/spider20250509/789/w1029h560/20250509/f1b2-f15a231cc54cf1557b811e4fa6ae723e.jpg",
+          "size": [
+            1029,
+            560
+          ],
+          "sha256": "c01a335b877f3f46c487ddc5da543e0f92bd3fcb6373889efdcdc95710cd35e0",
+          "read": "图说明确为北京五号，照片可见双层机翼、四叶桨和后小轮。"
+        },
+        {
+          "url": "https://n.sinaimg.cn/spider20250509/87/w1123h564/20250509/72ed-60c79299be1b9de7844521c6effb58c1.jpg",
+          "size": [
+            1123,
+            564
+          ],
+          "sha256": "6df1faba2d0ff7d25cb18b41ab47167f399d616bdb9ec13a5b3fb543c9d738ce",
+          "read": "图说明确为北京一号，机头下有前轮，双叶桨、红色罩环和三角轮挡清晰。"
+        },
+        {
+          "url": "https://n.sinaimg.cn/spider20250509/307/w1230h677/20250509/a221-5128f3c878f7aaabe2f951dae0860067.jpg",
+          "size": [
+            1230,
+            677
+          ],
+          "sha256": "c07af7dbddaf893588b39532d551b6d14f7aee9666a6e0355eceebf4f5ddbdb7",
+          "read": "运八尾部照片可读出2020147，蓝顶红色标志下有编号。"
+        }
+      ]
+    },
+    {
+      "title": "校关工委委员韩国军参加航空科学与工程学院“航空航天概论”教学团队集中学习与备课活动-北航离退休工作处 思源网",
+      "page": "https://ltx.buaa.edu.cn/info/1090/13028.htm",
+      "frames": [
+        {
+          "url": "https://ltx.buaa.edu.cn/__local/B/C4/16/86D2518CAE150B4752D3214A25F_7E4EFE99_727C3.png",
+          "size": [
+            664,
+            402
+          ],
+          "sha256": "37d59d927ea90d0d18372fb8cbb1ef4c7f8d5af5d929e5097f770b818cd7927f",
+          "read": "与红色罩环展机的正面和宿舍楼背景相互核对。"
+        },
+        {
+          "url": "https://ltx.buaa.edu.cn/__local/4/25/F9/A69426566D576C25F7956C2B188_C51E1E2B_6C71F.png",
+          "size": [
+            660,
+            388
+          ],
+          "sha256": "ffc0e954f8b43f37a49fc201d1db74bc53c906cb3f1dc1c83b1eb5d122ba320a",
+          "read": "侧前方可看到直升机舷窗和深绿色涂装。"
+        },
+        {
+          "url": "https://ltx.buaa.edu.cn/__local/8/DF/3E/17EEEEB4A0E9FF5517AAAAB0A67_7C079862_8CC4D.png",
+          "size": [
+            672,
+            526
+          ],
+          "sha256": "abf87ca3dfe57c15f9fa0bfa4baba3d4f3172a5b7529eb3404372b3c9e2af749",
+          "read": "宿舍、运八尾部、圆形铺地和两架展机的相对关系。"
+        }
+      ]
+    }
+  ],
+  "survey": [
+    {
+      "title": "沙河馆局部航片",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26701185%2C40.15133207%2C116.26973852%2C40.15341616&bboxSR=4326&imageSR=3857&size=773%2C773&format=jpg&f=image",
+      "imageDate": 20260112,
+      "vendor": "Vantor",
+      "accuracyMetres": 8.47
+    },
+    {
+      "title": "北航交通学院室外参观记录",
+      "url": "https://transportation.buaa.edu.cn/info/1013/1072.htm"
+    }
+  ],
+  "changes": [
+    {
+      "objects": [
+        "SH-AIR01",
+        "SH-AIR02"
+      ],
+      "work": "保留可用的原机身与翼面，替换驾驶舱框线和前端分格，补展场外观细节，第二架周围不用第一架的圆形铺地。"
+    },
+    {
+      "objects": [
+        "SH-AIR03",
+        "SH-AIR04",
+        "SH-AIR05",
+        "SH-AIR06",
+        "SH-AIR07",
+        "SH-AIR10",
+        "SH-AIR12"
+      ],
+      "work": "根据照片分开处理展陈姿态、窗带、翼面、涂色与轮挡。北京一号与北京五号采用照片图注和校内报道的名称，并保留旧名称作检索词。"
+    },
+    {
+      "objects": [
+        "SH-AIR08",
+        "SH-AIR09",
+        "SH-AIR11",
+        "SH-AIR13",
+        "SH-AIR14"
+      ],
+      "work": "保持旧展品主体，重整周边草地、步道和解说牌。没有把通用机身轮廓直接认作特定型号。"
+    }
+  ],
+  "limits": [
+    "模型只表现静态室外展陈外观，尺度与涂装为近似，不能用于测量。",
+    "12架飞机的既有展位中心保留。第二排小型展机的机型与细节不能由俯视图独立验证，未据此补写具体型号。",
+    "同一张图被多站转载时不当作多个机位。铺装、展板、地灯和植物的数目与精确落点均为示意。"
+  ],
+  "distribution": "只保存已阅读照片的来源、尺寸、文件摘要和观察记录。原图不进入站点或交付压缩包。",
+  "group": {
+    "originalFaceCount": 91048,
+    "originalCoordinatesSha256": "ea5a071c8c0fbe0107c6a24a103bb9c4f07165d32a8f297580d6618aaf087a44",
+    "displayPositions": [
+      [
+        "SH-AIR01",
+        397.12,
+        69.21,
+        178
+      ],
+      [
+        "SH-AIR02",
+        351.64,
+        78.06,
+        178
+      ],
+      [
+        "SH-AIR03",
+        244.5,
+        91.0,
+        -9
+      ],
+      [
+        "SH-AIR04",
+        258.42,
+        82.31,
+        -6
+      ],
+      [
+        "SH-AIR05",
+        269.29,
+        70.01,
+        2
+      ],
+      [
+        "SH-AIR06",
+        305.83,
+        60.16,
+        41
+      ],
+      [
+        "SH-AIR07",
+        340.26,
+        56.83,
+        135
+      ],
+      [
+        "SH-AIR08",
+        286.41,
+        96.18,
+        -21
+      ],
+      [
+        "SH-AIR09",
+        306.11,
+        93.04,
+        -39
+      ],
+      [
+        "SH-AIR10",
+        319.32,
+        97.23,
+        -86
+      ],
+      [
+        "SH-AIR11",
+        335.73,
+        96.74,
+        170
+      ],
+      [
+        "SH-AIR12",
+        350.17,
+        100.43,
+        -145
+      ]
+    ]
+  }
+}

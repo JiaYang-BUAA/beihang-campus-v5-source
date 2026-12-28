@@ -1,0 +1,729 @@
+{
+  "title": "学院路第九馆 · 逸夫科学馆、校史馆与艺术馆",
+  "asOf": "2026-12-28",
+  "sources": {
+    "exterior": {
+      "title": "北航总务部 · 逸夫科学馆改造前后与门廊、天井",
+      "url": "https://zwb.buaa.edu.cn/info/1285/3985.htm",
+      "observation": "仿砖纹的铝板幕墙，正面方窗，门前金属顶和弧形玻璃，仰视弧形采光顶，一层入口斗和圆灯。",
+      "date": "2022-10-12"
+    },
+    "construction": {
+      "title": "北航总务部 · 第九馆改造",
+      "url": "https://zwb.buaa.edu.cn/info/1285/3657.htm",
+      "observation": "改造后用途、建筑面积与外墙材料。",
+      "date": "2022"
+    },
+    "opening": {
+      "title": "北航新闻网 · 校史馆揭牌仪式",
+      "url": "https://news.buaa.edu.cn/info/1002/57150.htm",
+      "observation": "揭牌现场与天井正面。浅色主题雕塑、红色铺地、垂叶浅栏和柱廊。",
+      "date": "2022-10"
+    },
+    "layout": {
+      "title": "北京航空航天大学 · 校史馆开馆介绍",
+      "url": "https://www.sohu.com/a/594995303_434501",
+      "observation": "校史馆位于逸夫科学馆。一层陈列科技成果，二至四层为校史展，五层为艺术馆。记录开馆时的布展情况。",
+      "date": "2022-10"
+    },
+    "official": {
+      "title": "北航新闻网 · 无人系统研究院参观校史馆",
+      "url": "https://news.buaa.edu.cn/info/1004/59132.htm",
+      "observation": "北航报道直接称校史馆位于逸夫楼。",
+      "date": "2023"
+    },
+    "flag": {
+      "title": "国旗制法说明",
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_5e1206b52a484dfdba6ea8b76d75a7f0.html",
+      "observation": "天井照片中上方旗帜的平面图样。",
+      "date": "公开资料"
+    }
+  },
+  "views": [
+    {
+      "key": "front",
+      "title": "校史馆南立面",
+      "source": "exterior",
+      "target": [
+        240.232,
+        9.164,
+        -25.6
+      ],
+      "eye": [
+        239.81,
+        7.18,
+        11.64
+      ],
+      "fov": 39.55,
+      "aspect": 1.712,
+      "description": "从校园南路看砖红色外墙和五个金字。二层的窗分列在凹廊两侧，西面四扇，东面两扇。"
+    },
+    {
+      "key": "awning",
+      "title": "东侧斜雨棚",
+      "source": "exterior",
+      "target": [
+        246.57,
+        2.25,
+        -28.966
+      ],
+      "eye": [
+        242.906,
+        1.834,
+        -21.224
+      ],
+      "fov": 46,
+      "aspect": 1.337,
+      "description": "入口东侧有一排斜玻璃雨棚。沿着雨棚回望，可以看见细金属框、门把手和凹廊上方的格缝。"
+    },
+    {
+      "key": "curve",
+      "title": "西端弧形幕墙",
+      "source": "exterior",
+      "target": [
+        228.71,
+        1.602,
+        -24.979
+      ],
+      "eye": [
+        222.847,
+        1.539,
+        -28.325
+      ],
+      "fov": 57.76,
+      "aspect": 1.432,
+      "description": "从西端顺着暖色吊顶望过去，玻璃幕墙在转角处逐渐弯向门厅，横框在视野里连成一条弧线。"
+    },
+    {
+      "key": "relief",
+      "title": "天井里的空天报国",
+      "source": "opening",
+      "target": [
+        238.34,
+        6.795,
+        -47.29
+      ],
+      "eye": [
+        238.401,
+        1.82,
+        -35.647
+      ],
+      "fov": 76.12,
+      "aspect": 1.077,
+      "description": "校史馆天井里，金色的「空天报国」竖排在浅色群雕中央。两侧有层层回廊，脚下是红色地砖。人物与飞行器用浅浮雕概括。"
+    },
+    {
+      "key": "vault",
+      "title": "仰看天井采光顶",
+      "source": "exterior",
+      "target": [
+        238.34,
+        20.78,
+        -43.34
+      ],
+      "eye": [
+        238.34,
+        2.071,
+        -40.29
+      ],
+      "fov": 59,
+      "aspect": 1.36,
+      "description": "抬头可以看到横跨天井的弧形玻璃顶、分格梁与两侧的回廊。视角在天井内部，点其他近景可回到室外。"
+    },
+    {
+      "key": "landing",
+      "title": "一层圆灯与门斗",
+      "source": "exterior",
+      "target": [
+        237.831,
+        1.875,
+        -33.654
+      ],
+      "eye": [
+        247.285,
+        1.815,
+        -32.18
+      ],
+      "fov": 55,
+      "aspect": 1.52,
+      "description": "门斗的玻璃框、天井旁的圆柱和一层圆形灯沿门厅展开。仅按室内照片恢复这一段，展厅周围的通道以现场为准。"
+    },
+    {
+      "key": "roof",
+      "title": "南北屋面与中庭",
+      "source": "exterior",
+      "target": [
+        238.46,
+        19.412,
+        -44.512
+      ],
+      "eye": [
+        252.39,
+        58.336,
+        -16.82
+      ],
+      "fov": 54,
+      "aspect": 1.288,
+      "description": "浅拱形采光顶夹在南北屋面之间。对照几期俯视影像，可见西边方形凹处和东边圆头突出部，未据此推断房间用途。"
+    }
+  ],
+  "photos": [
+    {
+      "source": "exterior",
+      "url": "https://zwb.buaa.edu.cn/__local/6/E0/E7/FD3BD520030244E8AD710D54C44_C155922E_F74C8.png",
+      "localCheck": "d6d74aae14fdbf8f814d8c9ce26c06c6ce2b614ff31bee998ef7ddc2639b1288"
+    },
+    {
+      "source": "exterior",
+      "url": "https://zwb.buaa.edu.cn/__local/A/51/C6/46C1267BD0CB7A945D08F844054_681C57FB_130E37.png",
+      "localCheck": "9efcbf530fd5eddd12a1599fca291bab7d34acb41892b573597e023a572c7b1d"
+    },
+    {
+      "source": "exterior",
+      "url": "https://zwb.buaa.edu.cn/__local/7/E0/DE/0349FD1F6BAE41B553AA3304B46_996C2381_C0771.png",
+      "localCheck": "9b8a091cc0abc98045a523dd2cf2470cea06b249d7f5fa513211c8e096803149"
+    },
+    {
+      "source": "exterior",
+      "url": "https://zwb.buaa.edu.cn/__local/B/D7/03/42C29DE4BE6F732EDFE2C257129_8F7F4D72_12C60A.png",
+      "localCheck": "48bf6f376c93f69482eae0d2a642db2ca750ae884140fbae1aef162f4b15a512"
+    },
+    {
+      "source": "opening",
+      "url": "https://news.buaa.edu.cn/__local/6/37/CB/6B98182A9A0BE55F5675084F2E2_7D5E4643_474FE9.jpg",
+      "localCheck": "236cfbe80155796a24ffe2ad2d033d7ab797704fb9ce33f7b963ef694c1a38b8"
+    },
+    {
+      "source": "opening",
+      "url": "https://news.buaa.edu.cn/__local/6/1B/7E/86F53C99E44768C45890E83DDBC_16C8E2EE_22DE4.jpg",
+      "localCheck": "e9fd9f73ce7665f07d46f3a806f660df5aef7d7fb9652790b31f6a3494af0704"
+    }
+  ],
+  "overhead": [
+    {
+      "code": "32246",
+      "release": "World Imagery (Wayback 2026-06-30)",
+      "431581": {
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/32246/19/198521/431581",
+        "sha256": "68d70695196192c1e76732e02636061e8ad20b0beacccc47631c0511babd4ecf"
+      },
+      "431582": {
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/32246/19/198521/431582",
+        "sha256": "042cdbe8a3299154f068273497b67b4db98f8e3a5630613af3a6a644e38fff8a"
+      },
+      "metadataUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2026_r06/MapServer/5/query?geometry=116.3437845%2C39.9805575&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "properties": [
+        {
+          "SRC_DATE2": 1768089600000,
+          "SRC_DATE": 20260111,
+          "NICE_DESC": "Vantor",
+          "SRC_DESC": "WV02",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 8.47
+        }
+      ]
+    },
+    {
+      "code": "49999",
+      "release": "World Imagery (Wayback 2025-07-31)",
+      "431581": {
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198521/431581",
+        "sha256": "5748e99c2e1eea4e8456712a5eb18f88359db050db6ceb588287f646e645ff9c"
+      },
+      "431582": {
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198521/431582",
+        "sha256": "134ff76e5cb27fe965c891b45a0cf77f2a51fd9d57738ae4fb463490ce6ccd60"
+      },
+      "metadataUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/5/query?geometry=116.3437845%2C39.9805575&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "properties": [
+        {
+          "SRC_DATE2": 1745366400000,
+          "SRC_DATE": 20250423,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "LG02",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 8.47
+        }
+      ]
+    },
+    {
+      "code": "34007",
+      "release": "World Imagery (Wayback 2025-02-27)",
+      "431581": {
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/34007/19/198521/431581",
+        "sha256": "efc6ee1f583baa167f273a57a4dd75bdd15d2a96a9a28018974e61453fe85b40"
+      },
+      "431582": {
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/34007/19/198521/431582",
+        "sha256": "befe5278645f51379b7a2321f5289aea0dbbb914cebb7e79ca6d30ecafd1d17d"
+      },
+      "metadataUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r02/MapServer/5/query?geometry=116.3437845%2C39.9805575&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "properties": [
+        {
+          "SRC_DATE2": 1713398400000,
+          "SRC_DATE": 20240418,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "WV03",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 8.47
+        }
+      ]
+    },
+    {
+      "code": "41468",
+      "release": "World Imagery (Wayback 2024-01-18)",
+      "431581": {
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/41468/19/198521/431581",
+        "sha256": "c127b1b589504980912ebf04bf71995953a7400b3a1df0d8ddd85ea633228b3c"
+      },
+      "431582": {
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/41468/19/198521/431582",
+        "sha256": "f5c1178d1316711ae5465f8f1038f27c4dd4ff72b85b7ef77f82cd6c39848f89"
+      },
+      "metadataUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r00/MapServer/5/query?geometry=116.3437845%2C39.9805575&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "properties": [
+        {
+          "SRC_DATE2": 1694649600000,
+          "SRC_DATE": 20230914,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "GE01",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 5
+        }
+      ]
+    }
+  ],
+  "registration": {
+    "ground": "场景局部坐标，x 向东、z 向南。南立面沿原南墙 z = -25 标定，保留原主通路。屋顶边沿以近邻框架对齐，未直接使用影像绝对定位。",
+    "reference": "将学校改造后的南立面照片按比例缩至宽 930 像素，取墙面左右约 208 和 868，顶线和台阶平台约 97 与 467。第三层第一和末窗中心约 244 和 832；门廊两侧约 444 和 743。",
+    "wall": "按屋面跨度估算南翼宽 35.94 米，结合立面照片取顶高 20.58 米。柱距、层高、窗洞进深、东侧雨棚和玻璃后退量均为估计。",
+    "plan": "2026、2025、2024、2023 采集的四期影像显示弧形屋盖在南北两进屋面之间。东侧有一处圆弧轮廓，西侧有方形内凹。屋面绝对位置受视差影响。",
+    "limits": "入内照片能识别圆灯、圆柱和天井回廊的相对次序。雕塑人物、飞机和局部装饰用几何形状概括。未核实人员、展柜、各楼层房间和室内路线。北立面和未拍到的翼墙使用重复开间，不作现场实测标记。",
+    "lane": "以航空航天博物馆西墙为东侧边界参照，沿用第九馆原有南边线。裁掉穿过新外墙的局部路面，将旧版位于北翼墙内的路灯移向东墙外。道路宽度和标线是为衔接既有校路的近似处理。"
+  },
+  "facadeAnalysis": {
+    "input": "d6d74aae14fdbf8f814d8c9ce26c06c6ce2b614ff31bee998ef7ddc2639b1288",
+    "size": [
+      1266,
+      689
+    ],
+    "scaledWidth": 930,
+    "method": "对校方南立面图按 B−R > −8 且 G−R > −5 取非红连通区域，八邻域。用宽 930 像素的同等画幅报告尺寸，中心为包围框中心。范围只含 (206,89) 到 (851,453) 内起始、宽高均在 25 至 38 像素间的图块。两扇深色分割窗、一扇被窗框分开的窗未入样，另排除一块底层玻璃。",
+    "limits": "在相同楼宽和平台线下按正面近似投影核对。照片已参与建模，这项计算仅比较立面比例。不能推算施工尺寸、定位精度或未拍到的立面。",
+    "imageLeft": 208.0,
+    "imageRight": 868.0,
+    "platform": 467.0,
+    "samples": [
+      {
+        "floor": 1,
+        "column": 11,
+        "center": [
+          779.41,
+          435.98
+        ],
+        "width": 27.91,
+        "height": 28.65
+      },
+      {
+        "floor": 1,
+        "column": 12,
+        "center": [
+          833.03,
+          435.62
+        ],
+        "width": 27.91,
+        "height": 27.91
+      },
+      {
+        "floor": 2,
+        "column": 1,
+        "center": [
+          244.99,
+          368.4
+        ],
+        "width": 27.18,
+        "height": 28.65
+      },
+      {
+        "floor": 2,
+        "column": 2,
+        "center": [
+          298.98,
+          368.4
+        ],
+        "width": 27.91,
+        "height": 28.65
+      },
+      {
+        "floor": 2,
+        "column": 3,
+        "center": [
+          352.97,
+          368.77
+        ],
+        "width": 28.65,
+        "height": 27.91
+      },
+      {
+        "floor": 2,
+        "column": 4,
+        "center": [
+          405.86,
+          368.77
+        ],
+        "width": 28.65,
+        "height": 29.38
+      },
+      {
+        "floor": 2,
+        "column": 12,
+        "center": [
+          832.3,
+          366.56
+        ],
+        "width": 27.91,
+        "height": 29.38
+      },
+      {
+        "floor": 3,
+        "column": 1,
+        "center": [
+          244.99,
+          298.98
+        ],
+        "width": 27.18,
+        "height": 29.38
+      },
+      {
+        "floor": 3,
+        "column": 2,
+        "center": [
+          298.61,
+          298.98
+        ],
+        "width": 28.65,
+        "height": 29.38
+      },
+      {
+        "floor": 3,
+        "column": 3,
+        "center": [
+          352.61,
+          298.98
+        ],
+        "width": 29.38,
+        "height": 29.38
+      },
+      {
+        "floor": 3,
+        "column": 4,
+        "center": [
+          405.86,
+          299.72
+        ],
+        "width": 28.65,
+        "height": 27.91
+      },
+      {
+        "floor": 3,
+        "column": 5,
+        "center": [
+          459.86,
+          298.98
+        ],
+        "width": 29.38,
+        "height": 29.38
+      },
+      {
+        "floor": 3,
+        "column": 6,
+        "center": [
+          512.38,
+          298.98
+        ],
+        "width": 30.12,
+        "height": 29.38
+      },
+      {
+        "floor": 3,
+        "column": 7,
+        "center": [
+          565.64,
+          298.98
+        ],
+        "width": 29.38,
+        "height": 29.38
+      },
+      {
+        "floor": 3,
+        "column": 8,
+        "center": [
+          619.27,
+          298.61
+        ],
+        "width": 29.38,
+        "height": 28.65
+      },
+      {
+        "floor": 3,
+        "column": 9,
+        "center": [
+          672.52,
+          298.25
+        ],
+        "width": 28.65,
+        "height": 27.91
+      },
+      {
+        "floor": 3,
+        "column": 11,
+        "center": [
+          779.77,
+          297.14
+        ],
+        "width": 28.65,
+        "height": 28.65
+      },
+      {
+        "floor": 3,
+        "column": 12,
+        "center": [
+          832.3,
+          297.14
+        ],
+        "width": 27.91,
+        "height": 28.65
+      },
+      {
+        "floor": 4,
+        "column": 1,
+        "center": [
+          244.99,
+          228.83
+        ],
+        "width": 28.65,
+        "height": 30.12
+      },
+      {
+        "floor": 4,
+        "column": 2,
+        "center": [
+          298.61,
+          229.56
+        ],
+        "width": 28.65,
+        "height": 30.12
+      },
+      {
+        "floor": 4,
+        "column": 3,
+        "center": [
+          352.61,
+          229.56
+        ],
+        "width": 29.38,
+        "height": 28.65
+      },
+      {
+        "floor": 4,
+        "column": 4,
+        "center": [
+          405.5,
+          229.56
+        ],
+        "width": 29.38,
+        "height": 28.65
+      },
+      {
+        "floor": 4,
+        "column": 5,
+        "center": [
+          459.49,
+          229.93
+        ],
+        "width": 30.12,
+        "height": 29.38
+      },
+      {
+        "floor": 4,
+        "column": 6,
+        "center": [
+          512.38,
+          229.56
+        ],
+        "width": 30.12,
+        "height": 30.12
+      },
+      {
+        "floor": 4,
+        "column": 7,
+        "center": [
+          565.64,
+          229.56
+        ],
+        "width": 29.38,
+        "height": 28.65
+      },
+      {
+        "floor": 4,
+        "column": 8,
+        "center": [
+          618.9,
+          229.19
+        ],
+        "width": 30.12,
+        "height": 29.38
+      },
+      {
+        "floor": 4,
+        "column": 9,
+        "center": [
+          672.52,
+          228.83
+        ],
+        "width": 28.65,
+        "height": 28.65
+      },
+      {
+        "floor": 4,
+        "column": 11,
+        "center": [
+          779.04,
+          227.73
+        ],
+        "width": 30.12,
+        "height": 29.38
+      },
+      {
+        "floor": 4,
+        "column": 12,
+        "center": [
+          831.93,
+          228.83
+        ],
+        "width": 28.65,
+        "height": 28.65
+      },
+      {
+        "floor": 5,
+        "column": 1,
+        "center": [
+          244.62,
+          159.04
+        ],
+        "width": 29.38,
+        "height": 30.12
+      },
+      {
+        "floor": 5,
+        "column": 2,
+        "center": [
+          298.61,
+          159.77
+        ],
+        "width": 28.65,
+        "height": 30.12
+      },
+      {
+        "floor": 5,
+        "column": 3,
+        "center": [
+          352.97,
+          159.77
+        ],
+        "width": 30.12,
+        "height": 28.65
+      },
+      {
+        "floor": 5,
+        "column": 4,
+        "center": [
+          405.86,
+          160.51
+        ],
+        "width": 30.12,
+        "height": 28.65
+      },
+      {
+        "floor": 5,
+        "column": 5,
+        "center": [
+          459.49,
+          160.14
+        ],
+        "width": 30.12,
+        "height": 29.38
+      },
+      {
+        "floor": 5,
+        "column": 6,
+        "center": [
+          512.38,
+          160.14
+        ],
+        "width": 30.12,
+        "height": 29.38
+      },
+      {
+        "floor": 5,
+        "column": 7,
+        "center": [
+          566.01,
+          160.14
+        ],
+        "width": 30.12,
+        "height": 29.38
+      },
+      {
+        "floor": 5,
+        "column": 8,
+        "center": [
+          619.27,
+          159.41
+        ],
+        "width": 30.85,
+        "height": 30.85
+      },
+      {
+        "floor": 5,
+        "column": 9,
+        "center": [
+          672.16,
+          159.77
+        ],
+        "width": 29.38,
+        "height": 30.12
+      },
+      {
+        "floor": 5,
+        "column": 10,
+        "center": [
+          725.41,
+          159.77
+        ],
+        "width": 30.12,
+        "height": 30.12
+      },
+      {
+        "floor": 5,
+        "column": 11,
+        "center": [
+          778.67,
+          159.04
+        ],
+        "width": 29.38,
+        "height": 30.12
+      },
+      {
+        "floor": 5,
+        "column": 12,
+        "center": [
+          831.56,
+          159.41
+        ],
+        "width": 29.38,
+        "height": 29.38
+      }
+    ]
+  }
+}

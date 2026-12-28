@@ -1,0 +1,45 @@
+{
+  "campus": "xueyuan",
+  "name": "北航体能锻炼走廊（TD线）",
+  "points": [
+    [
+      -51.5,
+      38.2
+    ],
+    [
+      -51.5,
+      218.2
+    ]
+  ],
+  "modelBaseY": -0.12,
+  "length": 180,
+  "width": 8,
+  "direction": "北侧进、南侧出，按入口背景推定。",
+  "sources": [
+    {
+      "title": "北京航空航天大学 学院路校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/xylxq.htm",
+      "basis": "11117×6300，识别2026图示建筑名、住宅号码、各楼相邻关系和规划区。楼体色块有合并和功能分区，不可直接作为真实外墙线。"
+    },
+    {
+      "title": "Esri World Imagery · Vantor Vivid Advanced · WV02",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "basis": "核对建筑屋面、连通关系、轴向、主要配色及空间关系。0.5米为原始分辨率，服务导出和人工局部配准有误差，SRC_ACC为8.47，不能等同于建筑坐标精度。"
+    },
+    {
+      "title": "北航校庆 · 体育场与 TD 线",
+      "url": "https://www.thepaper.cn/newsDetail_forward_25041175",
+      "basis": "学院路入口照片可见蓝色拱棚、浅黄矮墙及两侧球场。"
+    },
+    {
+      "title": "北航校庆 · 走，一起刷 TD！",
+      "url": "https://www.thepaper.cn/newsDetail_forward_9650942",
+      "basis": "体能锻炼走廊的宽度、关卡名称与顺序，入口拱棚、金字、围网与器械照片。"
+    }
+  ],
+  "notes": [
+    "田径场与球场间的南北向条带。网格影像可辨的首组条带在 z 约 60–73，浅色槽在约 110，两道深色条带在 178、187 附近。",
+    "站距由屋顶与条带相对位置估算，未以现地测量校准。",
+    "场地端点留出北侧树列和南侧道路的间隙。对齐时一棵已穿进入口视线的树向西平移。"
+  ]
+}

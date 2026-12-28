@@ -1,0 +1,561 @@
+{
+  "campus": "hangzhou",
+  "updated": "2026-12-27",
+  "module": "tools/second_hz.py",
+  "base": "src/assets/models/hangzhou-lite.glb.gz",
+  "baseSHA256": "036077032a32fd85c2269f48e569b1e643cfa8dbea6b537730c7ac0342d4d351",
+  "frame": "V5 世界坐标，单位米。x 向东，z 向南，y 为模型标高。除校方公开文字外，尺寸按模型近似。",
+  "provenance": "通过官方校园地图核实建筑、用途和中外文名称。校方全景按场景方向列本地核对帧，不把不同方向或裁切视为独立测绘。全景未公开实拍时间，未以查阅时间代替拍摄时间。只保存来源与复核说明，未将实景原图嵌入模型。",
+  "sources": {
+    "HZ.M": {
+      "file": "hangzhou-map.jpg",
+      "title": "北航 · 杭州国际校园地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "date": "查阅日 2026-12-24，图未标日期",
+      "imageUrl": "https://www.buaa.edu.cn/images/e86f3a90-0fa3-42f.jpg",
+      "sha256": "801d45278d673a1ddedaaecfc938265c60f538ced27bb8de7a81a1e7968b43ea"
+    },
+    "HZ.S": {
+      "file": "hangzhou-view.jpg",
+      "title": "Esri World Imagery · 杭州国际校园卫星俯视",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.9648060%2C30.3571586%2C119.9796940%2C30.3700414&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "影像范围对应 2025-02-24 和 2025-03-22 两景",
+      "sha256": "becfd13fbd916fa7bfe942e54b66cb283d31313d6ec0e92b419b225e4a2a194d"
+    },
+    "HZ.CT": {
+      "file": "vr_4-0.jpg",
+      "title": "北航招生网 · 杭州全景 / 中央组团南区 · 大台阶",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "294041bceb7f04b8f003756384aa7697926f4c343cc308b940311e6b2ca99773"
+    },
+    "HZ.C1": {
+      "file": "vr_5-0.jpg",
+      "title": "北航招生网 · 杭州全景 / 会议中心入口",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "a94ba8fa22016e70f7cce1f2f25991e243d876d2ed8a7c9456e9e9fc6dd58e43"
+    },
+    "HZ.CA": {
+      "file": "vr_6-0.jpg",
+      "title": "北航招生网 · 杭州全景 / 行政中心入口",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "24165d2dbd58f50cae01dea342e60ff78b99e83fedad151b396c3f0bfaae7170"
+    },
+    "HZ.C2": {
+      "file": "vr_7-0.jpg",
+      "title": "北航招生网 · 杭州全景 / 图书馆入口",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "8d137ebde4c14410371c1a97c2f652a6af178f1350e5355e22ec27a8d6e1d5fe"
+    },
+    "HZ.C6": {
+      "file": "vp_22-0_3.jpg",
+      "title": "北航招生网 · 杭州全景 / 涟漪园 · 向西",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "a97c33e2690867c40b35342aa4ef6c5c94c1af82969528f7735ad31ea73815dc"
+    },
+    "HZ.C8": {
+      "file": "vp_0-0_1.jpg",
+      "title": "北航招生网 · 杭州全景 / 北区食堂航拍 · 回望北立面",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "e2cc85bbf5ae50fa840334e4f1160a45abb6502e4404124410b41cb419c0e482"
+    },
+    "HZ.NC": {
+      "file": "vr_0-0.jpg",
+      "title": "北航招生网 · 杭州全景 / 北区食堂航拍",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "b76e0cf46205793c261f41a94431d3800fc8fc613e031b7e35a8bc8450ee9dcc"
+    },
+    "HZ.SC": {
+      "file": "vp_1-0_3.jpg",
+      "title": "北航招生网 · 杭州全景 / 生活组团南区 · 食堂",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "20e02ae5e28380180e561cb585761bbf6f585bed20c4e069691d91ba89914948"
+    },
+    "HZ.C9": {
+      "file": "vp_0-0_4.jpg",
+      "title": "北航招生网 · 杭州全景 / 北区食堂航拍 · 东南向回望",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "9fabce442a386596cc105abfc5a4611f36573943ae769f19dedff6df9e962281"
+    },
+    "H2.C6W": {
+      "title": "北航招生网 · 杭州国际校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月。帧号为本地留存的不同观察方向。",
+      "file": "vp_22-0_2.jpg",
+      "sha256": "ff63ca18aa66a56e4761a72b460cfe9a04db1812ee96617cd5f832d81b4faa18",
+      "observation": "从涟漪园西部看北楼立面。浅色板墙西侧有一组门，玻璃幕墙下还有另一组门，上面为连续透明栏板。"
+    },
+    "H2.C6A": {
+      "title": "北航招生网 · 杭州国际校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月。帧号为本地留存的不同观察方向。",
+      "file": "vp_15-0_3.jpg",
+      "sha256": "b3aae487adb5aa292cc92c5945603cdc8deca26cd9dfeb0129f20161e335fe9d",
+      "observation": "美育中心入口旁回看北楼。东端门庭上方有字，近处有窄草带、玻璃栏板和通往上层的横向楼梯。"
+    },
+    "H2.C6B": {
+      "title": "北航招生网 · 杭州国际校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月。帧号为本地留存的不同观察方向。",
+      "file": "vp_15-0_2.jpg",
+      "sha256": "cc39b642a48a3d1c8de6d3e1f6fd4970f45029eaf9235222bce1973accadd607",
+      "observation": "美育中心向西北。能辨别靠楼深色通行带与黄色矩形边线、相对开阔的浅色场地及花箱。"
+    },
+    "H2.C7": {
+      "title": "北航招生网 · 杭州国际校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月。帧号为本地留存的不同观察方向。",
+      "file": "vp_22-0_4.jpg",
+      "sha256": "ed9c06b1824fa90e63a068ccf9becc4fce17cac897f4acb92e0bdad2f23b6952",
+      "observation": "从涟漪园回望校史馆。路边靠楼的黄色地框、窄暗色通行带、临水侧大面积浅石材分区可以相互核对。"
+    },
+    "H2.N": {
+      "title": "北航招生网 · 杭州国际校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月。帧号为本地留存的不同观察方向。",
+      "file": "vp_0-0_3.jpg",
+      "sha256": "4a2de179c45edb11e7a2c4ed277f1debed743c2462b08bb971180be0bf7b74e9",
+      "observation": "北区食堂西南转角的广角视图，校正西面米色基座、服务塔、绿边、栏杆和向西的小阶。"
+    },
+    "H2.S": {
+      "title": "北航招生网 · 杭州国际校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月。帧号为本地留存的不同观察方向。",
+      "file": "vp_1-0.jpg",
+      "sha256": "b580f0f8f2955a5b18d2aa578210e74f87462a1803491c4f30626783b9681bb9",
+      "observation": "南生活组团俯视，能看到食堂东南角的方窗组合、两排竖向遮阳片、通向宿舍的条纹平台、屋面设备及连管。"
+    }
+  },
+  "observations": [
+    {
+      "ids": [
+        "C1",
+        "C2"
+      ],
+      "sourceIds": [
+        "HZ.C1",
+        "HZ.CA",
+        "HZ.C2",
+        "HZ.CT",
+        "HZ.M"
+      ],
+      "evidence": "会议中心在低位南侧裙房，行政中心与图书馆入口隔高位前厅相望。三张入口近景均有相互分开的中法英题字和蓝色防撞带，原模型字高仅按目标宽度缩放，造成各行互压。会议中心可数约六扇玻璃门，行政中心可辨八扇，图书馆门后可见蓝色球体和白色弧圈。",
+      "change": "仅清除原门、原字、单片短檐和拉手。按实际门型重排门扇、分格雨篷、门楣、侧边收口、防撞条与拉手。三语独立校正字宽与字高，图书馆玻璃门后以浅景表现蓝色球体和白弧。",
+      "placement": [
+        {
+          "id": "C1",
+          "portal": "conference",
+          "wallXZ": [
+            -49.14,
+            185.5
+          ],
+          "floor": 1.2,
+          "normal": 1
+        },
+        {
+          "id": "C1",
+          "portal": "administration",
+          "wallXZ": [
+            -19.71,
+            156.6
+          ],
+          "floor": 6.2,
+          "normal": 2
+        },
+        {
+          "id": "C2",
+          "portal": "library",
+          "wallXZ": [
+            20.57,
+            156.6
+          ],
+          "floor": 6.2,
+          "normal": -2
+        }
+      ],
+      "confidence": "相对位置、三语馆名、雨篷明暗差异较高。门宽、金属字支架和浅景深度按照片比例估算。图书馆室内未展开，未把所见球体另作独立地标。"
+    },
+    {
+      "ids": [
+        "C8"
+      ],
+      "sourceIds": [
+        "HZ.C8",
+        "HZ.C9",
+        "HZ.M"
+      ],
+      "wallXZ": [
+        -50.57,
+        -192.36
+      ],
+      "evidence": "由北侧食堂回望主楼北面，音乐厅位于面向南方时的右侧。可读中文馆名、下方一行拉丁文字及六个竖门格。浅色横挑檐在门头两侧继续延伸，广场有灰色拼接带。",
+      "change": "将四扇通用门改成六扇，接回两侧长挑檐，按校图拼写 AUDITORIUM，恢复上下两行馆名和玻璃窗上的蓝色防撞线。地面拼缝在两段既有台面上分别贴合。",
+      "confidence": "位置、馆名较高，挑檐连续关系较高。外文行据官方校图补全，门扇形式和顶盖外伸量按远景估算。"
+    },
+    {
+      "ids": [
+        "C6",
+        "C7"
+      ],
+      "sourceIds": [
+        "HZ.C6",
+        "H2.C6W",
+        "H2.C6A",
+        "H2.C6B",
+        "H2.C7",
+        "HZ.M"
+      ],
+      "evidence": "C6 南侧低廊约在整片立面三分之一处开始，首层外移，东端与中部分别可见一组白色门框，顶部有透明矮栏。C6、C7 前方靠楼为深色通行带和有黄色外框的深色地块，靠涟漪园是较宽的浅色铺地。旧模型以 8.04 米整条灰面表达，白虚线与三个方向箭头在实景中未核到。",
+      "change": "重做南面低层玻璃前厅、两组端门、局部挑檐、顶部栏板、浅草带与门前短阶。按既有北侧台基 z=-43.2701 接到院场。仅调整涟漪园以北的旧灰面、标线和箭头，改窄通行带，保留两处黄框深色地块，加近水侧石材铺地及小花箱。未改南半院地面。",
+      "placement": {
+        "lowGalleryXZ": [
+          -60.22,
+          -51.84,
+          -19.86,
+          -47.59
+        ],
+        "doorCentresX": [
+          -45.25,
+          -23.73
+        ],
+        "trafficStripXZ": [
+          -82,
+          -39.017,
+          82,
+          -36.034
+        ],
+        "darkPadsX": [
+          [
+            -70.96,
+            -50.41
+          ],
+          [
+            31.953,
+            51.728
+          ]
+        ]
+      },
+      "confidence": "双门及栏板存在较高，精确间距和外廊进深中等。校图确认 C6 内有档案馆，实景门头小字仍不足以逐字辨认，未为两个门指定具体单位。深色地面实际使用与黄框内文字未确认，保留框线，不写用途。"
+    },
+    {
+      "ids": [
+        "N-CANTEEN"
+      ],
+      "sourceIds": [
+        "HZ.M",
+        "HZ.NC",
+        "H2.N",
+        "HZ.C9",
+        "HZ.S"
+      ],
+      "evidence": "从西南角可见连续折板、暗红竖片下的窄绿边、米色墙基、北端突出的白色服务塔与开口。南向高位门头有中文及两行拉丁文字，人行露台有纵向条纹和栏杆，西端短阶向西落地，东段另有上行梯。",
+      "change": "移除旧平台处通用双向楼梯、压在其上的方花箱与错误高度的西面绿边。按照片重做上行梯、平台、端塔、双行外文和局部开启窗。原屋顶等间距设备改成分散组团，恢复百叶、短管及沿墙低灌木。",
+      "placement": {
+        "boundsXZ": [
+          17,
+          -280,
+          94.7,
+          -237.4
+        ],
+        "terraceXZ": [
+          24.9,
+          -237.695,
+          91.58,
+          -232.783
+        ],
+        "terraceY": 1.461,
+        "upperY": 4.35
+      },
+      "confidence": "折边方向、分色和首层平台关系较高。外文按校图 Restaurant Universitaire Nord 和 North Canteen 核对，大小写按实景估读。屋面分组参考配准俯视，设备数、短阶起止与植物位置为估计。"
+    },
+    {
+      "ids": [
+        "S-CANTEEN",
+        "HZ-DS-LINK"
+      ],
+      "sourceIds": [
+        "HZ.M",
+        "HZ.SC",
+        "H2.S",
+        "HZ.S"
+      ],
+      "evidence": "南区食堂临街有带红褐竖片的斜廊，其下室外楼梯向东下行。东南角的方窗大小不等，两层侧窗有少量外开扇。东侧条纹平台接向宿舍，旧模型在 x≈187–194.61 留出明显断口。屋面东边和内院可见设备列、风管及暗色玻璃窗带。",
+      "change": "按照片恢复两侧平台、斜梯、栏杆、深浅铺装、东面开扇、大小方窗和折廊尽头的高窗。接回二层平台，保留原步道北段与主台阶。内院玻璃细分，不填平开口。",
+      "placement": {
+        "boundsXZ": [
+          122,
+          209.8,
+          187,
+          246.9
+        ],
+        "southEdgeZ": 252.06,
+        "eastDeckXZ": [
+          187.114,
+          209.709,
+          198.044,
+          242.0
+        ],
+        "eastDeckY": 4.393,
+        "westTopY": 4.334
+      },
+      "confidence": "东南角方窗轮廓、斜廊及相邻步道较高。楼梯长度和高度、设备截面与步道下支承按比例拟合。局部底层背后及屋顶管线连接不可见，不主张测绘精度。"
+    }
+  ],
+  "views": [
+    "refine-hz-conference",
+    "refine-hz-administration",
+    "refine-hz-library",
+    "refine-hz-auditorium",
+    "refine-hz-teaching-three",
+    "refine-hz-north-dining",
+    "refine-hz-south-dining",
+    "refine-hz-south-walk"
+  ],
+  "validation": {
+    "scope": "杭州单体局部导出与软件投影。检查旧版主网格、新增面、原有模型实例和单独载入的站点快照，不写出整站。玻璃透明度与手机遮挡由集成时复核。",
+    "rayMethod": "中心及周边 3×3 射线。命中值是首个交点距离与目标距离的比值。空值表示检测距离内没有该类三角形。不替代全视场检查。",
+    "coplanar": "按 0.0001 m 级轴向坐标检索相同平面。与保留的原版主网格、既有静态增量及本批内部比较，面积超过 0.00001 m² 的同平面重叠面为零。未穷举非轴向的全部三维碰撞。",
+    "integration": "北区和南区原道路、路灯在独立的场地分工中调整。此处仅核验建筑局部，楼梯和露台按给出的边界交接。",
+    "standalone": {
+      "counts": {
+        "hz-detail-teaching-forecourt": 1032,
+        "hz-detail-conference": 2640,
+        "hz-detail-administration": 2584,
+        "hz-detail-library": 3250,
+        "hz-detail-auditorium": 2136,
+        "hz-detail-C6-court": 2828,
+        "hz-detail-north-canteen": 10155,
+        "hz-detail-south-canteen": 8493
+      },
+      "removed": [
+        {
+          "tag": "hz-replace-four-entrances",
+          "mat": 6,
+          "removed": 48,
+          "primitive": 17
+        },
+        {
+          "tag": "hz-replace-four-entrances",
+          "mat": 8,
+          "removed": 2241,
+          "primitive": 18
+        },
+        {
+          "tag": "hz-replace-four-entrances",
+          "mat": 22,
+          "removed": 432,
+          "primitive": 21
+        },
+        {
+          "tag": "hz-replace-four-entrances",
+          "mat": 14,
+          "removed": 192,
+          "primitive": 25
+        },
+        {
+          "tag": "hz-replace-four-entrances",
+          "mat": 70,
+          "removed": 240,
+          "primitive": 66
+        },
+        {
+          "tag": "hz-refectories-terraces",
+          "mat": 34,
+          "removed": 8,
+          "primitive": 53
+        },
+        {
+          "tag": "hz-refectories-terraces",
+          "mat": 35,
+          "removed": 136,
+          "primitive": 54
+        },
+        {
+          "tag": "hz-refectories-terraces",
+          "mat": 39,
+          "removed": 2,
+          "primitive": 58
+        },
+        {
+          "tag": "hz-refectories-terraces",
+          "mat": 70,
+          "removed": 3839,
+          "primitive": 66
+        },
+        {
+          "tag": "hz-north-court-paving",
+          "mat": 70,
+          "removed": 130,
+          "primitive": 66
+        }
+      ],
+      "groups": [
+        {
+          "name": "HZ2",
+          "triangles": 33118,
+          "exported": 33118,
+          "minArea": 1.0752235539257526e-05,
+          "duplicates": 0
+        }
+      ],
+      "cameras": [
+        {
+          "code": "refine-hz-conference",
+          "centerHitBaseNewInstances": [
+            1.04377,
+            0.99855,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-administration",
+          "centerHitBaseNewInstances": [
+            1.0494,
+            0.99118,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-library",
+          "centerHitBaseNewInstances": [
+            1.08489,
+            0.96932,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-auditorium",
+          "centerHitBaseNewInstances": [
+            1.1057,
+            1.06881,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-teaching-three",
+          "centerHitBaseNewInstances": [
+            1.1505,
+            0.98928,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-north-dining",
+          "centerHitBaseNewInstances": [
+            0.98965,
+            null,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-south-dining",
+          "centerHitBaseNewInstances": [
+            0.97129,
+            null,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-south-walk",
+          "centerHitBaseNewInstances": [
+            1.04122,
+            null,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        }
+      ],
+      "apertures": [],
+      "additionalGzipMeshBytesStandalone": 372289
+    },
+    "combinedSnapshotCameras": [
+      {
+        "code": "refine-hz-conference",
+        "centerHitBaseNewInstances": [
+          1.04377,
+          0.99855,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-administration",
+        "centerHitBaseNewInstances": [
+          1.0494,
+          0.99118,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-library",
+        "centerHitBaseNewInstances": [
+          1.08489,
+          0.96932,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-auditorium",
+        "centerHitBaseNewInstances": [
+          1.1057,
+          1.06881,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-teaching-three",
+        "centerHitBaseNewInstances": [
+          1.1505,
+          0.98928,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-north-dining",
+        "centerHitBaseNewInstances": [
+          0.98965,
+          null,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-south-dining",
+        "centerHitBaseNewInstances": [
+          0.97129,
+          null,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-south-walk",
+        "centerHitBaseNewInstances": [
+          1.04122,
+          null,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      }
+    ]
+  }
+}

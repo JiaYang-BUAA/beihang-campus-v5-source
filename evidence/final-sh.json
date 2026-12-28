@@ -1,0 +1,552 @@
+{
+  "campus": "shahe",
+  "coordinates": "沿用局部模型米制坐标。平面位置为 x、z，y 为相对标高。校图北向与地理正北有夹角。小数用于复现几何，不代表测绘精度。",
+  "sources": {
+    "SH-26": {
+      "title": "北京航空航天大学 · 沙河校区平面图",
+      "date": "2026-10-13（原图文件名）",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "observation": "食堂低区在东侧。西侧四处和东侧两处院落边界分明，图中西北、西南和东南三处可见楼梯符号。",
+      "image": "https://www.buaa.edu.cn/images/sh20261013.jpg"
+    },
+    "SH-DIN-ECOLAND": {
+      "title": "易兰设计 · 北京航空航天大学沙河校区景观设计",
+      "date": "2023-01-04",
+      "url": "http://www.archina.com/index.php?a=show&g=works&id=15068&m=index",
+      "observation": "食堂周边章节含带北向的分区平面、设计鸟瞰和建成照片。西侧四处、东侧两处露天空地与校图相合。设计图只用作布局依据，竣工形态另查实景与航片。",
+      "images": [
+        {
+          "key": "EC-28",
+          "url": "http://cdn.archina.com/ueditor/20230104/63b4d5678c6f4upfile.jpg",
+          "sha256": "9bea5c561ff091f505a5ba20be4b96d6638bf07128aac6e753f7c106f5b81b50",
+          "observation": "食堂外场总平面，有北向标记。"
+        },
+        {
+          "key": "EC-29",
+          "url": "http://cdn.archina.com/ueditor/20230104/63b4d56c0caf3upfile.jpg",
+          "sha256": "8141c2047fe7c0f00dd4ac6ef3e7f950ead6ac1d87d288d821008e907aade7cc",
+          "observation": "设计鸟瞰，东侧低露台、院口和绿岛。"
+        },
+        {
+          "key": "EC-30",
+          "url": "http://cdn.archina.com/ueditor/20230104/63b4d571caff2upfile.jpg",
+          "sha256": "2048cf9c879297205509e494d60b4c4e56b28b3b45a81bfe4aa6b4d88bb15378",
+          "observation": "落成照片，浅色铺地、树池与矮灯。"
+        },
+        {
+          "key": "EC-31",
+          "url": "http://cdn.archina.com/ueditor/20230104/63b4d46d212ecupfile.png",
+          "sha256": "07e345796f5965845c1d68c1669b1dfcc7cd4f4ac98cb19173e6d791ff56e3ea",
+          "observation": "落成照片，南立面的通高玻璃、白色檐口和门楣。"
+        },
+        {
+          "key": "EC-32",
+          "url": "http://cdn.archina.com/ueditor/20230104/63b4d47761e3fupfile.png",
+          "sha256": "e148046108821adf5a62e589cf5873c26a1fe4988ac196e4df9da518d9f3db31",
+          "observation": "落成照片，绿地内收弧形坐凳与南侧竖肋。"
+        }
+      ],
+      "imageVerification": "设计方图文页内五张图已按原始文件指纹核对。图片地址需在原文上下文中打开。"
+    },
+    "SH-DIN-BASE": {
+      "title": "总务部 · 西区学生公寓、食堂项目建设动态",
+      "date": "2020-11-08",
+      "url": "https://zwb.buaa.edu.cn/info/1348/3592.htm",
+      "observation": "食堂地上三层，建筑高度 16.2 米。建设期效果图不用于判定落成细节。"
+    },
+    "SH-DIN-A2": {
+      "title": "北航国际学院 · 沙河校区国际学生公寓",
+      "date": "页面未署日期",
+      "url": "https://is.buaa.edu.cn/info/1055/2581.htm",
+      "observation": "自高处望向九公寓，前景为食堂屋面矩形开口、西侧庭院边缘和栏杆。",
+      "sha256": "4cca2fd7d690b8baa4864c7d812e08ea47ebe77e8d93450922d5b3c313deddf5"
+    },
+    "SH-DIN-W25": {
+      "title": "Esri World Imagery Wayback · Maxar WV02",
+      "date": "2025-04-15",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.2602574%2C40.1538376&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=json",
+      "observation": "西区食堂中心点元数据确认为 2025 年 4 月 15 日的影像。源分辨率 0.5 米，标称水平精度 8.47 米，用于与后一期影像交叉核对。",
+      "edition": 49999,
+      "images": [
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198191/431459",
+          "pixels": [
+            256,
+            256
+          ],
+          "sha256": "ad0af68f4c66a6619783241690dfe0862d2422c725c438a411990abd813100d2",
+          "key": "way-25-0-0.jpg"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198191/431460",
+          "pixels": [
+            256,
+            256
+          ],
+          "sha256": "c8e964aff084d26ea48515e409f169f99df236004179a3a52a6ebaa4aed94ddd",
+          "key": "way-25-1-0.jpg"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198191/431461",
+          "pixels": [
+            256,
+            256
+          ],
+          "sha256": "a0789f23cd2c272b66fab6301a1db92aef8b8d445a1a6dbd7efc94b624064f63",
+          "key": "way-25-2-0.jpg"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198192/431459",
+          "pixels": [
+            256,
+            256
+          ],
+          "sha256": "cc6a498b2c5e943e8fcccdb64c425bb5639a607b0cac206d71d49b2475f53347",
+          "key": "way-25-0-1.jpg"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/19/198192/431460",
+          "pixels": [
+            256,
+            256
+          ],
+          "sha256": "0f76267466cf09043629b8602d1d937ad5d9b5e3d14f287293724ffa61511117",
+          "key": "way-25-1-1.jpg"
+        }
+      ]
+    },
+    "SH3.NW": {
+      "title": "Esri World Imagery · Vantor LG02 · 西区公寓与食堂",
+      "date": "2026-01-12",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.25734091%2C40.15207191%2C116.26225374%2C40.15582685&bboxSR=4326&imageSR=3857&size=1393%2C1393&format=jpg&f=image",
+      "observation": "低露台长边南北向，北侧转折、圆角屋面、设备区、南场绿岛及两列采光院可辨。源分辨率 0.34 米，标称水平精度 8.47 米。",
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.25734091%2C40.15207191%2C116.26225374%2C40.15582685&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "sha256": "2a9e2830bcc6f73c6e68c8a6e2a1a95af14893b123868679f344c9a776bad535",
+      "pixelToLocal": [
+        [
+          0.282376,
+          -0.09270695,
+          -430.104493325
+        ],
+        [
+          0.09380295,
+          0.28341316,
+          -556.731020615
+        ]
+      ]
+    },
+    "SH26.AERIAL": {
+      "title": "Esri World Imagery · Vantor LG02 · 北侧教学科研区",
+      "date": "2026-01-12",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.25944244%2C40.15034393%2C116.26712893%2C40.15621889&bboxSR=4326&imageSR=3857&size=2180%2C2180&format=jpg&f=image",
+      "observation": "图中主楼二期 C 座东侧有两段过街白线和一处长方形斜交黄框，塔楼投影相对地面有侧移。",
+      "sha256": "b2bbaa0877f91f1042cbf1b85ea0541898174bf08cc4682fcbf21c2d2daf1498"
+    },
+    "SH3.ROOM": {
+      "title": "北航招生公开全景 · 主楼楼顶与西区食堂",
+      "date": "全景分期更新",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "observation": "西区食堂俯瞰与西侧步道观察同处雨篷。主楼楼顶面向西南的不同转角可见 C 座中段草地和两端铺装，不把相同机位旋转图当成独立实拍。",
+      "images": [
+        {
+          "key": "VR-0",
+          "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+          "sha256": "1ef64c61ee74afbe209e148b5103024124ecbc216c3da2586b8d90a0253b5e34",
+          "observation": "西区食堂俯瞰。"
+        },
+        {
+          "key": "VR-1",
+          "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+          "sha256": "84a34e0c57d860f1d3eb6ac092a1992e7ee38ee6c999e64f4ae2f6d5fec9b71f",
+          "observation": "食堂西侧步道面对门廊。"
+        },
+        {
+          "key": "VR-2",
+          "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+          "sha256": "7f1eef7b4f787f0492545ee23c883aa79acefe6b44a0a891ca49528ca351a543",
+          "observation": "主楼楼顶看 C 座东面。"
+        },
+        {
+          "key": "VR-3",
+          "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+          "sha256": "9caa30b09cd8c55c2253f7a4bab50660c7209ddb10f1040fd9dc26a0bae5bbef",
+          "observation": "同一全景向右转看蓝玻璃和外侧绿带。"
+        },
+        {
+          "key": "VR-4",
+          "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+          "sha256": "065cd7c1a52ef35e255c53106e9171bb21122c0a61871898dc5bac3c71267640",
+          "observation": "同一全景看北侧宽洞与低廊。"
+        }
+      ]
+    },
+    "SH26.LIB": {
+      "title": "北航总务部 · 沙河校区图书馆外立面亮相",
+      "date": "2025-05-15",
+      "url": "https://zwb.buaa.edu.cn/info/1190/5115.htm",
+      "observation": "南面正视照片和西侧馆名字样近照。已将两张原图与本地核对稿按完整文件指纹比对。",
+      "images": [
+        {
+          "key": "LIB-0",
+          "url": "https://zwb.buaa.edu.cn/__local/1/EE/8B/3E0FD75325A5C88F7787846A285_1DF6877B_17B724.jpeg",
+          "sha256": "427290890a2bbf022ef4b6276e1e7755b08595585ade0e13460776890ddb884e",
+          "observation": "南门两段石阶、花池、门扇及题石。"
+        },
+        {
+          "key": "LIB-1",
+          "url": "https://zwb.buaa.edu.cn/__local/5/5E/FD/DBCE5807FD472CE19647983E348_7A981ACD_1B66F1.jpeg",
+          "sha256": "e54f834768091f0481f0a77e7185f7e59ac76e67ed96868281e3c892a90e4674",
+          "observation": "馆名前后树木、支架和文字朝向。"
+        }
+      ]
+    },
+    "SH-AXON": {
+      "title": "北京建院 · 沙河校区图书馆，有方刊载",
+      "date": "2026-01-30",
+      "url": "https://www.archiposition.com/items/4cf8a85099",
+      "observation": "南面斜拍与西侧入口核对台阶宽度、平台进深以及馆名旁绿化。",
+      "images": [
+        {
+          "key": "BIAD-21",
+          "url": "https://image.archiposition.com/2026/01/31769738689.jpg",
+          "sha256": "6cd69521407857db987b56cb9ef3225983e20f4a3b052a23681e3cfe0c75bcca",
+          "observation": "西侧入口。"
+        },
+        {
+          "key": "BIAD-22",
+          "url": "https://image.archiposition.com/2026/01/61769738691.jpg",
+          "sha256": "f6c6aa2e148e3cbdcab6ea34022113f5970a9fc4cbf4bc90daf89636a278b448",
+          "observation": "南侧入口。"
+        }
+      ]
+    },
+    "SH-PHOTO": {
+      "title": "HoweyYuan · 沙河主楼正面，Wikimedia Commons",
+      "date": "原图",
+      "url": "https://commons.wikimedia.org/wiki/File:Main_building_of_Beihang_University_Shahe_Campus.jpg",
+      "observation": "原图 6016 × 4512。A、B 标记、玻璃门组、侧墙和门厅下缘均可辨，照片本身不嵌入模型。",
+      "sha256": "e7a1dae67e48a110104cdd7838bd8b025fc97971e95c88284176359e92202bff",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  "findings": [
+    {
+      "ids": [
+        "ST202"
+      ],
+      "title": "食堂低露台与建筑转折",
+      "sources": [
+        "SH-26",
+        "SH-DIN-BASE",
+        "SH-DIN-A2",
+        "SH-DIN-ECOLAND",
+        "SH-DIN-W25",
+        "SH3.NW",
+        "SH3.ROOM"
+      ],
+      "observed": "旧几何把低平台布在南面，沿东西方向铺开。北向总图与两期影像显示露台实际沿东边南北展开。上部西北角是浅色竖向实墙，西门有薄白色挑篷，南门上方有较短的白色门框。冬季航片能分出北侧屋面设备组和矩形凹口。",
+      "measurements": {
+        "roofBounds": [
+          -312.01,
+          -296.84,
+          -230.75,
+          -244.19
+        ],
+        "terraceEast": -218.81,
+        "terraceLevelY": 5.612,
+        "centralOpening": [
+          -292.05,
+          -265.65,
+          -276.58,
+          -259.04
+        ],
+        "westDoorXZ": [
+          -309.68,
+          -270.236
+        ],
+        "southDoorXZ": [
+          -245.212,
+          -245.173
+        ],
+        "retainedNorthernRoofTriangles": 1620
+      },
+      "change": "替换旧南向露台和有误的玻璃外壳，重建东侧低平台、退进式玻璃幕墙、浅色竖肋、圆角长檐、西北实墙、两个入口、北侧转折和屋面开口。保留旧模型北侧机组与管槽。",
+      "limit": "露台方向、入口端及主要表皮有图像互证。玻璃分格、设备细部、凹口底高、花池和门扇数量用照片比例估算。未据此认定露台开放情况。"
+    },
+    {
+      "ids": [
+        "ST202"
+      ],
+      "title": "露天采光庭院和南广场",
+      "sources": [
+        "SH-26",
+        "SH-DIN-ECOLAND",
+        "SH-DIN-W25",
+        "SH3.NW",
+        "SH-DIN-A2",
+        "SH3.ROOM"
+      ],
+      "observed": "食堂西侧自北向南四处、东侧两处，下沉区域独立于公寓间四院。西邻车行道旧中心线压入西侧院口。学校平面图中，第一、第四和第六处院落可见楼梯符号。南面休憩岛、弧形木座与矮灯能从建成照片辨认。",
+      "measurements": {
+        "gradeY": 0.154,
+        "illustrativeB1Y": -3.293,
+        "bounds": [
+          [
+            -333.05,
+            -296.0,
+            -316.22,
+            -273.78
+          ],
+          [
+            -333.05,
+            -266.65,
+            -316.22,
+            -245.05
+          ],
+          [
+            -333.05,
+            -238.11,
+            -316.22,
+            -215.37
+          ],
+          [
+            -333.05,
+            -204.1,
+            -316.22,
+            -187.72
+          ],
+          [
+            -213.9,
+            -295.8,
+            -198.18,
+            -272.4
+          ],
+          [
+            -213.9,
+            -268.65,
+            -198.18,
+            -245.0
+          ]
+        ],
+        "stairsInOneBasedList": [
+          1,
+          4,
+          6
+        ],
+        "westStreetCenterXZ": [
+          [
+            -334.9,
+            -436.9
+          ],
+          [
+            -337.92,
+            -330.0
+          ],
+          [
+            -339.34,
+            -183.6
+          ]
+        ],
+        "roadWidth": 6.8,
+        "curbWidth": 0.22,
+        "universityMapCenterXZ": [
+          [
+            -338.155,
+            -300
+          ],
+          [
+            -338.895,
+            -229
+          ],
+          [
+            -339.315,
+            -188
+          ]
+        ]
+      },
+      "change": "裁开地面六处，增加围栏、挡墙、玻璃开口、三段观察到楼梯标记的台阶、绿岛和弧形坐凳。西路移到院口西侧并连接两头横街。路灯采用同一中心线。",
+      "limit": "开口方向和数量有图证，边界近似矩形。下层标高借用相邻公寓模型，仅用于表达可见层深。楼梯长度、栏杆净高、细部绿化和灯位按同片区照片推定。没有补建地下连通路径，也不作实时通行承诺。"
+    },
+    {
+      "ids": [
+        "JK217"
+      ],
+      "title": "南侧高低石阶与西面题字草坪",
+      "sources": [
+        "SH26.LIB",
+        "SH-AXON"
+      ],
+      "observed": "南侧相片中主楼面前下段约五跨宽，上段约三跨，门廊两侧为矮花池。按 4032 像素图中间踏步边缘读出上、下各约五级。西入口金属字后方可数出三株小树。",
+      "measurements": {
+        "southPhotoEdgeY": [
+          [
+            2070,
+            2078,
+            2086,
+            2095,
+            2104
+          ],
+          [
+            2119,
+            2130,
+            2141,
+            2152,
+            2164
+          ]
+        ],
+        "approxWidths": [
+          25.136,
+          41.893
+        ],
+        "entryY": 1.338,
+        "intermediateY": 0.768,
+        "lowerForecourtY": 0.194,
+        "letterTreeXZ": [
+          69.205,
+          -34.85
+        ]
+      },
+      "change": "替换四阶等宽旧台阶与两只跨幅过大的花池。增加中间平台、浅色踏步边、门扇和绿篱。保留原有七根柱、穹顶、题名石与金属字，在两株原树之间增一株。",
+      "limit": "台阶边数按透视照片估读，精确踏高、铺砖缝、门宽、树种和支撑方式未实测。"
+    },
+    {
+      "ids": [
+        "JK201-E"
+      ],
+      "title": "A、B 座前门平台连续性",
+      "sources": [
+        "SH-PHOTO"
+      ],
+      "observed": "原模型门前短阶最上层 y=1.520，越过 z=-161.281 后突然降回 y=1.297，至玻璃门留有凹带。最低踏步较面层仅高约 1 毫米。实拍可见连续门前平台、三个深色门组和其间的玻璃横带。",
+      "measurements": {
+        "previousYDrop": 0.223,
+        "forecourtY": 1.297,
+        "newTreadY": [
+          1.3615,
+          1.426,
+          1.4905,
+          1.555
+        ],
+        "landingZ": [
+          -162.143,
+          -160.744
+        ]
+      },
+      "change": "保留 A、B 字牌、斜墙、门扇、玻璃锥体和水景。把短台阶接至通长平台，并延续门组间固定玻璃上的色带。",
+      "limit": "只校核外部连续关系，短阶数沿用原版本，标高按原门框净高拟合。"
+    },
+    {
+      "ids": [
+        "JK201-W"
+      ],
+      "title": "C 座临天空之镜一面",
+      "sources": [
+        "SH3.ROOM",
+        "SH26.AERIAL"
+      ],
+      "observed": "校方全景主楼楼顶望向 C 座，通高蓝玻璃前为草带。沿两端靠外的深色宽开口，各有一段短铺装接路。2026 年 1 月影像可辨两处过街标线，及靠近中央的斜交黄框。",
+      "measurements": {
+        "retainedBlueGlassZ": [
+          -47.79,
+          -32.17
+        ],
+        "wideBayMidpointsZ": [
+          -75.58,
+          -4.64
+        ],
+        "streetCenterX": -80.75,
+        "markedBox": [
+          -83.384,
+          -48.926,
+          -78.116,
+          -32.011
+        ]
+      },
+      "change": "移除原先附在蓝玻璃下方的独立门楣和竖杆。沿原两处宽开口补门框、门扇、低台和与道路衔接的短铺地。保留高层窗列、跨路口和原字牌。",
+      "limit": "门位按全景可见宽洞次序对应到已有立面，定位不依赖塔楼顶部投影。门扇细节、过街线宽度和黄框长度为示意，不能据此认定常开入口。"
+    }
+  ],
+  "catalogNote": "西区食堂低露台改在东侧，西侧四院、东侧两院与公寓区地下庭院分开。C 座临广场的通高蓝玻璃下沿恢复草带，按两端铺地和宽开口调整入口位置。图书馆南门改为宽窄两段台阶，主楼 A、B 座短阶接至门前平台。",
+  "checks": {
+    "scope": "低优先级局部几何核验。复用西区公寓切口和科研院两批裁切后调用 build(s)。没有在此步骤构建全站或启动浏览器。",
+    "moduleSha256": "52acd0a33c2ab18657360b8ddcb9ffe4f4b1b5ba46ecdcdb0a132056c3c2858f",
+    "entryRecords": 8,
+    "originalTrianglesRemoved": 16432,
+    "additionalStaticTriangles": 27461,
+    "addedInstances": {
+      "privet": 96,
+      "sapling": 13,
+      "light": 7
+    },
+    "degenerateTriangles": 0,
+    "remainingOriginalOrPavedCover_m2": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "wellInsetMetres": 0.18,
+    "wellVerticalSamples": [
+      120,
+      120,
+      120,
+      84,
+      120,
+      132
+    ],
+    "wellMedianY": [
+      -3.293,
+      -3.293,
+      -3.293,
+      -3.293,
+      -3.293,
+      -3.293
+    ],
+    "axisAlignedOverlapTests": "四个新增局部范围内，轴对齐、同向、同平面、交叠面积大于 0.0006 平方米的三角形对计 0。含现有保留面。未穷举曲面和实例间碰撞。",
+    "centreRayFirstHitIncludingLocalInstances": {
+      "refine-sh-main-ab": [
+        -5,
+        3.23,
+        -161.81
+      ],
+      "refine-sh-main-c": [
+        -88.93,
+        3.65,
+        -75.55
+      ],
+      "refine-sh-library-south": [
+        114.92,
+        2.36,
+        7.2
+      ],
+      "refine-sh-library-west": [
+        66.18,
+        1.5,
+        -34.93
+      ],
+      "refine-sh-dining-west": [
+        -309.98,
+        2.24,
+        -270.22
+      ],
+      "refine-sh-dining-east": [
+        -239.16,
+        16.34,
+        -249.0
+      ],
+      "refine-sh-dining-court": [
+        -326.28,
+        -2.19,
+        -192.36
+      ],
+      "refine-sh-dining-garden": [
+        -269.52,
+        2.96,
+        -245.16
+      ]
+    },
+    "streetCheck": "旧主体网格与新 6.8 米车道的净空检查未发现阻挡，检测标高范围为 0.279 至 3.52 米。街道家具与全局路灯由集成阶段另核。"
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "title": "学院路十二至十五馆与中央采光屋盖",
+  "asOf": "2026-12-27",
+  "axes": "网站局部模型坐标，单位米。x 向东，z 向南，y 为高程。几何登记的相对位置可供导览，绝对坐标和尺度未经实测。",
+  "grid": {
+    "centerX": 190.445,
+    "pitch": 11.98,
+    "rowZ": [
+      264.69,
+      270.75,
+      276.67,
+      282.64,
+      291.65,
+      297.69,
+      306.61,
+      312.61
+    ],
+    "rowCounts": [
+      5,
+      6,
+      5,
+      6,
+      5,
+      6,
+      5,
+      6
+    ],
+    "observation": "原模型的 44 组天窗数量正确，统一行距 7.12 米与影像亮斑不符。八行实测像素重心换算的相对间隔依次约 6.06、5.92、5.97、9.01、6.04、8.92、6.00 米。天窗轮廓由两层方盒改作低四坡。中心小平台、收边和坡高参考高位实拍估算。",
+    "fitting": "沿用项目配准后的 2400×2400 像素冬季底图。像素 u=1200+2x、v=1200+2z。每个亮斑以中心约 11×11 像素小窗计算相对边缘背景的加权重心，同行共线约束，再将五列与六列交替对齐。相对排布可辨，影像视差和地理配准误差仍可能达到数米。",
+    "original": {
+      "firstZ": 268.3,
+      "rowPitch": 7.12,
+      "columnPitch": 11.85
+    },
+    "roofY": 10.26,
+    "nominalRowCenters": [
+      [
+        166.51,
+        178.56,
+        190.63,
+        202.44,
+        214.42
+      ],
+      [
+        160.5,
+        172.5,
+        184.61,
+        196.47,
+        208.45,
+        220.11
+      ],
+      [
+        166.47,
+        178.6,
+        190.6,
+        202.57,
+        214.34
+      ],
+      [
+        160.51,
+        171.96,
+        184.52,
+        196.52,
+        208.27,
+        220.31
+      ],
+      [
+        166.46,
+        178.44,
+        190.41,
+        202.43,
+        214.3
+      ],
+      [
+        160.5,
+        172.45,
+        184.4,
+        196.42,
+        208.38,
+        220.43
+      ],
+      [
+        166.49,
+        178.47,
+        190.38,
+        202.34,
+        214.33
+      ],
+      [
+        160.51,
+        172.48,
+        184.34,
+        196.28,
+        208.3,
+        220.34
+      ]
+    ],
+    "stationFitNotes": "分组后的行距采用影像投影值。数组 nominalRowCenters 存各行亮斑观测到的 x 坐标，rowZ 存行内 z 方向重心均值。"
+  },
+  "sources": {
+    "map": {
+      "title": "北航 · 学院路校区平面图",
+      "url": "https://www.buaa.edu.cn/images/xylxq20261013.jpg",
+      "observation": "以校图 28 至 31 号标记复核各翼方位。十五馆西边有南北通道，十四馆南侧有一条东西向路并在门前扩宽。"
+    },
+    "campus": {
+      "title": "北京航空航天大学 · 学院路校区教学科研楼命名配图",
+      "url": "https://www.thepaper.cn/newsDetail_forward_7564307",
+      "date": "2020-05-26",
+      "observation": "绿色玻璃转角与银灰色侧塔同时入镜。南侧为民楼的侧面有挑出的浅色横带和入口雨篷。"
+    },
+    "cornerPhoto": {
+      "title": "北航 · 十二馆东北角及十三馆东立面",
+      "url": "https://imagepphcloud.thepaper.cn/pph/image/69/212/99.jpg",
+      "date": "2020-05-26",
+      "observation": "转角门前为浅色硬质地面，石阶两侧边墙有坡度，右边玻璃墙还有一道窄门。面向路口的立面可见机箱组、横向突檐、低绿篱和部分打开的窗。"
+    },
+    "weimin": {
+      "title": "时光航迹 · 为民楼正面",
+      "url": "https://timecampus.asia/assets/G114%E7%AC%AC%E5%8D%81%E5%9B%9B%E9%A6%86_001-Cbuj9Xtm.jpg",
+      "observation": "门厅正面有浅色金属立体字、蓝色玻璃防撞带、并排灯具和两盆羽状叶植物。照片无明确拍摄日期。"
+    },
+    "facade": {
+      "title": "北航 · 为民楼东南向斜拍",
+      "url": "https://imagepphcloud.thepaper.cn/pph/image/69/212/102.jpg",
+      "date": "2020-05-26",
+      "observation": "斜向视角可见挑出的浅色石带、金属楼名笔画厚度和雨棚的吊杆。"
+    },
+    "panorama": {
+      "title": "北航招生办 · 新主楼楼顶 B、C 的校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "observation": "内院低屋面上可见矮而浅的白色斜面顶光窗，和为民楼较高内立面、十五馆上部三排横窗的关系清晰。"
+    },
+    "aerial": {
+      "title": "Esri World Imagery · 学院路校区冬季影像",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "2026-01-11",
+      "observation": "沿用项目内此前配准的 WV02 影像。屋盖上的方形亮点为八排，西北边缘有明显阴影，原始地面分辨率约 0.5 米。"
+    },
+    "westPoint": {
+      "title": "OpenStreetMap · 十五馆西侧",
+      "url": "https://www.openstreetmap.org/node/12674461578",
+      "observation": "开放地图将入口点标在西面，与校图横向支路位置近似。没有看清门扇的实拍，未认定门形和开放状态。© OpenStreetMap contributors，ODbL。"
+    },
+    "eastPoint": {
+      "title": "OpenStreetMap · 十三馆东侧",
+      "url": "https://www.openstreetmap.org/node/12674461580",
+      "observation": "地图点位位于东墙中段。校方侧照可见窗带在这一带中断，但没有清楚门扇，因此仅表示灰色开间及门前铺装。© OpenStreetMap contributors，ODbL。"
+    },
+    "southPoint": {
+      "title": "OpenStreetMap · 为民楼南门",
+      "url": "https://www.openstreetmap.org/node/12674461579",
+      "observation": "位置在南面向外挑出的主门厅，与正面实拍和校图位置一致。© OpenStreetMap contributors，ODbL。"
+    },
+    "street": {
+      "title": "OpenStreetMap · 为民楼以南的东西向道路",
+      "url": "https://www.openstreetmap.org/way/103562940",
+      "observation": "用校图和开放地图核对走向。西端接原道路和十六馆铺装，东端接科技园路。© OpenStreetMap contributors，ODbL。"
+    },
+    "westWalk": {
+      "title": "OpenStreetMap · 十五馆与十六馆之间的步道",
+      "url": "https://www.openstreetmap.org/way/1368519381",
+      "observation": "南北向步道连接组团南北两侧道路。横向接头参照校图。© OpenStreetMap contributors，ODbL。"
+    }
+  },
+  "views": [
+    {
+      "id": "G112",
+      "key": "corner",
+      "title": "十二馆转角门厅",
+      "source": "campus",
+      "target": [
+        240.72,
+        3.691,
+        250.82
+      ],
+      "eye": [
+        251.066,
+        2.818,
+        242.12
+      ],
+      "fov": 52,
+      "aspect": 1.31,
+      "description": "面向东北角的玻璃门在折线雨篷下。门前有四级台阶，台阶两边的石墙沿坡向下收。"
+    },
+    {
+      "id": "G113",
+      "key": "east",
+      "title": "十三馆临街窗带",
+      "source": "cornerPhoto",
+      "target": [
+        243.46,
+        4.856,
+        296.022
+      ],
+      "eye": [
+        258.94,
+        2.616,
+        287.41
+      ],
+      "fov": 52,
+      "aspect": 1.28,
+      "description": "东立面绿色窗带间露出几组浅色机箱。底层一段窗带被灰色开间打断，照片没有显示这里能否通行。"
+    },
+    {
+      "id": "G114",
+      "key": "weimin",
+      "title": "为民楼南门近景",
+      "source": "weimin",
+      "target": [
+        194,
+        4.47,
+        350.878
+      ],
+      "eye": [
+        191.23,
+        2.05,
+        366.13
+      ],
+      "fov": 52,
+      "aspect": 1.34,
+      "description": "三枚金属字向外凸起，下方是斜拉雨篷和带蓝色防撞条的玻璃门。门外的两盆羽状叶植物参考存档照片。"
+    },
+    {
+      "id": "G115",
+      "key": "west",
+      "title": "十五馆西侧步道",
+      "source": "westWalk",
+      "target": [
+        137.446,
+        1.84,
+        294.66
+      ],
+      "eye": [
+        136.142,
+        5.431,
+        309.041
+      ],
+      "fov": 49,
+      "aspect": 1.21,
+      "description": "从为民楼西侧沿南北步道往北，十五馆在右手边，十六馆在左手边。支路方位按校图估计。"
+    },
+    {
+      "id": "东南附属建筑-03",
+      "key": "roof",
+      "title": "中央采光顶全貌",
+      "source": "aerial",
+      "target": [
+        193.45,
+        10.601,
+        292.73
+      ],
+      "eye": [
+        191.925,
+        76.524,
+        314.644
+      ],
+      "fov": 60,
+      "aspect": 1.22,
+      "description": "四周楼翼围住的低屋面上有 44 组方形天窗，五个和六个交错排列。第四排和第六排以南的间隔较宽。"
+    },
+    {
+      "id": "东南附属建筑-03",
+      "key": "roof-detail",
+      "title": "采光窗坡面",
+      "source": "panorama",
+      "target": [
+        190.434,
+        11.01,
+        291.679
+      ],
+      "eye": [
+        197.513,
+        14.928,
+        296.607
+      ],
+      "fov": 52,
+      "aspect": 1.2,
+      "description": "浅色方框从深色屋面上抬起，四片低斜面向天窗中央收拢。外框、收边和坡高按照片可见比例估计。"
+    }
+  ],
+  "limits": [
+    "十二馆东北角与十四馆南门有可识别实拍。十三馆东侧和十五馆西侧只确认外部方位，未推断入口权限或内部路线。",
+    "没有对未核实的十二馆北墙入口点另开新门，也没有用十四馆立面套用十五馆外墙。",
+    "保留原有主体、檐线、玻璃墙、门洞和通道。雨篷、窗扇、盆栽和护柱细节按可见比例估计。",
+    "花草、摆件、临时交通标识和开启窗扇会随时变化。参考照片与影像均未嵌入网页。"
+  ]
+}

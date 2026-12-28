@@ -1,0 +1,417 @@
+{
+  "campus": "shahe",
+  "coordinates": "沿用原模型局部米制坐标。平面依次为 x、z，y 轴竖直向上。各项数值保留生成精度，非实地放样坐标。",
+  "sources": {
+    "SH-26": {
+      "title": "北航沙河校区平面图",
+      "date": "2026-10-13（图像文件名）",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "observation": "10 公寓南、东两条缺失车道及交叉口，公寓庭院折角环路、八号楼南面条形花坛、11 公寓南面入口接路，东区食堂以东的生活 14 区。",
+      "image": "https://www.buaa.edu.cn/images/sh20261013.jpg",
+      "sha256": "950dfaa23c7fe1ef69e84b13c3f305932a6007b0c919f0774ddeaf4f36be9412",
+      "pixelToXZ": [
+        [
+          0.2016207885,
+          0.0005917932
+        ],
+        [
+          -9.60485e-05,
+          0.2009845383
+        ],
+        [
+          -754.8085336573,
+          -709.8441280756
+        ]
+      ]
+    },
+    "SH-10": {
+      "title": "北航总务部 · 学生10公寓及八号楼项目",
+      "date": "2022-09-20",
+      "url": "https://zwb.buaa.edu.cn/info/1358/3964.htm",
+      "observation": "竣工项目明确学生10公寓地上10层、八号楼地上13层。东西关系用左图校验，右图占满东侧外墙，可数开间与楼层。",
+      "image": {
+        "url": "https://zwb.buaa.edu.cn/__local/C/75/36/E37FFFC4FEED5BBC83A1F25A8D2_376E353B_13708A.png",
+        "size": [
+          1268,
+          424
+        ],
+        "sha256": "5e75d8a9ed0d789b40bdcca87960d51250fa1cb475a72a7a9e5232d45d5bf908"
+      }
+    },
+    "SH-WEST": {
+      "title": "北航新闻网 · 建设现场与西区实景",
+      "date": "2022-06-26",
+      "url": "https://news.buaa.edu.cn/info/1004/56500.htm",
+      "observation": "两幅照片分别显示10公寓与八号楼、11公寓与食堂。10公寓照片拍摄于施工后期，最终铺地还参考同年竣工图和后期影像。",
+      "images": [
+        {
+          "image": 4,
+          "url": "https://news.buaa.edu.cn/__local/2/A9/2B/A9348553C453095865F48C616E5_266863E6_17D792.png",
+          "sha256": "7f90005f9ebc68d16af6dd55a8f74b71d783a1e3b54e162a015564a6b7b6a803",
+          "observation": "10公寓两翼小门、玻璃梯间、八号楼南门长挑篷。"
+        },
+        {
+          "image": 5,
+          "url": "https://news.buaa.edu.cn/__local/6/63/5C/2B9F4D74808070C296222931940_B273142E_15EA4B.png",
+          "sha256": "435d995895f0bb1349a0b2c427799410a42d9542210655554f9b44c71139a03a",
+          "observation": "11公寓南向成对窗组、檐下入口、东端门与短路。"
+        }
+      ]
+    },
+    "NTH": {
+      "title": "北航总务部 · 留学生公寓及会议中心项目介绍",
+      "date": "页面署 2021-05-06，正文含后续进度",
+      "url": "https://zwb.buaa.edu.cn/info/1250/3496.htm",
+      "observation": "南侧长楼位于食堂北面，朝南窗组以及东端窄竖向玻璃带可辨。",
+      "images": [
+        {
+          "image": 1,
+          "url": "https://zwb.buaa.edu.cn/__local/4/EA/15/58937D1BE6EAD99606E7264ECC7_8A51A5F5_1C276E.png",
+          "sha256": "db8c27ce08e013222a159143fd689abcee3f7c0e6c9a010c48a1f0a43d919c3c",
+          "observation": "自东南俯视11公寓及会议中心。"
+        }
+      ]
+    },
+    "SH-D10-JAN": {
+      "title": "Esri World Imagery · Vantor · 10公寓、八号楼及工地北缘",
+      "date": "2026-01-12",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.25793875%2C40.15111044%2C116.26099450%2C40.15344605&bboxSR=4326&imageSR=3857&size=867%2C867&format=jpg&f=image",
+      "observation": "食堂西侧车行线向南延伸到10公寓东侧，南边横路位于现有围挡北侧。庭院主环东段带斜角，八号楼广场外围有西南向折线。",
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.2594666%2C40.1522782&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=json",
+      "sha256": "4952aecee9a9bc1d2d54360c2c91c944299da43a7b30f43e5f6489ddf0db6e31",
+      "centreXZ": [
+        -382.0,
+        -127.0
+      ],
+      "pixels": 867,
+      "sourceResolutionM": 0.34,
+      "statedHorizontalAccuracyM": 8.47
+    },
+    "SH-COL-JAN": {
+      "title": "Esri World Imagery · Vantor · 东侧校界",
+      "date": "2026-01-12",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26808777%2C40.15405843%2C116.27025038%2C40.15571132&bboxSR=4326&imageSR=3857&size=613%2C613&format=jpg&f=image",
+      "observation": "当期有南北向铺场和狭长屋盖，但无法确认与十月平面图一样的全长屋顶，更不能从空照识别取件柜。",
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.2691691%2C40.1548849&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=json",
+      "sha256": "5db8eac04fe2da54e8722ba875da3f61e0fa7ff8e42e14d5c4087a8b048bbce5",
+      "centreXZ": [
+        485.0,
+        -143.0
+      ],
+      "pixels": 613,
+      "sourceResolutionM": 0.34,
+      "statedHorizontalAccuracyM": 8.47
+    },
+    "SH3.COURT": {
+      "title": "Esri World Imagery · Vantor · 北区会议中心庭院",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.25872129%2C40.15381858%2C116.26136579%2C40.15583978&bboxSR=4326&imageSR=3857&size=750%2C750&format=jpg&f=image",
+      "date": "2026-01-12",
+      "observation": "七层楼组围合的中央区域低于周边走廊，东侧能看出弧形草地、圆形采光顶和狭长入廊。约225米见方。源分辨率 0.34 米，采样间距 0.30 米，标称水平精度 8.47 米。同日底图裁取，不能作为新日期的复核。",
+      "sha256": "175cca0d85faf550f9f884c2284505af87f63bf7a7e136a6d48087bf12c39f54"
+    },
+    "SH3.YY": {
+      "title": "北航新闻网 · 关于调整沙河校区停电时间的通知",
+      "url": "https://news.buaa.edu.cn/info/1010/69588.htm",
+      "date": "2026-08-11",
+      "observation": "校方使用一至十号实验楼、科研一至四号楼、学生一至十一公寓、东区综合楼、校医院、东区快递站、咏曼剧场等不同名称。仅用于核对名称，不据此增建独栋。"
+    },
+    "SH3.YD8": {
+      "title": "2026 新生攻略 · 沙河快递服务",
+      "url": "https://www.sohu.com/a/1066580413_121124024",
+      "date": "2026-08-23",
+      "observation": "新生攻略文字称东区食堂北侧，后于它的十月校图画在食堂东侧。文字方位不用于覆盖较新的校图。"
+    }
+  },
+  "findings": [
+    {
+      "ids": [
+        "SS210"
+      ],
+      "title": "东翼立面与朝南的公寓庭院",
+      "sources": [
+        "SH-10",
+        "SH-WEST",
+        "SH-26",
+        "SH-D10-JAN"
+      ],
+      "observed": "竣工组照右侧正立面和六月东南角照片能互认。从南向北依次是三组普通横窗、赭色凹口、通高暗蓝梯间、另一处赭色凹口、一组横窗、窄玻璃缝和带楼号的浅色实墙。原面为九组等距重复窗。照片还能看到两翼南端小门、短雨篷以及庭院中的折角环路。",
+      "measurements": {
+        "projectPhoto": [
+          1268,
+          424
+        ],
+        "eastFaceX": -356.1,
+        "baysMeasuredSouthToNorth_m": [
+          [
+            1.132,
+            6.934
+          ],
+          [
+            8.124,
+            13.847
+          ],
+          [
+            14.952,
+            20.548
+          ],
+          [
+            21.291,
+            25.684
+          ],
+          [
+            26.22,
+            30.683
+          ],
+          [
+            31.193,
+            35.682
+          ],
+          [
+            36.743,
+            42.375
+          ]
+        ],
+        "faceSouthZ": -105.5,
+        "slitFromSouth": 43.414,
+        "southDoorsX": [
+          -450.5,
+          -361.2
+        ],
+        "mainDoorXZ": [
+          -405.85,
+          -142.48
+        ],
+        "approxLoopBounds": [
+          -421.2,
+          -123.4,
+          -392.7,
+          -104.2
+        ]
+      },
+      "change": "保留楼体、屋顶、旧小檐与其余朝向。仅换东面九等分窗格，沿十层排窗和设备屏板。门厅及端门加门框、把手，南端短路接横街。院内环路改为东北角斜折的闭合步道，在西、东两侧连向入户铺地。南、北两片绿地按照片补树、矮篱与弯臂灯。",
+      "limit": "照片分组和大体材质可复核，窗框尺寸、五金、灯杆间距、植栽及草地分界为近似。旧门片和短雨篷原本存在，改动重点是细部与进出铺面。未据同一张照片推改西翼立面。"
+    },
+    {
+      "ids": [
+        "SS210",
+        "L208"
+      ],
+      "title": "补齐八号楼与公寓间道路及南侧横街",
+      "sources": [
+        "SH-26",
+        "SH-10",
+        "SH-D10-JAN"
+      ],
+      "observed": "10公寓东侧从西食堂沿线向南延续，南边横路接西侧环路和东侧斜向车行道。原模型在八号楼至五至七号楼工地之间漏掉这两段，现有围挡上缘在 z=-94.0。",
+      "measurements": {
+        "planNorthSouthRoadCenters": [
+          [
+            -339.415,
+            -180
+          ],
+          [
+            -339.735,
+            -150
+          ],
+          [
+            -339.955,
+            -111
+          ]
+        ],
+        "planSouthStreetRangeAtX406": [
+          -97.83,
+          -92.6
+        ],
+        "modeledSouthStreetZ": -97.71,
+        "modeledSouthStreetWidth": 5.272,
+        "westEnd": -468.23,
+        "eastEnd": -301.716,
+        "nearestRetainedFenceZ": -94.11
+      },
+      "change": "纵路接前一批西食堂路，自北向南收窄至约 4.57 米。横街中心较校图局部读数北移约 2.5 米以保留原有施工围挡。开三条既有路缘的接入处，保留其余路段。八号楼南面沿照片和校图补长平台、四块条形花坛、向西及西南的步行道。",
+      "limit": "局部位移以原有围挡净空为约束。交通方向、通行许可与施工进度尚未核实，未穿越围挡增设工地通道。"
+    },
+    {
+      "ids": [
+        "NORTH-COMPLEX"
+      ],
+      "title": "学生11公寓临食堂南面和东端",
+      "sources": [
+        "SH-WEST",
+        "NTH",
+        "SH3.COURT",
+        "SH-26"
+      ],
+      "observed": "高位实拍显示南面每排约 16 跨，开窗成对，深色竖向格片位于组间。东侧窄玻璃下方有独立小门及浅色小檐。南门长挑檐位于楼体偏东一侧，地面靠近条形花池，东端小门有横穿草地的短路。",
+      "measurements": {
+        "southWindowGroups": 8,
+        "nominalWindowsPerRow": 16,
+        "southPortalXZ": [
+          -271.733,
+          -322.4
+        ],
+        "eastDoorXZ": [
+          -249.9,
+          -330.034
+        ],
+        "walkEastX": [
+          -235.325,
+          -230.649
+        ],
+        "northernWalkZ": [
+          -352.169,
+          -347.577
+        ]
+      },
+      "change": "调整南面开窗、组间百叶与七层窗带，补南门挑檐、东端小门、东路和北侧接路。西边原门、北面原门、屋顶板组、下沉草坪、会议中心及酒店未重做。",
+      "limit": "入口与路径位置有照片和校图支持。门扇和收边按同楼尺度建模，部分朝向被树冠遮挡。与南面的10公寓及西区食堂六处独立院口分别记录。"
+    },
+    {
+      "ids": [
+        "SH-DELIVERY-EAST"
+      ],
+      "title": "东区快递服务中心临路场地",
+      "sources": [
+        "SH-26",
+        "SH-COL-JAN",
+        "SH3.YY",
+        "SH3.YD8"
+      ],
+      "observed": "校方八月通知使用东区快递站这一名称，八月攻略写食堂北侧。十月校图则标在东区食堂东侧。年初卫星图在此能辨出狭长铺场，不能确认同形同尺寸的顶盖。",
+      "measurements": {
+        "campusMapEastWestBoundsAtZ107": [
+          481.65,
+          501.0
+        ],
+        "approxNorthSouthBounds": [
+          -184.63,
+          -106.45
+        ],
+        "preservedChargingShelterNorthZ": -104.474
+      },
+      "change": "保留既有示意棚，在标定区域增加临路铺装和细缝，西缘沿原行车路缘收边。与南侧充电棚留出间隔，保留原位置示意说明。",
+      "limit": "新址清晰门头、取件柜、屋顶材质和具体投入使用日期未核实。不把早期留学生手册的旧址照片挪作此处立面依据。"
+    }
+  ],
+  "catalogNote": "10公寓东面按竣工照改成七个主要开间和北端窄缝，补两端门口、庭院折角环路和八号楼门前铺装。11公寓南面成对开窗，南门偏东，东端另有小门。东区快递中心仍为位置示意。",
+  "checks": {
+    "moduleSha256": "cd5621546c751f2239586781f4abd305ac1390307bf413796b4349846509e6e6",
+    "localBounds": [
+      [
+        -477.0,
+        -192.0,
+        -270.0,
+        -87.0
+      ],
+      [
+        -333.0,
+        -358.0,
+        -211.0,
+        -302.0
+      ],
+      [
+        452.0,
+        -196.0,
+        510.0,
+        -88.0
+      ]
+    ],
+    "entryRecords": 7,
+    "originalTrianglesRemoved": 3194,
+    "addedStaticTriangles": 10417,
+    "smallestDoubleArea": 3.408035263419151e-05,
+    "axisAlignedCoplanarOverlaps": [
+      0,
+      0,
+      0
+    ],
+    "entryCentralHits": {
+      "refine-sh-10-east": [
+        -355.877,
+        12.337,
+        -132.855
+      ],
+      "refine-sh-10-court": [
+        -404.846,
+        0.143,
+        -136.379
+      ],
+      "refine-sh-10-tip": [
+        -361.234,
+        2.072,
+        -105.248
+      ],
+      "refine-sh-service-south": [
+        -310.571,
+        2.284,
+        -160.727
+      ],
+      "refine-sh-11-south": [
+        -271.971,
+        2.388,
+        -322.185
+      ],
+      "refine-sh-11-east": [
+        -249.592,
+        2.492,
+        -330.019
+      ],
+      "refine-sh-east-collection": [
+        489.574,
+        4.665,
+        -131.938
+      ]
+    },
+    "pedestrianAndLaneSamples": {
+      "h": [
+        869,
+        0.1027,
+        0.1375
+      ],
+      "v": [
+        430,
+        0.1022,
+        0.128
+      ],
+      "front": [
+        163,
+        0.123,
+        0.26
+      ],
+      "sidegate": [
+        45,
+        0.128,
+        0.2085
+      ],
+      "main": [
+        73,
+        0.143,
+        0.36
+      ],
+      "d11east": [
+        110,
+        0.15,
+        0.1945
+      ],
+      "d11lane": [
+        199,
+        0.15,
+        0.15
+      ],
+      "dorm11": [
+        65,
+        0.15,
+        0.15
+      ]
+    },
+    "addedInstances": {
+      "Privet": 49,
+      "Braced sapling": 16,
+      "Residence curved arm light": 5
+    },
+    "scope": "低优先级单线程局部几何核验。调用在先的西食堂道路及现有充电棚模块，核对四处旧楼与场地。未在此环节作整站构建或浏览器渲染。",
+    "overlapMethod": "分别比较三个包围区内新增面之间、新增面与保留面之间的轴对齐同向共面三角形，重叠面积阈值 0.0006 平方米。未穷举斜面碰撞。",
+    "samples": "各项依次为采样数、最低和最高相对标高。h 为横街，v 为东侧纵路，front 为八号楼门前，sidegate 为10公寓东翼端门，main 为10公寓门厅，d11east 为11公寓东门短路，d11lane 为旁边纵向步道，dorm11 为11公寓南门。",
+    "entryMethod": "包含原树木与新放置物件的中央视线穿透检查。七个观察方向分别命中窗口、入口、院内和快递点原示意棚，不替代手机实景渲染。"
+  }
+}

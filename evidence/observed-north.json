@@ -1,0 +1,252 @@
+{
+  "campus": "xueyuan",
+  "subject": "北部楼群、原第三馆周边及校友之家西侧庭院",
+  "model": "V5",
+  "module": "tools/observed_north.py",
+  "baseGlbSha256": "1fb777de732145310c5b49efffa5767398e70433d0b3e7cf75ce2733308e0a8f",
+  "mapping": "沿用 V5 校园模型的局部米制坐标。X 近似向东，Z 近似向南，Y 向上。照片用于辨识外形和相对位置，不提供厘米级或米级定位精度。",
+  "photos": [
+    {
+      "title": "中湾智地物业 · 柏彥大厦",
+      "page": "https://zhongwan.buaa.edu.cn/info/1017/1166.htm",
+      "frames": [
+        {
+          "url": "https://zhongwan.buaa.edu.cn/__local/F/9D/6D/48E9EE20A790D15A528AA48264B_42A9D5F0_A1CD.jpg",
+          "size": [
+            600,
+            320
+          ],
+          "sha256": "9683a194e3358403cb6650d4fa2e69754aa4af05a6dd4fd07b4480e8b6f07bdc",
+          "read": "蓝灰色玻璃、顶部竖肋、转角和有窄窗的端墙。"
+        }
+      ]
+    },
+    {
+      "title": "柏彦大厦街景与大堂 · 办公网转锦鲤找房",
+      "page": "https://www.bangongwang.cn/building/12570.html",
+      "frames": [
+        {
+          "url": "https://www.jinlizhaofang.com/wp-content/uploads/2023/07/20230713110857430.jpg",
+          "size": [
+            1858,
+            1238
+          ],
+          "sha256": "a078c464346c17a4220d2c9f16b3790491be669e01720b5c9fbd94f6a14f53ac",
+          "read": "从北四环可同时看到错台弧顶的柏彦和远处的世宁。"
+        },
+        {
+          "url": "https://www.jinlizhaofang.com/wp-content/uploads/2023/07/20230713110858506.jpg",
+          "size": [
+            1560,
+            1042
+          ],
+          "sha256": "7ba78a454845a54484a469ba54d7970111ae9d857b3b0c7eafb3703dd8b6ec3e",
+          "read": "弧形踏步通向金属框旋转门与两侧平开门。"
+        }
+      ]
+    },
+    {
+      "title": "中湾智地物业 · 世宁大厦",
+      "page": "https://zhongwan.buaa.edu.cn/info/1017/1176.htm",
+      "frames": [
+        {
+          "url": "https://zhongwan.buaa.edu.cn/__local/4/29/3B/BA7A8A67DBD929734F47221B58A_6D2A9D01_12CB2.jpeg",
+          "size": [
+            600,
+            320
+          ],
+          "sha256": "e29b4b3b2221147cd0e58936e9f14abcffcef47e22ed0b523152b7f328951e35",
+          "read": "两列凹廊与竖排北航世宁，楼面银灰横带。物业正文确认地上22层。"
+        }
+      ]
+    },
+    {
+      "title": "世宁大厦 - 欢迎访问",
+      "page": "https://www.shiningdasha.cn/",
+      "frames": [
+        {
+          "url": "https://www.shiningdasha.cn/images/w1.jpg",
+          "size": [
+            2000,
+            1333
+          ],
+          "sha256": "a86c5c46b095b985b882e920895667375502b4b3649973b06c1531c661a5a28f",
+          "read": "西北转角两排凹入的露台，横带越过转角。"
+        },
+        {
+          "url": "https://www.shiningdasha.cn/images/w2.jpg",
+          "size": [
+            2000,
+            1333
+          ],
+          "sha256": "2657fcd13b8e538b7e621db66a8ac93d4abcd21792b28cea57c81a859a14d203",
+          "read": "东北侧圆弧玻璃面、深色竖缝与高位通长玻璃。背景可对照柏彦的端墙和弧顶。"
+        },
+        {
+          "url": "https://www.shiningdasha.cn/images/r1.jpg",
+          "size": [
+            2000,
+            1333
+          ],
+          "sha256": "9a48fa000880bc281e6e6ef824941c2a0e83486d3d5972a5a8cb4380b9cea09c",
+          "read": "入口雨篷的水平栏杆和首层退进位置，远处为柏彦。"
+        }
+      ]
+    },
+    {
+      "title": "北航总务部 · 原第三馆及周边环境改造工程项目介绍",
+      "page": "https://zwb.buaa.edu.cn/info/1290/3245.htm",
+      "frames": [
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/B/56/D3/9ABDDABD525E31F60234B810468_AACB81AC_33E59.jpg",
+          "size": [
+            1152,
+            768
+          ],
+          "sha256": "f22369af6845f762880cbba888cc344571b56991a9459f84afa18ffaa4336193",
+          "read": "中央车道、调头箭头、植草砖车位、撑木与树池交替。"
+        },
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/5/C5/09/425E5F12FD9C33FF061F6919F88_5CED9B48_3BF1B.jpg",
+          "size": [
+            1152,
+            768
+          ],
+          "sha256": "c8b1f97486a9e6611158b53853c89c04bc2de718ebe154e971fe11c2f7b75545",
+          "read": "北侧小路沿树带曲折。"
+        },
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/7/87/94/4E66E85B3B30BCC17BCEAC8EFF9_0BF5629A_3E0EF.jpg",
+          "size": [
+            1152,
+            768
+          ],
+          "sha256": "928335a1a5eb7ec9e238bb2ea762fac0f99366f869f4967af8fb5d348e4bbb82",
+          "read": "中间绿篱、较粗的乔木和平行道路。"
+        },
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/6/D8/FA/8CE9D23FE8EC1DBED0BEE522828_E8508A7E_3A134.jpg",
+          "size": [
+            1152,
+            768
+          ],
+          "sha256": "20033b027983c8e3179206981f8917f0218f4b0bc56a6bf72ee340850f6913bf",
+          "read": "南侧路径靠近深色围栏。"
+        },
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/A/8D/B2/4342ABFA62A7FF5329AD69FE84F_38AB38B4_35396.jpg",
+          "size": [
+            1268,
+            696
+          ],
+          "sha256": "3d96af2cb789b87c35e0a0ddf2263dcebde08ae0944460d15a6408faa9517ab2",
+          "read": "木格栅连到浅色墙面，侧边有长椅。"
+        },
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/C/66/8C/95BC7E4D8CBFFCB1A9E4A6B4387_3129B2F0_2482B.jpg",
+          "size": [
+            1152,
+            768
+          ],
+          "sha256": "33642605d9a8f6b3c2d4b4a8541aade60347f5847550b10d216d48d8495934f6",
+          "read": "低檐、管线、蓝牌和窄窗。项目给出东附楼187平方米。"
+        }
+      ]
+    },
+    {
+      "title": "北航总务部 · 校友之家外立面",
+      "page": "https://zwb.buaa.edu.cn/info/1361/3983.htm",
+      "frames": [
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/0/FF/10/7C8A488B1AC6137258FF752C764_6C1653EB_D0611.png",
+          "size": [
+            864,
+            755
+          ],
+          "sha256": "73d56ccf468f659a6dd1a271b13d2044aa2460bac40e7aa4990b68727efeaa18",
+          "read": "南部五组拱券和东端单券，与低区分开处理。"
+        }
+      ]
+    },
+    {
+      "title": "“母校情谊聚友园”——校友之家项目介绍-北京航空航天大学总务部",
+      "page": "https://zwb.buaa.edu.cn/info/1361/3983.htm",
+      "frames": [
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/4/64/81/E69248062CFB93B8E6D7F180934_F5C11221_CDB45.png",
+          "size": [
+            862,
+            542
+          ],
+          "sha256": "9291e3d3ec2d2f0a77698cd5ee9f0733e5928fe7eebb57d91a51ca98b42081e0",
+          "read": "低区屋面铺板，遮阳伞和座椅，可见玻璃栏杆。"
+        },
+        {
+          "url": "https://zwb.buaa.edu.cn/__local/B/4B/97/1B9FD3643AF12639EF657FECFFC_749DD367_14117C.png",
+          "size": [
+            1024,
+            470
+          ],
+          "sha256": "e024c46513c670a182aa3f5c015258959f1cf495751cc4a0a08267df18e49446",
+          "read": "友园正面为三组高窗和西侧门廊，上方为露台。中间有分层喷泉与灌木。"
+        }
+      ]
+    }
+  ],
+  "survey": [
+    {
+      "title": "北京航空航天大学 学院路校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/xylxq.htm"
+    },
+    {
+      "title": "Esri World Imagery · Vantor Vivid Advanced · WV02",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "imageDate": 20260111,
+      "accuracyMetres": 8.47,
+      "vendor": "Vantor"
+    },
+    {
+      "title": "OpenStreetMap contributors · 学院路校区",
+      "url": "https://www.openstreetmap.org/#map=17/39.98016/116.34096"
+    }
+  ],
+  "changes": [
+    {
+      "objects": [
+        "KJ101",
+        "KJ102"
+      ],
+      "work": "保留两楼基底相对位置，按校图区分柏彦端翼与横向进退。面对北四环的冠部分段成弧。世宁楼角的水平缝连续，北侧与东侧玻璃在圆弧处相接，西北和东南角退入为内廊。",
+      "retiredTriangles": [
+        1700,
+        2103
+      ]
+    },
+    {
+      "objects": [
+        "G103"
+      ],
+      "work": "把五券南立面与东端移入较高的楼段，西侧低区按竣工图补另三组门窗。露台在低区屋面，友园喷泉在西门外。高低区按影像辨认的两片屋顶拟合。",
+      "highWidthScale": 0.708,
+      "oldMaterialCounts": {
+        "59": 10032,
+        "60": 488,
+        "61": 10
+      }
+    },
+    {
+      "objects": [
+        "XY-N-BY",
+        "XY-NORTH-GARDEN"
+      ],
+      "work": "保留西侧平房组，依据校方改造照片补单层东附楼、庭廊与三条绿带。以2022年校友之家外观和2026年冬季航片为依据保留东端的校友之家。",
+      "parking": "52 个为工程公布的总数。两排各26个、车位宽度与调头线位置为示意。"
+    }
+  ],
+  "limits": [
+    "两座大厦顶高度、设备、柱网、入口方向及雨棚尺寸综合现状照片和既有模型估计。柏彦层数不填实测值。",
+    "东附楼只是平房组的一部分。西侧木廊、树位、喷泉与座椅没有实测定位。",
+    "多期资料同时出现第三馆拆除和北配楼改建。保留可在较晚校图、航片和校友之家竣工照相互印证的建筑。"
+  ],
+  "distribution": "只保存已阅读照片的来源、尺寸、文件摘要和观察记录。原图不进入站点或交付压缩包。"
+}

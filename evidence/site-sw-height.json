@@ -1,0 +1,539 @@
+{
+  "sources": {
+    "aerial": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.25994237%2C40.14728441%2C116.26380886%2C40.15023985&bboxSR=4326&imageSR=3857&size=1097%2C1097&format=jpg&f=image",
+    "aerial_metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.25994237%2C40.14728441%2C116.26380886%2C40.15023985&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+    "feature": {
+      "OBJECTID": 4975502,
+      "SRC_DATE": 20260112,
+      "SRC_RES": 0.34,
+      "SRC_ACC": 8.47,
+      "SAMP_RES": 0.3,
+      "SRC_DESC": "LG02",
+      "MinMapLevel": 12,
+      "MaxMapLevel": 19,
+      "NICE_NAME": "Vivid Advanced",
+      "DrawOrder": 80,
+      "SRC_DATE2": 1768176000000,
+      "NICE_DESC": "Vantor",
+      "Shape_Length": 178781.7662543179,
+      "Shape_Area": 762705492.5,
+      "BlockName": "DYNAMIC_ESRI_Beijing_26Q1",
+      "ReleaseName": "Raster Basemaps 2026.R06"
+    },
+    "ref45": "https://zwb.buaa.edu.cn/info/1398/4253.htm",
+    "oblique": "survey3/v5-intro/swphotos/p2.jpg",
+    "obliqueSha256": "f6000b302d6a3871d6920c89983d33363ca12093d392c3faf25e21af56ea2faf",
+    "matrix_labwest": [
+      [
+        0.282376,
+        -0.09270695,
+        -414.033473925
+      ],
+      [
+        0.09380295,
+        0.28341316,
+        100.096963665
+      ]
+    ],
+    "matrix_westnew": [
+      [
+        0.282376,
+        -0.09270695,
+        -492.74977525
+      ],
+      [
+        0.09380295,
+        0.28341316,
+        -124.21574655
+      ]
+    ]
+  },
+  "method": "仅作模型尺度核验。正射图和倾斜照片分别读数，两张配准图使用同一影像片和日期。取北向灰度突变，必要时以整段等宽影边确认。以公开45米科研楼的相对投影和太阳几何校验有效长高比，再由斜照复核。",
+  "shadow_check": {
+    "day": 12,
+    "declination_deg": -21.77,
+    "assumed_image_parallax_per_height": [
+      [
+        -0.1,
+        0.19
+      ],
+      [
+        -0.133,
+        0.24
+      ]
+    ],
+    "apparent_dx_per_north": [
+      0.055,
+      0.115
+    ],
+    "physical_ratio_range": [
+      2.162,
+      2.301
+    ],
+    "control_ratio": 2.261,
+    "working_ratio": 2.23,
+    "sensitivity_ratio": [
+      2.1,
+      2.4
+    ],
+    "measurements": {
+      "school3-control": {
+        "source": "westnew",
+        "x_interval": [
+          -396,
+          -390
+        ],
+        "z_interval": [
+          130,
+          243
+        ],
+        "bands": [
+          [
+            135,
+            137,
+            -1
+          ],
+          [
+            237,
+            239.5,
+            1
+          ]
+        ],
+        "edges": [
+          [
+            136.125,
+            -20.5
+          ],
+          [
+            237.875,
+            10.5
+          ]
+        ],
+        "projected_z_span": 101.75,
+        "interpretation": "45m；科研3号主楼北侧阴影落在可能有下沉的院中，庭院植被亦影响灰度；取主檐约238~239，非其后凸起的屋面设备层。"
+      },
+      "JK214_N": {
+        "source": "labwest",
+        "x_interval": [
+          -263,
+          -199
+        ],
+        "z_interval": [
+          283,
+          337
+        ],
+        "bands": [
+          [
+            291,
+            297,
+            -1
+          ],
+          [
+            331,
+            335,
+            1
+          ]
+        ],
+        "edges": [
+          [
+            294.125,
+            -19.0
+          ],
+          [
+            334.125,
+            28.0
+          ]
+        ],
+        "projected_z_span": 40.0,
+        "interpretation": "北横翼；道路上的连续直线影边清楚。",
+        "nominal_shadow_height": 17.94,
+        "sensitivity": [
+          16.0,
+          19.8
+        ]
+      },
+      "JK214_SE": {
+        "source": "labwest",
+        "x_interval": [
+          -190,
+          -173
+        ],
+        "z_interval": [
+          311,
+          394
+        ],
+        "bands": [
+          [
+            327,
+            332,
+            -1
+          ],
+          [
+            370,
+            374,
+            1
+          ]
+        ],
+        "edges": [
+          [
+            329.875,
+            -21.5
+          ],
+          [
+            372.375,
+            37.5
+          ]
+        ],
+        "projected_z_span": 42.5,
+        "interpretation": "东南横翼东端；该区位于北横翼范围以外，两个影子可分。",
+        "nominal_shadow_height": 19.06,
+        "sensitivity": [
+          17.1,
+          21.0
+        ]
+      },
+      "JK215_E": {
+        "source": "labwest",
+        "x_interval": [
+          -326,
+          -309
+        ],
+        "z_interval": [
+          278,
+          315
+        ],
+        "bands": [
+          [
+            284,
+            288,
+            -1
+          ],
+          [
+            307,
+            310,
+            1
+          ]
+        ],
+        "edges": [
+          [
+            285.625,
+            -12.5
+          ],
+          [
+            308.125,
+            56.5
+          ]
+        ],
+        "projected_z_span": 22.5,
+        "interpretation": "东翼北端；北侧草地上有宽约21m直角矩形阴影，与该翼等宽。",
+        "nominal_shadow_height": 10.09,
+        "sensitivity": [
+          8.8,
+          11.4
+        ]
+      },
+      "JK215_S": {
+        "source": "labwest",
+        "x_interval": [
+          -368,
+          -363
+        ],
+        "z_interval": [
+          319,
+          373
+        ],
+        "bands": [
+          [
+            328.3,
+            331,
+            -1
+          ],
+          [
+            361,
+            364,
+            1
+          ]
+        ],
+        "edges": [
+          [
+            328.625,
+            -21.5
+          ],
+          [
+            362.875,
+            74.0
+          ]
+        ],
+        "projected_z_span": 34.25,
+        "interpretation": "西侧八天窗高跨。争议影界同时受窄附房及低层灰带影响，采用327~331米范围，斜航拍为主。",
+        "nominal_shadow_height": 15.36,
+        "sensitivity": [
+          12.8,
+          18.0
+        ]
+      }
+    }
+  },
+  "image_check": {
+    "opencv": "5.0.0",
+    "vertical_vp": [
+      656.76416015625,
+      2535.425048828125
+    ],
+    "z_vp": [
+      -951.0076711578163,
+      54.67910396660509
+    ],
+    "x_vp": [
+      1204.7499615926015,
+      10.918811798890266
+    ],
+    "horizon": [
+      0.020299263471415092,
+      1.0,
+      -35.3743486864357
+    ],
+    "vertical_segments": 96,
+    "measurements": [
+      {
+        "building": "科研3号主楼西南角",
+        "top": [
+          628.2,
+          464.3
+        ],
+        "foot": [
+          630.7,
+          597.8
+        ],
+        "height_if_foot_at_reference_level": 45.0,
+        "note": "参考45米，取外墙屋檐，未取屋顶塔箱。"
+      },
+      {
+        "building": "科研3号主楼另一端",
+        "top": [
+          524.2,
+          436.6
+        ],
+        "foot": [
+          531.9,
+          572.1
+        ],
+        "height_if_foot_at_reference_level": 47.3,
+        "note": "局部树遮，控制复核。"
+      },
+      {
+        "building": "科研1号标牌下外角",
+        "top": [
+          337.5,
+          401.2
+        ],
+        "foot": [
+          355.6,
+          522.5
+        ],
+        "height_if_foot_at_reference_level": 46.2,
+        "note": "控制复核。"
+      },
+      {
+        "building": "科研1号标牌下另一角",
+        "top": [
+          210.6,
+          366.3
+        ],
+        "foot": [
+          236.8,
+          483.8
+        ],
+        "height_if_foot_at_reference_level": 48.2,
+        "note": "控制复核。"
+      },
+      {
+        "building": "科研4号主楼角",
+        "top": [
+          751.2,
+          337.3
+        ],
+        "foot": [
+          749.0,
+          438.1
+        ],
+        "height_if_foot_at_reference_level": 44.0,
+        "note": "底部受阴影，控制复核。"
+      },
+      {
+        "building": "8号北横翼西端",
+        "top": [
+          990,
+          389
+        ],
+        "foot": [
+          987.1,
+          429
+        ],
+        "height_if_foot_at_reference_level": 17.9,
+        "note": "底部局部挡树。"
+      },
+      {
+        "building": "8号西南长天窗翼",
+        "top": [
+          1040,
+          420.5
+        ],
+        "foot": [
+          1036,
+          442.2
+        ],
+        "height_if_foot_at_reference_level": 9.6,
+        "note": "树荫遮挡，只支持相对较低的判断。"
+      },
+      {
+        "building": "9号东翼北端",
+        "top": [
+          866.9,
+          450.87
+        ],
+        "foot": [
+          864.8,
+          478.8
+        ],
+        "height_if_foot_at_reference_level": 11.6,
+        "note": "底部受附体遮挡，与可见直角阴影组合。"
+      },
+      {
+        "building": "9号东翼南端",
+        "top": [
+          961.6,
+          471.1
+        ],
+        "foot": [
+          956.5,
+          503.9
+        ],
+        "height_if_foot_at_reference_level": 13.1,
+        "note": "檐角不完全同站，校核。"
+      },
+      {
+        "building": "9号南翼西侧装卸门",
+        "top": [
+          1051.5,
+          547.0
+        ],
+        "foot": [
+          1043.0,
+          593.2
+        ],
+        "height_if_foot_at_reference_level": 16.1,
+        "note": "主立面较清晰。"
+      },
+      {
+        "building": "9号南翼南角",
+        "top": [
+          1083.2,
+          554.8
+        ],
+        "foot": [
+          1072.2,
+          601.2
+        ],
+        "height_if_foot_at_reference_level": 16.1,
+        "note": "主立面较清晰。"
+      },
+      {
+        "building": "10号北端小块屋面前角",
+        "top": [
+          717.2,
+          572
+        ],
+        "foot": [
+          716.0,
+          602
+        ],
+        "height_if_foot_at_reference_level": 10.6,
+        "note": "底部树遮，近似。其余建构筑物不能按此高度统一。"
+      },
+      {
+        "building": "10号北端小块屋面侧角",
+        "top": [
+          741.5,
+          580.6
+        ],
+        "foot": [
+          739.9,
+          611.9
+        ],
+        "height_if_foot_at_reference_level": 10.9,
+        "note": "底部树遮，近似。"
+      },
+      {
+        "building": "10号竖井1可见高差",
+        "top": [
+          788.5,
+          501.1
+        ],
+        "foot": [
+          788.1,
+          531.6
+        ],
+        "height_if_foot_at_reference_level": 11.7,
+        "note": "仅为可见高差，非离地高度。"
+      },
+      {
+        "building": "10号竖井2可见高差",
+        "top": [
+          887.5,
+          525
+        ],
+        "foot": [
+          883.0,
+          564
+        ],
+        "height_if_foot_at_reference_level": 14.3,
+        "note": "仅为可见落差，塔底被设备遮挡。"
+      }
+    ]
+  },
+  "recommendation": {
+    "JK214": {
+      "north": [
+        18,
+        20
+      ],
+      "southeast": [
+        18,
+        20
+      ],
+      "southwest": [
+        10,
+        13
+      ],
+      "confidence": "North/east moderate. Southwest lower-confidence visual fit, no unobscured shadow."
+    },
+    "JK215": {
+      "north_south_east_wing": [
+        10,
+        12
+      ],
+      "southern_high_bay": [
+        15,
+        17
+      ],
+      "southeast_join": "lower than high bay, not independently constrained",
+      "confidence": "Moderate. East wing roof correspondences stronger than south shadow alone."
+    },
+    "JK216": {
+      "north_block": [
+        9,
+        12
+      ],
+      "other_low_bays": "可按局部低跨分层，南端和中部无全高实测。",
+      "tower": "竖井应高于厂房，照片仅能读出局部高差。",
+      "confidence": "低。北侧高楼及树木遮挡，北向完整阴影不可用；不能据此统一设定四层。"
+    }
+  },
+  "limits": [
+    "屋面、设备、女儿墙和地面点有高差。气象几何仅为一致性检验，不将影像日期误当作准确成像时间。",
+    "本地绝对配准误差和相对精度不同，元数据8.47米不等同单个建筑高程误差。",
+    "树木、附体与地面高差可改变影边。敏感区间非统计置信区间。",
+    "斜照消点来自已有建筑线段，边缘畸变、人员标注及遮挡使其只能作相对标尺。"
+  ]
+}

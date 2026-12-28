@@ -1,0 +1,551 @@
+{
+  "campus": "xueyuan",
+  "date": "2026-12-27",
+  "coordinates": "x向东、z向南、y向上，单位米。服从原有校园坐标系，历史影像上的屋顶与墙脚之间有视差。",
+  "sources": {
+    "campus": {
+      "title": "北京航空航天大学官方澎湃号 · 两校区编号及配图",
+      "url": "https://www.thepaper.cn/newsDetail_forward_7564307",
+      "observed": "六号楼一门两窗和四柱门廊，七号楼圆弧白墙金字，八号楼架空弧形玻璃厅，图书馆题名石和对称门厅。",
+      "images": [
+        "https://imagepphcloud.thepaper.cn/pph/image/69/212/89.jpg",
+        "https://imagepphcloud.thepaper.cn/pph/image/69/212/91.jpg",
+        "https://imagepphcloud.thepaper.cn/pph/image/69/212/93.jpg",
+        "https://imagepphcloud.thepaper.cn/pph/image/69/212/114.jpg"
+      ],
+      "date": "2020-05-26"
+    },
+    "library": {
+      "title": "时光航迹 · 学院路图书馆正面",
+      "url": "https://timecampus.asia/assets/JK105%E5%9B%BE%E4%B9%A6%E9%A6%86_2019_001-BV6De-Mz.jpg",
+      "observed": "2019年正面和夜景对照校方照片，中心是一块不规则矮石，两侧深色立面向外弯曲。",
+      "images": [
+        "https://timecampus.asia/assets/JK105%E5%9B%BE%E4%B9%A6%E9%A6%86_2019_001-BV6De-Mz.jpg",
+        "https://timecampus.asia/assets/JK105%E5%9B%BE%E4%B9%A6%E9%A6%86_006-BKwMec0E.jpg"
+      ]
+    },
+    "panorama": {
+      "title": "北航招生办 · 学院路全景校园",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "observed": "晨读园树后露出深竖框和横窗台。知行楼1显示灰墙、三排白色框、楼名和蓝柱。",
+      "scenes": [
+        "图书馆",
+        "晨读园",
+        "晨读园秋景",
+        "知行楼1",
+        "教学楼2"
+      ]
+    },
+    "map": {
+      "title": "北航 · 学院路校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/xylxq.htm",
+      "observed": "校图核对图书馆侧翼和七号楼位置，六至八馆区域在2026年秋季标作规划中。"
+    },
+    "aerial": {
+      "title": "Esri World Imagery · 学院路2026年正射影像",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "observed": "核对图书馆和三个配楼屋面、知行楼双翼与三角斜交格架、如心楼东南弧面和旧馆现存屋面。",
+      "date": "2026-01-11"
+    },
+    "zhixing": {
+      "title": "时光航迹 · 知行楼内院和临路面",
+      "url": "https://timecampus.asia/assets/JK111%E7%9F%A5%E8%A1%8C%E6%A5%BC_2009_001-DMIFLmXW.jpg",
+      "observed": "2009年及更早期照片可见一列蓝色高柱、楼间连廊、高悬格架和明暗分明的露台。和校园全景、后续屋顶影像对照。",
+      "images": [
+        "https://timecampus.asia/assets/JK111%E7%9F%A5%E8%A1%8C%E6%A5%BC_2009_001-DMIFLmXW.jpg",
+        "https://timecampus.asia/assets/JK111%E7%9F%A5%E8%A1%8C%E6%A5%BC_2009_002-C9lpaBB-.jpg",
+        "https://timecampus.asia/assets/JK111%E7%9F%A5%E8%A1%8C%E6%A5%BC_2006_001-DCEB6fQc.jpg"
+      ]
+    },
+    "ruxin": {
+      "title": "时光航迹 · 如心楼",
+      "url": "https://timecampus.asia/assets/L108%E5%85%AB%E5%8F%B7%E6%A5%BC_2022_001-CbPtRzik.jpg",
+      "observed": "旧照中的圆柱和金属窗带与校方2020年图对应，2022年门眉可辨“如心会议中心”字样。",
+      "images": [
+        "https://timecampus.asia/assets/L108%E5%85%AB%E5%8F%B7%E6%A5%BC_2022_001-CbPtRzik.jpg",
+        "https://timecampus.asia/assets/building-eight-001-3cgj2SY2.jpg",
+        "https://timecampus.asia/assets/L108%E5%85%AB%E5%8F%B7%E6%A5%BC_005-BSovLtRU.jpg",
+        "https://timecampus.asia/assets/L108%E5%85%AB%E5%8F%B7%E6%A5%BC_2005_001-BwzEeBQq.jpg"
+      ]
+    },
+    "institute": {
+      "title": "时光航迹 · 第一馆东面",
+      "url": "https://timecampus.asia/assets/G101%E7%AC%AC%E4%B8%80%E9%A6%86_001-zWDpi4Q4.jpg",
+      "observed": "门前左侧玻璃扶栏和分块挑檐。",
+      "images": [
+        "https://timecampus.asia/assets/G101%E7%AC%AC%E4%B8%80%E9%A6%86_001-zWDpi4Q4.jpg"
+      ]
+    },
+    "shaw": {
+      "title": "北航总务部 · 逸夫科学馆改造项目介绍",
+      "url": "https://zwb.buaa.edu.cn/info/1285/3985.htm",
+      "observed": "门廊下有金属面板和点光源。中庭内部仰视照片可见曲面横梁和纵向分格。",
+      "images": [
+        "https://zwb.buaa.edu.cn/__local/6/CE/31/4B7A8B34845207BC96CD81EBAF9_DD4658F7_103287.png",
+        "https://zwb.buaa.edu.cn/__local/6/E0/E7/FD3BD520030244E8AD710D54C44_C155922E_F74C8.png",
+        "https://zwb.buaa.edu.cn/__local/A/51/C6/46C1267BD0CB7A945D08F844054_681C57FB_130E37.png",
+        "https://zwb.buaa.edu.cn/__local/7/E0/DE/0349FD1F6BAE41B553AA3304B46_996C2381_C0771.png"
+      ],
+      "date": "2022-10-12"
+    },
+    "fluid": {
+      "title": "时光航迹 · 第六馆旧貌",
+      "url": "https://timecampus.asia/assets/G106%E7%AC%AC%E5%85%AD%E9%A6%86_2026_010-Dj801e_e.jpg",
+      "observed": "档案图显示外旋梯紧挨蓝色大门，另一面入口有阶梯状玻璃窗和圆弧包边。图名标2026，未核实拍摄日期或年底存续状况。",
+      "images": [
+        "https://timecampus.asia/assets/G106%E7%AC%AC%E5%85%AD%E9%A6%86_2026_010-Dj801e_e.jpg",
+        "https://timecampus.asia/assets/G106%E7%AC%AC%E5%85%AD%E9%A6%86_2026_011-App0HXiv.jpg",
+        "https://timecampus.asia/assets/G106%E7%AC%AC%E5%85%AD%E9%A6%86_2026_001-C0X1wgA2.jpg",
+        "https://timecampus.asia/assets/G106%E7%AC%AC%E5%85%AD%E9%A6%86_2026_002-CQhchRuK.jpg",
+        "https://timecampus.asia/assets/G106%E7%AC%AC%E5%85%AD%E9%A6%86_2026_003-k3xWOcdj.jpg"
+      ]
+    },
+    "water": {
+      "title": "时光航迹 · 第七馆旧貌",
+      "url": "https://timecampus.asia/assets/G107%E7%AC%AC%E4%B8%83%E9%A6%86_2026_002-qxoCfiqm.jpg",
+      "observed": "下部条形窗檐和托梁，二至三层是连续高玻璃窗，边缘有局部攀缘植物。",
+      "images": [
+        "https://timecampus.asia/assets/G107%E7%AC%AC%E4%B8%83%E9%A6%86_2026_002-qxoCfiqm.jpg",
+        "https://timecampus.asia/assets/G107%E7%AC%AC%E4%B8%83%E9%A6%86_2026_003-Bn5AS8Dd.jpg",
+        "https://timecampus.asia/assets/G107%E7%AC%AC%E4%B8%83%E9%A6%86_2026_001-CCo6oSCx.jpg"
+      ]
+    },
+    "oldEight": {
+      "title": "时光航迹 · 第八馆旧貌",
+      "url": "https://timecampus.asia/assets/G108%E7%AC%AC%E5%85%AB%E9%A6%86_2026_002-BJtJ40uf.jpg",
+      "observed": "低层灰墙和局部浅色小挑檐，仅作旧貌参考。",
+      "images": [
+        "https://timecampus.asia/assets/G108%E7%AC%AC%E5%85%AB%E9%A6%86_2026_002-BJtJ40uf.jpg",
+        "https://timecampus.asia/assets/G108%E7%AC%AC%E5%85%AB%E9%A6%86_2026_001-BO8v_0fv.jpg"
+      ]
+    },
+    "spring": {
+      "title": "Esri Wayback · 学院路多期影像",
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99260/215789",
+      "observed": "对照知行楼中央露天范围、东西配楼顶和东南旧馆。日期来自邻近已查元数据；不以卫星照片推断入口可用状态。",
+      "tiles": [
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99260/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99259/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99258/215790",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99258/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215790",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99260/215792"
+      ],
+      "metadata": [
+        {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.3427229%2C39.9828196&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "date": 20250423,
+          "sensor": "LG02",
+          "pixelM": 0.3,
+          "accuracyM": 8.47
+        },
+        {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.3461264%2C39.9807599&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "date": 20250423,
+          "sensor": "LG02",
+          "pixelM": 0.3,
+          "accuracyM": 8.47
+        }
+      ]
+    },
+    "winter": {
+      "title": "Esri Wayback · 学院路多期影像",
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99260/215789",
+      "observed": "对照知行楼中央露天范围、东西配楼顶和东南旧馆。日期来自邻近已查元数据；不以卫星照片推断入口可用状态。",
+      "tiles": [
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99260/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99259/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99258/215790",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99258/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99261/215790",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99260/215792"
+      ],
+      "metadata": [
+        {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3413791%2C39.9811285&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "date": 20220205,
+          "sensor": "WV03",
+          "pixelM": 0.3,
+          "accuracyM": 5
+        },
+        {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3427229%2C39.9828196&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "date": 20220205,
+          "sensor": "WV03",
+          "pixelM": 0.3,
+          "accuracyM": 5
+        },
+        {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3461264%2C39.9807599&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "date": 20220205,
+          "sensor": "WV03",
+          "pixelM": 0.3,
+          "accuracyM": 5
+        }
+      ]
+    }
+  },
+  "groups": [
+    {
+      "ids": [
+        "JK105"
+      ],
+      "sourceIds": [
+        "campus",
+        "library",
+        "panorama",
+        "aerial"
+      ],
+      "observed": "旧模型前后各有一处题名石。按两张正面照片保留单石，补玻璃幕墙、水平百叶、廊顶和东侧扶手。",
+      "approximate": "石头取原模型前方一处的锚点。文字使用项目字体，石形与廊顶尺寸按图拟合。"
+    },
+    {
+      "ids": [
+        "JK106",
+        "JK107",
+        "JK108"
+      ],
+      "sourceIds": [
+        "map",
+        "aerial",
+        "spring",
+        "winter",
+        "panorama"
+      ],
+      "observed": "晨读园方向的深色竖框、挑出窗下板和分组设备。东、西配楼顶有长边缘带，北配楼南侧有两个短端。",
+      "approximate": "东面柱距和外机分组按斜照和原窗列确定，西、北配楼未找到完整立面近照，保留原门窗，不虚设出入口。"
+    },
+    {
+      "ids": [
+        "L106",
+        "L107",
+        "L108"
+      ],
+      "sourceIds": [
+        "campus",
+        "panorama",
+        "ruxin",
+        "map",
+        "aerial"
+      ],
+      "observed": "校方近照可见办公楼正面为一个门洞与两扇高窗，七号楼金色竖排院名附在圆弧墙上，如心楼玻璃弧厅下有一排独立圆柱。",
+      "approximate": "保留原主体高度和开间基准。七号楼竖字沿曲墙的具体角度、如心楼低厅门眉的位置和各立柱半径按照片比例近似。"
+    },
+    {
+      "ids": [
+        "JK111"
+      ],
+      "sourceIds": [
+        "panorama",
+        "zhixing",
+        "aerial",
+        "spring",
+        "winter"
+      ],
+      "observed": "原实体包住蓝柱，主体两翼与露天内院的连接方式有误。改成斜向墙面、三角格架、楼间架空廊、沿街蓝色柱列和上部圆孔。",
+      "approximate": "主体沿原外围站位，保留三层与两侧既有檐口标高。屋顶折点、连廊高度和内院边线由多期照片估计。"
+    },
+    {
+      "ids": [
+        "G101",
+        "G109"
+      ],
+      "sourceIds": [
+        "institute",
+        "shaw",
+        "campus"
+      ],
+      "observed": "一馆东侧门廊的扶栏和挑檐下沿，逸夫科学馆弧形门廊、暖色吊顶和拱形采光顶。",
+      "approximate": "扶栏和吊顶分格按照片近似。采光顶跨度沿原模型，拱高按室内视图估算。"
+    },
+    {
+      "ids": [
+        "G106",
+        "G107",
+        "G108"
+      ],
+      "sourceIds": [
+        "fluid",
+        "water",
+        "oldEight",
+        "map",
+        "aerial",
+        "spring",
+        "winter"
+      ],
+      "observed": "保留年初影像对应的旧馆群，在原体量上补第六馆旋梯、门洞及金属包边，第七馆高窗和檐下托梁、第八馆浅色入口。",
+      "approximate": "2026年秋季校图已标为规划区，只作旧貌展示。旋梯和门洞所在端部按院落、树荫及相邻建筑前后关系推定，不能确认当前是否仍在或可以进入。"
+    }
+  ],
+  "unchanged": {
+    "G102": "平房组合未取得更可靠的当期街景，不重排。",
+    "G103": "校友之家原五组拱券、入口圆柱与金字已符合照片。",
+    "G104": "未找到可确认的外立面同框照。",
+    "G105": "保留航博东侧原两段屋面，不将树影推作墙色。"
+  },
+  "geometry": {
+    "JK111Foot": [
+      {
+        "shell": [
+          [
+            15,
+            -151
+          ],
+          [
+            62.956,
+            -151
+          ],
+          [
+            62.956,
+            -147.493
+          ],
+          [
+            24.309,
+            -111.154
+          ],
+          [
+            15,
+            -120.711
+          ]
+        ],
+        "holes": [
+          [
+            [
+              21.092,
+              -143.475
+            ],
+            [
+              35.173,
+              -143.475
+            ],
+            [
+              39.577,
+              -139.348
+            ],
+            [
+              24.553,
+              -124.717
+            ],
+            [
+              21.092,
+              -128.34
+            ]
+          ]
+        ]
+      },
+      {
+        "shell": [
+          [
+            14,
+            -94
+          ],
+          [
+            62,
+            -94
+          ],
+          [
+            62,
+            -110.893
+          ],
+          [
+            31.468,
+            -110.893
+          ]
+        ]
+      }
+    ],
+    "JK111Top": 13.83,
+    "G109Top": 22.976
+  },
+  "validation": {
+    "addedStaticTriangles": 24936,
+    "removed": {
+      "JK111": 722,
+      "JK105": 284,
+      "L106": 177
+    },
+    "notes": "复查原材料中的独立三角形范围。图书馆仅剔除旧卵石及底座与旧长方石和字面，办公楼仅去除原来悬空的三字。"
+  },
+  "views": [
+    {
+      "id": "JK105",
+      "title": "图书馆南广场",
+      "description": "门前草地上有一块刻着红字的石头。入口玻璃两侧是弧形深色墙面，上方有一排水平遮阳板。",
+      "source": "library",
+      "eye": [
+        143.03,
+        3.61,
+        -196.74
+      ],
+      "target": [
+        143,
+        8.317,
+        -228.58
+      ],
+      "fov": 48,
+      "code": "refine-xy-lib-south"
+    },
+    {
+      "id": "JK106",
+      "title": "图书馆东侧窗带",
+      "description": "从晨读园一侧看，深色竖框把长窗分成若干组，水平窗台在框架之间挑出。",
+      "source": "panorama",
+      "eye": [
+        215,
+        11.9,
+        -252.151
+      ],
+      "target": [
+        196.062,
+        9.283,
+        -267.04
+      ],
+      "fov": 51,
+      "code": "refine-xy-lib-east"
+    },
+    {
+      "id": "L106",
+      "title": "办公楼北门廊",
+      "description": "四根石柱围出三开间，正中的门洞两侧各有一扇高窗，楼名三字排在门廊横梁上。",
+      "source": "campus",
+      "eye": [
+        142.68,
+        3.71,
+        -130.236
+      ],
+      "target": [
+        143,
+        5.62,
+        -109.607
+      ],
+      "fov": 47,
+      "code": "refine-xy-office-north"
+    },
+    {
+      "id": "L107",
+      "title": "七号楼圆角外墙",
+      "description": "弧形墙面由浅色板材分格，金色的“人文社会科学学院”和“公共管理学院”分成两列。",
+      "source": "campus",
+      "eye": [
+        96.59,
+        7.412,
+        -297.886
+      ],
+      "target": [
+        99.4,
+        8.25,
+        -311.4
+      ],
+      "fov": 55,
+      "code": "refine-xy-arts-curved"
+    },
+    {
+      "id": "L108",
+      "title": "如心楼弧形玻璃厅",
+      "description": "蓝色玻璃沿楼角转弯，弧形窗带下露出浅色圆柱。玻璃厅后面是浅色窗间墙和两列窄窗。",
+      "source": "campus",
+      "eye": [
+        193.158,
+        3.124,
+        11.887
+      ],
+      "target": [
+        187.187,
+        6.11,
+        -9.6
+      ],
+      "fov": 56,
+      "code": "refine-xy-ruxin-curve"
+    },
+    {
+      "id": "JK111",
+      "title": "知行楼内院",
+      "description": "从临路一侧望进院子，蓝色立柱撑起白色斜交梁，院内有一段架空连廊。",
+      "source": "zhixing",
+      "eye": [
+        72.5,
+        4.483,
+        -125.255
+      ],
+      "target": [
+        47,
+        6.243,
+        -122.103
+      ],
+      "fov": 45,
+      "code": "refine-xy-zhixing-court"
+    },
+    {
+      "id": "G109",
+      "title": "逸夫科学馆门廊",
+      "description": "门厅退进两层，西面是弧形玻璃，东侧能看到斜雨棚。抬头可见带小圆灯的暖色金属吊顶。",
+      "source": "shaw",
+      "eye": [
+        242.343,
+        2.305,
+        -11.98
+      ],
+      "target": [
+        243.29,
+        4.172,
+        -26.732
+      ],
+      "fov": 57,
+      "code": "refine-xy-shaw-recess"
+    },
+    {
+      "id": "G106",
+      "title": "第六馆旧貌 · 外旋梯",
+      "description": "根据影像档案还原浅色砖墙、外旋梯与蓝色大门。楼梯方位按院落关系推定，校图已把这里标为规划区，现状待核。",
+      "source": "fluid",
+      "eye": [
+        439.653,
+        7.525,
+        -67.332
+      ],
+      "target": [
+        427.411,
+        6.911,
+        -56.451
+      ],
+      "fov": 50,
+      "code": "refine-xy-fluid-archive"
+    },
+    {
+      "id": "JK111",
+      "title": "知行楼梁架俯视",
+      "description": "从上方可以看见两翼之间的三角形院落，白色梁架斜交成格，一端接到蓝色立柱。",
+      "source": "aerial",
+      "eye": [
+        75.43,
+        53.61,
+        -90.17
+      ],
+      "target": [
+        47.354,
+        13.131,
+        -119.214
+      ],
+      "fov": 47,
+      "code": "refine-xy-zhixing-top"
+    },
+    {
+      "id": "G109",
+      "title": "逸夫科学馆采光顶",
+      "description": "中庭的弧形采光顶位于南北两进之间。金属拱架沿长边逐榀排开，两端落在浅色的边框上。",
+      "source": "shaw",
+      "eye": [
+        220.62,
+        37.063,
+        -35.934
+      ],
+      "target": [
+        238.34,
+        21.651,
+        -42.068
+      ],
+      "fov": 46,
+      "code": "refine-xy-shaw-roof"
+    }
+  ]
+}

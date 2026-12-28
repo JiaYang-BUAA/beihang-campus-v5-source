@@ -1,0 +1,78 @@
+{
+  "subject": "沙河校区教学楼群和广场西侧的三件作品",
+  "convention": "模型 x 沿校图向右，z 向下，坐标不可直接用作 GPS 点位。只按图像调整外形和周围可见物。两处雕塑的位置均沿用原版。",
+  "sources": {
+    "archive": {
+      "title": "北航沙河校区 · 校区大事记原站存档",
+      "url": "https://web.archive.org/web/20170527143318/http://shxq.buaa.edu.cn/xqgk/xqdt/index.htm",
+      "sha256": "a672f96e4316660bf08416f433ee0817da0cbcc8bf983d2ac9ea3a1492e1b84b",
+      "note": "复查原页已有存档。2012 年 10 月的落成仪式在中心广场西侧草坪。2011 年 6 月的神舟在教学楼群南侧草坪。2010 年 12 月的校歌浮雕仅指到教学楼文化广场。"
+    },
+    "star2012": {
+      "title": "北京晨报 · “北航星”雕塑落成，新浪科技转载",
+      "url": "https://tech.sina.com.cn/d/2012-10-26/01307739994.shtml",
+      "image": "https://i2.sinaimg.cn/IT/cr/2012/1026/3937842774.jpg",
+      "sha256": "d8068490a3f154604845dc7627f77ec7e010fbbf8af2b244afe45df78b033c1c",
+      "dimensionsPx": [300,199],
+      "note": "2012 年 10 月落成现场另一方向的照片。可辨低矮基座、斜向宽带支撑、横向扁盘以及上部倾斜环和球体。黑白照片只用于复核轮廓，未将拍摄方向解释为精确方位。"
+    },
+    "star2025": {
+      "title": "陈立群 · 北京航空航天大学沙河校区掠影",
+      "url": "https://blog.sciencenet.cn/blog-220220-1483560.html",
+      "image": "https://image.sciencenet.cn/home/202504/26/215128xsq767tnc6sccl8v.jpg",
+      "sha256": "3b69573a30c743d6611f4669ddd3b4c96a96131530ab3b19d45f7d6544bf69b7",
+      "dimensionsPx": [543,720],
+      "note": "2025 年图记第 23 张。暗色宽带在下部回卷，上部是带有开孔的斜环和偏心金球。基脚处可见草叶、白色小花和细长的深色棱面，远处是乔木、步道与楼体。"
+    },
+    "campusPlan": {
+      "title": "北京航空航天大学 · 沙河校区校园图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "note": "大钟广场西南侧有一块接近方形的草地，1 号和 5 号教学楼的相对位置与原场景一致。校图未单独标出雕塑底座。"
+    },
+    "ship2021": {
+      "title": "北航 · 校园航空航天展品影像",
+      "url": "https://m.thepaper.cn/newsDetail_forward_12729663",
+      "image": "https://imagepphcloud.thepaper.cn/pph/image/132/350/428.jpg",
+      "sha256": "5d68abc3b8e77961f092a4e301ceaa64102f1469bda7d40c3071defb99794dc1",
+      "dimensionsPx": [555,630],
+      "note": "两翼白色边框与灰砖墙之间的凹入窗带，成对的窄窗和向小院开启的窗扇。神舟下方有深色方座，旁边是草地和开花的灌丛。"
+    },
+    "ship2025": {
+      "title": "陈立群 · 北京航空航天大学沙河校区掠影",
+      "url": "https://blog.sciencenet.cn/blog-220220-1483560.html",
+      "image": "https://image.sciencenet.cn/home/202504/26/215041le5t4zt76e6mvw4v.jpg",
+      "sha256": "59dced188cc2cfaca48fff20b8a5edda7243bea575271a863364fe95295c7190",
+      "dimensionsPx": [729,543],
+      "note": "第 21 张与旧版登记的 2025 年近景同一文件，不重复计数。窗扇状态和枝叶随时间而变。"
+    },
+    "relief": {
+      "title": "北航 · 沙河校区图记",
+      "url": "https://m.thepaper.cn/newsDetail_forward_2522543",
+      "image": "https://image.thepaper.cn/www/image/11/254/388.jpg",
+      "sha256": "41e38fc1554f0aaf747f5fed55faa84e2f2baf3d0464be0e163f09429f709962",
+      "official": "https://www.buaa.edu.cn/xygk/jrbh/bhxg.htm",
+      "otherWalls": "https://web.archive.org/web/20170527143318/http://shxq.buaa.edu.cn/xqgk/xqjs/index.htm",
+      "note": "2018 年图记及官网图仍无同框楼号。校区介绍存档另述下沉广场的两面主题墙，不能据此把校歌浮雕落在其中之一。"
+    }
+  },
+  "reconstruction": {
+    "SH-STAR": {
+      "centerXZ": [-43.02,262],
+      "visibleControlsPx": {"goldCenter":[274,236],"goldRadius":31,"topRing":[242,221,377,308],"upperDisc":[211,289,367,329],"mainDisc":[63,354,431,463],"plinth":[6,625,412,687]},
+      "note": "以 2025 年正视图手工选取宽带边线，按原模型约 4.2 米的总体量解释其侧向深度，以 2012 年斜照约束环下的空隙。颜色为受光外观，不能据此确定具体合金。原版登记 top 为 1.6，导出模型顶高约为 4.23，同步修正搜索标注。"
+    },
+    "SH-SZ": {
+      "position": [92.54,0.27987,300],
+      "westMasonryX": 80.93,
+      "eastMasonryX": 104.10,
+      "windowZ": [275.96,277.67,281.46,283.13],
+      "windowY": [2.572,6.372,10.172,13.972,17.772],
+      "note": "沿用两期照片拟合得到的小院位置与窗心，后墙三排九列窄窗保持原状。旧活动扇下缘最深约入墙 0.22 模型米。两翼共 40 个窗格，分成上亮和下扇。打开位置按照片可见的部分估读，转角、五金与铰接细节均为近似。"
+    },
+    "relief": {
+      "location": "教学楼文化广场",
+      "wallId": null,
+      "note": "旧版离线复核在九段候选墙面试过 349 个采样位置，仍有五段墙面共 72 个样点满足所用视线约束。本轮仍无额外墙号依据。未在模型添加或移动浮雕，未收录歌词或曲谱。"
+    }
+  }
+}

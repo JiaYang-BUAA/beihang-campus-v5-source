@@ -1,0 +1,66 @@
+{
+  "subject": "沙河校区西南实验楼外立面复核",
+  "date": "2026-12-27",
+  "sources": {
+    "oblique": {
+      "title": "北航总务部 · 沙河校区一至四号楼项目",
+      "url": "https://zwb.buaa.edu.cn/info/1398/4253.htm",
+      "image": "https://zwb.buaa.edu.cn/__local/D/25/45/AA78DCC2C4246B11CD5F402BCCC_15F0AF79_C2537.jpg",
+      "sha256": "f6000b302d6a3871d6920c89983d33363ca12093d392c3faf25e21af56ea2faf",
+      "nativePx": [1107,760],
+      "observations": [
+        "8 号楼北侧横楼西端有浅色外框，两层明暗窗带之间的横梁较深。向外突出的窄体有多排短窗，旁边是一列偏暗的竖向玻璃。",
+        "8 号楼较低厂房的西墙上部是一排排小暗窗，下部有几处横向宽开口，中间留有浅色实带。照片只覆盖部分长度，树梢以下情况不能逐格辨认。",
+        "9 号楼高跨西侧宽门上方可见浅色挑檐和深色收口，门面下部有多个深色小块。上方和近地处都有连续的墙面横缝。",
+        "10 号楼北端能看到上方零散的窄窗和下方挑檐；树木遮挡了局部门扇。"
+      ],
+      "derivedCropHashes": {
+        "westEndOf8": "0aef3d0243948ba989f8c4aba40a5bfb670c50da68421a1dd5fcfc3cb42ca7ad",
+        "westOf9And10": "a4e50357a254f0e120b73b150bbc5836a6e32c668b2cedb2af12fe57bf81e373"
+      }
+    },
+    "portal": {
+      "title": "北航 · 沙河校园影像回顾",
+      "url": "https://m.thepaper.cn/newsDetail_forward_2522543",
+      "image": "https://image.thepaper.cn/www/image/11/254/370.jpg",
+      "sha256": "77c0118a02ddbce99d686e768a424e7dfbac83b63c974f38cc80721f360a1bab",
+      "nativePx": [640,427],
+      "observation": "左侧双列楼梯窗右列有两扇局部外翻的小窗，右侧是一排短横窗。曾经的单位题字没有作为现状标识加入。"
+    },
+    "repair": {
+      "title": "北航工程实践与创新中心 · 2024 年 5 月现场报道",
+      "url": "https://etc.buaa.edu.cn/info/1049/1841.htm",
+      "image": "https://etc.buaa.edu.cn/__local/9/CE/45/C329BA60C6D4F8240761E042FAA_7385437B_85F09.jpeg",
+      "sha256": "f203b6d8f0051f5bb10b509cd1a386baecd1124476d2003c29cfe7a966286543",
+      "observation": "报道与现场照片可见灰砖、浅色外包板、玻璃砖及深色窗框的组合。照片不含可定位整面西墙的楼号，此处仅作为色调与材料参考，不从该图推定门位。"
+    },
+    "notice": {
+      "title": "北京市公共资源交易服务平台 · 沙河校区 8 号实验楼装修改造工程中标结果",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261204/5811649.html",
+      "observation": "2026 年 12 月 4 日公布的中标信息只证明有后续改造项目，不能据此推断已竣工或外墙如何改变。"
+    },
+    "ortho": {
+      "title": "Vantor / Esri World Imagery · 西南实验楼组团",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.25994237%2C40.14728441%2C116.26380886%2C40.15023985&bboxSR=4326&imageSR=3857&size=1097%2C1097&format=jpg&f=image",
+      "sha256": "9c207f237dcb268dccb23988a27f9c9249dbd82b53b04dc1727a2f25f72d1f10",
+      "acquisition": "2026-01-12",
+      "observation": "用两列屋面采光带、东西高低跨、北端窄附楼的屋顶关系识别各段立面。沿用 site-sw-height.json 的阴影和斜照高差估计。"
+    }
+  },
+  "scope": {
+    "JK214": "保留三翼轮廓、既有高程、屋面采光带、东院花池与柱廊。更换重复的西向玻璃分格，重建西侧窄体与高窗，修正楼梯窗开扇。每跨窗数、首层框格和转角深度均为近似。",
+    "JK215": "替换西侧宽门和两道重叠的雨檐。小块开口按三处表达，大小、材料和下部细分为估计。保留原天窗与排水沟，补齐门槛、两侧墩台和排水格栅下面的收口。收口根据模型地面高差处理。",
+    "JK216": "旧门中心 x=-424.069，原柱心 x=-424.26 落在中间两扇门前。保留旧门心，移到门洞两侧支承，重分左右固定窗与上亮，西侧原有两根短柱向下接地并与墙面相连。开口构造用于解决遮挡和悬空，未把这些坐标当成实测。",
+    "excluded": "三处建筑内部、未确认的新题字与树后开口不据此推定。"
+  },
+  "existingReferences": [
+    "evidence/site-sw-height.json",
+    "evidence/site-eight-alignment.json",
+    "qa/locations/local-desktop-all/shahe-JK214-wings.jpg",
+    "qa/locations/local-desktop-all/shahe-JK214-refine-sh-east-portal.jpg",
+    "qa/locations/local-desktop-all/shahe-JK215-refine-sh-lab9-west.jpg",
+    "qa/locations/local-desktop-all/shahe-JK215-refine-sh-lab9-roof.jpg",
+    "qa/locations/local-desktop-all/shahe-JK216-refine-sh-lab10-north.jpg",
+    "qa/locations/local-desktop-all/shahe-JK216-wings.jpg"
+  ]
+}

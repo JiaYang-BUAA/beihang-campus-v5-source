@@ -1,0 +1,792 @@
+{
+  "campus": "hangzhou",
+  "subject": "北区玻璃大厅前的开口与大台阶、面向 C5 的两组室外楼梯",
+  "reviewed": "2026-12-28",
+  "module": "tools/observed_forum.py",
+  "base": "src/assets/models/hangzhou-lite.glb.gz",
+  "baseSHA256": "036077032a32fd85c2269f48e569b1e643cfa8dbea6b537730c7ac0342d4d351",
+  "referenceSite": {
+    "revision": "d5fb7cd",
+    "file": "src/assets/models/hangzhou-site.glb.gz",
+    "gzipSHA256": "8d0c6704d7a0b8d9859549da83086a7f9853afa246139071079ae117deb83e08"
+  },
+  "frame": "米制模型。x 向东，z 向南，y 向上。航拍面向南时东在左，西在右。数值用来复现模型，未经测绘。",
+  "sourceScope": "一张北航地图与五张公开全景截图。全景来自北航招生网同一套杭州漫游，其中 HZ.C8、HZ.C9 共用一个机位。复核采用已存原始取景及其校验值。全景入口 URL 相同，进入后按标题定位。项目不嵌入实拍图像。",
+  "sources": {
+    "HZ.M": {
+      "title": "北航 · 杭州国际校园地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "date": "查阅日 2026-12-24，图未标日期",
+      "imageUrl": "https://www.buaa.edu.cn/images/e86f3a90-0fa3-42f.jpg",
+      "file": "hangzhou-map.jpg",
+      "pixels": [
+        3000,
+        3830
+      ],
+      "sha256": "801d45278d673a1ddedaaecfc938265c60f538ced27bb8de7a81a1e7968b43ea",
+      "observation": "按北箭头和校图定位 C8、C9、C6、C7、C5、C3、C4 的相对方位。校图不提供这三处的梯段和栏杆细节。"
+    },
+    "HZ.C8": {
+      "title": "北航招生网 · 杭州全景 / 北区食堂航拍 · 回望北立面",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "linkedFrom": "https://zs.buaa.edu.cn/",
+      "file": "vp_0-0_1.jpg",
+      "pixels": [
+        1450,
+        850
+      ],
+      "sha256": "e2cc85bbf5ae50fa840334e4f1160a45abb6502e4404124410b41cb419c0e482",
+      "observation": "北区食堂航拍朝南。左为医疗中心，右为音乐厅。居中的宽阶梯有一道长休息平台和一条更宽的中央石阶，两旁有白色花箱、扶梯和绿坡。阶梯与退后玻璃大厅之间有一处长方形开口，围栏下方可见两根浅色立柱和一条深色横带。"
+    },
+    "HZ.C9": {
+      "title": "北航招生网 · 杭州全景 / 北区食堂航拍 · 东南向回望",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "linkedFrom": "https://zs.buaa.edu.cn/",
+      "file": "vp_0-0_4.jpg",
+      "pixels": [
+        1450,
+        850
+      ],
+      "sha256": "9fabce442a386596cc105abfc5a4611f36573943ae769f19dedff6df9e962281",
+      "observation": "从同一航拍位置转看东侧。开口有转角和栏杆，平台铺装在边缘收住。东侧草坡延到扶梯脚外，坡墙分缝与浅色压顶清楚可见。"
+    },
+    "HZ.SN": {
+      "title": "北航招生网 · 杭州全景 / 体育组团北区",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "linkedFrom": "https://zs.buaa.edu.cn/",
+      "file": "vr_16-0.jpg",
+      "pixels": [
+        1450,
+        850
+      ],
+      "sha256": "7b04b32671364a202600156392a91371fcb456b66fd56940f819460571b7975b",
+      "observation": "从北体育区南望，核对宽阶梯和玻璃大厅在 C8 与 C9 之间、主体位于大屋盖下。远景不用于计数。"
+    },
+    "HZ.C6": {
+      "title": "北航招生网 · 杭州全景 / 涟漪园 · 向西",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "linkedFrom": "https://zs.buaa.edu.cn/",
+      "file": "vp_22-0_3.jpg",
+      "pixels": [
+        1450,
+        850
+      ],
+      "sha256": "a97c33e2690867c40b35342aa4ef6c5c94c1af82969528f7735ad31ea73815dc",
+      "observation": "涟漪园朝西，画面右侧 C6 与 C7 之间的楼梯分两段抬高，浅色侧梁到半层处转平。栏杆随之折转，下有短柱，平台下透空。另一侧受树冠遮挡。"
+    },
+    "HZ.C5b": {
+      "title": "北航招生网 · 杭州全景 / 美育中心 · 东南转角",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "linkedFrom": "https://zs.buaa.edu.cn/",
+      "file": "vp_15-0_3.jpg",
+      "pixels": [
+        1450,
+        850
+      ],
+      "sha256": "b3aae487adb5aa292cc92c5945603cdc8deca26cd9dfeb0129f20161e335fe9d",
+      "observation": "科教美育中心东南转角，画面左方能看见 C3 与 C4 之间的高玻璃连接体、双向楼梯、浅色折线和高处水平平台。远侧与下部细节受遮挡。"
+    }
+  },
+  "observations": {
+    "HZ-CN-N": {
+      "sourceIds": [
+        "HZ.C8",
+        "HZ.C9",
+        "HZ.SN",
+        "HZ.M"
+      ],
+      "highConfidence": "宽台阶分上下两段，中央石阶更宽，两旁有扶梯、花箱和绿坡。上平台中间有矩形开口，栏杆后方可见深色横带和浅色立柱。坡顶随两翼退距错开。",
+      "inferred": "开口角点按北立面图像中可见边缘对照原模型估算。中轴按原模型居中。下层进深和墙面作简化，深色横带按窗带表达。下方沿用原地面。楼梯踏步数、休息平台纵深、花箱与绿坡坡度均未经实测。",
+      "imageEstimate": {
+        "source": "HZ.C8",
+        "pixelSystem": "左上角为原点，按 1450 × 850 的原始取景计像素。",
+        "planePixelAnchors": [
+          [
+            546,
+            525
+          ],
+          [
+            902,
+            525
+          ],
+          [
+            856,
+            475
+          ],
+          [
+            588,
+            475
+          ]
+        ],
+        "planeModelXZ": [
+          [
+            -15.7,
+            -195.8
+          ],
+          [
+            15.7,
+            -195.8
+          ],
+          [
+            20.66,
+            -171.6
+          ],
+          [
+            -20.72,
+            -171.6
+          ]
+        ],
+        "approximateRimPixels": [
+          [
+            618,
+            505
+          ],
+          [
+            835,
+            505
+          ],
+          [
+            804,
+            482
+          ],
+          [
+            646,
+            482
+          ]
+        ],
+        "projectedRimXZ": [
+          [
+            -11.208,
+            -189.126
+          ],
+          [
+            11.894,
+            -189.126
+          ],
+          [
+            11.395,
+            -176.967
+          ],
+          [
+            -10.681,
+            -176.967
+          ]
+        ],
+        "limits": "参考点位于台阶上缘和玻璃厅两端，采用平面透视估计。低俯角下远缘相差数像素即可造成米级进深变化。",
+        "stepCount": "左侧 x=625 至 674 区间逐行取灰度均值。上段约 18 道踏步暗线位于 y=528 至 578，下段约 18 道位于 y=589 至 665，中间有明显水平平台。右侧 x=769 至 801 间的分段对应。平台端线、反光与级边可能混淆。中央宽阶按每三档一块表现。"
+      },
+      "model": {
+        "wellXZ": [
+          -11.1,
+          -189.1,
+          11.1,
+          -176.95
+        ],
+        "floorY": 1.19,
+        "topY": 6.22,
+        "soffitY": 5.84,
+        "toeZ": -219.8,
+        "topZ": -195.855,
+        "toeY": 0.27,
+        "flights": [
+          18,
+          18
+        ],
+        "riseM": 0.16528,
+        "landingDepthM": 2.1,
+        "westBankTopZ": -192.63,
+        "eastBankTopZ": -184.06,
+        "bankToeZ": -221.17,
+        "bankCopingTopY": 7.82
+      },
+      "limits": "仅表现外部可辨特征。没有为下沉区指定用途、入口、内部连接、可通行路线或扶梯运行方向。广场临时装饰、草坡侧边低槽内构造未逐项复现。"
+    },
+    "HZ-CN-S": {
+      "sourceIds": [
+        "HZ.C6",
+        "HZ.M"
+      ],
+      "highConfidence": "朝向涟漪园的一侧，梯梁的斜段之间有水平休息平台，玻璃栏杆跟随折转。梯下有短柱与连廊下方的透空。",
+      "inferred": "另一侧受树遮挡，按两侧可见轮廓近似对称处理。梯宽和支柱位置依照现有连续前廊和侧视图估计。"
+    },
+    "HZ-CS-N": {
+      "sourceIds": [
+        "HZ.C5b",
+        "HZ.M"
+      ],
+      "highConfidence": "科教美育中心一侧的照片能辨认室外双梯、白色折线、中央平台及玻璃连廊下的开敞空间。",
+      "inferred": "此处照片为远处斜视，一级一级的踏步和远侧支承无法数清。构造细节参照朝向北庭的同类楼梯。"
+    },
+    "sharedCourts": {
+      "upperLevelY": 5.185,
+      "lowerLevelY": 1.19,
+      "restY": 3.1875,
+      "flightsPerSide": [
+        12,
+        12
+      ],
+      "riseM": 0.16646,
+      "restLengthM": 1.61,
+      "projectingDepthM": 3.852,
+      "frontsZ": [
+        -56.25,
+        66.05
+      ],
+      "limits": "每侧两段各十二级为适应原模型高差的示意。保留原桥前楼板和架空通道，未推测门洞、楼层功能及无障碍条件。"
+    }
+  },
+  "validation": {
+    "scope": "分别从原始轻量模型与 d5fb7cd 场景提取局部三角面，按 site.edit 的材料分组和三角形边界做选择。核查基座开口、已有地面、接缝、花箱接触、梯段标高与六个机位。采用局部几何与射线检查，未做全站编译和实渲。实例树、行人、实时阴影与最终构图仍以整站画面为准。",
+    "removedByMaterial": {
+      "8": 392,
+      "17": 4,
+      "18": 212,
+      "20": 1200,
+      "21": 684,
+      "22": 768,
+      "70": 216
+    },
+    "removed": 3476,
+    "newBySection": {
+      "hz-forum-north-well": 1428,
+      "hz-forum-north-stairs": 3554,
+      "hz-forum-c6-c7-stairs": 1850,
+      "hz-forum-c3-c4-stairs": 1850
+    },
+    "added": 8682,
+    "net": 5206,
+    "replacedDeck": "移除原下部实体台基和上部盖板，每层各十二个三角面。新楼板上下表面、洞口竖面与铺装在同一轮廓留空。两处内侧桥前板保留。",
+    "preserved": "保留主体、屋盖、门厅立面、C8 和 C9 入口、原两侧花箱顶部和东侧花簇。楼梯侧梁、栏杆和平台先清除所替换的旧面，再按原标高重接。",
+    "tests": {
+      "finite": true,
+      "zeroAreaTriangles": 0,
+      "repeatedTriangles": 0,
+      "wellFloorSamples": 42,
+      "perimeterSamples": 4,
+      "planterSamples": 32,
+      "layout": "开口内 42 点均见 y=1.19 的旧地面，局部细缝最高 y=1.206。四周 4 点均有 y=6.22 和 y=5.84 的板面。北广场休息平台 y=3.245，两组内梯中间平台 y=3.1875，顶部接原桥板 y=5.185。",
+      "seams": "筛查同一坐标平面上的相交三角形。原基座与整段重复坡墙已清除。局部仍有门框底面与平台的接触、扶手转角和栏杆连接件相接，此次对齐坐标轴的共面筛查中，单对三角面相交面积小于 0.005 平方米。",
+      "access": "校验原有三条记录的来源与默认镜头。近景数为 3、2、1。没有新增建筑编号、公共入口或路线。"
+    },
+    "rays": "按机位透视投影。uv 以画面中心为零，边界为正负一。centralRay 和 nearestOfNine 分别是中心、九条采样射线中最近的首个交点距离除以镜头目标距离。featureSamples 的 hit 是跳过透明栏片后的首个交点距离除以特征点距离。28 个探测点都在画面内，距离比均在 0.97 至 1.03 之间。",
+    "confirmedPublicDoors": []
+  },
+  "views": [
+    {
+      "id": "HZ-CN-N",
+      "code": "refine-obs-forum-north",
+      "title": "北广场 · 两翼之间的大台阶",
+      "eye": [
+        0,
+        20.55,
+        -253.7
+      ],
+      "target": [
+        0,
+        7.36,
+        -189.23
+      ],
+      "centralRay": 0.99937,
+      "nearestOfNine": 0.63372,
+      "featureSamples": [
+        {
+          "test": "centre",
+          "uv": [
+            -0.0082,
+            -0.336
+          ],
+          "hit": 1.0,
+          "point": [
+            0.3,
+            3.245,
+            -207.8275
+          ]
+        },
+        {
+          "test": "west bank",
+          "uv": [
+            0.6601,
+            -0.288
+          ],
+          "hit": 1.00001,
+          "point": [
+            -24.4,
+            4.1194,
+            -207.0
+          ]
+        },
+        {
+          "test": "east bank",
+          "uv": [
+            -0.6579,
+            -0.322
+          ],
+          "hit": 1.0,
+          "point": [
+            24.4,
+            3.2812,
+            -207.0
+          ]
+        },
+        {
+          "test": "plinth",
+          "uv": [
+            0.0,
+            -0.0776
+          ],
+          "hit": 0.99896,
+          "point": [
+            0.0,
+            6.22,
+            -194.84
+          ]
+        },
+        {
+          "test": "toe",
+          "uv": [
+            -0.177,
+            -0.7196
+          ],
+          "hit": 0.99999,
+          "point": [
+            5.0,
+            0.4353,
+            -219.56
+          ]
+        }
+      ],
+      "sourceIds": [
+        "HZ.C8",
+        "HZ.SN"
+      ],
+      "fov": 51,
+      "aspect": 1.58
+    },
+    {
+      "id": "HZ-CN-N",
+      "code": "refine-obs-forum-well",
+      "title": "玻璃大厅前的下沉空间",
+      "eye": [
+        14.83,
+        16.25,
+        -197.32
+      ],
+      "target": [
+        0,
+        4.05,
+        -183.01
+      ],
+      "centralRay": 1.23443,
+      "nearestOfNine": 0.56692,
+      "featureSamples": [
+        {
+          "test": "open floor",
+          "uv": [
+            -0.0874,
+            -0.195
+          ],
+          "hit": 0.99998,
+          "point": [
+            1.22,
+            1.19,
+            -181.9
+          ]
+        },
+        {
+          "test": "east pier",
+          "uv": [
+            -0.3419,
+            -0.0194
+          ],
+          "hit": 1.00002,
+          "point": [
+            3.7,
+            3.12,
+            -177.621
+          ]
+        },
+        {
+          "test": "west pier",
+          "uv": [
+            -0.0588,
+            0.1614
+          ],
+          "hit": 0.99999,
+          "point": [
+            -3.7,
+            3.12,
+            -177.621
+          ]
+        },
+        {
+          "test": "glazed strip",
+          "uv": [
+            -0.1388,
+            0.1991
+          ],
+          "hit": 1.00001,
+          "point": [
+            -2.0,
+            4.1,
+            -176.95
+          ]
+        },
+        {
+          "test": "near rim",
+          "uv": [
+            0.0701,
+            -0.1665
+          ],
+          "hit": 0.99586,
+          "point": [
+            5.3,
+            7.36,
+            -189.23
+          ]
+        },
+        {
+          "test": "far rim",
+          "uv": [
+            -0.4344,
+            0.2893
+          ],
+          "hit": 0.99801,
+          "point": [
+            4.4,
+            7.36,
+            -176.82
+          ]
+        }
+      ],
+      "sourceIds": [
+        "HZ.C8",
+        "HZ.C9"
+      ],
+      "fov": 54,
+      "aspect": 1.46
+    },
+    {
+      "id": "HZ-CN-N",
+      "code": "refine-obs-forum-bank",
+      "title": "东侧草坡与扶梯",
+      "eye": [
+        10.93,
+        4.01,
+        -226.55
+      ],
+      "target": [
+        18.51,
+        3.76,
+        -208.41
+      ],
+      "centralRay": 1.02209,
+      "nearestOfNine": 0.4375,
+      "featureSamples": [
+        {
+          "test": "east bank",
+          "uv": [
+            -0.3347,
+            -0.0814
+          ],
+          "hit": 1.0,
+          "point": [
+            23.52,
+            2.8873,
+            -209.0
+          ]
+        },
+        {
+          "test": "escalator",
+          "uv": [
+            0.0874,
+            -0.0533
+          ],
+          "hit": 0.98432,
+          "point": [
+            17.35,
+            3.245,
+            -208.15
+          ]
+        },
+        {
+          "test": "planter",
+          "uv": [
+            0.1025,
+            -0.307
+          ],
+          "hit": 1.01775,
+          "point": [
+            14.42,
+            2.2,
+            -216.2
+          ]
+        },
+        {
+          "test": "toe",
+          "uv": [
+            -0.4678,
+            -0.8144
+          ],
+          "hit": 1.0013,
+          "point": [
+            17.0,
+            0.275,
+            -219.47
+          ]
+        }
+      ],
+      "sourceIds": [
+        "HZ.C9",
+        "HZ.C8"
+      ],
+      "fov": 53,
+      "aspect": 1.38
+    },
+    {
+      "id": "HZ-CN-S",
+      "code": "refine-obs-forum-north-court",
+      "title": "北区 · 玻璃连廊下的双梯",
+      "eye": [
+        9.08,
+        5.52,
+        -32.07
+      ],
+      "target": [
+        -0.81,
+        6.47,
+        -55.64
+      ],
+      "centralRay": 0.86483,
+      "nearestOfNine": 0.61732,
+      "featureSamples": [
+        {
+          "test": "centre",
+          "uv": [
+            -0.0282,
+            -0.1083
+          ],
+          "hit": 1.0,
+          "point": [
+            0.0,
+            5.04,
+            -52.398
+          ]
+        },
+        {
+          "test": "east break",
+          "uv": [
+            0.5682,
+            -0.3099
+          ],
+          "hit": 0.99998,
+          "point": [
+            9.72,
+            3.11,
+            -52.398
+          ]
+        },
+        {
+          "test": "west break",
+          "uv": [
+            -0.4518,
+            -0.2399
+          ],
+          "hit": 0.99998,
+          "point": [
+            -9.72,
+            3.11,
+            -52.398
+          ]
+        },
+        {
+          "test": "east pier",
+          "uv": [
+            0.5731,
+            -0.4078
+          ],
+          "hit": 0.99991,
+          "point": [
+            9.78,
+            2.1,
+            -52.66
+          ]
+        },
+        {
+          "test": "rear pier",
+          "uv": [
+            0.1437,
+            -0.2501
+          ],
+          "hit": 1.00016,
+          "point": [
+            0.0,
+            2.34,
+            -63.4
+          ]
+        }
+      ],
+      "sourceIds": [
+        "HZ.C6"
+      ],
+      "fov": 57,
+      "aspect": 1.49
+    },
+    {
+      "id": "HZ-CN-S",
+      "code": "refine-obs-forum-landing",
+      "title": "北区 · 梯段中间的休息平台",
+      "eye": [
+        17.41,
+        3.07,
+        -44.65
+      ],
+      "target": [
+        8.74,
+        3.74,
+        -53.02
+      ],
+      "centralRay": 0.93732,
+      "nearestOfNine": 0.70367,
+      "featureSamples": [
+        {
+          "test": "break",
+          "uv": [
+            0.0342,
+            -0.1089
+          ],
+          "hit": 0.99996,
+          "point": [
+            9.72,
+            3.11,
+            -52.398
+          ]
+        },
+        {
+          "test": "east pier",
+          "uv": [
+            0.0675,
+            -0.302
+          ],
+          "hit": 0.99983,
+          "point": [
+            9.78,
+            2.1,
+            -52.66
+          ]
+        },
+        {
+          "test": "rake",
+          "uv": [
+            -0.2417,
+            0.0401
+          ],
+          "hit": 1.00001,
+          "point": [
+            6.5,
+            4.06,
+            -52.398
+          ]
+        },
+        {
+          "test": "railing",
+          "uv": [
+            0.0016,
+            0.1224
+          ],
+          "hit": 0.99481,
+          "point": [
+            9.3,
+            4.36,
+            -52.495
+          ]
+        }
+      ],
+      "sourceIds": [
+        "HZ.C6"
+      ],
+      "fov": 51,
+      "aspect": 1.31
+    },
+    {
+      "id": "HZ-CS-N",
+      "code": "refine-obs-forum-south-court",
+      "title": "南区 · 向着中庭的楼梯",
+      "eye": [
+        -12.22,
+        5.11,
+        41.0
+      ],
+      "target": [
+        0.22,
+        5.9,
+        65.03
+      ],
+      "centralRay": 0.8862,
+      "nearestOfNine": 0.56013,
+      "featureSamples": [
+        {
+          "test": "centre",
+          "uv": [
+            -0.0618,
+            -0.0643
+          ],
+          "hit": 1.0,
+          "point": [
+            0.0,
+            5.04,
+            62.198
+          ]
+        },
+        {
+          "test": "east break",
+          "uv": [
+            -0.4607,
+            -0.1977
+          ],
+          "hit": 0.99999,
+          "point": [
+            9.72,
+            3.11,
+            62.198
+          ]
+        },
+        {
+          "test": "west break",
+          "uv": [
+            0.5158,
+            -0.2601
+          ],
+          "hit": 0.99998,
+          "point": [
+            -9.72,
+            3.11,
+            62.198
+          ]
+        },
+        {
+          "test": "west pier",
+          "uv": [
+            0.5231,
+            -0.3593
+          ],
+          "hit": 0.99991,
+          "point": [
+            -9.78,
+            2.1,
+            62.46
+          ]
+        }
+      ],
+      "sourceIds": [
+        "HZ.C5b"
+      ],
+      "fov": 53,
+      "aspect": 1.47
+    }
+  ]
+}

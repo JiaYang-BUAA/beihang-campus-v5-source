@@ -1,0 +1,651 @@
+{
+  "campus": "shahe",
+  "updated": "2026-12-27",
+  "module": "tools/observed_love.py",
+  "subject": "大爱广场旧址及蓝园现状核查",
+  "mode": "仅为 SH-RES-12-17 添加历史检索词和说明。沿用该工程地块的名称、轮廓和视角，不新增模型、标签、入口、坐标或导航目的地。",
+  "coordinateNote": "图片框按左上角原点给出 [左, 上, 右, 下] 像素。模型平面 [x,z] 以米为单位，右为 x 正，向下为 z 正。下列拟合位置仅在证据记录中使用，不送入导览数据。",
+  "decisions": {
+    "love": {
+      "id": "SH-RES-12-17",
+      "state": "原址在学校公布的施工封闭范围内。",
+      "basis": "校方公告附图直接标出大爱广场的黄点，与两期卫片中弧形园路内、浅色铺地北端的相对方位相符。",
+      "limit": "未核实立体字搬迁或拆除情况，也没有找到原址重新开放的依据。图集拍摄时的打卡点不能作为当前可达位置。"
+    },
+    "blue": {
+      "state": "能识别原地块，现状未确认。",
+      "basis": "围挡附图把蓝园画在沙航中路以东、学生 3 和 4 公寓以北。它不属于图中学生 12 至 17 公寓的红色围挡。十月版校园图已将这片区域标为规划中。",
+      "limit": "一月影像的空地和老全景中的花带都无法证明年底仍在开放。未确认后期施工范围、已建道路或保留花坛，不推断蓝园已经拆除，不挂靠到西侧公寓地块或校训石展机区。"
+    }
+  },
+  "sources": {
+    "SH-FENCE": {
+      "title": "北航新闻网 · 学生12至17公寓围挡施工通知",
+      "url": "https://news.buaa.edu.cn/info/1010/68301.htm",
+      "date": "2026-03-10"
+    },
+    "SH-26": {
+      "title": "北京航空航天大学 · 沙河校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "date": "2026-10-13（原图文件名）"
+    },
+    "SH-08": {
+      "title": "北航新闻网 · 新生报到须知交通图",
+      "url": "https://news.buaa.edu.cn/info/1002/69624.htm",
+      "date": "2026-08-25"
+    },
+    "SH-12-17": {
+      "title": "北航招标采购中心 · 学生12至17公寓基坑与主体沉降监测成交结果",
+      "url": "https://zbcg.buaa.edu.cn/info/1042/63242.htm",
+      "date": "2026-12-17"
+    },
+    "SH-VR": {
+      "title": "北航招生网公开导览 · 沙河校区全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "date": "无统一拍摄日期"
+    },
+    "SH-WI": {
+      "title": "Esri World Imagery · Vantor Vivid Advanced 沙河图幅",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.2554941%2C40.1456283%2C116.2730059%2C40.1590517&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "2026-01-12（SRC_DATE）"
+    },
+    "71": {
+      "title": "本周末，71校庆归航日！校园打卡路线请查收！",
+      "date": "2023-10-24",
+      "url": "https://www.thepaper.cn/newsDetail_forward_25041175",
+      "note": "按原文各自标题核实两张实照。推荐骑行路线的先后顺序没有用作位置控制。"
+    },
+    "annual": {
+      "title": "北航新闻网 · 我校后勤保障各项工作完成",
+      "url": "https://news.buaa.edu.cn/info/1004/45112.htm",
+      "date": "2018",
+      "note": "旧绿化报道列出大爱广场绿化约 37,600 平方米，不能把绿化面积视为现状用地界线。"
+    },
+    "east": {
+      "title": "北航学院 · 士嘉书院联合后勤部门举行消防安全培训",
+      "url": "https://bhc.buaa.edu.cn/info/1047/2636.htm",
+      "date": "2021-04-27",
+      "note": "蓝园东部有过可供活动的空地。未由此推定该场地仍可使用。"
+    }
+  },
+  "photos": {
+    "fence": {
+      "file": "fence-0.png",
+      "sha256": "3d734eeb40b2bd4d6fec8354d0067a46662e0ce4d522cf0c48ebe3c3c4fdc410",
+      "size": [
+        2000,
+        1013
+      ],
+      "observation": "通知日期 2026 年 3 月 10 日，自 3 月 13 日起围挡。红线从校北边界延至环路，西邻篮球场，东到沙航中路。黄点明显在内。蓝园文字在路东，图右侧被截断。",
+      "boundsPx": {
+        "loveTitle": [
+          1074,
+          544,
+          1220,
+          600
+        ],
+        "loveMarker": [
+          1130,
+          601,
+          1155,
+          626
+        ],
+        "shahangRoad": [
+          1595,
+          391,
+          1638,
+          598
+        ],
+        "blueLabel": [
+          1931,
+          440,
+          1996,
+          479
+        ],
+        "northGate2": [
+          1583,
+          116,
+          1667,
+          163
+        ],
+        "basketball": [
+          704,
+          536,
+          925,
+          736
+        ]
+      },
+      "url": "https://news.buaa.edu.cn/__local/D/AE/27/42160A6D5E4C0611D121B92A662_771935E0_6B14C.png",
+      "markerCenterPx": [
+        1142,
+        613
+      ],
+      "closureOutlineApproxPx": [
+        [
+          569,
+          163
+        ],
+        [
+          1282,
+          162
+        ],
+        [
+          1369,
+          175
+        ],
+        [
+          1595,
+          173
+        ],
+        [
+          1605,
+          184
+        ],
+        [
+          1605,
+          212
+        ],
+        [
+          1635,
+          212
+        ],
+        [
+          1630,
+          833
+        ],
+        [
+          1602,
+          833
+        ],
+        [
+          1600,
+          849
+        ],
+        [
+          1585,
+          865
+        ],
+        [
+          1447,
+          863
+        ],
+        [
+          1355,
+          851
+        ],
+        [
+          1224,
+          822
+        ],
+        [
+          1067,
+          779
+        ],
+        [
+          944,
+          760
+        ],
+        [
+          944,
+          704
+        ],
+        [
+          921,
+          704
+        ],
+        [
+          921,
+          539
+        ],
+        [
+          780,
+          539
+        ],
+        [
+          780,
+          406
+        ],
+        [
+          667,
+          406
+        ],
+        [
+          667,
+          242
+        ],
+        [
+          569,
+          242
+        ]
+      ]
+    },
+    "currentPlan": {
+      "file": "shahe-map.jpg",
+      "sha256": "950dfaa23c7fe1ef69e84b13c3f305932a6007b0c919f0774ddeaf4f36be9412",
+      "size": [
+        11118,
+        6299
+      ],
+      "observation": "校方十月图北侧两块用地均为青色规划区，大爱广场和蓝园没有单列。只用来核对地图收录状态，不推断施工完成。",
+      "boundsPx": {
+        "northParcelText": [
+          4022,
+          1770,
+          4148,
+          1852
+        ],
+        "northeastParcelText": [
+          5470,
+          1770,
+          5607,
+          1852
+        ]
+      },
+      "url": "https://www.buaa.edu.cn/images/sh20261013.jpg"
+    },
+    "augustTraffic": {
+      "file": "shahe-traffic-2026.png",
+      "sha256": "e87c0170475338fe5f6dbc311800a4ba689ce4a36c56a640d99419f140f6fa9a",
+      "size": [
+        681,
+        648
+      ],
+      "observation": "八月迎新通行图仍沿用旧点位和园路底图。图中交通引导与东二门以北的旧快递点不能证明大爱广场已解除围挡或蓝园现状。",
+      "boundsPx": {
+        "campusNorth": [
+          221,
+          89,
+          537,
+          218
+        ]
+      },
+      "url": "https://news.buaa.edu.cn/__local/2/F5/D6/FE863D5D0F2FFDD3468825AED21_DD9D82CF_53816.png"
+    },
+    "bluePhoto": {
+      "file": "schoolday-34.jpg",
+      "sha256": "a1f6b0aec47b4adc49e2bb98bd033f29b5c9a7a53b309a7521954cbb80d1152b",
+      "size": [
+        1080,
+        608
+      ],
+      "observation": "标题为蓝园。林荫、座凳及橙色花海同框，缺少可单独定位的建筑。",
+      "boundsPx": {
+        "flowers": [
+          4,
+          320,
+          1075,
+          582
+        ]
+      },
+      "url": "https://imagepphcloud.thepaper.cn/pph/image/275/408/254.jpg",
+      "caption": "蓝园"
+    },
+    "lovePhoto": {
+      "file": "schoolday-35.jpg",
+      "sha256": "65927078ca9b374c44839b71285849646da510190f4b0a1c3b6f7b0f3c571263",
+      "size": [
+        1080,
+        719
+      ],
+      "observation": "白色立体字中间嵌红心，浅色方砖和四处方形花穴清楚可见。",
+      "boundsPx": {
+        "lettering": [
+          100,
+          329,
+          986,
+          515
+        ],
+        "plantingAndPavers": [
+          47,
+          511,
+          1078,
+          717
+        ]
+      },
+      "url": "https://imagepphcloud.thepaper.cn/pph/image/275/408/255.jpg",
+      "caption": "大爱广场"
+    },
+    "rot-18-0": {
+      "file": "rot-18-0.jpg",
+      "sha256": "dcf64a6b9c0b7fdb30c9469e2039f606439c5a06b739111c1c463a011cc68d25",
+      "size": [
+        1450,
+        850
+      ],
+      "observation": "旧全景花海 1 可见四发螺旋桨展机、花带和低棚。",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358"
+    },
+    "rot-18-0-2": {
+      "file": "rot-18-0-2.jpg",
+      "sha256": "ed3c027d933d7e5868cc559d43a6b43e58dd6d965accda89a18c9152ce77c4a4",
+      "size": [
+        1450,
+        850
+      ],
+      "observation": "同一全景转向道路，左侧为旧展机及棚面，右侧为公寓与食堂一带的楼房。",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358"
+    },
+    "rot-18-0-4": {
+      "file": "rot-18-0-4.jpg",
+      "sha256": "87ba985d8e957ebd737e11a715c946ba8d6756eb6b8aeb4f776b483290aac5b1",
+      "size": [
+        1450,
+        850
+      ],
+      "observation": "同一视点再转向树荫下的人行道。旧画面日期未标明，不能据此在北侧复制已归入新展区的旧展机。",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358"
+    }
+  },
+  "registration": {
+    "input": "施工封闭区域图，2000×1013 像素。选取相邻的楼体与球场中心，拟合 [u,v,1] 乘 3×2 矩阵得到模型 [x,z]。",
+    "controls": [
+      [
+        "NORTH-01",
+        583,
+        321,
+        -133.56,
+        -408.25
+      ],
+      [
+        "NORTH-02",
+        657,
+        466,
+        -108.88,
+        -360.05
+      ],
+      [
+        "NORTH-03",
+        635,
+        592,
+        -115.755,
+        -318.16
+      ],
+      [
+        "NorthHotel",
+        285,
+        316,
+        -232.5,
+        -410.3
+      ],
+      [
+        "ST202",
+        188,
+        738,
+        -265.38,
+        -270.36
+      ],
+      [
+        "basketNW",
+        732,
+        590,
+        -80.25,
+        -319.25
+      ],
+      [
+        "basketNE",
+        898,
+        590,
+        -28.25,
+        -319.25
+      ],
+      [
+        "basketSE",
+        898,
+        683,
+        -28.25,
+        -288.5
+      ],
+      [
+        "volleyE",
+        896,
+        499,
+        -28.25,
+        -349.5
+      ],
+      [
+        "soccerW",
+        634,
+        687,
+        -116.1,
+        -286.3
+      ]
+    ],
+    "controlFields": [
+      "name",
+      "u",
+      "v",
+      "x",
+      "z"
+    ],
+    "affine": [
+      [
+        0.334535445,
+        0.000158296
+      ],
+      [
+        0.000357057,
+        0.331856668
+      ],
+      [
+        -328.216644796,
+        -515.017230235
+      ]
+    ],
+    "residualMeanM": 0.75,
+    "residualMaxM": 2.88,
+    "modelMarkerXZ": [
+      54.0,
+      -311.4
+    ],
+    "inside": true,
+    "distanceToModelBoundaryM": 56.4,
+    "polygonSource": "evidence/base.json → campuses.shahe.items SH-RES-12-17, foot[0].shell",
+    "limit": "控制点集中在广场西侧。残差只反映手工读图和模型之间的拟合差异，不能作为测绘精度。框线是示意，结果仅用于原址是否落入地块的复核。"
+  },
+  "archive": {
+    "provider": "Esri World Imagery Wayback",
+    "note": "按实际 SRC_DATE 区分拍摄时点。2026 年 12 月发布的本区影像仍采集自 1 月 12 日，早于 3 月围挡。抓取时点和服务发布时间均不能替代拍摄时间。",
+    "scope": "北区两处位置分别核对。原图不随站点发布。",
+    "love": [
+      {
+        "file": "w-49999-18-215732-99094.jpg",
+        "sha256": "ee3efb7715fdf78dc30641b8dce9e6372fe41d571eea21248f492ba2242f111b",
+        "size": [
+          256,
+          256
+        ],
+        "observation": "旧弧形园路及南北向浅色铺地可辨。影像分辨率不足以直接识读立体字。",
+        "boundsPx": {
+          "northernEndOfPaving": [
+            137,
+            155,
+            167,
+            182
+          ]
+        },
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99094/215732",
+        "release": "World Imagery (Wayback 2025-07-31)",
+        "metadataUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/5/query?geometry=116.2636968%2C40.1551014&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+        "sourceDate": 20250415,
+        "provider": "Maxar",
+        "source": "WV02",
+        "sourceAccuracyM": 8.47,
+        "pixel": [
+          151,
+          164
+        ],
+        "modelXZ": [
+          49.1,
+          -314.3
+        ],
+        "distanceToMapMarkerM": 5.7,
+        "distanceToModelBoundaryM": 58.0,
+        "inside": true
+      },
+      {
+        "file": "w-12718-18-215732-99094.jpg",
+        "sha256": "7df511ad6cb7785fbe4db2b9a1a43f9d3c177ef7c86396fef8ed3b486e891c52",
+        "size": [
+          256,
+          256
+        ],
+        "observation": "旧弧形园路及南北向浅色铺地可辨。影像分辨率不足以直接识读立体字。",
+        "boundsPx": {
+          "northernEndOfPaving": [
+            140,
+            153,
+            170,
+            180
+          ]
+        },
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99094/215732",
+        "release": "World Imagery (Wayback 2026-12-17)",
+        "metadataUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2026_r12/MapServer/5/query?geometry=116.2636968%2C40.1551014&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+        "sourceDate": 20260112,
+        "provider": "Vantor",
+        "source": "LG02",
+        "sourceAccuracyM": 8.47,
+        "pixel": [
+          154,
+          162
+        ],
+        "modelXZ": [
+          50.6,
+          -314.7
+        ],
+        "distanceToMapMarkerM": 4.7,
+        "distanceToModelBoundaryM": 58.8,
+        "inside": true
+      }
+    ],
+    "blue": [
+      {
+        "release": "World Imagery (Wayback 2017-04-19)",
+        "sourceDate": 20160503,
+        "provider": "DigitalGlobe",
+        "source": "WV02",
+        "metadataFile": "xys-1052-NE-2026-01.json",
+        "metadataSHA256": "c532199300bc66517b28bacb0c014382ad0797614629020076ebea5355a926e5",
+        "observation": "绿地内可辨园路与树列。",
+        "tiles": [
+          {
+            "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/1052/18/99093/215735",
+            "sha256": "f4f09667cfaa79b384562aba0c8b8ca6a7736d531c5b02c67d82ad1b66ffe1ef"
+          },
+          {
+            "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/1052/18/99094/215735",
+            "sha256": "8366a07dbd9937fdb16e00b5736620f79890507e753c7fcfaccad954f8a98675"
+          }
+        ]
+      },
+      {
+        "release": "World Imagery (Wayback 2020-12-16)",
+        "sourceDate": 20190525,
+        "provider": "Maxar",
+        "source": "GE01",
+        "metadataFile": "xys-29260-NE-2026-01.json",
+        "metadataSHA256": "dad9898425b9502800ae863f90ba97b09f24bd0856965febcd5562a804c87b05",
+        "observation": "行道树以北的交叉小径与开敞地。",
+        "tiles": [
+          {
+            "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/29260/18/99093/215735",
+            "sha256": "78c04d453808b21a77677e1eb46d6bb28183f92bea9e47d5bc1cbe4b76e53b1a"
+          },
+          {
+            "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/29260/18/99094/215735",
+            "sha256": "601bd335537c3e851aea27d6e0104bdbed299bc5094c3e34b0672df881a39c57"
+          }
+        ]
+      },
+      {
+        "release": "World Imagery (Wayback 2023-12-07)",
+        "sourceDate": 20210418,
+        "provider": "Maxar",
+        "source": "WV02",
+        "metadataFile": "xys-56102-NE-2026-01.json",
+        "metadataSHA256": "d2ea02cb51a298ae060929b743cf1ebc7097b510d068433f81a13db18af35c66",
+        "observation": "东侧出现成排狭长棚顶，南边出现硬化场地。",
+        "tiles": [
+          {
+            "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99093/215735",
+            "sha256": "46d67503b6716ded4ef0a9bdf082ac50187e52552e8760443d4c39ff813ceb6d"
+          },
+          {
+            "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99094/215735",
+            "sha256": "d604a798b896da4305a257264b9736b8e201eb799cff71c1321e2557bbe159db"
+          }
+        ]
+      },
+      {
+        "release": "World Imagery (Wayback 2025-07-31)",
+        "sourceDate": 20250415,
+        "provider": "Maxar",
+        "source": "WV02",
+        "metadataFile": "xys-49999-NE-2026-01.json",
+        "metadataSHA256": "d87457a8745b6db1bcf8d151d8316f393c6bc26844533ab4994d9eee74b7fe41",
+        "observation": "东部能见场坪及棚顶，地块内仍留横向小路。",
+        "tiles": [
+          {
+            "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99093/215735",
+            "sha256": "649f777dded545442c7ba5735973d349ea5425258e28a58edb37d657f56bef60"
+          },
+          {
+            "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99094/215735",
+            "sha256": "cc3996f14cdd10f44f6d163f8b021e8fde11a4cd948ad927169cba9bc76f368b"
+          }
+        ]
+      },
+      {
+        "release": "World Imagery (Wayback 2026-12-17)",
+        "sourceDate": 20260112,
+        "provider": "Vantor",
+        "source": "LG02",
+        "metadataFile": "xys-12718-NE-2026-01.json",
+        "metadataSHA256": "3240b138890fb92366ded6d7f86d17fd44e3b48b18dd46144a21bcc4bd6b9d84",
+        "observation": "可见小径、冬季空地、局部盖网和东部场坪，未能证明花坛仍在。",
+        "tiles": [
+          {
+            "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99093/215735",
+            "sha256": "d10c919e67c5229889f2e6d20dc0b51f4a60c3ba60c2c9c2744f8f608b77de70"
+          },
+          {
+            "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99094/215735",
+            "sha256": "0cd76bd95dc5c47f689f1efcff815b0da28a67b4b24a8c82d418b3de74877860"
+          }
+        ]
+      }
+    ],
+    "method": "北侧广场用 WMTS L18，列 215732、行 99094。取铺地北端的像素中心，按 Web Mercator 逆投影，经项目已用的沙河卫片变换换算到模型平面。仅作近似关系复核。",
+    "satelliteTransform": {
+      "description": "a = (经度 − 116.26409296) × 1067 ÷ 0.00376083，b = (40.15208824 − 纬度) × 1067 ÷ 0.00287459。[a,b,1] 乘此矩阵得到 [x,z]。",
+      "matrix": [
+        [
+          0.282376,
+          0.09380295
+        ],
+        [
+          -0.09270695,
+          0.28341316
+        ],
+        [
+          -17.90382996,
+          16.10975137
+        ]
+      ]
+    },
+    "blueCoverage": "东北旧快递点和蓝园东侧附近的既存影像，两片范围只覆盖东侧局部。日期沿用同版东北点元数据，不代表整园处处同日拍摄。"
+  },
+  "searchCheck": {
+    "expectedID": "SH-RES-12-17",
+    "aliases": [
+      "大爱广场旧址",
+      "大爱广场",
+      "I LOVE BUAA",
+      "I❤BUAA",
+      "I❤️BUAA"
+    ],
+    "markerAdded": false,
+    "viewCodes": [],
+    "geometryTouched": false
+  }
+}

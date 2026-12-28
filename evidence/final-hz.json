@@ -1,0 +1,650 @@
+{
+  "campus": "hangzhou",
+  "updated": "2026-12-27",
+  "module": "tools/final_hz.py",
+  "base": "src/assets/models/hangzhou-lite.glb.gz",
+  "baseSHA256": "036077032a32fd85c2269f48e569b1e643cfa8dbea6b537730c7ac0342d4d351",
+  "frame": "V5 世界坐标，单位米，x 向东，z 向南，y 为模型标高。",
+  "provenance": "照片只作几何与材料比对。全景以原页面、拍摄方向和帧文件校验值标识。未公开拍摄年月的全景不推断时间。2023 年施工期照片用于核对骨架和开口，启用后的可见外观优先。",
+  "sources": {
+    "HZ.M": {
+      "file": "hangzhou-map.jpg",
+      "title": "北航 · 杭州国际校园地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "date": "查阅日 2026-12-24，图未标日期",
+      "imageUrl": "https://www.buaa.edu.cn/images/e86f3a90-0fa3-42f.jpg",
+      "sha256": "801d45278d673a1ddedaaecfc938265c60f538ced27bb8de7a81a1e7968b43ea"
+    },
+    "HZ.S": {
+      "file": "hangzhou-view.jpg",
+      "title": "Esri World Imagery · 杭州国际校园卫星俯视",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.9648060%2C30.3571586%2C119.9796940%2C30.3700414&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "影像范围对应 2025-02-24 和 2025-03-22 两景",
+      "sha256": "becfd13fbd916fa7bfe942e54b66cb283d31313d6ec0e92b419b225e4a2a194d"
+    },
+    "HZ.LS": {
+      "file": "vr_13-0.jpg",
+      "title": "北航招生网 · 杭州全景 / 实验组团南区",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "bc7b632cfdad7c3b89429f3ad5823ac96eabcd850571b313bcba17f188205ce0"
+    },
+    "HZ.LS2": {
+      "file": "vp_13-0_3.jpg",
+      "title": "北航招生网 · 杭州全景 / 实验组团南区 · 转向北侧",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "49c8cab3fb73fe724539fa6c360125630c706c6026d42e7c68516c35a8002bce"
+    },
+    "HZ.LS3": {
+      "file": "vp_1-0_4.jpg",
+      "title": "北航招生网 · 杭州全景 / 南区生活组团 · 望东",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "4736e678c8de3dfd93f070fd2267af665d4a27c710ed2f9552d1d4cf7c99fdb7"
+    },
+    "HZ.LN": {
+      "file": "vr_12-0.jpg",
+      "title": "北航招生网 · 杭州全景 / 实验组团北区",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "73f1d985f0c4bc4c9dfc6eeb0a13ad50a9409c71433a9abe6c3241a0a98269da"
+    },
+    "HZ.LN2": {
+      "file": "vr_12-1.jpg",
+      "title": "北航招生网 · 杭州全景 / 实验组团北区地拍",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "1eac5e7031d44893b30ec9844e4ec6b4f06c63f953518644a857efde4f55e23c"
+    },
+    "HZ.SN2": {
+      "file": "vp_16-0_1.jpg",
+      "title": "北航招生网 · 杭州全景 / 体育组团北区 · 望西北",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "f53db60881002ebeae9c96d630570d212be640b12751c4a5afa8f5bdf25c4a89"
+    },
+    "HZ.DE": {
+      "file": "vp_23-0_3.jpg",
+      "title": "北航招生网 · 杭州全景 / 印象园回望校园",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "496f906fd7afe2cc2b88e475d6c60073c899063c19ff4fa4c4c7ea6730943e74"
+    },
+    "HZ.C4": {
+      "file": "vp_15-0_2.jpg",
+      "title": "北航招生网 · 杭州全景 / 美育中心 · 望南",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "cc39b642a48a3d1c8de6d3e1f6fd4970f45029eaf9235222bce1973accadd607"
+    },
+    "HZ.EA": {
+      "file": "vp_0-5.jpg",
+      "title": "北航招生网 · 杭州全景 / 北区教师公寓外景 · 朝南",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "0c84ff9d083dda7f90f3e1a1294d7a1a4f90c26aa5b313f684663b7609aa4bc7"
+    },
+    "HZ.EC": {
+      "file": "vp_0-5_2.jpg",
+      "title": "北航招生网 · 杭州全景 / 北区教师公寓外景 · 朝东",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "11816b3752e50af9686f14a0bed1cece7f6d4874d85addb1a036a4b9b58ecae4"
+    },
+    "HZ.DS": {
+      "file": "vp_1-0_3.jpg",
+      "title": "北航招生网 · 杭州全景 / 生活组团南区 · 向北",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "20e02ae5e28380180e561cb585761bbf6f585bed20c4e069691d91ba89914948"
+    },
+    "HZ.V3": {
+      "file": "vp_2-0_3.jpg",
+      "title": "北航招生网 · 杭州全景 / 校园全景 · 望正南",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "sha256": "d82478c3963cd84fc3e13b4ce80e60f423ad4b81ce08c46c6523f2293c6b54ee"
+    },
+    "H3.L4E": {
+      "title": "北航招生网 · 杭州国际校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月。帧号为本地留存的不同观察方向。",
+      "file": "vp_1-0_1.jpg",
+      "sha256": "c3d623a538932ecaff7700c617bb96b553a95978b98744c13929ba29f5a68bbb",
+      "observation": "南区生活组团隔水望向实验四号楼北面。开放露台的横向长度、玻璃栏板和单根中柱可辨。"
+    },
+    "H3.L4W": {
+      "title": "北航招生网 · 杭州国际校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月。帧号为本地留存的不同观察方向。",
+      "file": "vp_1-0_2.jpg",
+      "sha256": "885073b8f8577860d2021ad759fd6155e3b083b780aa1d41462745892b65c985",
+      "observation": "同一站位回望西段，近地有浅色入口墙、两扇门、细檐及步道，较高处可见数扇外开窗。"
+    },
+    "H3.L6": {
+      "title": "北航招生网 · 杭州国际校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月。帧号为本地留存的不同观察方向。",
+      "file": "vp_12-0.jpg",
+      "sha256": "f5f0991b551aace60cc15ecf42a0313eb9411b63e7acf86a0873eb472ec0f24b",
+      "observation": "北区实验组团视角放宽，低跨墙面开门、上缘一列窄窗及天窗关系清晰。"
+    },
+    "H3.A2": {
+      "title": "北航招生网 · 杭州国际校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月。帧号为本地留存的不同观察方向。",
+      "file": "vp_0-5_3.jpg",
+      "sha256": "8b63904c6d46d718109aa23a1e3e1d3199be8a2493e523fa03207fdc83e4838a",
+      "observation": "教师公寓外景南向补充，立面细栏杆、少量开启扇、局部方窗和深浅墙板可辨。"
+    },
+    "H3.D1": {
+      "title": "北航招生网 · 杭州国际校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月。帧号为本地留存的不同观察方向。",
+      "file": "vp_1-0.jpg",
+      "sha256": "b580f0f8f2955a5b18d2aa578210e74f87462a1803491c4f30626783b9681bb9",
+      "observation": "生活组团南区步道尽端，1 号楼的端窗、雨篷及首层窗带位置。"
+    },
+    "HZ3.NORTH": {
+      "title": "北航国新院 · 北岸向南航拍",
+      "url": "https://h3i.buaa.edu.cn/__local/7/BA/B1/437EC07A994F07327DE4D3AD66C_3F2205D8_4E8634.jpg",
+      "date": "2023-07-15",
+      "observation": "5059×2846。可读北排宿舍、教师公寓的立面，L6 横窗、北门与西北白色附楼，后排可见范围较小。",
+      "file": "sport_8.jpg",
+      "sha256": "35f6afa06bfa167a6e9bdbf94d0c78a4aadb3f42af5eccbc2d728de5fae77ccd",
+      "page": "https://h3i.buaa.edu.cn/info/1253/1509.htm"
+    },
+    "HZ3.SW": {
+      "title": "北航国新院 · 西南角斜航拍",
+      "url": "https://h3i.buaa.edu.cn/__local/B/2B/E0/7CF18E140D1FC588CCCC032E7E7_D4659B76_825FCF.jpg",
+      "date": "2023-07-15",
+      "observation": "4000×2667。田径场东侧连续折带、入口台阶、实验组团通廊和南广场环形树池。",
+      "file": "sport_2.jpg",
+      "sha256": "de4f0bb66a3a6d5a07e6fb73c71fc4b218e29c17e6cbee9c3beecdb787495a16",
+      "page": "https://h3i.buaa.edu.cn/info/1253/1509.htm"
+    },
+    "HZ3.REPORT": {
+      "title": "潮新闻 · 中法航空学院五月实地探营",
+      "url": "https://www.ctdsb.net/c1673_202305/1755759.html",
+      "date": "2023-05-16",
+      "observation": "从南面看实验组团的凹口。从北岸看相邻橙色与青绿宿舍的阶梯白框与各自窗排。施工阶段与启用后照片分别核对。",
+      "file": "air2_7.jpg",
+      "sha256": "fe107ad2ad51901701d90a6c2e3d140aac32f2c8d167418599bce20949e702ba"
+    }
+  },
+  "observations": [
+    {
+      "ids": [
+        "L1",
+        "L4"
+      ],
+      "sourceIds": [
+        "HZ3.REPORT",
+        "HZ3.SW",
+        "H3.L4E",
+        "H3.L4W",
+        "HZ.LS3"
+      ],
+      "evidence": "2023 年 5 月的南向施工照片显示 L1 南面靠西有跨两个窗带的凹廊，靠东两段之间保留透空槽。L4 北面在两张校园实景中出现单层露台，与屋顶的细杆栏板不同。两处原模型均以连续全高竖肋封住。",
+      "change": "只截掉开口范围内的竖肋和少数外开扇，保留顶层细框，并在原挑板后恢复凹墙、横梁和玻璃栏板。L4 临水侧补门庭与横档。原主体外墙保留，凹廊退至现有外框内侧。",
+      "bays": [
+        {
+          "id": "L4",
+          "z": 297.0,
+          "x": [
+            214.183,
+            232.378
+          ],
+          "baseY": 19.514
+        },
+        {
+          "id": "L1",
+          "z": 422.0,
+          "x": [
+            139.331,
+            153.356
+          ],
+          "baseY": 15.748
+        }
+      ],
+      "confidence": "L4 露台与 L1 高窗凹口的有无较高。按竖格比例定位，宽度可能差一至两格。L1 临地窄窗和凹廊细分仅参考施工照片，未推定室内用途。"
+    },
+    {
+      "ids": [
+        "L2",
+        "L3"
+      ],
+      "sourceIds": [
+        "HZ.LS",
+        "HZ.LS2",
+        "HZ3.SW",
+        "HZ.S"
+      ],
+      "evidence": "西侧连廊下部是通道，有一列细柱，外侧有玻璃栏板，顶部是透空格架。连廊北侧的一组高窄窗和短雨篷与上层连续玻璃不同。校方航拍和配准俯视能辨认东短桥与内院的连通关系。",
+      "change": "在原两座连桥外框加玻璃栏板、细肋、架底分缝与灯槽。西翼补浅色入户墙、门扇和小挑檐，连通廊下通行带、内院铺装和种植块。东短桥沿用已定位的平面尺寸，构件按西侧照片类推。",
+      "footprintXZ": [
+        [
+          133.19,
+          359.15,
+          159.44,
+          390.0
+        ],
+        [
+          234.38,
+          331.9,
+          260.8,
+          349.6
+        ]
+      ],
+      "confidence": "西侧实景较高，东侧构件细节及院内种植位置中低。院内遮挡处的路径依卫星与航拍估计，未据此设定通行规则。"
+    },
+    {
+      "ids": [
+        "L5",
+        "L6"
+      ],
+      "sourceIds": [
+        "HZ.LN",
+        "HZ.LN2",
+        "H3.L6",
+        "HZ.SN2",
+        "HZ3.NORTH",
+        "HZ.M"
+      ],
+      "evidence": "北实验组团地面照能读实验五号楼门楣中文、其下两行法英名称和侧面的白色大门，L6 高翼底层有三组通高门窗。空中角度可辨两侧近檐条形窗、低跨白色门板和两片坡框的铜色内衬。",
+      "change": "L5 手工对齐三行字，外文按校图复核。恢复立地玻璃门、白色大门和门前灰色拼缝。L6 补三组窗门及低跨门板，保留原屋面三列天窗。两楼间短通道接到已建西侧段的圆端，止于东侧主路边。",
+      "entranceXZ": [
+        -110.544,
+        -340.33
+      ],
+      "laneXZ": [
+        [
+          -127.71,
+          -357.12
+        ],
+        [
+          -102.9,
+          -357.12
+        ]
+      ],
+      "laneWidth": 5.71,
+      "confidence": "入口位置、题字、两翼分色较高。低跨白门的接缝和具体分扇估计，未给 L6 添楼名，未抄写路牌上无法辨别的目的地。"
+    },
+    {
+      "ids": [
+        "D1",
+        "D6"
+      ],
+      "sourceIds": [
+        "HZ.DS",
+        "H3.D1",
+        "HZ.LS3",
+        "HZ.DE",
+        "HZ.C4",
+        "HZ.V3"
+      ],
+      "evidence": "D6 西端楼号位于高处靠北一侧，白色横板有可见进深，中央一列短窗。下部浅色墙体中央有窄长窗、门篷和向南落地的小钢梯。D1 西端两片白墙较密合，窄缝处有横块，门前橙色长雨篷向下折转。",
+      "change": "移除 D6 原偏南低位楼号与六道过薄贴线，按实景补浅色墙、上部窗列、底层平台和钢梯。D1 收窄端窗，补回接角窗带、加长并折转入口雨篷。其余五栋只作对照，不复制端门。",
+      "d6Door": [
+        119.543,
+        1.66,
+        56.979
+      ],
+      "d1Canopy": [
+        209.797,
+        7.588,
+        235.262
+      ],
+      "confidence": "楼号所在侧、雨篷颜色、D6 梯向可核对。梯级数、门扇开启方向和板厚仅作视觉估计。"
+    },
+    {
+      "ids": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "sourceIds": [
+        "HZ3.NORTH",
+        "HZ.EA",
+        "HZ.EC",
+        "H3.A2",
+        "HZ.M"
+      ],
+      "evidence": "校方北岸 5059×2846 斜俯照片可分辨两组屋顶间。A1 和 A2 北面中央为浅色窄带，两边各有一组带横窗的白色屋顶间。A3 与 A4 的白色屋顶间往中间收。A3 西南角实景下部可见架空柱列。",
+      "change": "仅拆掉四栋原来重复布置的八个小屋顶间，区分新窗列和屋顶间。A3 西南角在既有外壳上裁出低层空间，保留独立结构柱。A2 与 A3 朝院转角补深色栏杆、窄框和少数外开叶。",
+      "a3OpenCornerXYZ": [
+        202.286,
+        0.0,
+        -371.316,
+        210.348,
+        2.706,
+        -366.296
+      ],
+      "confidence": "楼顶间分组和架空角较高，内部退入尺度、窗列宽度和金属色按比例估算。树后疑似编号没有完整读出，未写入。"
+    },
+    {
+      "ids": [
+        "A5"
+      ],
+      "sourceIds": [
+        "HZ.EC",
+        "HZ.EA",
+        "HZ.M"
+      ],
+      "evidence": "朝东沿路可看到教师发展中心玻璃入口、深色门框、两侧低木座与混凝土座面、短灌木及上层直通窗。",
+      "change": "细分门扇与窗格，保留原有座基，补木质座面与近门绿植。向西续接已有窄路，短支路接至公寓入口一侧。",
+      "confidence": "门厅和座面材料较高，植物树种、石座尺寸与道路中线未经测绘。"
+    }
+  ],
+  "trees": {
+    "action": "同步移动 9 对树干和树冠，绕开 L2 铺地区、D6 平台和 A5 西门石座。其余实例保留。",
+    "trunkIndices": [
+      816,
+      817,
+      818,
+      819,
+      820,
+      821,
+      945,
+      946,
+      788
+    ]
+  },
+  "views": [
+    "refine-hz-d6-west",
+    "refine-hz-d1-west",
+    "refine-hz-a3-corner",
+    "refine-hz-faculty-north",
+    "refine-hz-teacher-centre",
+    "refine-hz-lab5",
+    "refine-hz-lab6",
+    "refine-hz-lab1",
+    "refine-hz-lab2",
+    "refine-hz-lab3",
+    "refine-hz-lab4"
+  ],
+  "validation": {
+    "scope": "分别在杭州 lite 原模型和前两批站点快照的内存副本作局部校验。独立导出无丢面，软件投影核过各机位，未自行构建或发布整站。",
+    "rays": "各机位中心及相邻 3 × 3 条射线，检测主网格、实例与新面，未在目标距离的 81% 以内提前命中。给出的中心命中为距离比，空值指在 1.8 倍距离内未命中该组。",
+    "coplanar": "同一轴向坐标取 0.0001 米精度，新增及其与保留的静态网格间，投影面积超过 0.00001 平方米的共面重叠对数为零。此项不含任意斜面的全部碰撞。",
+    "standalone": {
+      "counts": {
+        "hz-final-observed-loggias": 1544,
+        "hz-final-A3-portico": 501,
+        "hz-final-D6": 2116,
+        "hz-final-D1": 446,
+        "hz-final-A2-A3": 7290,
+        "hz-final-A1-A4-north": 1912,
+        "hz-final-A5": 1480,
+        "hz-final-L5-L6": 5312,
+        "hz-final-L56-lane": 828,
+        "hz-final-L1-L4": 10650
+      },
+      "removed": [
+        {
+          "tag": "hz-dorm-ends-and-lab-sign",
+          "mat": 70,
+          "removed": 407,
+          "primitive": 66
+        },
+        {
+          "tag": "hz-lab-loggias",
+          "mat": 70,
+          "removed": 204,
+          "primitive": 66
+        },
+        {
+          "tag": "hz-lab-loggias",
+          "mat": 71,
+          "removed": 6,
+          "primitive": 67
+        },
+        {
+          "tag": "hz-lab-loggias",
+          "mat": 72,
+          "removed": 168,
+          "primitive": 68
+        },
+        {
+          "tag": "hz-A3-open-corner",
+          "mat": 2,
+          "removed": 24,
+          "primitive": 33
+        },
+        {
+          "tag": "hz-A3-open-corner",
+          "mat": 70,
+          "removed": 16,
+          "primitive": 66
+        },
+        {
+          "tag": "hz-A3-open-corner",
+          "mat": 71,
+          "removed": 9,
+          "primitive": 67
+        },
+        {
+          "tag": "hz-apartment-roof-rooms",
+          "mat": 15,
+          "removed": 96,
+          "primitive": 23
+        }
+      ],
+      "groups": [
+        {
+          "name": "HZ2",
+          "triangles": 32079,
+          "exported": 32079,
+          "minArea": 1.98905763681978e-06,
+          "duplicates": 0
+        }
+      ],
+      "cameras": [
+        {
+          "code": "refine-hz-d6-west",
+          "centerHitBaseNewInstances": [
+            1.01199,
+            1.00365,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-d1-west",
+          "centerHitBaseNewInstances": [
+            1.00599,
+            null,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-a3-corner",
+          "centerHitBaseNewInstances": [
+            0.96998,
+            0.97543,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-faculty-north",
+          "centerHitBaseNewInstances": [
+            0.85857,
+            0.85673,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-teacher-centre",
+          "centerHitBaseNewInstances": [
+            1.01834,
+            0.98547,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-lab5",
+          "centerHitBaseNewInstances": [
+            1.00956,
+            null,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-lab6",
+          "centerHitBaseNewInstances": [
+            1.01646,
+            1.00846,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-lab1",
+          "centerHitBaseNewInstances": [
+            0.99002,
+            null,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-lab2",
+          "centerHitBaseNewInstances": [
+            1.00014,
+            null,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-lab3",
+          "centerHitBaseNewInstances": [
+            1.05386,
+            null,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        },
+        {
+          "code": "refine-hz-lab4",
+          "centerHitBaseNewInstances": [
+            1.00261,
+            null,
+            null
+          ],
+          "nineRaysBefore81Percent": 0
+        }
+      ],
+      "apertures": [],
+      "additionalGzipMeshBytesStandalone": 333278
+    },
+    "combinedSnapshotCameras": [
+      {
+        "code": "refine-hz-d6-west",
+        "centerHitBaseNewInstances": [
+          1.01199,
+          1.00365,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-d1-west",
+        "centerHitBaseNewInstances": [
+          1.00599,
+          null,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-a3-corner",
+        "centerHitBaseNewInstances": [
+          0.96998,
+          0.97543,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-faculty-north",
+        "centerHitBaseNewInstances": [
+          0.85857,
+          0.85673,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-teacher-centre",
+        "centerHitBaseNewInstances": [
+          1.01834,
+          0.98547,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-lab5",
+        "centerHitBaseNewInstances": [
+          1.00956,
+          null,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-lab6",
+        "centerHitBaseNewInstances": [
+          1.01646,
+          1.00846,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-lab1",
+        "centerHitBaseNewInstances": [
+          0.99002,
+          null,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-lab2",
+        "centerHitBaseNewInstances": [
+          1.00014,
+          null,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-lab3",
+        "centerHitBaseNewInstances": [
+          1.05386,
+          null,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      },
+      {
+        "code": "refine-hz-lab4",
+        "centerHitBaseNewInstances": [
+          1.00261,
+          null,
+          null
+        ],
+        "nineRaysBefore81Percent": 0
+      }
+    ]
+  }
+}

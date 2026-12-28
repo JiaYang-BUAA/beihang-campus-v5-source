@@ -1,0 +1,514 @@
+{
+  "campus": "xueyuan",
+  "date": "2026-12-27",
+  "registration": "世界坐标 X 向东、Z 向南。保留既有墙体高度与楼层。新增小构件按照片比例、航片相对位置估计，未作逐户测绘。",
+  "sources": {
+    "map": {
+      "title": "北京航空航天大学 · 学院路校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/xylxq.htm",
+      "observed": "按校图定位各栋与校园南路、操场和中心转盘的邻接关系，保留既有楼号。"
+    },
+    "dorm": {
+      "title": "北京航空航天大学 · 学生公寓",
+      "url": "https://www.buaa.edu.cn/info/1065/1760.htm",
+      "observed": "学院路各学生公寓编号，和大运村的相同尾号独立。"
+    },
+    "campus": {
+      "title": "北航官方澎湃号 · 两校区楼栋编号图集",
+      "url": "https://www.thepaper.cn/newsDetail_forward_7564307",
+      "observed": "学生公寓一节，12门廊、两侧拱窗、空调架及转角窗；16的浅色凹门、深色百叶、近地钢栏和双语门牌。",
+      "images": [
+        "https://imagepphcloud.thepaper.cn/pph/image/69/212/143.jpg",
+        "https://imagepphcloud.thepaper.cn/pph/image/69/212/145.jpg"
+      ],
+      "date": "2020-05-26"
+    },
+    "panorama": {
+      "title": "北航招生办 · 学院路校区720度全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "observed": "北区学生公寓3沿15公寓东面道路向南看见16公寓的北面分格和西端双列窄窗、新主楼楼顶C可见5公寓的端墙。",
+      "scenes": [
+        "北区学生公寓3",
+        "新主楼楼顶C",
+        "足球场"
+      ]
+    },
+    "sport": {
+      "title": "北航中法工程师学院 · 第64届师生运动会",
+      "url": "https://ecpkn.buaa.edu.cn/info/1021/3229.htm",
+      "observed": "从西侧看台附近望向北，1公寓中央挑顶和连排阳台，隔栋空隙能看见后排2公寓。",
+      "images": [
+        "https://ecpkn.buaa.edu.cn/__local/E/4F/55/DADCB7E637EFDFF69147672A0A3_886475A7_1ADB5.jpeg",
+        "https://ecpkn.buaa.edu.cn/__local/5/48/E1/F585474C071CCF1770E332EC65D_43632110_1BAD6.jpeg",
+        "https://ecpkn.buaa.edu.cn/__local/1/52/98/64D2F3D87C1FBA9E1A1D2969B86_F8AB64AB_20941.jpeg"
+      ]
+    },
+    "sportMain": {
+      "title": "北航外国语学院 · 第64届师生运动会",
+      "url": "https://fld.buaa.edu.cn/info/1013/2143.htm",
+      "observed": "高分辨率赛场照片中可见1公寓阳台、11公寓浅色面板和成列机罩、5公寓的上部窗带。",
+      "images": [
+        "https://fld.buaa.edu.cn/__local/3/49/B7/A5F28781343D7F44D53E92E565B_00AB8E7D_7B8CD9.jpg",
+        "https://fld.buaa.edu.cn/__local/5/DA/9B/2EE3CB6B200E95B6911751A8974_D40CE211_814A83.jpg",
+        "https://fld.buaa.edu.cn/__local/4/DC/69/428E4DE268A1E04F25D08A2F2EC_AF003DC2_84B63C.jpg",
+        "https://fld.buaa.edu.cn/__local/1/53/6F/3819D4338AEC0C862EEFAC881DD_9F2437B3_85C29B.jpg"
+      ]
+    },
+    "sportAlt": {
+      "title": "北航人文公管学院 · 第64届师生运动会",
+      "url": "https://hss.buaa.edu.cn/info/1013/3723.htm",
+      "observed": "从跑道向北，不同角度见11公寓上部设备格和后排公寓屋顶。",
+      "images": [
+        "https://hss.buaa.edu.cn/__local/8/AE/D1/C970C75C2579A5CDE38DB5D2081_D4A91454_DF351.png",
+        "https://hss.buaa.edu.cn/__local/C/A8/3D/18EE70AABAAEF445AF2369ABF43_F7E67B0D_86363.png"
+      ]
+    },
+    "new": {
+      "title": "Esri World Imagery · 学院路整体正射图",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "observed": "对照原工程已配准航片，确定4、8短翼、9和10两个浅色矩形、16两排小方盖，20和21中心绿冠。",
+      "date": "2026-01-11"
+    },
+    "older": {
+      "title": "Esri Wayback · 学院路宿舍区 2025-04-23",
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99259/215789",
+      "observed": "交叉复查各屋顶的拓扑与形状，正射图仅估计比例、朝向和水平尺寸。日期来自住宅区多个采样点的元数据。",
+      "date": "2025-04-23",
+      "tiles": [
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99260/215787",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99260/215788",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99259/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99259/215788",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99257/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215787",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215788",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99259/215787"
+      ],
+      "metadata": [
+        {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.3412940%2C39.9816399&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "date": 20250423,
+          "provider": "Maxar",
+          "sensor": "LG02",
+          "pixelM": 0.3,
+          "accuracyM": 8.47
+        },
+        {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.3405661%2C39.9809684&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "date": 20250423,
+          "provider": "Maxar",
+          "sensor": "LG02",
+          "pixelM": 0.3,
+          "accuracyM": 8.47
+        },
+        {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.3392668%2C39.9806852&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "date": 20250423,
+          "provider": "Maxar",
+          "sensor": "LG02",
+          "pixelM": 0.3,
+          "accuracyM": 8.47
+        },
+        {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.3411957%2C39.9839901&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "date": 20250423,
+          "provider": "Maxar",
+          "sensor": "LG02",
+          "pixelM": 0.3,
+          "accuracyM": 8.47
+        }
+      ]
+    },
+    "oldest": {
+      "title": "Esri Wayback · 学院路宿舍区 2022-02-05",
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99259/215789",
+      "observed": "交叉复查各屋顶的拓扑与形状，正射图仅估计比例、朝向和水平尺寸。日期来自住宅区多个采样点的元数据。",
+      "date": "2022-02-05",
+      "tiles": [
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99260/215787",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99260/215788",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99259/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99259/215788",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99257/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99261/215787",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99261/215788",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99261/215789",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99259/215787"
+      ],
+      "metadata": [
+        {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3412940%2C39.9816399&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "date": 20220205,
+          "provider": "Maxar",
+          "sensor": "WV03",
+          "pixelM": 0.3,
+          "accuracyM": 5
+        },
+        {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3405661%2C39.9809684&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "date": 20220205,
+          "provider": "Maxar",
+          "sensor": "WV03",
+          "pixelM": 0.3,
+          "accuracyM": 5
+        },
+        {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3392668%2C39.9806852&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "date": 20220205,
+          "provider": "Maxar",
+          "sensor": "WV03",
+          "pixelM": 0.3,
+          "accuracyM": 5
+        },
+        {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3411957%2C39.9839901&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "date": 20220205,
+          "provider": "Maxar",
+          "sensor": "WV03",
+          "pixelM": 0.3,
+          "accuracyM": 5
+        }
+      ]
+    }
+  },
+  "groups": [
+    {
+      "ids": [
+        "SS112"
+      ],
+      "sourceIds": [
+        "campus",
+        "map",
+        "new"
+      ],
+      "observed": "四个矩形门廊开间，右侧楼号，左侧红色设备柜，拱窗上方有折角玻璃。",
+      "approximate": "保留原专用门廊组的世界锚点 x=18、z=-373，按照片将实际门与牌匾放在组内右侧。附近自动生成的重复门已去除。"
+    },
+    {
+      "ids": [
+        "SS116"
+      ],
+      "sourceIds": [
+        "campus",
+        "panorama",
+        "new",
+        "oldest"
+      ],
+      "observed": "南门左侧玻璃门，右侧竖向格栅，西端浅墙和六组小窗，北面分段窗列，屋顶两排小方盖。",
+      "approximate": "南门沿用原楼牌位置 x=39.5、z=-419。照片不足以量取退进深度、坡道坡度和开间总数，屋顶小方盖未指定用途。"
+    },
+    {
+      "ids": [
+        "SS101",
+        "SS102"
+      ],
+      "sourceIds": [
+        "sport",
+        "sportMain",
+        "sportAlt",
+        "new",
+        "older",
+        "oldest"
+      ],
+      "observed": "靠操场的1公寓中央挑顶、阳台和两侧设备，2公寓顶上有相似的中心凸部与两组小方块。",
+      "approximate": "2公寓下部遮挡，未复制1公寓阳台。中央罩棚按屋顶关系和运动会远景估计，未新增门牌。"
+    },
+    {
+      "ids": [
+        "SS103",
+        "SS105",
+        "SS106",
+        "SS107"
+      ],
+      "sourceIds": [
+        "new",
+        "older",
+        "oldest",
+        "sportMain",
+        "panorama"
+      ],
+      "observed": "四栋屋顶的三组宽窄凸部间有平行窄条。5公寓东侧有深色端窗和白色竖框，朝南有横窗带。",
+      "approximate": "只细化有多角度照片的5公寓立面。其他三栋的屋顶只表现可辨形体，未假定顶层房间和机房功能。"
+    },
+    {
+      "ids": [
+        "SS104",
+        "SS108"
+      ],
+      "sourceIds": [
+        "map",
+        "new",
+        "older",
+        "oldest"
+      ],
+      "observed": "浅色折坡顶。8公寓东段也向南回折，三期影像轮廓一致。",
+      "approximate": "新增短翼延续原楼体高度和邻近窗距，模型位置沿现有外墙对齐。坡顶起拱和下部立面仍为近似。"
+    },
+    {
+      "ids": [
+        "SS109",
+        "SS110"
+      ],
+      "sourceIds": [
+        "new",
+        "older",
+        "oldest"
+      ],
+      "observed": "两栋楼靠北部分各有两块长方形浅色屋面，未见原模型的单个中央机房。",
+      "approximate": "不指定两处凸部功能。高度只表达相对起伏。"
+    },
+    {
+      "ids": [
+        "SS111"
+      ],
+      "sourceIds": [
+        "sportMain",
+        "sportAlt",
+        "new",
+        "older"
+      ],
+      "observed": "两翼朝向操场，上部浅色面板在长窗间交替出现，窗间可见灰色百叶。",
+      "approximate": "保留原来中段退入和入口。设备外罩按可见立面节奏布置，不标注逐间设备数量。"
+    },
+    {
+      "ids": [
+        "SS120",
+        "SS121"
+      ],
+      "sourceIds": [
+        "older",
+        "oldest",
+        "new",
+        "map"
+      ],
+      "observed": "两栋为细长低屋面，中央圆环内三期图均可见成片绿冠；原石环内没有植物实例。",
+      "approximate": "保留石环并拟合现有顶点中心 [-81.889,-91.2]，复用原树种。树木数量及位置为示意。没有可定位正面入口照片，未改楼下出入口。"
+    }
+  ],
+  "geometry": {
+    "SS108Shell": [
+      [
+        0,
+        -184
+      ],
+      [
+        61,
+        -184
+      ],
+      [
+        61,
+        -163.31
+      ],
+      [
+        52.61,
+        -163.31
+      ],
+      [
+        52.61,
+        -171
+      ],
+      [
+        13,
+        -171
+      ],
+      [
+        13,
+        -163
+      ],
+      [
+        0,
+        -163
+      ]
+    ],
+    "maxAddedRoofY": {
+      "SS101": 23.601,
+      "SS102": 23.601,
+      "SS103": 26.079,
+      "SS104": 22.564,
+      "SS105": 26.947,
+      "SS106": 22.799,
+      "SS107": 22.799,
+      "SS108": 22.564,
+      "SS109": 21.991,
+      "SS110": 21.991,
+      "SS111": 20.448,
+      "SS112": 20.912,
+      "SS116": 20.187,
+      "SS120": 13.837,
+      "SS121": 13.837
+    }
+  },
+  "validation": {
+    "addedStaticTriangles": 23319,
+    "overlappingOldDoorTrianglesRemoved": 1515,
+    "repeatedRoofTrianglesRemoved": 312,
+    "kit": "Way tree",
+    "kitInstances": 6,
+    "localTreePairsRepositioned": 2
+  },
+  "views": [
+    {
+      "id": "SS112",
+      "title": "12公寓南门廊",
+      "description": "门廊右侧是蓝色楼号和公寓入口，左边是设备柜。上方的两扇斜窗在中间相接，两旁有拱形窗洞。",
+      "source": "campus",
+      "eye": [
+        18.54,
+        3.027,
+        -354.785
+      ],
+      "target": [
+        18.591,
+        4.582,
+        -372.547
+      ],
+      "fov": 49,
+      "code": "refine-xy-ss112-south"
+    },
+    {
+      "id": "SS116",
+      "title": "16公寓南侧入口",
+      "description": "白色门框内，玻璃门靠左，竖向格栅从门边折向右侧。蓝色的“16”在门洞上方。",
+      "source": "campus",
+      "eye": [
+        37.393,
+        2.103,
+        -405.442
+      ],
+      "target": [
+        39.54,
+        3.057,
+        -418.213
+      ],
+      "fov": 46,
+      "code": "refine-xy-ss116-south"
+    },
+    {
+      "id": "SS101",
+      "title": "1公寓朝操场的一面",
+      "description": "从操场向北看，1公寓中央有抬高的弧形顶棚，顶棚下方是两列小窗，两侧阳台有浅色栏杆。",
+      "source": "sport",
+      "eye": [
+        -195.871,
+        10.93,
+        34.85
+      ],
+      "target": [
+        -195.023,
+        12.642,
+        -1.359
+      ],
+      "fov": 47,
+      "code": "refine-xy-ss101-balconies"
+    },
+    {
+      "id": "SS105",
+      "title": "5公寓东端",
+      "description": "东端浅色墙面上有成列的窄窗，绕到南面能看到深色窗带和浅色竖向分隔。",
+      "source": "panorama",
+      "eye": [
+        84.83,
+        17.617,
+        21.78
+      ],
+      "target": [
+        59.713,
+        13.815,
+        0.321
+      ],
+      "fov": 48,
+      "code": "refine-xy-ss105-east"
+    },
+    {
+      "id": "SS111",
+      "title": "11公寓西侧楼翼",
+      "description": "靠操场的两翼向南伸出，中段向后退。上层窗之间的灰色竖带里能看到成排的百叶。",
+      "source": "sportMain",
+      "eye": [
+        -113.49,
+        14.38,
+        34.703
+      ],
+      "target": [
+        -127,
+        12.218,
+        -1.682
+      ],
+      "fov": 48,
+      "code": "refine-xy-ss111-west"
+    },
+    {
+      "id": "SS108",
+      "title": "8公寓两端短翼",
+      "description": "从南侧斜上方看，8公寓东西两端都向南折。屋面转角按多期卫星图对照，东端窗列沿用相邻开间的比例。",
+      "source": "older",
+      "eye": [
+        34.147,
+        67.311,
+        -124.597
+      ],
+      "target": [
+        30.412,
+        21.924,
+        -177.743
+      ],
+      "fov": 46,
+      "code": "refine-xy-ss108-roof"
+    },
+    {
+      "id": "SS106",
+      "title": "6公寓屋顶",
+      "description": "6公寓中部有三块宽窄不同的浅色屋面，之间排列着平行窄条。3、5、7 公寓有相近的屋顶轮廓。",
+      "source": "older",
+      "eye": [
+        -53.938,
+        52.293,
+        -18.46
+      ],
+      "target": [
+        -30.56,
+        22.6,
+        -56.553
+      ],
+      "fov": 47,
+      "code": "refine-xy-ss106-roof"
+    },
+    {
+      "id": "SS110",
+      "title": "9、10公寓双块屋面",
+      "description": "9公寓和10公寓隔路相对，两栋楼靠北的一侧各有两块较亮的长方形屋面。",
+      "source": "older",
+      "eye": [
+        -4.681,
+        53.283,
+        -126.555
+      ],
+      "target": [
+        -53.979,
+        21.048,
+        -179.56
+      ],
+      "fov": 48,
+      "code": "refine-xy-ss110-roof"
+    },
+    {
+      "id": "SS120",
+      "title": "20、21公寓之间的绿岛",
+      "description": "20公寓与21公寓隔着一片环形绿地。多期卫星影像都能看见中心树冠，两栋楼的长条屋面也很清楚。",
+      "source": "older",
+      "eye": [
+        -81.83,
+        47.214,
+        -58.437
+      ],
+      "target": [
+        -81.889,
+        7.33,
+        -91.2
+      ],
+      "fov": 52,
+      "code": "refine-xy-ss120-court"
+    }
+  ]
+}

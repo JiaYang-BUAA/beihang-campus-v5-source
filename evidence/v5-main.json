@@ -1,0 +1,66 @@
+[
+  {
+    "id": "JK112",
+    "label": "A座",
+    "x": 456.35,
+    "z": 66.6,
+    "source": "https://yzb.buaa.edu.cn/kaochangjiaoshishiyi2019.pdf#page=1",
+    "note": "新主楼东北。按 tools/mainhall.py build 及 JK112.foot[1] 取模型投影中心。"
+  },
+  {
+    "id": "JK112",
+    "label": "B座",
+    "x": 476.6,
+    "z": 139.5,
+    "source": "https://yzb.buaa.edu.cn/kaochangjiaoshishiyi2019.pdf#page=1",
+    "note": "新主楼东侧中部。按 tools/mainhall.py build 及 JK112.foot[3] 取模型投影中心。"
+  },
+  {
+    "id": "JK112",
+    "label": "C座",
+    "x": 476.6,
+    "z": 212.4,
+    "source": "https://yzb.buaa.edu.cn/kaochangjiaoshishiyi2019.pdf#page=1",
+    "note": "新主楼东南。按 tools/mainhall.py build 及 JK112.foot[6] 取模型投影中心。"
+  },
+  {
+    "id": "JK112",
+    "label": "D座",
+    "x": 387.5,
+    "z": 212.4,
+    "source": "https://yzb.buaa.edu.cn/kaochangjiaoshishiyi2019.pdf#page=1",
+    "note": "新主楼南侧中部。按 tools/mainhall.py build 及 JK112.foot[5] 取模型投影中心。"
+  },
+  {
+    "id": "JK112",
+    "label": "E座",
+    "x": 298.4,
+    "z": 212.4,
+    "source": "https://yzb.buaa.edu.cn/kaochangjiaoshishiyi2019.pdf#page=1",
+    "note": "新主楼西南。按 tools/mainhall.py build 及 JK112.foot[4] 取模型投影中心。"
+  },
+  {
+    "id": "JK112",
+    "label": "F座",
+    "x": 298.4,
+    "z": 139.5,
+    "source": "https://yzb.buaa.edu.cn/kaochangjiaoshishiyi2019.pdf#page=1",
+    "note": "新主楼西侧中部。按 tools/mainhall.py build 及 JK112.foot[2] 取模型投影中心。"
+  },
+  {
+    "id": "JK112",
+    "label": "G座",
+    "x": 318.65,
+    "z": 66.6,
+    "source": "https://yzb.buaa.edu.cn/kaochangjiaoshishiyi2019.pdf#page=1",
+    "note": "新主楼西北。按 tools/mainhall.py build 及 JK112.foot[0] 取模型投影中心。"
+  },
+  {
+    "id": "JK112",
+    "label": "H座",
+    "x": 387.5,
+    "z": 66.6,
+    "source": "https://www.archcy.com/focus/3a2/c280e9305d36ca9f",
+    "note": "新主楼北侧中部连桥。按 tools/mainhall.py north_span 及 JK112.foot[13] 取模型投影中心。"
+  }
+]

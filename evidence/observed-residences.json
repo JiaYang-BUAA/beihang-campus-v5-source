@@ -1,0 +1,486 @@
+{
+  "campus": "hangzhou",
+  "subject": "南生活组团东列 D3、D5、D7 西端和院内铺装",
+  "reviewed": "2026-12-28",
+  "module": "tools/observed_residences.py",
+  "base": "src/assets/models/hangzhou-lite.glb.gz",
+  "baseSHA256": "036077032a32fd85c2269f48e569b1e643cfa8dbea6b537730c7ac0342d4d351",
+  "frame": "模型以米为单位。x 向东，z 向南，y 为高度。窗带数量按西段、东段的顺序记录。北侧朝南看时，画面右侧是西。",
+  "sourceScope": "8 份图像材料。4 个全景画面来自同一套北航招生网漫游，HZ.V0 与 HZ.V3 是同一高空站位的不同构图，不能当作独立测量。未将照片或切片嵌入模型。",
+  "sources": {
+    "HZ.M": {
+      "title": "北航 · 杭州国际校园地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "date": "查阅日 2026-12-24，图未标日期",
+      "imageUrl": "https://www.buaa.edu.cn/images/e86f3a90-0fa3-42f.jpg",
+      "file": "hangzhou-map.jpg",
+      "pixels": [
+        3000,
+        3830
+      ],
+      "sha256": "801d45278d673a1ddedaaecfc938265c60f538ced27bb8de7a81a1e7968b43ea",
+      "observation": "北箭头向上。印象园往南，宿舍东列依次为 D7、D5、D3、D1。西列对应 D6、D4、D2 和南区食堂。定位楼号和二层连廊，图上没有逐门坐标。"
+    },
+    "HZ.V0": {
+      "title": "北航招生网 · 杭州全景 / 校园全景 · 望南",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "file": "hzvrsite.jpg",
+      "pixels": [
+        1450,
+        850
+      ],
+      "sha256": "97053ed2396653cb76e10babdfb0b5cd764869ab601dc716b0a2799b6c7183b0",
+      "observation": "中央组团高空向南，左面是校园东侧。D3 橙带转过西端，D5 同一侧可见浅色整墙和竖向窄窗。高处能辨白色楼梯窗的位置和灰色横带的折角。"
+    },
+    "HZ.V3": {
+      "title": "北航招生网 · 杭州全景 / 校园全景 · 望正南",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "file": "vp_2-0_3.jpg",
+      "pixels": [
+        1450,
+        850
+      ],
+      "sha256": "d82478c3963cd84fc3e13b4ce80e60f423ad4b81ce08c46c6523f2293c6b54ee",
+      "observation": "向南斜俯，结合校图定位。沿左侧依次核对青绿色 D5、橙色 D3 和后排 D1。可见 D3 东段白框更低，D5 西段更低。"
+    },
+    "HZ.DS": {
+      "title": "北航招生网 · 杭州全景 / 生活组团南区 · 向北",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "file": "vp_1-0_3.jpg",
+      "pixels": [
+        1450,
+        850
+      ],
+      "sha256": "20e02ae5e28380180e561cb585761bbf6f585bed20c4e069691d91ba89914948",
+      "observation": "从南区食堂与 D1 之间朝北看，远端左边是蓝色 D2，右边是 D3 西南角。橙色横带绕过西端，白色边框下方是窄横窗和浅灰色墙。近处橙色楼的入口属于 D1。"
+    },
+    "HZ.OBS.IMPRESSION": {
+      "title": "北航招生网 · 杭州国际校园全景 / 印象园望向南生活组团",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄年月",
+      "file": "vp_23-0_2.jpg",
+      "pixels": [
+        1450,
+        850
+      ],
+      "sha256": "3fbc0d23c879a9f3efd098161cdb177d1529d6bf8b6748b7c2259c23514202b6",
+      "observation": "从印象园向南。D7 青绿色条带转向西端，楼号、扁平短檐、灰色贴面、条纹平台、低矮曲线花床和撑杆树同框。D5 青绿色竖排白框偏低，靠连廊的白色端墙在 D7 后面。仅把楼号作为立面识别特征。"
+    },
+    "HZ.DM": {
+      "title": "北航国新院 · 大美校园，南向北鸟瞰",
+      "url": "https://h3i.buaa.edu.cn/zjgxy/dmxy.htm",
+      "date": "页面未标拍摄年月",
+      "imageUrl": "https://h3i.buaa.edu.cn/__local/6/39/67/C501CF21EDB31B73416F79CBDEB_271E9974_9739E.jpg",
+      "file": "dm_24.jpg",
+      "pixels": [
+        1843,
+        1004
+      ],
+      "sha256": "bbac3cde2d10ccc2113cfced0352ca113f233202e3a544a4ccb775805a567d1e",
+      "observation": "南向北航拍，按右侧橙、橙、青绿、青绿的顺序复核东排四幢楼。可见各楼南面高区，不足以独立确认树后、低区和具体门位。"
+    },
+    "HZ.N": {
+      "title": "HENN · 设计总平面",
+      "url": "https://www.henn.com/en/project/hangzhou-international-innovation-institute",
+      "date": "项目落成年 2023，图版上传 2025-11",
+      "imageUrl": "https://www.henn.com/sites/default/files/styles/content__zoomed/public/images/2025-11/henn_hiii_masterplan.jpg?itok=CXTIqwSd",
+      "file": "henn_02.jpg",
+      "pixels": [
+        1600,
+        1131
+      ],
+      "sha256": "a057e28812c5d4041eff853eed46a4d8263a5724b324f3abe1e6e0ebbff3d2e9",
+      "observation": "设计总平面右侧为北，图中的东列宿舍在南生活区下边缘。用于核对二层连廊、楼间空地和相邻关系，不据设计图保留未能在现状影像核实的设施用途。"
+    },
+    "HZ.S": {
+      "title": "Esri World Imagery · 杭州国际校园卫星俯视",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.9648060%2C30.3571586%2C119.9796940%2C30.3700414&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "影像范围对应 2025-02-24 和 2025-03-22 两景",
+      "file": "hangzhou-view.jpg",
+      "pixels": [
+        2560,
+        2560
+      ],
+      "sha256": "becfd13fbd916fa7bfe942e54b66cb283d31313d6ec0e92b419b225e4a2a194d",
+      "observation": "据既有校区配准图 ref-hangzhou--275_-243_275_250-grid.jpg 及 hangzhou-reg.jpg，核对宿舍沿东岸的排列、庭院和折向。配准图 u≈2x+900、v≈2z+1200。楼影、投影偏移及图层精度限制了地面小构件的辨认。"
+    }
+  },
+  "interpretation": "计数对象是白色挑框内的上部深色横窗，框下的窄横窗不计入。不同颜色、阴影和视角可能导致最下一排不完整。保留现有 3.30 至 29.50 米主体标高，用长侧排数加三段容纳灰色折边与下部横窗。未将窗口模数用作实测层数。沿河端墙未取得清晰近照，沿用白墙夹竖窗的原有设定。",
+  "buildings": {
+    "D3": {
+      "sources": [
+        "HZ.V0",
+        "HZ.V3",
+        "HZ.DS",
+        "HZ.DM"
+      ],
+      "visibleRowsWestEast": [
+        5,
+        7
+      ],
+      "westEnd": "橙色横带绕过西端，挑框下有窄横窗。",
+      "samples": "HZ.DS 中 x≈888 处，y≈367 至 443 可辨五排横窗。HZ.V3 北面 x≈339、280 处的窗带分别至 y≈525、532，白框底缘高低相差约两排。",
+      "estimate": "D1 挡住 D3 南侧低区和一部分西墙。北、南面低区对应关系和短墙后衬按可见段推估。"
+    },
+    "D5": {
+      "sources": [
+        "HZ.V0",
+        "HZ.V3",
+        "HZ.OBS.IMPRESSION",
+        "HZ.DM"
+      ],
+      "visibleRowsWestEast": [
+        8,
+        6
+      ],
+      "westEnd": "西侧两片白墙中间保留深色窄竖窗，青绿横带在白框处收口。",
+      "samples": "HZ.V3 约 x=208 和 x=143 两列的白框底缘分别在 y≈621 和 606。印象园视角 x≈900、y≈323 至 423 处可交叉辨认西段窗列。",
+      "estimate": "北面上段和西侧能辨，低区受遮挡。南侧青绿带布局参照北面，雨篷口及门框沿用原位置。"
+    },
+    "D7": {
+      "sources": [
+        "HZ.OBS.IMPRESSION",
+        "HZ.DM",
+        "HZ.M"
+      ],
+      "visibleRowsWestEast": [
+        7,
+        9
+      ],
+      "westEnd": "青绿条带转向连廊，灰墙靠北角是 7 字楼号，下方有青绿色短雨篷。",
+      "samples": "印象园视角 x≈712 处可辨的西段七排暗缝在 y≈257、278、299、320、342、363、385。x≈595 处东段九排在 y≈284、300、318、335、352、369、386、404、421。楼号轮廓靠近 x≈838，y≈428 至 440。",
+      "estimate": "北面、西端及雨篷颜色有直接图像。沿河一侧、南面下部、挂字大小及位置和弧形绿带深度按斜视估计。"
+    }
+  },
+  "ground": "沿用南区二层步道原来的台阶、条纹、平台、栏杆和门扇。补齐三栋玻璃门边侧和上部收边。D7 北侧保留原黄线与灯杆，在墙边接入种植带和撑杆树。D7、D3 南侧原铺板与庭院短距离衔接，未将其认定为门。两个庭院的横向旧铺装在 z≈86 和 204 米，六株树干与铺装相交或贴边，干冠成对移至板边并补小树池。未按暗色卫片推断运动设施用途或新增真实入口。",
+  "modelChecks": {
+    "removedByMaterial": {
+      "70": 4668,
+      "71": 924,
+      "72": 360
+    },
+    "staticTriangles": 8331,
+    "minimumAreaM2": 0.000461916,
+    "duplicateTrianglesAtFiveDecimals": 0,
+    "sections": {
+      "hz-residences-D3-walls": 1930,
+      "hz-residences-D3-landing": 86,
+      "hz-residences-D5-walls": 1900,
+      "hz-residences-D5-landing": 86,
+      "hz-residences-D7-walls": 2258,
+      "hz-residences-D7-landing": 182,
+      "hz-residences-d7-frontage": 1229,
+      "hz-residences-court-verges": 660
+    },
+    "existingKitInstances": {
+      "Braced sapling": 4
+    },
+    "movedPairs": {
+      "3": [
+        964,
+        965,
+        966,
+        982,
+        983,
+        984
+      ],
+      "4": [
+        679,
+        680,
+        681,
+        697,
+        698,
+        699
+      ]
+    },
+    "addedPublicDoors": [],
+    "priorSiteSHA256": "4e9a5f73e76dc6d533a5e061f48394b2a85fa234bcfbd5e1e2480a8ceed5e385",
+    "visibility": "基于原站点杭州模型叠加此次局部修改及实例，核查 128725 个局部三角面。6 个机位各自向中心和周围八点发射视线。54 条视线在目标距离 81% 以内均未受阻。另投影 18 个特征点，归一化画幅坐标均在 ±0.86 内。hit 表示首次相交与目标距离之比。视角为示意取景，未开展整站渲染或浏览器验收。"
+  },
+  "views": [
+    {
+      "id": "D3",
+      "code": "refine-obs-residences-d3-turn",
+      "title": "3 号楼 · 橙色横带绕过西角",
+      "eye": [
+        201.29,
+        14.92,
+        210.54
+      ],
+      "target": [
+        209.93,
+        17.11,
+        183.91
+      ],
+      "sourceIds": [
+        "HZ.DS",
+        "HZ.V3"
+      ],
+      "centralRay": 0.98966,
+      "nearestOfNine": 0.98966,
+      "featureSamples": [
+        {
+          "test": "D2",
+          "uv": [
+            -0.7528,
+            0.1767
+          ],
+          "hit": 1.00879
+        },
+        {
+          "test": "west orange",
+          "uv": [
+            -0.0765,
+            0.216
+          ],
+          "hit": 0.99996
+        },
+        {
+          "test": "south orange",
+          "uv": [
+            0.3486,
+            0.2577
+          ],
+          "hit": 0.9995
+        },
+        {
+          "test": "west glazed belt",
+          "uv": [
+            -0.0571,
+            -0.1299
+          ],
+          "hit": 1.00002
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "code": "refine-obs-residences-d3-north",
+      "title": "3 号楼 · 面向 5 号楼的橙色窗带",
+      "eye": [
+        257.64,
+        19.96,
+        130.69
+      ],
+      "target": [
+        239.73,
+        15.68,
+        162.7
+      ],
+      "sourceIds": [
+        "HZ.V3",
+        "HZ.V0"
+      ],
+      "centralRay": 0.98428,
+      "nearestOfNine": 0.94195,
+      "featureSamples": [
+        {
+          "test": "west frame",
+          "uv": [
+            0.3987,
+            0.0579
+          ],
+          "hit": 0.99989
+        },
+        {
+          "test": "east frame",
+          "uv": [
+            -0.6529,
+            -0.3753
+          ],
+          "hit": 0.99983
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "code": "refine-obs-residences-d5-west",
+      "title": "5 号楼 · 连廊边的白色端墙",
+      "eye": [
+        185.8,
+        14.94,
+        87.39
+      ],
+      "target": [
+        210.47,
+        15.68,
+        104.135
+      ],
+      "sourceIds": [
+        "HZ.V0",
+        "HZ.OBS.IMPRESSION"
+      ],
+      "centralRay": 0.99092,
+      "nearestOfNine": 0.98888,
+      "featureSamples": [
+        {
+          "test": "upper wall",
+          "uv": [
+            0.2254,
+            0.1397
+          ],
+          "hit": 1.00001
+        },
+        {
+          "test": "centre slit",
+          "uv": [
+            0.379,
+            -0.0168
+          ],
+          "hit": 1.00005
+        },
+        {
+          "test": "green run",
+          "uv": [
+            -0.2035,
+            0.0969
+          ],
+          "hit": 0.99968
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "code": "refine-obs-residences-d5-north",
+      "title": "5 号楼 · 两段青绿色窗带",
+      "eye": [
+        234.35,
+        20.34,
+        70.78
+      ],
+      "target": [
+        239.04,
+        15.48,
+        104.51
+      ],
+      "sourceIds": [
+        "HZ.V3",
+        "HZ.OBS.IMPRESSION"
+      ],
+      "centralRay": 0.98666,
+      "nearestOfNine": 0.97194,
+      "featureSamples": [
+        {
+          "test": "west frame",
+          "uv": [
+            0.6883,
+            -0.2989
+          ],
+          "hit": 1.0
+        },
+        {
+          "test": "east frame",
+          "uv": [
+            -0.457,
+            -0.0141
+          ],
+          "hit": 1.00003
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "code": "refine-obs-residences-d7-garden",
+      "title": "7 号楼 · 印象园南岸",
+      "eye": [
+        196.18,
+        15.66,
+        -5.74
+      ],
+      "target": [
+        220.14,
+        14.52,
+        46.33
+      ],
+      "sourceIds": [
+        "HZ.OBS.IMPRESSION",
+        "HZ.M"
+      ],
+      "centralRay": 0.98727,
+      "nearestOfNine": 0.95359,
+      "featureSamples": [
+        {
+          "test": "D6",
+          "uv": [
+            0.6143,
+            0.0304
+          ],
+          "hit": 1.00133
+        },
+        {
+          "test": "D7 west",
+          "uv": [
+            -0.0819,
+            -0.0097
+          ],
+          "hit": 0.99999
+        },
+        {
+          "test": "D7 east",
+          "uv": [
+            -0.5388,
+            -0.1057
+          ],
+          "hit": 0.99995
+        },
+        {
+          "test": "east end",
+          "uv": [
+            -0.6782,
+            0.1079
+          ],
+          "hit": 0.99998
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "code": "refine-obs-residences-d7-return",
+      "title": "7 号楼 · 西端青绿色雨篷",
+      "eye": [
+        197.78,
+        9.35,
+        32.73
+      ],
+      "target": [
+        210.58,
+        12.16,
+        51.84
+      ],
+      "sourceIds": [
+        "HZ.OBS.IMPRESSION"
+      ],
+      "centralRay": 0.99681,
+      "nearestOfNine": 0.87116,
+      "featureSamples": [
+        {
+          "test": "number",
+          "uv": [
+            -0.0494,
+            -0.0068
+          ],
+          "hit": 1.00001
+        },
+        {
+          "test": "green corner",
+          "uv": [
+            0.0504,
+            0.3256
+          ],
+          "hit": 0.99923
+        },
+        {
+          "test": "green canopy",
+          "uv": [
+            0.2126,
+            -0.3535
+          ],
+          "hit": 1.00001
+        }
+      ]
+    }
+  ]
+}

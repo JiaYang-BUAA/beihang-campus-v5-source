@@ -1,0 +1,89 @@
+{
+  "title": "沙河馆 · 南排与西北角展台",
+  "kind": "静态室外展示",
+  "sources": {
+    "north": {
+      "title": "北航交通学院 · 室外展台参观照片",
+      "url": "https://transportation.buaa.edu.cn/info/1013/1072.htm",
+      "date": "2025-05-19",
+      "observation": "从大型展机旁朝球场看，机头有 7501 字样，前舱较圆。图中部分被参观人员遮挡。",
+      "image": "https://transportation.buaa.edu.cn/__local/6/D4/DD/2F75CC1D9BC34FF6ED50C2B5EEA_C2351749_9CCCF.png",
+      "sha256": "e60779e8c6f2b69e362a10ae424afdfe1151b451601436314daa73ae789a6e2c",
+      "size": [
+        721,
+        540
+      ]
+    },
+    "garden": {
+      "title": "北京航空航天大学 · 沙河馆夏季全貌",
+      "url": "https://m.thepaper.cn/newsDetail_forward_33472569",
+      "date": "2026-06",
+      "observation": "由北向南，身后是宿舍。展机、草坪、球场与右下方圆台的相对位置可辨。",
+      "image": "https://imgpai.thepaper.cn/pphimage/20260628/daccaa78-2020-4d5b-882d-bf5d30ee41e3.jpg",
+      "sha256": "7893a3ead3529d5ce1a1bc3191102c256ab12565f836531bfa9e37f82c803814",
+      "size": [
+        918,
+        611
+      ]
+    },
+    "aerial": {
+      "title": "Esri World Imagery · 展区平面轮廓",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26701185%2C40.15133207%2C116.26973852%2C40.15341616&bboxSR=4326&imageSR=3857&size=773%2C773&format=jpg&f=image",
+      "date": "2026-01-12",
+      "observation": "Vantor 航片。南排从西到东能分清两架细长机身、直翼、短后掠翼及东侧高翼机。登记精度 8.47 米，不能用作精确点位。"
+    },
+    "glass": {
+      "title": "北航官方图集 · 沙河校区火箭发动机",
+      "url": "https://m.thepaper.cn/newsDetail_forward_12729663",
+      "date": "2021",
+      "observation": "圆台周边是透明弧形围挡，前方有小展牌。木铺地延伸到台座边，上部为橙色八边形展架。",
+      "image": "https://imagepphcloud.thepaper.cn/pph/image/132/350/411.jpg",
+      "sha256": "2625ff93f7d1400ebb2acd25fda283b5f2fc616c32c2552057d129586cf1b2da",
+      "size": [
+        691,
+        651
+      ]
+    },
+    "second": {
+      "title": "Wikimedia Commons · 沙河馆室外展品",
+      "url": "https://commons.wikimedia.org/wiki/File:YF-24_at_BUAA_01.jpg",
+      "date": "图片记录",
+      "observation": "核对展品名称。外部展架与围挡以校方照片为准。"
+    },
+    "display": {
+      "title": "北航新闻网 · 沙河馆新地标",
+      "url": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "date": "2025 年 3 月",
+      "observation": "校方明确列出 14 件室外展品，包括东风二号。照片远景有低架水平展品，靠近西北角。"
+    },
+    "news": {
+      "title": "北航转载 · 北京青年报访谈",
+      "url": "https://news.buaa.edu.cn/info/1006/64869.htm",
+      "date": "2025-03",
+      "observation": "报道列举过室外展机的多种机型，没有把机型逐一对应到平面位置。"
+    },
+    "eight": {
+      "title": "JetPhotos · 沙河校区展机影像目录 30059",
+      "url": "https://www.jetphotos.com/photo/11945007",
+      "date": "2025-12-13",
+      "observation": "页面记录含编号和拍摄校区，未凭目录推定精确展位。"
+    },
+    "seven": {
+      "title": "JetPhotos · 沙河校区展机影像目录 86102",
+      "url": "https://www.jetphotos.com/photo/11945006",
+      "date": "2025-12-13",
+      "observation": "页面记录含编号和拍摄校区，未凭目录推定精确展位。"
+    },
+    "small": {
+      "title": "JetPhotos · 沙河校区展机影像目录 7501",
+      "url": "https://www.jetphotos.com/photo/12019207",
+      "date": "2026-02-17",
+      "observation": "页面记录含编号和拍摄校区，未凭目录推定精确展位。"
+    }
+  },
+  "limits": [
+    "三处南排展机的朝向与外轮廓按航片及校内斜照估读。机型记录与具体展位未能逐一核实，不给长机身及三角翼两个位置指定型号编号。",
+    "第三方摄影目录仅核到页面记录，未取用其图片。7501 在交通学院照片中可读，展位由拍摄方向推定。",
+    "圆台外观采用校方 2021 年照片。未模拟内部构造、展板文字或运行状态。"
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "campus": "xueyuan",
+  "date": "2026-12-27",
+  "coordinates": "沿用学院路 V5 原点和米制场景尺度。x 向东，y 向上，z 向南。卫星图按邻近现有楼体配准，只约束相对方位和比例。",
+  "sources": {
+    "pool": {
+      "title": "去哪儿 · 北京航空航天大学游泳馆实景",
+      "url": "https://piao.qunar.com/ticket/detail_191829.html",
+      "observed": "门区近照可见中柱、入口玻璃、蓝色横条、分列两侧的楼梯、平台护栏及照明组件。图片路径标注2013年，拍摄日不明。",
+      "images": [
+        "https://imgs.qunarzz.com/sight/p0/201306/21/6592654b6f53dfc0c8d65eac.png_710x360_9ab20c2a.png"
+      ]
+    },
+    "campus": {
+      "title": "北京航空航天大学 · 2020 年校园图集（澎湃号）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_7564307",
+      "observed": "音乐厅门廊侧边的方柱、内收拱券、竖向题名。游泳馆平台上层入口、外梯和前栏。",
+      "images": [
+        "https://imagepphcloud.thepaper.cn/pph/image/69/212/200.jpg",
+        "https://imagepphcloud.thepaper.cn/pph/image/69/212/206.jpg"
+      ]
+    },
+    "gym": {
+      "title": "时光校园 · 体育馆北侧与入口平台",
+      "url": "https://timecampus.asia/assets/PT103%E4%BD%93%E8%82%B2%E9%A6%86_001-bWvjJYkD.jpg",
+      "observed": "正面两端的折返外梯、门带上方短灯座、拱壳和角部斜撑。",
+      "images": [
+        "https://timecampus.asia/assets/PT103%E4%BD%93%E8%82%B2%E9%A6%86_001-bWvjJYkD.jpg",
+        "https://timecampus.asia/assets/PT103%E4%BD%93%E8%82%B2%E9%A6%86_003-CHfZEUN2.jpg"
+      ]
+    },
+    "poolEnd": {
+      "title": "时光校园 · 游泳馆端部",
+      "url": "https://timecampus.asia/assets/PT104%E6%B8%B8%E6%B3%B3%E9%A6%86_001-G7xbf4rq.jpg",
+      "observed": "南端弧面下有贯通玻璃分格。"
+    },
+    "clinic": {
+      "title": "时光校园 · 北航医院入口旧照（标注 2009 年）",
+      "url": "https://timecampus.asia/assets/PT108%E5%8C%BB%E9%99%A2_2009_001-DOwEoAxM.jpg",
+      "observed": "入口左侧浅灰色折角墙框、竖向窄窗、顶部四字、雨棚拉杆、右侧深色玻璃楼梯间。摄影日期以档名为准。"
+    },
+    "panorama": {
+      "title": "招生办 720°全景 · 学院路 · 运动场&体育馆 → 体育馆游泳馆、体育馆（秋）",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "observed": "体育馆与游泳馆之间的架空平台、两层入口的高差和体量方位。"
+    },
+    "map": {
+      "title": "北京航空航天大学 学院路校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/xylxq.htm",
+      "observed": "体量相邻关系。图中网球区域为场地图示，单凭色块不能确定篷体是否常设。"
+    },
+    "winter": {
+      "title": "Esri World Imagery Wayback · 2022-02-05 · 学院路运动场及周边",
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99262/215789",
+      "observed": "网球馆窄拱面横向明暗变化，音乐厅东段屋脊方向与西侧不同，医院屋面有局部凸起。",
+      "date": "2022-02-05",
+      "tiles": {
+        "18_99262_215789": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99262/215789",
+        "18_99261_215789": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99261/215789",
+        "18_99261_215790": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99261/215790",
+        "18_99260_215792": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99260/215792",
+        "18_99262_215786": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99262/215786",
+        "18_99261_215786": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99261/215786",
+        "18_99262_215790": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99262/215790",
+        "18_99260_215791": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99260/215791",
+        "18_99261_215792": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99261/215792",
+        "18_99261_215791": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99261/215791",
+        "18_99263_215789": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99263/215789",
+        "18_99263_215790": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99263/215790"
+      },
+      "points": {
+        "108_182": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3423493%2C39.9784804&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1644019200000,
+          "SRC_DATE": 20220205,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "WV03",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 5
+        },
+        "177_78": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3431091%2C39.9794413&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1644019200000,
+          "SRC_DATE": 20220205,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "WV03",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 5
+        },
+        "-300_104": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3375337%2C39.9790363&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1644019200000,
+          "SRC_DATE": 20220205,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "WV03",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 5
+        },
+        "372_-19": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r11/MapServer/6/query?geometry=116.3453481%2C39.9803844&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1644019200000,
+          "SRC_DATE": 20220205,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "WV03",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 5
+        }
+      }
+    },
+    "spring": {
+      "title": "Esri World Imagery Wayback · 2025-04-23 · 学院路运动场及周边",
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99262/215789",
+      "observed": "网球馆窄拱面横向明暗变化，音乐厅东段屋脊方向与西侧不同，医院屋面有局部凸起。",
+      "date": "2025-04-23",
+      "tiles": {
+        "18_99262_215789": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99262/215789",
+        "18_99261_215789": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215789",
+        "18_99261_215790": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215790",
+        "18_99260_215792": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99260/215792",
+        "18_99262_215786": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99262/215786",
+        "18_99261_215786": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215786",
+        "18_99262_215790": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99262/215790",
+        "18_99260_215791": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99260/215791",
+        "18_99261_215792": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215792",
+        "18_99261_215791": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215791",
+        "18_99263_215789": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99263/215789",
+        "18_99263_215790": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99263/215790"
+      },
+      "points": {
+        "108_182": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.3423493%2C39.9784804&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1745366400000,
+          "SRC_DATE": 20250423,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "LG02",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 8.47
+        },
+        "177_78": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.3431091%2C39.9794413&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1745366400000,
+          "SRC_DATE": 20250423,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "LG02",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 8.47
+        },
+        "-300_104": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.3375337%2C39.9790363&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1745366400000,
+          "SRC_DATE": 20250423,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "LG02",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 8.47
+        },
+        "372_-19": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?geometry=116.3453481%2C39.9803844&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=SRC_DATE2%2CSRC_DATE%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+          "SRC_DATE2": 1745366400000,
+          "SRC_DATE": 20250423,
+          "NICE_DESC": "Maxar",
+          "SRC_DESC": "LG02",
+          "SAMP_RES": 0.3,
+          "SRC_ACC": 8.47
+        }
+      }
+    },
+    "aerial": {
+      "title": "Esri World Imagery · Vantor Vivid Advanced · WV02",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "observed": "2026 年 1 月 11 日影像，与前两期核对屋顶的相对位置、平面进退。"
+    },
+    "musicPlan": {
+      "title": "北京市公共资源交易服务平台 · 晨兴音乐厅节能改造招标计划",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszbjh/20261102/5770632.html",
+      "observed": "改造计划不代表工程已完工，未按未落地方案变动外观。"
+    },
+    "gymPlan": {
+      "title": "北航后勤 · 体育馆维修相关设计征集公告",
+      "url": "https://bhhq.buaa.edu.cn/info/1018/3821.htm",
+      "observed": "没有采用未证实完工的设计外观。"
+    },
+    "clinicNews": {
+      "title": "北航医院 · 院内环境更新",
+      "url": "https://xyy.buaa.edu.cn/info/1108/5035.htm",
+      "observed": "文章涉及院内变化，不能由此确定整个外立面现状。"
+    }
+  },
+  "groups": [
+    {
+      "ids": [
+        "PT104"
+      ],
+      "sourceIds": [
+        "pool",
+        "campus",
+        "poolEnd",
+        "panorama",
+        "gym",
+        "aerial"
+      ],
+      "observed": "原模型整块台阶横封了下层门厅。撤去该组台阶及重复门棚，补中央双入口、两边楼梯、平台馆名和灯架、上层门组及南端玻璃细分。",
+      "approximate": "层高沿用旧模型。各侧踏步数、手栏直径、门宽与玻璃分格近似。楼梯和平台约在 x 93 至 125、z 56 至 65。"
+    },
+    {
+      "ids": [
+        "PT103"
+      ],
+      "sourceIds": [
+        "gym",
+        "panorama",
+        "aerial",
+        "gymPlan"
+      ],
+      "observed": "补北侧两个折返外梯、上方出口、平台连桥栏板、角座及短灯座。原北侧末级踏步与平台之间相隔约 0.66 米，沿原宽度补齐接缝。",
+      "approximate": "两处外梯的范围约在 x 153 至 161 和 211 至 219、z 75 至 83。折返高度、级数及门扇样式按原平台标高估算，无法据此确认可通行状态。"
+    },
+    {
+      "ids": [
+        "PT105"
+      ],
+      "sourceIds": [
+        "map",
+        "winter",
+        "spring",
+        "aerial"
+      ],
+      "observed": "多期卫星图显示游泳馆以南、网球区域有细长的浅色屋面，沿长轴可辨横向分带。仅对原有拱面补分带。",
+      "approximate": "条带数量、间距和截面均为概化，卫星图不能确定其材料、室内状态或是否常年覆盖，没有另加出入口。"
+    },
+    {
+      "ids": [
+        "PT102"
+      ],
+      "sourceIds": [
+        "campus",
+        "winter",
+        "spring",
+        "aerial",
+        "musicPlan"
+      ],
+      "observed": "原先门廊和山墙同时跨越东西两段。按航片收窄东段的坡顶，保留西侧低肩。门脸按正面照片做方墩、进深、拱券线脚及右侧竖排厅名。",
+      "approximate": "坡顶宽度约 23 米。照片没有覆盖全廊，沿用原有五开间的数量，根据可见局部拟合柱距、楼梯及门扇。圆形细部只表现外圈，题名用项目字体。"
+    },
+    {
+      "ids": [
+        "PT108"
+      ],
+      "sourceIds": [
+        "clinic",
+        "clinicNews",
+        "winter",
+        "spring",
+        "aerial"
+      ],
+      "observed": "补南入口雨棚、吊杆、玻璃门、顶部蓝色题名、红白标记、浅色折角框和右侧楼梯间。按多期影像补屋面两个局部突出段。",
+      "approximate": "南面细节为 2009 年旧照所示面貌。窗格、标记、屋面小构件尺寸和台阶高度近似，不能据此确认当前门诊入口。门前构件到 z 114.9 以内。"
+    }
+  ],
+  "unchanged": [
+    "保持主馆拱壳、馆前广场和雕塑、南侧及西南停车棚、医院平面和音乐厅主厅体量。没有照片确认的疏散门与内部通道不另增设。"
+  ],
+  "geometry": {
+    "PT104": 4583,
+    "PT103": 4300,
+    "PT105": 2784,
+    "PT108": 2050,
+    "PT102": 6059,
+    "added": 19776,
+    "retired": {
+      "PT104": 396,
+      "PT108": 254,
+      "PT102": 4002
+    }
+  },
+  "validation": {
+    "scope": "第四批公共建筑模块独立测试时记录的原机位，整合后两处机位复测见 qa/locations。",
+    "degenerate": 0,
+    "exactDuplicates": 0,
+    "centerDistanceRatio": {
+      "PT104": 0.999,
+      "PT103": 1.013,
+      "PT105": 1.003,
+      "PT102": 0.988,
+      "PT108": 1.009
+    }
+  },
+  "views": [
+    {
+      "id": "PT104",
+      "title": "游泳馆下层入口",
+      "description": "下层两组玻璃门之间有一根石柱，蓝色防撞条贯穿门扇。两侧楼梯通向上方平台，馆名就嵌在平台前沿。",
+      "source": "pool",
+      "eye": [
+        109.289,
+        2.327,
+        40.421
+      ],
+      "target": [
+        109.46,
+        3.812,
+        57.071
+      ],
+      "fov": 48,
+      "code": "refine-xy-pool-front"
+    },
+    {
+      "id": "PT103",
+      "title": "体育馆北侧外梯",
+      "description": "体育馆入口两边有折返楼梯。站在北侧台阶上，可以看到楼梯从平台折回银灰色外壳下方。",
+      "source": "gym",
+      "eye": [
+        147.74,
+        7.87,
+        64.283
+      ],
+      "target": [
+        158.27,
+        7.932,
+        78.626
+      ],
+      "fov": 47,
+      "code": "refine-xy-gym-stairs"
+    },
+    {
+      "id": "PT105",
+      "title": "天行网球馆篷顶",
+      "description": "多期航片上，游泳馆以南有一条较窄的浅色拱顶，表面可辨几组横向条带。覆盖情况可能随季节改变。",
+      "source": "winter",
+      "eye": [
+        69.74,
+        32.14,
+        163.23
+      ],
+      "target": [
+        107.521,
+        12.121,
+        191.61
+      ],
+      "fov": 48,
+      "code": "refine-xy-tennis-cover"
+    },
+    {
+      "id": "PT102",
+      "title": "晨兴音乐厅石拱廊",
+      "description": "正面柱墩是方的，拱洞边缘有向内退进的石线脚。竖写的厅名在右侧墙面。",
+      "source": "campus",
+      "eye": [
+        387.239,
+        2.42,
+        9.319
+      ],
+      "target": [
+        389.28,
+        7.73,
+        -13.13
+      ],
+      "fov": 54,
+      "code": "refine-xy-morning-arcade"
+    },
+    {
+      "id": "PT108",
+      "title": "校医院南门旧貌",
+      "description": "按2009年的入口照片复原玻璃雨棚、浅灰门框、楼名和右侧深色玻璃楼梯间。照片中的细节可能已有变化。",
+      "source": "clinic",
+      "eye": [
+        -305.741,
+        5.952,
+        126.918
+      ],
+      "target": [
+        -300,
+        8.734,
+        109.782
+      ],
+      "fov": 62,
+      "code": "refine-xy-clinic-south"
+    }
+  ]
+}

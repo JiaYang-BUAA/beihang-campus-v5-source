@@ -1,0 +1,302 @@
+{
+  "campus": "hangzhou",
+  "subject": "教师公寓 A1、A2 与两幢楼之间的环路",
+  "reviewed": "2026-12-28",
+  "module": "tools/observed_faculty.py",
+  "base": "src/assets/models/hangzhou-lite.glb.gz",
+  "baseSHA256": "036077032a32fd85c2269f48e569b1e643cfa8dbea6b537730c7ac0342d4d351",
+  "frame": "沿用杭州场景米制坐标，x 向东，z 向南，y 向上。先完成 final_hz 的北立面中央窗列、屋顶间和 A5 院子，再衔接 observed_dorm 的行道。",
+  "sources": {
+    "HZ.M": {
+      "file": "hangzhou-map.jpg",
+      "px": [
+        3000,
+        3830
+      ],
+      "sha256": "801d45278d673a1ddedaaecfc938265c60f538ced27bb8de7a81a1e7968b43ea",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "title": "北航 · 杭州国际校园地图",
+      "date": "查阅日 2026-12-24，图未标日期",
+      "imageUrl": "https://www.buaa.edu.cn/images/e86f3a90-0fa3-42f.jpg",
+      "observation": "根据校图的北箭头和图例定位。A1 位于 D8 以东、校园北路北侧，A2 位于 D10 以东、A5 以南，A3 在 A5 北面。图上没有画教师公寓逐门位置。"
+    },
+    "HZ3.NORTH": {
+      "file": "sport_8.jpg",
+      "px": [
+        5059,
+        2846
+      ],
+      "sha256": "35f6afa06bfa167a6e9bdbf94d0c78a4aadb3f42af5eccbc2d728de5fae77ccd",
+      "url": "https://h3i.buaa.edu.cn/__local/7/BA/B1/437EC07A994F07327DE4D3AD66C_3F2205D8_4E8634.jpg",
+      "title": "北航国新院 · 北岸向南航拍",
+      "date": "2023-07-15",
+      "page": "https://h3i.buaa.edu.cn/info/1253/1509.htm",
+      "observation": "据原图及其 northfr.jpg、a1south.jpg 局部复核。后排两幢公寓北面灰色双翼前出，中部是浅色墙和两列窄窗，白色屋顶间分列两侧。前排 A3、A4 的屋顶间偏中央。当地留存名 a1south.jpg 不能作为朝向依据，拍摄方向朝南，所见为北立面。"
+    },
+    "HZ.EA": {
+      "file": "vp_0-5.jpg",
+      "px": [
+        1450,
+        850
+      ],
+      "sha256": "0c84ff9d083dda7f90f3e1a1294d7a1a4f90c26aa5b313f684663b7609aa4bc7",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "title": "北航招生网 · 杭州全景 / 北区教师公寓外景 · 朝南",
+      "date": "全景未标拍摄年月",
+      "observation": "沿步道向南，左边是 A2、右边是蓝色 D10。A2 转角灰墙、窄窗下抬高的白色折边、深色窗框、低栏杆和斜接楼前的浅色铺面可辨。"
+    },
+    "H3.A2": {
+      "file": "vp_0-5_3.jpg",
+      "px": [
+        1450,
+        850
+      ],
+      "sha256": "8b63904c6d46d718109aa23a1e3e1d3199be8a2493e523fa03207fdc83e4838a",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "title": "北航招生网 · 北区教师公寓外景 · 朝南广角",
+      "date": "全景未标拍摄年月",
+      "observation": "同一全景转向。两翼从较宽的窗向外分别过渡到两扇窄窗，另一头也可见窄窗。近景有修剪过的灌木、撑木、两处小型红色构件和黄白路缘。中央受树遮挡，窄窗间距与挑板尺寸按可见段估计。"
+    },
+    "HZ.EC": {
+      "file": "vp_0-5_2.jpg",
+      "px": [
+        1450,
+        850
+      ],
+      "sha256": "11816b3752e50af9686f14a0bed1cece7f6d4874d85addb1a036a4b9b58ecae4",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "title": "北航招生网 · 杭州全景 / 北区教师公寓外景 · 朝东",
+      "date": "全景未标拍摄年月",
+      "observation": "向东看 A5。左边 A3 西南角的开放柱下空间清晰，右边 A2 可见深灰基座，不将 A3 的架空做法套用到 A2。右侧低墙、地坪与绿化提供北向转角关系。"
+    },
+    "HZ.R3": {
+      "file": "vr_11-0.jpg",
+      "px": [
+        1450,
+        850
+      ],
+      "sha256": "0a33e6a02ae8e4d55f9d080babf38e4e46f80e3e71728b3b1043cf8370be1c17",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "title": "北航招生网 · 杭州全景 / 科研三号楼",
+      "date": "全景未标拍摄年月",
+      "observation": "全景左侧可辨蓝色 D8 以东、校园北路一侧的 A1。白色层间线转过圆角，碰到深灰竖带后中断，中部有连续分格。只能读出局部，不能逐窗测量。"
+    },
+    "HZ.V2": {
+      "file": "vp_2-0_2.jpg",
+      "px": [
+        1450,
+        850
+      ],
+      "sha256": "bf6a8807b904f3c46e24c62702ed82cb599812070eaa9b18fef305137095493c",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "title": "北航招生网 · 杭州全景 / 校园全景 · 望东北",
+      "date": "全景未标拍摄年月",
+      "observation": "从校园中部向东北看。核对 A1、A2 与蓝色宿舍、科研三号楼的位置关系，斜俯中能辨南侧挑边与深色带，首层细部不可读。"
+    },
+    "HZ3.REPORT": {
+      "file": "air2_10.jpg",
+      "px": [
+        720,
+        539
+      ],
+      "sha256": "5866d0dd8a8bbc17aa134b78d39207880a2ace49086b45341969f268240fc7da",
+      "url": "https://www.ctdsb.net/c1673_202305/1755759.html",
+      "title": "潮新闻 · 中法航空学院五月实地探营",
+      "date": "2023-05-16",
+      "photo": "图注“北区宿舍楼与体育运动区”，潮新闻，经极目新闻转发。",
+      "imageUrl": "http://ctdsb.clouddiffuse.xyz/trans-files/20230516/2139023c62d02e-6144-41a5-9a28-bc3bf08e735b.jpeg",
+      "observation": "图中上南下北、左东右西。D8、D10 东面两座公寓间可辨转弯路缘、长方形场地、南北向浅色步道以及 A5 前连通的铺地。该图为建设期记录，与较晚全景和卫片交叉核对。"
+    },
+    "HZ.S": {
+      "file": "dorm-20261227.jpg",
+      "px": [
+        675,
+        625
+      ],
+      "sha256": "d2ee5cdcd92a65a498199d6c14bf345ae975f90a89a84885cbcd6d722b7c281d",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.9726941%2C30.3647558%2C119.9755131%2C30.3670078&bboxSR=4326&imageSR=3857&size=675%2C625&format=jpg&f=image",
+      "title": "Esri World Imagery · 北生活区",
+      "date": "2026-12-27 取图，像片采集年代未核实。",
+      "observation": "按既有校园控制点粗配准，像素坐标 u、v 对应 x 约 0.40u，z 约 0.40v−472。影像与斜俯均可辨 A1、A2 间的环形路面和矩形场地，场地内可见蓝绿分区。阴影、屋顶视差与图层误差可达数米。"
+    }
+  },
+  "sourceScope": "9 份图像材料中，5 个视角来自同一北航招生网全景漫游，不能按独立拍摄批次累计。实拍用于辨认外观与相邻关系。校园图和公开航片未给出精确测绘尺寸。",
+  "buildings": {
+    "A1": {
+      "basis": [
+        "HZ.M",
+        "HZ.R3",
+        "HZ.V2",
+        "HZ3.NORTH"
+      ],
+      "visible": "南侧灰色竖带打断白色挑板。北面为两翼和下凹的浅色中段，屋顶间分别靠近两端。",
+      "model": "保留原轮廓、楼高、圆角板、短墙、首层基本柱列和上一轮屋顶间。调整南侧竖带与栏杆，按相邻 A2 细化北侧宽窄窗。收回向南凸入车道的孤立白色平板。",
+      "limits": "南面侧视较窄，竖带间距和分格作近似。北侧近景分格参考 A2。首层是否局部架空、东侧窗数及门位无可靠近景。"
+    },
+    "A2": {
+      "basis": [
+        "HZ.M",
+        "HZ3.NORTH",
+        "HZ.EA",
+        "H3.A2",
+        "HZ.EC"
+      ],
+      "visible": "北面两侧的宽窗旁有成对窄窗，白边在窄窗下方抬高，端部有斜折。西北角可见低栏杆和灰色墙体，A3 的架空柱廊位于院子另一边。",
+      "model": "北面加深双翼与中段的进退，立面以灰墙和成对窄窗替换旧通长带窗。保留既有西端上层开窗、北侧中央浅色墙和低窗。以深灰板和转角栏杆收住西北侧首层。补楼前铺装、黄白路缘、排水箅、绿篱和撑木。",
+      "limits": "中段有树遮挡，入口和内廊待核实。南面只在远景可辨横向分带，分格参考 A1。植株和路边小构件用于表现外观，位置及尺寸不具现场指引作用。"
+    }
+  },
+  "court": {
+    "basis": [
+      "HZ3.REPORT",
+      "HZ.S",
+      "HZ.EA",
+      "H3.A2"
+    ],
+    "before": "旧直板在 z 约为 −281 米处一直铺至 x 约为 257 米，横穿两座教师公寓之间的场地。两楼南侧各有一块对着柱子的孤立平板。",
+    "after": "保留西侧至 x=190.21 的原铺装范围和标高，东侧衔接南北向浅色步道及深色环路，矩形场地以蓝绿底色表示。三对原有树干和树冠移至场边绿带。",
+    "limits": "场地项目、标线和使用规定未核实，未绘制比赛标线或增设场地名称。短铺装接到墙边，未由此认定门位或添加步行路线。"
+  },
+  "views": [
+    {
+      "code": "refine-obs-faculty-a2-corner",
+      "id": "A2",
+      "title": "教师公寓 A2 · 西北角的成对窄窗",
+      "sourceIds": [
+        "HZ.EA",
+        "H3.A2",
+        "HZ.EC"
+      ],
+      "eye": [
+        195.71,
+        3.22,
+        -340.32
+      ],
+      "target": [
+        210.42,
+        6.31,
+        -320.61
+      ],
+      "fov": 54,
+      "aspect": 1.35,
+      "centerHitRatio": 0.99789,
+      "minNineRayRatio": 0.93125
+    },
+    {
+      "code": "refine-obs-faculty-a2-north",
+      "id": "A2",
+      "title": "教师公寓 A2 · 北面两翼与中间的窄窗",
+      "sourceIds": [
+        "HZ3.NORTH",
+        "H3.A2"
+      ],
+      "eye": [
+        236.45,
+        29.3,
+        -363.38
+      ],
+      "target": [
+        227.82,
+        25.88,
+        -320.4
+      ],
+      "fov": 66,
+      "aspect": 1.31,
+      "centerHitRatio": 1.00226,
+      "minNineRayRatio": 0.975
+    },
+    {
+      "code": "refine-obs-faculty-a1-road",
+      "id": "A1",
+      "title": "教师公寓 A1 · 校园北路一侧",
+      "sourceIds": [
+        "HZ.R3",
+        "HZ.V2"
+      ],
+      "eye": [
+        194.62,
+        14.38,
+        -215.52
+      ],
+      "target": [
+        218.65,
+        16.13,
+        -234.8
+      ],
+      "fov": 53,
+      "aspect": 1.33,
+      "centerHitRatio": 1.00423,
+      "minNineRayRatio": 0.88032
+    },
+    {
+      "code": "refine-obs-faculty-a1-court",
+      "id": "A1",
+      "title": "教师公寓 A1 · 两幢公寓间的环路",
+      "sourceIds": [
+        "HZ3.REPORT",
+        "HZ.S",
+        "HZ.M"
+      ],
+      "eye": [
+        195.74,
+        33.69,
+        -298.86
+      ],
+      "target": [
+        226.73,
+        0.26,
+        -272.46
+      ],
+      "fov": 56,
+      "aspect": 1.33,
+      "centerHitRatio": 1.00281,
+      "minNineRayRatio": 0.91023
+    }
+  ],
+  "preIntegrationChecks": {
+    "removedByMaterial": {
+      "21": 12,
+      "20": 24,
+      "70": 1494,
+      "71": 2074
+    },
+    "retainedRows": "沿用原模型 15 排模数与 16 圈圆角板。模数不用于认定层数。",
+    "geometry": {
+      "static": {
+        "triangles": 2920,
+        "minimumAreaM2": 0.00104376,
+        "nonfinite": 0,
+        "duplicatesAt5Decimals": 0
+      },
+      "typicalRow": {
+        "triangles": 444,
+        "minimumAreaM2": 0.00811191,
+        "nonfinite": 0,
+        "duplicatesAt5Decimals": 0
+      }
+    },
+    "repetitions": {
+      "HZ faculty fenestration": 30,
+      "Braced sapling": 4,
+      "Privet": 22
+    },
+    "movedInstances": {
+      "3": [
+        954,
+        955,
+        956
+      ],
+      "4": [
+        669,
+        670,
+        671
+      ]
+    },
+    "roadSurfaceConflictsWithTreeCenters": 0,
+    "confirmedDoors": [],
+    "preIntegrationSiteSHA256": "332e6a8cf3cc1e3408587732c9c8669df65e9c5e39929b65c08107dd6689a667",
+    "visibility": "使用修订前本地站点几何叠加本模块，检查局部旧建筑、修订面和实例，共 63151 个三角面。每个机位向目标中心及邻近八点发射视线。以目标距离的 81% 作为近处提前遮挡阈值，36 条中提前遮挡为 0。局部几何检查不替代整站或移动端浏览器验收。",
+    "catalog": "四个近景均能在对应楼栋条目匹配来源。A3、A4、A5、D8 和 D10 的索引内容保持原样。"
+  },
+  "vergeRefinement": "保持三个矮树干原位，以 15 组枝叶替换球形冠，树种与枝叶为环境示意。场坪周围环路和窄人行道同时用于平面图。"
+}

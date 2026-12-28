@@ -1,0 +1,215 @@
+{
+  "campus": "hangzhou",
+  "subject": "杭州国际校园中央大屋顶、科教美育中心前庭与涟漪园",
+  "updated": "2026-12-27",
+  "module": "tools/observed_hz.py",
+  "base": "src/assets/models/hangzhou-lite.glb.gz",
+  "baseSHA256": "036077032a32fd85c2269f48e569b1e643cfa8dbea6b537730c7ac0342d4d351",
+  "frame": "沿用 V5 世界坐标。x 向东，z 向南，y 为模型标高，单位米。",
+  "status": "建筑与结构设计方公开照片用于外观核对。沿用既有校图配准，图像均未嵌入发布模型。构造、地形衔接和铺地细分供导览示意，无施工测量精度。",
+  "sources": {
+    "henn": {
+      "title": "HENN · 杭州国际创新研究院项目与建成实景",
+      "note": "成品屋盖全长 395 m，宽 168 m。用中庭、采光井和侧檐近照复查构件层次。",
+      "url": "https://www.henn.com/en/project/hangzhou-international-innovation-institute",
+      "photos": {
+        "henn_06": {
+          "file": "henn_06.jpg",
+          "imageUrl": "https://www.henn.com/sites/default/files/styles/content__zoomed/public/images/2025-11/1548_img_tf_251013_n27_website.jpg?itok=FED7ftRJ",
+          "size": [
+            1600,
+            1200
+          ],
+          "sha256": "eddf098666da6c85a90e514b930bc4c619489eb465457c925340e5842081d207",
+          "observation": "斜仰视采光井可见横向桁架、上下纵杆、端部承座和亮灰分缝。檐下深色短柱有加宽的柱头。"
+        },
+        "henn_07": {
+          "file": "henn_07.jpg",
+          "imageUrl": "https://www.henn.com/sites/default/files/styles/content__zoomed/public/images/2025-11/1548_img_tf_251013_n25_website.jpg?itok=cGbC9rHl",
+          "size": [
+            1600,
+            1200
+          ],
+          "sha256": "f97a7984b5cd14bc4eb601372f6091c7698a7ccf16794766b48cd7772991094c",
+          "observation": "双索在铝板上方从敞口穿过。前景有黑边镜面水池，后侧是修剪灌木、白色弧墙、草坡和碎石。"
+        },
+        "henn_08": {
+          "file": "henn_08.jpg",
+          "imageUrl": "https://www.henn.com/sites/default/files/styles/content__zoomed/public/images/2025-11/1548_img_tf_251013_n20_website.jpg?itok=EjDSsyqS",
+          "size": [
+            1600,
+            1200
+          ],
+          "sha256": "b5e12fd893633e4cf999f75d8cc0e386d71d03cbb93506f4eba4317cbfa0e45b",
+          "observation": "侧檐底面可分出纵向板缝，横板与边梁交接处有深浅不同的收口。"
+        }
+      }
+    },
+    "sbp": {
+      "title": "sbp · 杭州国际创新研究院屋面结构和中庭",
+      "note": "中段 159.6 m，宽 168 m，最大跨度 133.2 m。两侧为刚性梁格，结构说明区分拉索和可变宽度铝板。另有航拍、室外地面照片。",
+      "url": "https://www.sbp.de/en/project/hangzhou-international-innovation-institute/",
+      "photos": {
+        "sbp_07": {
+          "file": "sbp_07.jpg",
+          "imageUrl": "https://www.sbp.de/app/uploads/2026/06/DSCF2783_MAX-1920x1440.jpg.pagespeed.ce.GV1Ck9Cgb1.jpg",
+          "size": [
+            1920,
+            1440
+          ],
+          "sha256": "249d4c43e42b45de11637fffaba86c9fec40d266034d2bcbdd88e80232595e50",
+          "observation": "向北望展厅东侧下沉台阶、玻璃栏板和多道弧带。白色座墙朝台阶一侧开口，远处有两株低球形灌木。南侧车道有成对黄边与横向黄框。"
+        },
+        "sbp_08": {
+          "file": "sbp_08.jpg",
+          "imageUrl": "https://www.sbp.de/app/uploads/2026/06/DSCF2931_MAX-1920x1440.jpg.pagespeed.ce.hx4_xSc40c.jpg",
+          "size": [
+            1920,
+            1440
+          ],
+          "sha256": "6d71cd2da7453e25d77a400de64a29323fbcdf33f00cef3531c7eeb86a2ef1f5",
+          "observation": "从中庭向西斜仰看，张索成双进入端部，索端有短粗接头。可对照天光穿过的位置。"
+        },
+        "sbp_09": {
+          "file": "sbp_09.jpg",
+          "imageUrl": "https://www.sbp.de/app/uploads/2026/06/DJI_20250907061112_0050_D_MAX-1920x1438.jpg.pagespeed.ce.CfsDm4wKmi.jpg",
+          "size": [
+            1920,
+            1438
+          ],
+          "sha256": "5bd1b520f4cc6e6eecbace423c8667ea3506e1a038e35b31e97e2d948c81fbed",
+          "observation": "西侧斜航片能辨认圆形树坛中的单株树，以及后方独立的三树水池。"
+        },
+        "sbp_10": {
+          "file": "sbp_10.jpg",
+          "imageUrl": "https://www.sbp.de/app/uploads/2026/06/DJI_20250906072732_0289_D_MAX-1920x1280.jpg.pagespeed.ce.4vcGXjDmwY.jpg",
+          "size": [
+            1920,
+            1280
+          ],
+          "sha256": "daa0057d1b4fa4942e021ae7cede872681a13509958d35e206caedfab1a7d245",
+          "observation": "垂直航片中北在右、东在下。以承索板、采光井和 C5 东侧台阶为基准，区分两处三树水池与两个干铺圆场。"
+        }
+      }
+    },
+    "juli": {
+      "title": "巨力索具 · 杭州中法航空大学屋面不锈钢密闭索供货说明",
+      "date": "2023-01-04",
+      "url": "https://www.julisling.com/news/73.html",
+      "note": "跨中 110 m 全悬空段，36 根直径 70 mm 不锈钢拉索，矢高约 3.5 m。供应商施工期提及宽 160 m，成品外沿宽度沿用 HENN、sbp 公开的 168 m。三种长度分指全悬空段、最大跨度和悬挂区。"
+    }
+  },
+  "geometry": {
+    "roof": {
+      "reference": [
+        "henn_06",
+        "henn_07",
+        "henn_08",
+        "sbp_07",
+        "sbp_08",
+        "sbp_10",
+        "juli"
+      ],
+      "changed": "33 道带索横板在每组双索处开槽。18 对索、横板边缝、6 道两端无索横板、主梁位置和 13 处天井均保留。补端接头、槽底短托、采光井下弦纵杆、两侧檐底拼缝和楼顶柱头。",
+      "rows": 33,
+      "pairs": 18,
+      "slots": 594,
+      "pairedEndFittings": 36,
+      "slotWidth": 0.63,
+      "slotDepth": 0.853,
+      "limits": "槽形按仰视轮廓拟合。装配细节、端头截面、杆径、节点板和连接方式未获得加工图。端部位置与旧拉索网格一致，支座随楼体显示。"
+    },
+    "discs": {
+      "reference": [
+        "henn_07",
+        "sbp_07",
+        "sbp_09",
+        "sbp_10"
+      ],
+      "eastSeatXZ": [
+        58.5,
+        -12.2
+      ],
+      "westTreeXZ": [
+        -67.3,
+        -9.5
+      ],
+      "preservedPoolXZ": [
+        [
+          35.6,
+          -20.4
+        ],
+        [
+          -49.8,
+          17.7
+        ]
+      ],
+      "changed": "沿用原场地圆心。东侧为白色开口座墙和环形种植带，西侧为单株树坛和同心铺地。原两处三树镜面水池另行保留。",
+      "limits": "座墙半径约 6.3 m。树种、枝条分布、灌木大小、石材分缝和弧墙开口角度依据照片估计。"
+    },
+    "apron": {
+      "reference": [
+        "sbp_07",
+        "sbp_10"
+      ],
+      "boundsXZ": [
+        43.87,
+        -3.3,
+        67.86,
+        23.3
+      ],
+      "landing": [
+        43.87,
+        45.11
+      ],
+      "heightsY": [
+        1.52,
+        0.371
+      ],
+      "changed": "保留 11 级台阶及原镜头的栏板、灰墙、花箱。延长台阶上方的水平平台，弧带嵌入铺地。模型中部的返坡改为约 5.05%，侧翼随边界过渡。南车道仅替换黄框范围内的中心虚线。",
+      "limits": "实景展厅低于广场。为适配原整片地形，在平台外侧分片回落至既有地面。这是模型衔接，无实测坡度或无障碍路线结论。"
+    }
+  },
+  "viewSources": {
+    "refine-obs-hz-saddle": [
+      "henn_07",
+      "sbp_07"
+    ],
+    "refine-obs-hz-end": [
+      "sbp_08",
+      "juli"
+    ],
+    "refine-obs-hz-well": [
+      "henn_06"
+    ],
+    "refine-obs-hz-forecourt": [
+      "sbp_07",
+      "sbp_10"
+    ],
+    "refine-obs-hz-axis": [
+      "sbp_07"
+    ],
+    "refine-obs-hz-seat": [
+      "henn_07",
+      "sbp_07"
+    ],
+    "refine-obs-hz-tree": [
+      "sbp_09",
+      "sbp_10"
+    ]
+  },
+  "checks": {
+    "scope": "仅底模与本模块计算。视线另加载既有屋盖细分，按机位中心射线抽查，不代替浏览器截图验收。",
+    "originalFacesRemoved": {
+      "mat61": 396,
+      "mat64": 7128,
+      "dryDiscs": 1016,
+      "formerApron": 4,
+      "southLaneDashes": 4
+    },
+    "roofMaterialPrefix": "Central_Canopy_HZ_observed",
+    "unchangedCableMaterial": 65,
+    "minimumClearanceToUBaseM": 0.0226,
+    "note": "净空按现有中心线分段插值并扣除半径估计，槽底短托与索接触。"
+  }
+}

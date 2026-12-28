@@ -1,0 +1,111 @@
+{
+  "title": "学院路二号楼南门及新主楼分座入口复核",
+  "date": "2026-12-27",
+  "coordinates": "网站局部模型坐标，以米计。+x 向东，+z 向南。影像与校图均用于相对定位，绝对位置和尺度属于估计。",
+  "sources": {
+    "school": {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34327133",
+      "title": "北航校方修缮图集 · 二号楼立面改造",
+      "observation": "二号楼改造前后对比中，北面是带柱廊的主入口，另一侧为铜色小门与三列楼梯间玻璃。顺序、文字和原图均已核对。"
+    },
+    "photo": {
+      "url": "https://imgpai.thepaper.cn/pphimage/20261025/6b8c15b8-8700-45d4-84e0-971eefceb7af.jpg",
+      "title": "北航校方修缮图集 · 二号楼改造后小门厅原图",
+      "observation": "中间两扇较宽，两边较窄，门楣前有浅挑檐，灯具成对，三列高窗上部中间有外开小扇。右侧有排水格栅。"
+    },
+    "map": {
+      "url": "https://www.buaa.edu.cn/images/xylxq20261013.jpg",
+      "title": "北京航空航天大学 · 学院路校区平面图",
+      "observation": "二号楼南侧中部的小路与楼后支路相连。科技园路东侧另有一条沿新主楼西面延伸的道路，在 F 座附近与科技园路接通。"
+    },
+    "l2door": {
+      "url": "https://www.openstreetmap.org/node/12672763829",
+      "title": "OpenStreetMap · 二号楼南侧入口",
+      "observation": "节点位于二号楼南面中间一跨，位置与北航校图上的接路相符。© OpenStreetMap contributors，ODbL。"
+    },
+    "lane": {
+      "url": "https://www.openstreetmap.org/way/739520299",
+      "title": "OpenStreetMap · 教学区南侧支路",
+      "observation": "在一号、二号楼南侧，沿东西向延伸。© OpenStreetMap contributors，ODbL。"
+    },
+    "drive": {
+      "url": "https://www.openstreetmap.org/way/739533803",
+      "title": "OpenStreetMap · 新主楼西侧道路",
+      "observation": "沿新主楼西边向南连接南侧道路。采用校图与原模型树列、立面、道路边线套合，不外推当前车辆通行权限。© OpenStreetMap contributors，ODbL。"
+    },
+    "exam": {
+      "url": "https://yzb.buaa.edu.cn/kaochangjiaoshishiyi2019.pdf#page=10",
+      "title": "北航研究生招生信息网 · 新主楼一层示意图",
+      "date": "2019 年考场图",
+      "observation": "第 10 页有指北针。G/F/E 在西侧，B/C 在东侧，中央开口可见 A/G 靠内侧的入口。图用于判读方向，不当作比例图。"
+    },
+    "east": {
+      "url": "https://www.thepaper.cn/newsDetail_forward_2540993",
+      "title": "北航 · 新主楼东侧正面照片",
+      "observation": "东立面高区下方的双开间门廊、走廊外侧窄高窗与门廊尺度。"
+    },
+    "courtyard": {
+      "url": "https://zwb.buaa.edu.cn/info/1167/2245.htm",
+      "title": "北航总务部 · 新主楼竣工图集",
+      "observation": "内院下层有草地，上方步桥连向 D 座的玻璃门厅。"
+    },
+    "panorama": {
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "title": "北航校园实景 · 新主楼大台阶",
+      "observation": "面向大台阶，左侧窄门及外墙为 A/H，右侧为 G/H，玻璃门后退于内侧石柱旁。"
+    },
+    "elevation": {
+      "url": "https://www.archcy.com/focus/3a2/c280e9305d36ca9f",
+      "title": "设计图册 · 新主楼首层、立面与庭院",
+      "observation": "已存档的设计图册第 8、12 张分别为东立面与北立面、首层平面。对照第 1、6 和 18 张照片，沿用原有轴网、双开间门廊和井字顶。在线页面本次未能重新读取，按项目中保存的原图核验。"
+    },
+    "aerial": {
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "title": "Esri World Imagery · 既有校区冬季配准影像",
+      "date": "2026-01-11",
+      "observation": "西侧阴影能辨认南北向窄带及其与科技园路的横向联系。树影遮住部分边缘，未据此测算净宽。"
+    },
+    "bend": {
+      "url": "https://www.openstreetmap.org/way/739520298",
+      "title": "OpenStreetMap · 一号楼以东的南北向支路",
+      "observation": "北段接到校园中路，南段与教学楼背后横向支路相连。按校图补到既有校园中路路缘。© OpenStreetMap contributors，ODbL。"
+    }
+  },
+  "registration": [
+    {
+      "id": "L102",
+      "centerX": 277,
+      "wallZ": -159,
+      "photoPixels": [
+        1080,
+        720
+      ],
+      "procedure": "按两侧原有窗格与檐口高度约束比例。替换原南面中间三个开间中的九扇普通窗，保留四层短窗、两翼和北门。南门位置由校图和 OSM 标记独立指向中部。"
+    },
+    {
+      "id": "JK112",
+      "eastX": 496.85,
+      "westX": 278.15,
+      "towerCentersZ": [
+        66.6,
+        139.5,
+        212.4
+      ],
+      "procedure": "保留原有门扇、深门廊柱及字母，按已有 4.05 米轴距延续同组门框和门槛细节。新铺装落在科技园路与原西侧石基之间。"
+    },
+    {
+      "id": "JK112",
+      "northH": [
+        387.5,
+        50.4
+      ],
+      "procedure": "以街景中大开口两边的标记和一层图为依据。恢复缺失的前区地坪，入口下方保留原石板与现有投光灯。"
+    }
+  ],
+  "limitations": [
+    "没有把考场示意图中的临时开放入口视为永久开放通道。",
+    "一号楼后方亦可见接路，缺少同等明确的近照，未套用二号楼门形。",
+    "院内合照按既有校方资料比对，无一致证据的南立面部分未调整。",
+    "路缘、人行铺装分缝和金属门套尺寸按相邻构件比例估计。场地为导览模型，现场路线和开放状态以学校指引为准。"
+  ]
+}

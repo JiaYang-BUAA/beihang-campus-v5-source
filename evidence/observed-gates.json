@@ -1,0 +1,176 @@
+{
+  "title": "沙河各门公共外观、前广场与道路名称",
+  "asOf": "2026-12-28",
+  "scope": [
+    "SH-SG",
+    "SH-S2",
+    "SH-E1",
+    "SH-E2",
+    "SH-W1",
+    "SH-N1",
+    "SH-N2"
+  ],
+  "sources": {
+    "map": {
+      "title": "北航官网 · 沙河校区平面图",
+      "date": "2026-10-13（原图文件名）",
+      "code": "SH-26",
+      "registered": true,
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "note": "东西向为沙航中街，南北向为沙航中路。东侧校外为北沙河中路，西侧为北沙河西三路。南2门和北2门都在沙航中路延长线上。",
+      "localOverviewSha256": "1695c19fc63615d7b2e7482b82f7d4174aaf24b98c2ce7294de950dbdc4ca847"
+    },
+    "whole": {
+      "title": "Esri World Imagery · 沙河总体图",
+      "date": "2026-01-12（SRC_DATE）",
+      "code": "SH-WI",
+      "registered": true,
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.2554941%2C40.1456283%2C116.2730059%2C40.1590517&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "localRegisteredOverviewSha256": "2de849d713e42da6cc45646313870e04600e478720c8cc59bf1d3655435f5435",
+      "note": "四侧道路与校园边界的相对关系。以下三张局部图同一日期、同一来源，不计作多期印证。标称原始分辨率约 0.34 米，水平精度约 8.47 米。"
+    },
+    "park": {
+      "title": "Esri World Imagery · 南门内侧广场",
+      "date": "2026-01-12（同一图幅）",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26054076%2C40.14827294%2C116.26581765%2C40.15230636&bboxSR=4326&imageSR=3857&size=1497%2C1497&format=jpg&f=image",
+      "sha256": "36e900ed6e531a610ea1dee72908b6b03564b0d334b350c3bffd7499d8b144d9",
+      "note": "大钟以南、南门高墙以北可看到两块分开的矩形草坪。南侧一块更靠近门墙，四边由窄铺装围住。"
+    },
+    "north": {
+      "title": "Esri World Imagery · 北门与唯实北楼东端",
+      "date": "2026-01-12（同一图幅）",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26037484%2C40.15419745%2C116.26269025%2C40.15596713&bboxSR=4326&imageSR=3857&size=657%2C657&format=jpg&f=image",
+      "sha256": "9330f0346f78d62ae6c7e81b170b23323797f7542827d6f1264d6217f4bc87d3",
+      "note": "北门短接路内侧略有弯折，西边有人行铺地和浅色横道。按原模型两边既有道路收口。"
+    },
+    "east": {
+      "title": "Esri World Imagery · 沙河东门一侧",
+      "date": "2026-01-12（同一图幅）",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26645901%2C40.14991489%2C116.27120713%2C40.15354407&bboxSR=4326&imageSR=3857&size=1347%2C1347&format=jpg&f=image",
+      "sha256": "99a77876d701471fd0112f5c5b47841d95232727b27dc90adf4327f33dbdbf8d",
+      "note": "东门外侧能看到垂直于入口短路的浅色横带，通往北沙河中路一侧。北侧受树影遮挡，路缘和分缝为近似。"
+    },
+    "south": {
+      "title": "北航招生全景 · 沙河校区南门",
+      "date": "全景分期更新",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "localFrameSha256": "a68255f60dd70061fb88caae58de67a6e1ef7f7650ffbb6705857562d3d48e98",
+      "note": "从门外看，斜面题名石后方两侧能看到白色灯杆及分支金色灯头。主墙孔洞、圆形校徽与题名石仍沿用已有校核结果。"
+    },
+    "complex": {
+      "title": "北航总务部 · 留学生公寓及会议中心项目介绍",
+      "date": "2021-05-06，含后续移交照片",
+      "code": "NTH",
+      "registered": true,
+      "url": "https://zwb.buaa.edu.cn/info/1250/3496.htm",
+      "localFrameSha256": "db8c27ce08e013222a159143fd689abcee3f7c0e6c9a010c48a1f0a43d919c3c",
+      "note": "项目在校区北门旁，俯拍可见唯实北楼端部和西侧道路，浅色外墙为辨认背景的参照。"
+    }
+  },
+  "crossChecks": [
+    {
+      "title": "北航新闻网 · 校门命名",
+      "date": "2019-11-04",
+      "url": "https://news.buaa.edu.cn/info/1010/50245.htm",
+      "note": "确认南侧、西侧和北侧各门相对次序。东2门以较新版校图和 2022 年的命名为准。"
+    },
+    {
+      "title": "北航新闻网 · 沙河校区交通及停车调整",
+      "url": "https://news.buaa.edu.cn/info/1010/56693.htm",
+      "note": "仅用于辨认门名，未把历年临时安排作为现行导览。"
+    },
+    {
+      "title": "京报网 · 昌平沙河高教园",
+      "date": "2025-06-05（刊发日）",
+      "url": "https://news.bjd.com.cn/2025/06/05/11188350.shtml",
+      "photo": "https://img1.bjd.com.cn/2025/06/05/9d3f2db2f1946c77de56aac22403c60698a880ed.jpg",
+      "sha256": "f2b4d2a827ffefdca5694c0401a2c97036b0ce4edcb5059ba0cdfad87cf912a4",
+      "note": "南门西南斜拍重现高墙、门内多头灯和门前低照明。与既有校图集角度非常接近，不能证明照片拍摄于 2025 年。"
+    }
+  ],
+  "excluded": [
+    {
+      "title": "高德地图 · 标为沙河校区北门的用户照片",
+      "url": "https://www.amap.com/place/B0FFLE44IL",
+      "photo": "https://aos-comment.amap.com/B0FFLE44IL/comment/content_media_external_file_14344_ss__1759592864554_47749292.jpg",
+      "sha256": "b01ef7735a4b3f01156bfa773e42b5e8a9e0b5696cfe37d41f9d1edabaec22e3",
+      "note": "可辨浅色分缝墙、黑色中英文题字和错层灰色背景墙。相对其他同站门点的示意配准偏差约百米，照片右侧棕色窗带也未能与校方北门项目实景互认。航片不能独立辨认墙体。只记外观，不在北门或北2门安放。"
+    },
+    {
+      "title": "北航新闻网 · 春景（1）",
+      "url": "https://news.buaa.edu.cn/info/1007/48131.htm",
+      "photo": "https://news.buaa.edu.cn/__local/0/EE/47/5752EF7F2CDEFEBC545BD5D87CC_78F9B4D9_DAEE.jpg",
+      "sha256": "3414066aeff7d964bc7ed96e9fe0536f90ec84614663d5aa5767ad067855ccae",
+      "note": "校方题注为沙河校区东门入口。照片记录了星苑指示牌，但视野不含周围建筑，无法判断杆位和箭头朝向。未在导览中虚设方向牌。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "SH-SG",
+      "note": "靠近门墙的草坪此前被同一组条带铺装填满。按门墙和中轴局部配准，保留北侧原有草坪，补南侧的草坪及石质窄边。",
+      "southLawnModelXZ": [
+        -10.481,
+        383.639,
+        3.681,
+        403.107
+      ],
+      "referencePixels": "局部影像 1497×1497，以左上角为原点，草坪西北、东北、西南、东南约为 (1427,1220)、(1471,1205)、(1445,1282)、(1491,1267)。与西侧门墙同期配准，不把像素换算值视作测量尺寸。",
+      "retained": "原斜面石、金字、四孔、主墙、门翼与已有近景保留。门内新灯与体育馆多头灯共用网格，位置、比例和灯头数量按照片估计。"
+    },
+    {
+      "id": "SH-S2",
+      "note": "旧接路头部的横坐标约 213.87，校园内一段的中心约 206.55，偏离七米以上。按校图和航空影像顺接，剪开横穿路口的原路缘，两侧补窄铺地。"
+    },
+    {
+      "id": "SH-N2",
+      "note": "借用校园内道路中心约 208.25 接到门外短路。南北两端的标注、拾取框和原有相机一起平移，未设独立门楼。"
+    },
+    {
+      "id": "SH-N1",
+      "note": "把原来露草的路口与附近道路弯顺相接，补转角铺装和西侧横带。未对原有门架样式作照片核定。"
+    },
+    {
+      "id": "SH-E1 / SH-E2 / SH-W1",
+      "note": "东门横带与路缘按影像绘制，东2门两侧仅补短铺地。西门保留原模型和定位。正式校图证明东西向为沙航中街，南北向为沙航中路，西侧校外为北沙河西三路，东侧校外为北沙河中路。"
+    }
+  ],
+  "lights": [
+    {
+      "gate": "SH-N1",
+      "from": [
+        -158,
+        -444.07
+      ],
+      "to": [
+        -165.28,
+        -446.29
+      ],
+      "reason": "原计划目标 [-156.992,-439.655] 位于修正后的路口，改落西侧人行铺装。由 observed_verges 最终统一调整。"
+    },
+    {
+      "gate": "SH-S2",
+      "from": [
+        206,
+        419.19
+      ],
+      "to": [
+        198.963,
+        419.19
+      ],
+      "reason": "校道顺直后旧点会落在路面中心，移到西侧铺装。"
+    },
+    {
+      "gate": "SH-SG",
+      "from": [
+        3,
+        401.61
+      ],
+      "to": [
+        6.837,
+        401.61
+      ],
+      "reason": "原灯杆落在补回的矩形草坪内，移到东侧铺地。"
+    }
+  ],
+  "limits": "全部点位按地物相对关系示意。近景表现主要外观和道路关系，未推断未经核实的门楼样式、室内安排、开放情况或通行路线。"
+}

@@ -1,0 +1,750 @@
+{
+  "scope": "公开资料与模型补校，坐标为项目局部米制。仅作外观导览。",
+  "sources": {
+    "gate0": {
+      "url": "https://news.buaa.edu.cn/info/1010/50245.htm",
+      "title": "关于规范学院路校区和沙河校区校门命名的通知-新闻网"
+    },
+    "ebike": {
+      "url": "https://zwb.buaa.edu.cn/info/1192/5052.htm",
+      "title": "关于两校区电动自行车充电桩服务升级更新的通知-北京航空航天大学总务部"
+    },
+    "garage26": {
+      "url": "https://news.buaa.edu.cn/info/1010/69594.htm",
+      "title": "关于学院路校区北区地库东出入口及周边道路封闭施工的通知-新闻网"
+    },
+    "jilin": {
+      "url": "https://news.buaa.edu.cn/info/1002/66110.htm",
+      "title": "北航举办“吉参·吉粮·吉品·吉菜”进北航活动-新闻网"
+    },
+    "diningNew": {
+      "url": "https://www.buaa.edu.cn/info/1065/1756.htm",
+      "title": "航味餐厅-北京航空航天大学"
+    },
+    "nine": {
+      "url": "https://zwb.buaa.edu.cn/info/1488/4972.htm",
+      "title": "九号楼装修改造工程项目介绍-北京航空航天大学总务部"
+    },
+    "nine25": {
+      "url": "https://news.buaa.edu.cn/info/1002/64668.htm",
+      "title": "部分文科学院喜迁新居  校长王云鹏现场考察指导-新闻网"
+    },
+    "sun": {
+      "url": "https://news.buaa.edu.cn/info/1009/60241.htm",
+      "title": "太阳不是我的，但北航的阳光是我的-新闻网"
+    },
+    "siy": {
+      "url": "https://ltx.buaa.edu.cn/info/1027/11615.htm",
+      "title": "播下希望的种子——北航老教授为祖国的新一代作航空航天科普知识讲座-北航离退休工作处 思源网"
+    },
+    "XY.M": {
+      "title": "北京航空航天大学 学院路校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/xylxq.htm",
+      "date": "图文件修订于2026-10-13",
+      "observation": "11117×6300，识别2026图示建筑名、住宅号码、各楼相邻关系和规划区。楼体色块有合并和功能分区，不可直接作为真实外墙线。"
+    },
+    "XY.S": {
+      "title": "Esri World Imagery · Vantor Vivid Advanced · WV02",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "影像2026-01-11",
+      "observation": "核对建筑屋面、连通关系、轴向、主要配色及空间关系。0.5米为原始分辨率，服务导出和人工局部配准有误差，SRC_ACC为8.47，不能等同于建筑坐标精度。"
+    },
+    "XY.North": {
+      "title": "前进中的北航：北航新北区由图纸到建成过程！（2016～2019）-北京航空航天大学总务部",
+      "url": "https://zwb.buaa.edu.cn/info/1308/3500.htm",
+      "date": "2019-07-05",
+      "observation": "北区建设前后组照。新十三、十五公寓七层，北区食堂位置，109和相邻108、110住宅立面、14楼层数下限和周边关系。"
+    },
+    "NINE.DOOR": {
+      "title": "OpenStreetMap · 九号楼南侧入口",
+      "url": "https://www.openstreetmap.org/node/12672763731",
+      "observation": "原培训中心南面有入口标记，按改造后照片处理门洞。",
+      "date": "公开地图"
+    },
+    "SIYUAN.DOOR": {
+      "title": "OpenStreetMap · 思源楼北侧入口",
+      "url": "https://www.openstreetmap.org/node/12674461524",
+      "observation": "北侧轮廓线上标记了一个入口。",
+      "date": "公开地图"
+    },
+    "SIYUAN.SHAPE": {
+      "title": "OpenStreetMap · 思源楼轮廓",
+      "url": "https://www.openstreetmap.org/way/190562420",
+      "observation": "北缘弧形、两侧折线与入口方向，结合冬季影像配准。",
+      "date": "公开地图"
+    },
+    "GARAGE.19": {
+      "title": "北航 · 北区地下车库进出路线图",
+      "url": "https://news.buaa.edu.cn/info/1010/50143.htm",
+      "observation": "核对东出入口方位与所在校区。",
+      "date": "2019-10"
+    },
+    "SH-26": {
+      "title": "北京航空航天大学 · 沙河校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "date": "2026-10-13（原图文件名）",
+      "observation": "北航官网原图11118×6299像素。复核各地块、教学与实验楼、主楼下各座、学生公寓与配套楼名。图上方位沿校区道路，不与正北重合。"
+    },
+    "SH-WI": {
+      "title": "Esri World Imagery · Vantor Vivid Advanced 沙河图幅",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.2554941%2C40.1456283%2C116.2730059%2C40.1590517&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "2026-01-12（SRC_DATE）",
+      "observation": "正北向俯视图。整幅查询命中单图源，元数据SRC_RES为0.34m，SRC_ACC为8.47m。用作屋面、院落和相邻关系核对，树荫、塔楼遮挡及拍摄时点均影响判读。"
+    },
+    "SH3.LAB": {
+      "title": "Esri World Imagery · Vantor · 一至七号实验楼",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26202274%2C40.14902709%2C116.26540747%2C40.15161423&bboxSR=4326&imageSR=3857&size=960%2C960&format=jpg&f=image",
+      "date": "2026-01-12",
+      "observation": "七号顶面有八列明亮端部和管路，二、三号的设备分别集中于南翼和东部。约288米见方。源分辨率 0.34 米，采样间距 0.30 米，标称水平精度 8.47 米。同日底图裁取，不能作为新日期的复核。"
+    },
+    "SH3.SW": {
+      "title": "Esri World Imagery · Vantor · 八至十号实验楼",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.25994237%2C40.14728441%2C116.26380886%2C40.15023985&bboxSR=4326&imageSR=3857&size=1097%2C1097&format=jpg&f=image",
+      "date": "2026-01-12",
+      "observation": "九号长翼两排三组、横翼两排四组顶面开口，可辨东南弧角。八号和十号的设备、天窗排列不同。约329米见方。源分辨率 0.34 米，采样间距 0.30 米，标称水平精度 8.47 米。同日底图裁取，不能作为新日期的复核。"
+    },
+    "SH3.ROOM": {
+      "title": "北航招生公开全景 · 沙河楼群和运动场",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "date": "全景分期更新",
+      "observation": "教学楼、实验楼、体育场、学生生活区及下沉庭院等场景。读到8公寓字样，能看到两开间门洞、白色栏板和橙色侧板。"
+    },
+    "SH-8MOVE": {
+      "title": "北航工程实践与创新中心 · 办公区域搬迁",
+      "url": "https://etc.buaa.edu.cn/info/1049/1636.htm",
+      "date": "2023-09-04",
+      "observation": "明确工程训练中心首批办公区由8号实验楼移往四号楼。8号实验楼的旧门楣仅作历史资料。"
+    },
+    "SH.G2": {
+      "title": "北航 · 沙河校区交通管理及停车安排调整",
+      "url": "https://news.buaa.edu.cn/info/1010/56693.htm",
+      "observation": "核对东2门、南2门和北侧校门的名称。历史通行安排不作为当前开放依据。",
+      "date": "2022"
+    },
+    "HZ.M": {
+      "title": "北航 · 杭州国际校园地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "date": "查阅日 2026-12-24，图未标日期",
+      "observation": "三语图。按北箭头向上，核对每组编号、功能、位置与两条校内轴线。只把实色标块作为功能分区依据。"
+    },
+    "HZ.M2": {
+      "title": "中法航空学院 · 校园图",
+      "url": "https://zfaien.buaa.edu.cn/Campus/Campus_Map.htm",
+      "date": "2023-10-18 版",
+      "observation": "和校本部图为同一底图的另一分辨率，不能作独立第二次测绘。"
+    },
+    "HZ.S": {
+      "title": "Esri World Imagery · 杭州国际校园卫星俯视",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.9648060%2C30.3571586%2C119.9796940%2C30.3700414&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "影像范围对应 2025-02-24 和 2025-03-22 两景",
+      "observation": "对照轮廓、屋顶、院落、组团穿插。Vantor，图层元数据分辨率 0.34 m，平面精度字段 8.47 m，仅范围值，不能据此推定各天窗误差。高楼屋顶存在投影偏移。"
+    },
+    "HZ3.SPORT": {
+      "title": "北航国新院 · 体育馆首次启用与室外场地",
+      "url": "https://h3i.buaa.edu.cn/info/1253/1509.htm",
+      "date": "2023-07-15",
+      "observation": "校方说明西南体育组团含篮球馆、训练馆、游泳馆，西看台顶部为膜结构。以下四张校方原图均来自这一页。"
+    },
+    "HZ3.SW": {
+      "title": "北航国新院 · 西南角斜航拍",
+      "url": "https://h3i.buaa.edu.cn/__local/B/2B/E0/7CF18E140D1FC588CCCC032E7E7_D4659B76_825FCF.jpg",
+      "date": "2023-07-15",
+      "observation": "4000×2667。田径场东侧连续折带、入口台阶、实验组团通廊和南广场环形树池。"
+    },
+    "HZ3.BANDS": {
+      "title": "北航国新院 · 体育馆东侧至北端夜间全景",
+      "url": "https://h3i.buaa.edu.cn/__local/1/C7/D7/CD55AD420997B2C00C349EA86FA_85B24B5E_6E4EFD.jpg",
+      "date": "2023-07-15",
+      "observation": "东面五层折带转至连续屋面，北端倾斜包边和后退的玻璃窗。灯光照片只用于读轮廓。"
+    },
+    "mapB": {
+      "url": "https://sqb.buaa.edu.cn/info/1365/1881.htm",
+      "title": "北航社区充电点位置及图集"
+    },
+    "bakery": {
+      "url": "https://bhhq.buaa.edu.cn/info/1015/3350.htm",
+      "title": "航味星语西点坊位置"
+    },
+    "dining": {
+      "url": "https://www.buaa.edu.cn/info/1065/1757.htm",
+      "title": "学校餐厅名称和分布"
+    },
+    "north": {
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "title": "北航校园全景 · 学院路"
+    },
+    "SW": {
+      "url": "https://zwb.buaa.edu.cn/info/1398/4253.htm",
+      "title": "沙河一至四号楼的竣工斜照"
+    },
+    "old": {
+      "url": "https://m.thepaper.cn/newsDetail_forward_2522543",
+      "title": "2018 年北航校区图集中的工程训练中心"
+    },
+    "repeat": {
+      "url": "https://m.thepaper.cn/newsDetail_forward_7564307",
+      "title": "2020 年同一工程训练中心照片，不能另算机位"
+    },
+    "grid": {
+      "url": "https://news.buaa.edu.cn/__local/6/97/92/3803C597E33BA0508B3BD99B8C6_51E8CFB7_4C3B6.jpg",
+      "title": "科研楼远景左侧的 8 号实验楼白框窗"
+    },
+    "bridge": {
+      "url": "https://h3i.buaa.edu.cn/__local/7/BA/B1/437EC07A994F07327DE4D3AD66C_3F2205D8_4E8634.jpg",
+      "title": "杭州校园北侧与沿岸斜航片"
+    }
+  },
+  "photoChecks": [
+    {
+      "id": "gate0-0",
+      "url": "https://news.buaa.edu.cn/__local/2/2E/21/A70750E6ADDB0481D5F3228AAA6_D2368333_24737.jpg",
+      "sha256": "dcfb7c7ded843acc58a6483db86b2dd21cebc8f93ee7e14816c36616e0d46eca",
+      "pixels": [
+        597,
+        613
+      ]
+    },
+    {
+      "id": "gate0-1",
+      "url": "https://news.buaa.edu.cn/__local/C/7B/13/8A36AA407CFE80F7752A76BBFB4_A93D0D12_22A78.jpg",
+      "sha256": "bbe83d18806797dbe88c696c7be36187b278dad652cd5533714da4bba408efbb",
+      "pixels": [
+        607,
+        611
+      ]
+    },
+    {
+      "id": "ebike-0",
+      "url": "https://zwb.buaa.edu.cn/__local/6/05/8C/4C27C80F20A74D959BC5269FDC2_6FB82C69_1CB93E.png",
+      "sha256": "35d0243eff1ef320f74b681e8dcf01c7988190665fbd6d1220a113ea1178308d",
+      "pixels": [
+        1080,
+        719
+      ]
+    },
+    {
+      "id": "ebike-1",
+      "url": "https://zwb.buaa.edu.cn/__local/8/42/92/1331192FFDCD55B165384AA244E_CC3E3922_199203.png",
+      "sha256": "3e990e397fae070ca3b23a09a9fb1d7ad15fe25261ea4c5fe5d00a8a4ed8e614",
+      "pixels": [
+        1080,
+        720
+      ]
+    },
+    {
+      "id": "ebike-2",
+      "url": "https://zwb.buaa.edu.cn/__local/9/64/42/564693F0727B4A8F96F324672A5_A9405156_16DBE0.png",
+      "sha256": "7551de118d1575bd02f1986d16de0f22062bebcef28bdea866d37aee141632bf",
+      "pixels": [
+        1080,
+        719
+      ]
+    },
+    {
+      "id": "ebike-3",
+      "url": "https://zwb.buaa.edu.cn/__local/D/F6/E5/DAA3D98499CA2BB7FF0D8834592_5D702CE7_BBC37.png",
+      "sha256": "4f0344052e15661bec3b3824fa76b37984d145f1ddbb465db7453bc6e6da888e",
+      "pixels": [
+        1005,
+        955
+      ]
+    },
+    {
+      "id": "ebike-4",
+      "url": "https://zwb.buaa.edu.cn/__local/E/3E/C8/E860111EA22D782CA13E273BC9C_2DF8FF64_154FDC.png",
+      "sha256": "bacf05a45b3555d585e5957e53192aa21652b82a2daffe15376a54832ca4b5f6",
+      "pixels": [
+        1080,
+        720
+      ]
+    },
+    {
+      "id": "ebike-5",
+      "url": "https://zwb.buaa.edu.cn/__local/0/47/19/090B7513DBE9D541F13B609D39B_4D382815_7D92A.png",
+      "sha256": "3d8c4231f6ed7c5e8909aa6ef34dbd176e5310aef54d2239085d02a75ab5b59f",
+      "pixels": [
+        1015,
+        976
+      ]
+    },
+    {
+      "id": "garage26-0",
+      "url": "https://news.buaa.edu.cn/__local/0/B8/98/8FD8645E458771D9B80628ECF18_FCC99CE6_2957E.png",
+      "sha256": "aff1924176ee3bc3de02c239587bb80f9a0ad566953a2192a74f7046604d35da",
+      "pixels": [
+        906,
+        554
+      ]
+    },
+    {
+      "id": "jilin-1",
+      "url": "https://news.buaa.edu.cn/__local/4/93/1D/A25AD79BF8D8D5B970B4D8A0666_381CFF76_6B90C9.jpg",
+      "sha256": "2106aba296466e7d75ed173780f1d643efba6097d67dd32461f98c70c6c4a126",
+      "pixels": [
+        4000,
+        2630
+      ]
+    },
+    {
+      "id": "jilin-2",
+      "url": "https://news.buaa.edu.cn/__local/D/9C/DD/3A31DB4AA121F8EF2499C6D273B_86E96661_2B6E2.jpg",
+      "sha256": "f9943a7d417ac89a1224cab88f4a469f1fd9a3ecb28df66964fc2088236dc353",
+      "pixels": [
+        1003,
+        757
+      ]
+    },
+    {
+      "id": "diningNew-8",
+      "url": "https://www.buaa.edu.cn/__local/3/FF/E6/F5FBAEE7C13041FD6D900C6E8FF_3F5F602C_1BC71.jpeg",
+      "sha256": "e0f6b4e2ce758105eb17caa6aed41a6d8df07757c5e3d7f31de5c908b39e6a0c",
+      "pixels": [
+        971,
+        648
+      ]
+    },
+    {
+      "id": "diningNew-9",
+      "url": "https://www.buaa.edu.cn/__local/7/1E/A6/9E389C639083AF3124624F472A0_095AC613_255EE.jpeg",
+      "sha256": "994bacfb3031f2658ca46f151a3b39644ce6d619f22c8f51381849c108d1c791",
+      "pixels": [
+        974,
+        653
+      ]
+    },
+    {
+      "id": "nine-0",
+      "url": "https://zwb.buaa.edu.cn/__local/8/BC/E6/1D4520A87F87FD51612EAB8359F_D943FF72_AB0A.jpeg",
+      "sha256": "5d6475bbd7d757d41f118a1013a2594fdd2433ecf3c31162f0080e371a00bb45",
+      "pixels": [
+        700,
+        521
+      ]
+    },
+    {
+      "id": "nine-1",
+      "url": "https://zwb.buaa.edu.cn/__local/3/D9/C7/20DA2AF362E780A45E17351A40E_DDBF1EA5_12BA2.jpeg",
+      "sha256": "91be40e348e43048445312e4c1fb42de5da265284b833f9155f128419dd51a14",
+      "pixels": [
+        862,
+        584
+      ]
+    },
+    {
+      "id": "nine-2",
+      "url": "https://zwb.buaa.edu.cn/__local/0/03/D9/12D6033854E4F29E340145ED6EC_ED01B6E3_1B0A5.jpeg",
+      "sha256": "08d5398ff4129000ab494a030cded8526db5631c90931102f5e77420e2a73521",
+      "pixels": [
+        949,
+        633
+      ]
+    },
+    {
+      "id": "nine-3",
+      "url": "https://zwb.buaa.edu.cn/__local/4/0E/83/CD352BBDC796477FCF24B8EEE00_836F6C6C_17C3C.jpeg",
+      "sha256": "f876fd156a39dc16f9e4cea0c5e63fbb6b6ea7a3b4d63ac86e64f2032d0b684e",
+      "pixels": [
+        880,
+        614
+      ]
+    },
+    {
+      "id": "nine-4",
+      "url": "https://zwb.buaa.edu.cn/__local/1/6D/27/EF843397369BCE523483790A71B_6253FAEF_10FB9.jpeg",
+      "sha256": "173e91bb37bdb26d7bada1eae9d32445e35a4248764b4613e285fbf9a4da7446",
+      "pixels": [
+        898,
+        604
+      ]
+    },
+    {
+      "id": "nine-5",
+      "url": "https://zwb.buaa.edu.cn/__local/B/CD/C1/F4EDA04F14F21E976323FC4E998_A8E75024_24630.jpeg",
+      "sha256": "9a90b6f10c5dfe13a628cec89870781328dcbfb490860961333b6c3283ef9999",
+      "pixels": [
+        1005,
+        670
+      ]
+    },
+    {
+      "id": "nine25-0",
+      "url": "https://news.buaa.edu.cn/__local/D/CE/49/F32B62478AA659E45FA2B25C72D_E96C1A76_12FA1F.png",
+      "sha256": "a9bfc69e8c4be936656f1d748c8b59bc2c9bdeab7c452e4ade9d4bd6827be721",
+      "pixels": [
+        907,
+        542
+      ]
+    },
+    {
+      "id": "nine25-1",
+      "url": "https://news.buaa.edu.cn/__local/8/D6/85/A17EFE691AF81842DD322EDA4C7_0161D7A2_13060F.png",
+      "sha256": "f903128648a2f3e7f1a34a1b73909ffdf17d84a72c5d40bc94948344fad27154",
+      "pixels": [
+        909,
+        548
+      ]
+    },
+    {
+      "id": "nine25-13",
+      "url": "https://news.buaa.edu.cn/__local/1/C6/45/B5339B63434C486F6C5DE78734C_ACC75675_152A5E.png",
+      "sha256": "90a5308e2e98c34ba6bb279bf1d993586ef232ce167aac20bd632214f4b70a2f",
+      "pixels": [
+        915,
+        610
+      ]
+    },
+    {
+      "id": "sun-6",
+      "url": "https://news.buaa.edu.cn/__local/5/30/0E/6177489E6EB0E4BDC01D21E22AB_8730F2A3_46DCF.jpeg",
+      "sha256": "71a18a435629922041b0dc26a3e55ed99a575d13481e5419ca20e567794a7821",
+      "pixels": [
+        1080,
+        1169
+      ]
+    },
+    {
+      "id": "siy-2",
+      "url": "https://ltx.buaa.edu.cn/__local/E/15/40/D5A56B1B38970EC9B006D52FD12_EA30356E_434F3.jpg",
+      "sha256": "39666a0ee41c23709f9be26aa3ec55c359cf8c7eeb52640d2dc0ea0cec19f5ad",
+      "pixels": [
+        800,
+        600
+      ]
+    },
+    {
+      "id": "north-panorama",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "sha256": "3ba3bc7d65822ab127669af23d02fd6b44a06b94e25d5561c2b5a3dca07c31fd",
+      "pixels": [
+        1450,
+        850
+      ]
+    },
+    {
+      "id": "grid",
+      "url": "https://news.buaa.edu.cn/__local/6/97/92/3803C597E33BA0508B3BD99B8C6_51E8CFB7_4C3B6.jpg",
+      "sha256": "3b7d9a69a4a23853bc863efcba5fc3a9ccb0014bb5dcad7ebb7f6a8043434b4a",
+      "pixels": [
+        1269,
+        953
+      ]
+    },
+    {
+      "id": "SW-overview",
+      "url": "https://zwb.buaa.edu.cn/__local/D/25/45/AA78DCC2C4246B11CD5F402BCCC_15F0AF79_C2537.jpg",
+      "sha256": "f6000b302d6a3871d6920c89983d33363ca12093d392c3faf25e21af56ea2faf",
+      "pixels": [
+        1107,
+        760
+      ]
+    },
+    {
+      "id": "SW-original",
+      "url": "https://image.thepaper.cn/www/image/11/254/370.jpg",
+      "sha256": "77c0118a02ddbce99d686e768a424e7dfbac83b63c974f38cc80721f360a1bab",
+      "pixels": [
+        640,
+        427
+      ]
+    },
+    {
+      "id": "SW-repeat",
+      "url": "https://imagepphcloud.thepaper.cn/pph/image/69/212/217.jpg",
+      "sha256": "f5b49eb64c34985da9473bffa5ca165610c2a20a88a10cfc9127d38c12722d3b",
+      "pixels": [
+        640,
+        427
+      ]
+    },
+    {
+      "id": "panorama-3",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "sha256": "31fd56171bcfd65cf5efd70332f9e3060cf508bb0e1930c7ed7cfb2fe918fa7a",
+      "pixels": [
+        1450,
+        850
+      ]
+    },
+    {
+      "id": "panorama-4",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "sha256": "4feb0ebe9f09b0ac0f6af195f904189ca99c15f00ec0bbb66a475fdcc8d78bad",
+      "pixels": [
+        1450,
+        850
+      ]
+    },
+    {
+      "id": "panorama-5",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "sha256": "ec89a1dfb9875119ca1e05552554761488dc2db627428d2a0de24222a8b45931",
+      "pixels": [
+        1450,
+        850
+      ]
+    },
+    {
+      "id": "sports-2",
+      "url": "https://h3i.buaa.edu.cn/__local/B/2B/E0/7CF18E140D1FC588CCCC032E7E7_D4659B76_825FCF.jpg",
+      "sha256": "de4f0bb66a3a6d5a07e6fb73c71fc4b218e29c17e6cbee9c3beecdb787495a16",
+      "pixels": [
+        4000,
+        2667
+      ]
+    },
+    {
+      "id": "sports-3",
+      "url": "https://h3i.buaa.edu.cn/__local/1/C7/D7/CD55AD420997B2C00C349EA86FA_85B24B5E_6E4EFD.jpg",
+      "sha256": "4d6c84ead6cf2f94909fe9983eec0fbef8f666294a51f68d06ce52e610e63160",
+      "pixels": [
+        4000,
+        2667
+      ]
+    },
+    {
+      "id": "sports-7",
+      "url": "https://h3i.buaa.edu.cn/__local/0/FF/93/8182DAAB2CBB65CB2B114F20AD3_7CE0E922_417EC6.jpg",
+      "sha256": "b8e471139b74c5d8929ee9a0fc84b42973b9c2cf09c94964dee633089ebb31d2",
+      "pixels": [
+        4077,
+        2718
+      ]
+    },
+    {
+      "id": "labcore",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26202274%2C40.14902709%2C116.26540747%2C40.15161423&bboxSR=4326&imageSR=3857&size=960%2C960&format=jpg&f=image",
+      "sha256": "66004b77927090171b68867d54db0540db83b71f7a462ba4b901b4574a461419",
+      "pixels": [
+        960,
+        960
+      ]
+    },
+    {
+      "id": "labwest",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.25994237%2C40.14728441%2C116.26380886%2C40.15023985&bboxSR=4326&imageSR=3857&size=1097%2C1097&format=jpg&f=image",
+      "sha256": "9c207f237dcb268dccb23988a27f9c9249dbd82b53b04dc1727a2f25f72d1f10",
+      "pixels": [
+        1097,
+        1097
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "topic": "校门与桥",
+      "items": [
+        "三校区21处新增校门点位"
+      ],
+      "sources": [
+        "gate0",
+        "SH.G2",
+        "XY.M",
+        "SH-26",
+        "HZ.M",
+        "HZ.M2",
+        "HZ.S",
+        "north"
+      ],
+      "visible": "校图相对路口、学院路新东门入口、杭州沿河六处桥面、引坡和栏杆。",
+      "limit": "桥宽、深度与闸机近似。校门点位不是即时开放清单。"
+    },
+    {
+      "topic": "两校区电动自行车停放点",
+      "items": [
+        "XY-CYCLE-DY",
+        "XY-CYCLE-E",
+        "XY-CYCLE-GYM",
+        "SH-CYCLE-E",
+        "SH-CYCLE-W"
+      ],
+      "sources": [
+        "ebike",
+        "XY.M",
+        "SH-26"
+      ],
+      "visible": "校方两张位置图和分处现场照片确认五处棚位、隔板及棚架形态。",
+      "limit": "车位数、立柱与停车密度为场景示意。"
+    },
+    {
+      "topic": "北区地库及快递服务",
+      "items": [
+        "XY-GARAGE-E",
+        "XY-PARCEL-N"
+      ],
+      "sources": [
+        "garage26",
+        "GARAGE.19",
+        "XY.M",
+        "XY.S"
+      ],
+      "visible": "施工范围图定位东出入口在物业用房以北、服务站以南。模型坡道切开原草地和底板。",
+      "limit": "仅表现外露段。结构、坡度和柜列按图估计。未复刻施工围挡和地下车行路线。"
+    },
+    {
+      "topic": "食堂和宿舍朝街面",
+      "items": [
+        "ST101",
+        "ST102",
+        "ST103",
+        "SS113",
+        "SS115"
+      ],
+      "sources": [
+        "north",
+        "XY.North",
+        "jilin",
+        "bakery",
+        "diningNew",
+        "dining",
+        "XY.S"
+      ],
+      "visible": "北食堂攀岩墙、合一楼西侧与门前铺地、学二食堂拱窗和角部烘焙坊。复核宿舍外窗、端墙和屋顶排布。",
+      "limit": "后侧立面、攀岩点、设备和隐蔽位置按影像比例估计。店铺外观有时效。"
+    },
+    {
+      "topic": "教学和生活入口前场",
+      "items": [
+        "L107",
+        "L108",
+        "G109",
+        "JK111",
+        "PT102",
+        "PT108"
+      ],
+      "sources": [
+        "XY.S",
+        "mapB"
+      ],
+      "visible": "参考 final-xy、extra-xy 的建筑实景记录补足路径。407车棚留在该楼北面，保留形状并让出医院南门。",
+      "limit": "车棚向南平移 5.591 米为模型内处理量。医院南门参考旧照。广场铺装缝、灯具、树池近似。"
+    },
+    {
+      "topic": "九号楼",
+      "items": [
+        "PT106"
+      ],
+      "sources": [
+        "nine",
+        "nine25",
+        "NINE.DOOR",
+        "XY.S"
+      ],
+      "visible": "西面另有窄入口和玻璃竖窗，较宽门厅及首层玻璃在南面。东侧见竖向转角窗。既有跨街连廊被拆。",
+      "limit": "门口相对位置依据改造后照片，侧后窗数、层高、雨棚、坡道及机房尺寸为估计。"
+    },
+    {
+      "topic": "思源楼",
+      "items": [
+        "PT107"
+      ],
+      "sources": [
+        "sun",
+        "siy",
+        "SIYUAN.DOOR",
+        "SIYUAN.SHAPE",
+        "XY.S"
+      ],
+      "visible": "北侧入口定位参照开放地图。绿篱、蓝色转角窗、梁架与题名见实拍。西侧弧形屋面与原道路错位已修正。",
+      "limit": "东侧题名朝向、层数和南面窗列推定，按正射图局部平移对齐，不表示实测坐标。"
+    },
+    {
+      "topic": "沙河实验楼群",
+      "items": [
+        "JK207",
+        "JK208",
+        "JK209",
+        "JK210",
+        "JK211",
+        "JK212",
+        "JK213"
+      ],
+      "sources": [
+        "SH3.LAB",
+        "SH3.ROOM",
+        "SH-26",
+        "SH-WI"
+      ],
+      "visible": "西侧停车带、实验楼间院落、采光带、连廊。西南端雨篷由4至7号指路牌、花园和校图转角推断为二号楼。",
+      "limit": "只把可见窗带数量用于相应立面。短翼门、通廊高度和院内铺装近似，未标未经确认的门禁。"
+    },
+    {
+      "topic": "沙河西南实验楼",
+      "items": [
+        "JK214",
+        "JK215",
+        "JK216"
+      ],
+      "sources": [
+        "SW",
+        "grid",
+        "old",
+        "repeat",
+        "SH-8MOVE",
+        "SH-26",
+        "SH3.ROOM",
+        "SH3.SW"
+      ],
+      "visible": "北翼东端灰砖门廊与东南翼北面窗格见 site-eight-alignment.json。西南屋面双列采光带，两侧五处明暗低谷接近等距。九、十号楼体量见 site-sw-height.json。",
+      "limit": "8号楼入口朝向和低跨门洞为拟合，工程训练中心已迁出部分办公区。圆形屋面深色斑只画轮廓，不推断设备用途。图像像素误差不能换算成地面测量精度。"
+    },
+    {
+      "topic": "杭州岸线和场馆",
+      "items": [
+        "S2",
+        "S3",
+        "S4",
+        "HZ-LAB-NW"
+      ],
+      "sources": [
+        "HZ3.SPORT",
+        "HZ3.SW",
+        "HZ3.BANDS",
+        "HZ.M",
+        "HZ.S",
+        "bridge"
+      ],
+      "visible": "临水大台阶、偏东的玻璃雨棚、两侧铺装和折带。用旧模型57个顶边采样对齐弧线。北岸和实验楼沿路补铺装。",
+      "limit": "同一组团的内部界限、雨棚构件、临水高差、门扇和户外桌椅按可见部分估算。"
+    }
+  ],
+  "deduplication": "相同照片的转载和同一全景中的不同转向不计作独立机位。来源条目数不代表独立图片或逐栋测绘数量。",
+  "skylightCheck": {
+    "frame": "labwest-close, 1136 by 540, 4 pixels per model metre",
+    "xPixelBands": [
+      [
+        716,
+        733
+      ],
+      [
+        760,
+        777
+      ]
+    ],
+    "zOrigin": 267,
+    "sampledMinima": [
+      [
+        358.75,
+        364.75,
+        370.5,
+        376.75,
+        382.625
+      ],
+      [
+        358.75,
+        364.625,
+        370.625,
+        376.625,
+        382.625
+      ]
+    ],
+    "fittedPitch": 6,
+    "modelRows": [
+      361.5,
+      367.5,
+      373.5,
+      379.5,
+      385.5
+    ],
+    "limits": "按模型南檐相对对齐，不能将投影偏移作为地面高精度位置。"
+  }
+}
