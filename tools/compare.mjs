@@ -21,15 +21,15 @@ const previousSha=sha(fs.readFileSync(base)),currentSha=sha(fs.readFileSync(curr
 assert.notEqual(previousSha,currentSha,'The two HTML files must be different.');
 const {chromium}=createRequire(import.meta.url)('playwright');
 const plan={
-  xueyuan:['fieldmain-roof','fieldaxis-beijing2','fieldmain-front','fieldmain-pavilion-n','fieldmain-band',
-    'fieldmain-veranda','fieldaxis-plane','fieldaxis-tree','fieldaxis-table','fieldgate-north',
-    'fieldvenue-front','fieldvenue2-bridge','fieldhall-entry'],
-  shahe:['fieldsh-j1-door','fieldsh2-j2-west','fieldsh-terrace','fieldsh2-j3-north',
-    'fieldsh2-j5-light','fieldsh-landing','fieldsh3-lantern','fieldsh2-j4-court'],
-  hangzhou:['fieldhz-west','fieldhz-roof','fieldhz-south','fieldhz2-net',
-    'fieldhz2-jump','fieldhz3-corner','fieldhz3-blades']
+  xueyuan:['courtlink-end','courtacademic-facade','courtgarden-benches','courtacademic-wing',
+    'courthalls-front1','courthalls-new2','courthalls-pairs4','courthalls-entry5','courtgarden-court',
+    'courtlink-arc','courtlink-span','courtlife-apron','courtlife2-four','courtlife3-corner','courtlife3-one-north'],
+  shahe:['courtsh3-approach','courtsh4-four','courtsh2-seven-north','courtsh-west-turn',
+    'courtsh2-court','courtsh4-three','courtsh4-garden','courtsh3-return','courtsh3-stair'],
+  hangzhou:['courthz-corner','courthz4-mark','courthz2-court','courthz3-wing','courthz4-portal',
+    'courthz-landing','courthz2-turn','courthz3-ramp']
 };
-const pref=/^refine-obs-field[a-z0-9]+-/;
+const pref=/^refine-obs-court(?:link|academic|halls|garden|life[23]?|sh[234]?|hz[234]?)-/;
 const cam=read('src/assets/campuses.json').campuses;
 const report={previousSha,currentSha,width:1440,height:900,campuses:{}};
 const browser=await chromium.launch({channel:'chrome',headless:true,args:[
@@ -74,19 +74,6 @@ try {
   for(const [campus,first] of Object.entries(plan)) {
     const order=new Map(first.map((code,i)=>['refine-obs-'+code,i]));
     const entries=read('evidence/site-built-'+campus+'.json').entries.filter(e=>pref.test(e.code));
-    // HZ-TRACK is a sports record created after the common building pass.
-    // Read its two cameras from the same catalogue used by the live route.
-    if(campus==='hangzhou'){
-      const track=cam[campus].items.find(v=>v.id==='HZ-TRACK');
-      const source=read('evidence/field-hz2.json').sources.pano;
-      const notes=new Map(track.fieldNotes);
-      for(const [title,target,eye,lens] of track.near){
-        if(!pref.test(lens?.code))continue;
-        assert(notes.has(title));
-        entries.push({id:track.id,title,code:lens.code,target,eye,fov:lens.fov,
-          description:notes.get(title),url:source.url,sourceTitle:source.title});
-      }
-    }
     const linked=cam[campus].items.flatMap(b=>(b.near||[]).map(v=>v[3]?.code)).filter(c=>pref.test(c));
     assert.deepEqual(linked.sort(),entries.map(v=>v.code).sort());
     entries.sort((a,b)=>(order.get(a.code)??1000)-(order.get(b.code)??1000));

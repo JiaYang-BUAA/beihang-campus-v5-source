@@ -20,3 +20,5 @@ Copyright (c) 2026 JiaYang-BUAA。项目原创的 JavaScript、HTML、CSS、Pyth
 - [基础资料](evidence/base.json)中的 SZ 和 SKY 分别对应[神舟雕塑](https://m.thepaper.cn/newsDetail_forward_12729663)及[刘大顺创作的《仰望星空》主题浮雕](https://m.thepaper.cn/newsDetail_forward_2522543)的几何示意。作品、校名、标识、照片及其他第三方材料的权利均未通过 MIT 转授。
 
 各楼的来源、观察范围与推断限制可以在三维页面的「来源」中查看。原始卫星图、外部实拍照片、系统字体、影片与配乐均未随本仓库分发。
+
+- 第三版的新增外景与标线记录见[本轮说明](docs/courts.md)和 `evidence/court-*.json`。对照图来自本项目两个版本的三维模型。同机位对照不包含原始实拍和卫星图。招生全景、校方发布图片及建筑标识均保留原权利。

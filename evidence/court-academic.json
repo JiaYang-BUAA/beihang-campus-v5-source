@@ -1,0 +1,108 @@
+{
+  "scope": "学院路三号楼外立面及其门前绿地。保留原入口的门扇、金属细部、门前平台与三层踏步。",
+  "limits": "楼身尺度以原模型坐标为基准。只在照片可见范围内辨认形制和楼牌文字，未复刻微小印章。翼楼、背面、檐角曲线和植物为典型近似，不主张测绘精度。",
+  "sources": {
+    "work": {
+      "url": "https://zwb.buaa.edu.cn/info/1298/3244.htm",
+      "title": "学院路校区三号楼改造项目介绍-北京航空航天大学总务部",
+      "date": "总务部改造项目",
+      "note": "竣工正面、竖牌、侧翼、廊前绿地和夜景。中段四层，两翼三层。",
+      "photos": [
+        {
+          "id": 2,
+          "image": "https://zwb.buaa.edu.cn/__local/2/9E/6E/3DB7C49168A6E4BCC11FDB84684_71D3BB96_84109.png",
+          "pixel": [
+            553,
+            244
+          ],
+          "sha256": "f9df256ce380099e404885e2a55b533a8fc8ab9664829f7b7142fa63800e9e4f"
+        },
+        {
+          "id": 3,
+          "image": "https://zwb.buaa.edu.cn/__local/8/B2/B7/CD778201384AEDA6FB9BBD7FC84_107F9B0D_EF1AF.png",
+          "pixel": [
+            554,
+            441
+          ],
+          "sha256": "f8d21eac27c509c5eb3059a0fc19cbf09ce7423de8b86835ad72b977f6cef87d"
+        },
+        {
+          "id": 4,
+          "image": "https://zwb.buaa.edu.cn/__local/B/AD/40/28BA476725354CCD01AECA4BE96_FAC3180D_807E9.png",
+          "pixel": [
+            547,
+            240
+          ],
+          "sha256": "0b878f96add51d34b5b72c23f789bf5d108236451ef8105824c3d1353a439205"
+        },
+        {
+          "id": 16,
+          "image": "https://zwb.buaa.edu.cn/__local/0/DB/51/D6042183004CB756480342B96F1_00190C36_BB175.png",
+          "pixel": [
+            540,
+            354
+          ],
+          "sha256": "378b516f4fecda683f6e734ef914d66d761202e3694bf941021cb38cd1bce844"
+        },
+        {
+          "id": 17,
+          "image": "https://zwb.buaa.edu.cn/__local/2/04/7D/35AE6885271842D57B0D8567996_B960ABF1_85B04.png",
+          "pixel": [
+            553,
+            247
+          ],
+          "sha256": "dc39c46b9a7f697281e9d5644e123c0bdda044c16d2c52c2ba6548f1dc5cef1b"
+        }
+      ]
+    },
+    "hist": {
+      "url": "https://peking.bjd.com.cn/content/s662479c1e4b0f6c5abd5d3cb.html",
+      "title": "北京航空航天大学近现代历史建筑群：中式传统与现代风格结合",
+      "date": "2024-04",
+      "note": "工字形平面、檐口和翼楼转角实拍。",
+      "photos": [
+        {
+          "id": 9,
+          "image": "https://static.bjd.com.cn/dams-res/editing/image/202404/21/66247a05efa243424129bacd.jpeg",
+          "pixel": [
+            1280,
+            960
+          ],
+          "sha256": "473b35fac5773e632a6466220090bf439aa0941e783e46e83e71cae1f6103714"
+        }
+      ]
+    },
+    "pair": {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34327133",
+      "title": "上新了，北航！迎校庆，老楼焕新颜！_澎湃号·政务_澎湃新闻-The Paper",
+      "date": "2026-10",
+      "note": "向已完成的一至四号楼作对照，三号楼深色檐口下有木色门和成对红色短窗。",
+      "photos": [
+        {
+          "id": 43,
+          "image": "https://imgpai.thepaper.cn/pphimage/20261025/e42e59b8-bb01-4aa8-b0b1-77dbc0519ffc.jpg",
+          "pixel": [
+            643,
+            362
+          ],
+          "sha256": "cd5a347472b8698c5c563c5afe6ab356a0d1f923eebc4bb8d69a9a8cd424e8a8"
+        },
+        {
+          "id": 44,
+          "image": "https://imgpai.thepaper.cn/pphimage/20261025/1e8f9b46-2a20-4adb-8e97-435cfd5732fe.jpg",
+          "pixel": [
+            846,
+            476
+          ],
+          "sha256": "cccb6c5362587825d961e612230737c2f954bb965bc9787ff61383420ec39233"
+        }
+      ]
+    },
+    "vr": {
+      "title": "北航校园全景 · 教学楼 3",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "date": "拍摄日未标",
+      "note": "核对门前台阶、分格、檐下托架、草坪与行道树的相对位置。"
+    }
+  }
+}

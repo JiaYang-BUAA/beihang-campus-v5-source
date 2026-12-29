@@ -1,0 +1,77 @@
+{
+  "campus": "shahe",
+  "title": "实验二号楼西南角与花园东侧人行带",
+  "ids": [
+    "JK208"
+  ],
+  "convention": "沿用校园模型坐标。平面以校图右、下为正 x、z，高度为 y。几何数值均为照片与既有模型拟合值，未作现场测量。公开影像仅作核对，未复制进导览。",
+  "sources": {
+    "west": {
+      "title": "北航招生公开全景 · 沙河校区实验楼与西边花园",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 / 实验楼",
+      "date": "拍摄时间未标注",
+      "observation": "花园在路左，左侧指路牌指向实验楼4、5、6、7。路右可见四排内收窗、灰窗间板、折回雨棚和窄窗。檐下由左向右依次为墙板、退入檐内的玻璃门组和实墙端柱。台阶绕过外角，路面有浅色铺装条，西立面前有连续树带。",
+      "captures": [
+        {
+          "view": "路口向东北，转角和门厅",
+          "sha256": "4feb0ebe9f09b0ac0f6af195f904189ca99c15f00ec0bbb66a475fdcc8d78bad"
+        },
+        {
+          "view": "沿西侧校道向北，窗间板和树带",
+          "sha256": "49125603679b89e03edf02b9020e096b7d2c84521154716d4f50fa7cfe686fe3"
+        }
+      ],
+      "limit": "两张截帧来自同一个全景机位，仅算一个观察来源。门牌文字不清，未按模型补写。"
+    },
+    "map": {
+      "title": "北京航空航天大学 · 沙河校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "date": "2026-10-13（原图文件名）",
+      "observed": "实验组团西侧南北道路夹在西区花园与实验楼之间。2号实验楼处于西南角，西南端有向西伸出的短边和朝南回折的小凸部。",
+      "photo": "https://www.buaa.edu.cn/images/sh20261013.jpg",
+      "sha256": "950dfaa23c7fe1ef69e84b13c3f305932a6007b0c919f0774ddeaf4f36be9412",
+      "pixels": [
+        11118,
+        6299
+      ],
+      "transform_uv_to_xz": [
+        [
+          0.2016207885,
+          0.0005917932
+        ],
+        [
+          -9.60485e-05,
+          0.2009845383
+        ],
+        [
+          -754.8085336573,
+          -709.8441280756
+        ]
+      ],
+      "control_point_count": 25,
+      "registration_rms_m": 1.469
+    },
+    "aerial": {
+      "title": "Esri World Imagery · Vantor · 一至七号实验楼",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26202274%2C40.14902709%2C116.26540747%2C40.15161423&bboxSR=4326&imageSR=3857&size=960%2C960&format=jpg&f=image",
+      "date": "2026-01-12",
+      "observed": "组团西缘的道路、停车带、建筑短翼和南面转角。屋檐投影会遮挡门前地面，不能据此判别门宽或台阶级数。",
+      "imageProvider": "Esri World Imagery / Vantor",
+      "acquisition": "20260112",
+      "sourceResolution_m": 0.34,
+      "nominalAccuracy_m": 8.47,
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.26202274%2C40.14902709%2C116.26540747%2C40.15161423&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "sha256": "66004b77927090171b68867d54db0540db83b71f7a462ba4b901b4574a461419"
+    }
+  },
+  "changes": [
+    "保留西面原有20组窗及窗框、指路牌、四株树和主体轮廓。按横梁和窗间板的前后关系加深窗洞。",
+    "移除旧门组、孤立转角板和仅有正面的台阶。补连续雨棚、檐底、右侧内退门和三层转角踏面。压边与横缝沿短墙续接。",
+    "在原有停车带内侧补树带，接入灰色铺地和横向浅色带。原路口机位保留。"
+  ],
+  "limits": [
+    "由指路牌、道路、花园和校图共同推定为二号楼，不能以全景门牌独立确认。照片中的四排窗仅对应可见西侧，不外推本楼总层数。",
+    "门扇和拉手、转角进深、台阶数量、铺装宽度和窗格均按相对比例近似。未见的墙面沿用旧轮廓，未核实今日通行及开放情况。"
+  ]
+}

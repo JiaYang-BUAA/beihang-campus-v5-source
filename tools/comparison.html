@@ -130,13 +130,13 @@ aside{position:relative;min-width:0}
 <section class="show" aria-labelledby="subject">
   <div class="frame" id="frame">
     <img id="after" alt="精修模型" draggable="false">
-    <img id="before" alt="原模型" draggable="false">
-    <span class="badge was">原版</span><span class="badge now">精修</span>
-    <input type="range" min="0" max="100" value="42" id="divider" aria-label="左右拖动比较原版与精修版" aria-describedby="note">
+    <img id="before" alt="上版模型" draggable="false">
+    <span class="badge was">上版</span><span class="badge now">精修</span>
+    <input type="range" min="0" max="100" value="42" id="divider" aria-label="左右拖动比较上版与精修版" aria-describedby="note">
     <div class="line" aria-hidden="true"><i><svg viewBox="0 0 28 28"><path d="m10 8-6 6 6 6m8-12 6 6-6 6"/></svg></i></div>
   </div>
   <div class="toolbar">
-    <div class="mode" aria-label="对照方式"><button data-split="100">原版</button><button data-split="42">拖动对比</button><button data-split="0">精修</button></div>
+    <div class="mode" aria-label="对照方式"><button data-split="100">上版</button><button data-split="42">拖动对比</button><button data-split="0">精修</button></div>
     <div class="steps"><button id="prev" aria-label="上一组" title="上一组"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><span id="serial"></span><button id="next" aria-label="下一组" title="下一组"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div>
   </div>
   <div class="caption"><p id="note"></p><a id="source" target="_blank" rel="noopener noreferrer">看资料 ↗</a></div>
@@ -165,7 +165,7 @@ function split(x){
  div.value=x;const n=Number(div.value);
  frame.style.setProperty('--split',n+'%');
  frame.classList.toggle('start',n<=1);frame.classList.toggle('end',n>=99);
- div.setAttribute('aria-valuetext','原版 '+n+'%，精修 '+(100-n)+'%');
+ div.setAttribute('aria-valuetext','上版 '+n+'%，精修 '+(100-n)+'%');
  modes.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.split)===(n===0||n===100?n:42))));
 }
 function button(v,i){
@@ -196,7 +196,7 @@ function show(v,fromHash=false) {
  el('source').href=v.url;el('source').title=v.sourceTitle;el('source').setAttribute('aria-label','参考资料 · '+v.sourceTitle);
  el('open').href='./北航三校区导览-V5楼名导航版.html#'+v.campus+'/'+encodeURIComponent(v.id)+'?view='+encodeURIComponent(v.code);
  el('after').src=v.after;el('before').src=v.before;
- el('after').alt=v.title+'，本轮精修模型';el('before').alt=v.title+'，原版模型';
+ el('after').alt=v.title+'，本轮精修模型';el('before').alt=v.title+'，上版模型';
  el('serial').textContent=pad(index+1)+' / '+pad(rows.length);
  if(!fromHash&&location.hash.slice(1)!==v.code)history.replaceState(null,'','#'+v.code);
 }

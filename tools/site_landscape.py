@@ -204,17 +204,8 @@ def xueyuan(s):
  walks(s,'Weishi Garden',south['paths'],.228,south['color'],south['features'],small.buffer(.4))
  g.poly(small,.175,'water:#567e79')
  g.poly(small.buffer(.303,join_style=2).difference(small),.286,'#c3b9a5',.248)
- # Broad approach outside each four-column teaching entrance.
- g.begin('Xueyuan | entrance forecourts')
- for x,z0,z1,y in [(404,-191.13,-183.45,.197),(277,-191.13,-183.45,.197),(402.6,-375.56,-365.89,.204),(277,-375.05,-365.89,.204)]:
-  xx=11.96
-  g.box(x,y-.16,(z0+z1)/2,xx*2,.32,z1-z0,'#bdbaa9')
-  for j in range(-9,10):g.flat(x+1.247*j,(z0+z1)/2,.021,z1-z0,y+.009,'#8d8a7e')
-  for v in np.arange(z0+.72,z1,.91):g.flat(x,v,xx*2,.021,y+.013,'#959280')
-  s.protect(rect(x-11,z0,x+11,z1),'teaching entrance',.06)
-  for side in [-1,1]:
-   g.box(x+side*11.688,y+.182,(z1+z0)/2,.407,.375,z1-z0,'#b7b2a4')
-   s.place('Low path light',x+side*10.67,y,(z1+z0)/2)
+ from court_halls import approaches
+ approaches(s)
  s.lamps.extend(tuple(p) for p in s.srcMeta['lighting']['existingLampPositions'])
  rows=[]
  for x,z0,z1,w0 in [(74.4,-529,525,12),(-243.6,-511,237,9),(259.2,-133.6,523,10),(-152.4,251,519,6),(-425.5,-355,-200,5),(-323.93,-342,-216,5)]:

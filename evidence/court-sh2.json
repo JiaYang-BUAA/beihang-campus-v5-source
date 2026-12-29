@@ -1,0 +1,129 @@
+{
+  "campus": "shahe",
+  "title": "五、六、七号实验楼围合的北院和朝主楼的外立面",
+  "ids": [
+    "JK211",
+    "JK212",
+    "JK213"
+  ],
+  "convention": "x 向校图右侧，z 向下，y 为高程。现场未测量。只按公开照片、校图和航片的相对比例拟合室外可见部分，未复制原图到模型。",
+  "sources": {
+    "dusk": {
+      "title": "北航官方澎湃号 · 从天空之镜北端望向七号实验楼",
+      "url": "https://m.thepaper.cn/newsDetail_forward_4264557",
+      "image": "https://image.thepaper.cn/www/image/28/468/992.gif",
+      "date": "2019-08-27",
+      "sha256": "725c33dac57b2e58bbe0cb20499747ee776ea95687d4b930a675fa84856e6d86",
+      "observation": "图集张展毓所摄的时序图共十帧，视为同一观测。用日落前后画面右上角辨识竖窗和高出横檐的两端，四个成对的开间接一个窄开间。底部树冠遮挡门组。"
+    },
+    "night": {
+      "title": "北航官方澎湃号 · 从主楼看北面的双竖窗",
+      "url": "https://m.thepaper.cn/newsDetail_forward_4264557",
+      "image": "https://image.thepaper.cn/www/image/28/468/991.jpg",
+      "date": "2019-08-27",
+      "sha256": "4074438f72d7cd0f0ec311d961051fee3e38212c0f6a51bef443e5156db70a94",
+      "observation": "夜景右侧是相同建筑。东侧竖窗与中段窗洞之间是较宽的浅色墙，最西端竖窗旁的浅色边框较窄。与日落图的观察位置近似，不作为独立测量。"
+    },
+    "top": {
+      "title": "北航招生公开全景 · 沙河主楼楼顶",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 / 主楼 / 主楼楼顶",
+      "sha256": "9caa30b09cd8c55c2253f7a4bab50660c7209ddb10f1040fd9dc26a0bae5bbef",
+      "observation": "透过中轴西侧的林地可见七号实验楼。核对两个端墙的错台、东侧窄竖槽与朝北开间的排列。"
+    },
+    "summer": {
+      "title": "北航招生公开全景 · 校训树西侧的实验楼群",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 / 校训树",
+      "captures": [
+        {
+          "view": "校训树正面，画面左部",
+          "sha256": "9b347b5db5e95b4473382f0d355caa6f5ff6d212746ccd89011b2b7d865dfe9e"
+        },
+        {
+          "view": "向左转，五号楼院内墙面",
+          "sha256": "23087513d6c6343c2f0a41b99d3cf85902d7c53d84feb0a25d4034cadbb6884a"
+        }
+      ],
+      "observation": "校训树后侧偏左的短墙有深色竖窗，右边小门上方有窄挑檐。同一机位左转可见北面窗台、内退开口、门旁墙板。临时围挡不作为当前建筑轮廓。"
+    },
+    "winter": {
+      "title": "BoyuZhang1998 · 沙河校训树正面",
+      "url": "https://commons.wikimedia.org/wiki/File:School_Motto_Tree_BUAA_Shahe.jpg",
+      "view": "2018-01-12",
+      "observation": "2018年冬季，校训树左下方可见浅色横梁分隔四排内收窗，浅色竖柱在背后转折。地面可见两列呈直角排布的白色车架和一盏弯臂灯。树右侧可见高楼东端的浅色墙板，竖窗两边视线被雕塑遮住。",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/School_Motto_Tree_BUAA_Shahe.jpg",
+      "sha256": "fcf394d4575f6fe7330d2761c8c79d8c0a67fc65ec6ad61410631e3484a0ec3e",
+      "sizePx": [
+        2976,
+        3968
+      ]
+    },
+    "map": {
+      "title": "北京航空航天大学 · 沙河校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "date": "2026-10-13（原图文件名）",
+      "observed": "校训树以西正对七号楼，南偏西一侧依次是五号楼的东端、北面与六号楼东面，三面围合长方形庭院。",
+      "photo": "https://www.buaa.edu.cn/images/sh20261013.jpg",
+      "sha256": "950dfaa23c7fe1ef69e84b13c3f305932a6007b0c919f0774ddeaf4f36be9412",
+      "pixels": [
+        11118,
+        6299
+      ],
+      "transform_uv_to_xz": [
+        [
+          0.2016207885,
+          0.0005917932
+        ],
+        [
+          -9.60485e-05,
+          0.2009845383
+        ],
+        [
+          -754.8085336573,
+          -709.8441280756
+        ]
+      ],
+      "control_point_count": 25,
+      "registration_rms_m": 1.469
+    },
+    "aerial": {
+      "title": "Esri World Imagery · Vantor · 一至七号实验楼",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26202274%2C40.14902709%2C116.26540747%2C40.15161423&bboxSR=4326&imageSR=3857&size=960%2C960&format=jpg&f=image",
+      "date": "2026-01-12",
+      "observed": "五、六、七号楼间的铺装内缘及七号楼北面短路。高处投影与地面有错位，不能由屋顶轮廓推断门扇。",
+      "imageProvider": "Esri World Imagery / Vantor",
+      "acquisition": "20260112",
+      "sourceResolution_m": 0.34,
+      "nominalAccuracy_m": 8.47,
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.26202274%2C40.14902709%2C116.26540747%2C40.15161423&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "sha256": "66004b77927090171b68867d54db0540db83b71f7a462ba4b901b4574a461419"
+    },
+    "notes": {
+      "title": "北航官方澎湃号 · 2021 年两校区生活指南",
+      "url": "https://m.thepaper.cn/newsDetail_forward_14607732",
+      "date": "2021-09-22",
+      "observation": "沙河校区段落分别提到实验七北一门和北二门。可确认当时的两处门，未说明立面位置，也不能据此判断现在是否可通行。"
+    },
+    "height": {
+      "title": "北航总务部 · 沙河校区用房改造资料",
+      "url": "https://zwb.buaa.edu.cn/info/1098/2632.htm",
+      "date": "2020年",
+      "observation": "正文提及实验七号楼第八层，仅据此核对层数下界。未获取高度实测或正式立面图。"
+    }
+  },
+  "registration": {
+    "approach": "从校训树正面往西，按校图中七号实验楼的东侧边线、五号楼的东北角及六号楼的东侧短翼核对遮挡关系。用水平视线近似投影，未校正全景俯仰和畸变。",
+    "sampling": "同一张 1450 像素宽截帧，校训树中心约在 u=650，七号楼东北端约在 u=791，五号楼东北角约在 u=436。用相对位置约束，u=366 左右的短雨棚对应五号楼东侧近北端。",
+    "uncertainty": "校图配准与视角取值均有误差。建筑编号与可见面由遮挡、朝向和窗带推定。未经测量的窗洞、竖板、台阶和树旁铺地不作为测绘成果。"
+  },
+  "changes": [
+    "重建七号实验楼北侧窗组、两端通高竖窗和错落的端墙，东侧通用玻璃改为可见的浅色大板和细长竖向玻璃。",
+    "重建五号实验楼东侧小门与短檐及两个标高不同的踏面。五、六号楼朝院立面调整为照片中可见的四排灰色窗台和内退玻璃，保留原楼体和未覆盖的墙面。",
+    "在既有院边铺地布置浅色车架和弯臂灯，不遮盖中央草地。"
+  ],
+  "limits": [
+    "七号楼的北门位置、两端高度、玻璃细分与大开间进深不能精确判断。底层门组只表达历史资料支持的数量，不提供开放时间或入口定位。",
+    "五、六号楼照片中的窗排只对应朝院部分，不能据此判断整栋楼的层数。背阴内角和被树木遮挡的杆件按相邻位置推定。白色车架为2018年照片状态的示意，数量和当前布置待核对。"
+  ]
+}

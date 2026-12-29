@@ -1,0 +1,112 @@
+{
+  "campus": "hangzhou",
+  "subject": "北区食堂南墙折线、沿街露台及球场侧小路",
+  "module": "tools/court_hz.py",
+  "sources": {
+    "gallery": {
+      "title": "北航招生网 · 杭州国际校园全景 · 北区食堂航拍",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "menu": "杭州国际校园 / 北区生活区组团 / 北区食堂航拍",
+      "date": "场景未标明拍摄日期，2026-12-29 复核",
+      "frames": [
+        {
+          "frame": "vp_0-0.jpg",
+          "view": "西南角全貌、球场侧小路与街树",
+          "captureSHA256": "25d91101bb339a0709611924ddf93a19648238259d632707125d1ca21832f667"
+        },
+        {
+          "frame": "vp_0-0_3.jpg",
+          "view": "西墙竖槽、台阶、浅色楼梯间与绿地",
+          "captureSHA256": "4a2de179c45edb11e7a2c4ed277f1debed743c2462b08bb971180be0bf7b74e9"
+        },
+        {
+          "frame": "vp_0-0_4.jpg",
+          "view": "向东望南墙与底层横向露台",
+          "captureSHA256": "9fabce442a386596cc105abfc5a4611f36573943ae769f19dedff6df9e962281"
+        },
+        {
+          "frame": "zoom_0-0_8.jpg",
+          "view": "本轮放大看短梯、双凹口、台地末端与上升的栏墙",
+          "captureSHA256": "4e1117b33491c621e15ab2f4832de02b0629cef7d8722a43151086a91d7834cc"
+        },
+        {
+          "frame": "zoom_0-0_15.jpg",
+          "view": "本轮放大看窗、字、折线、条纹和端部挑檐",
+          "captureSHA256": "095ebdf5616bc8202b69401368fb81deca90d96963c9206ce00ec3220ab26370"
+        }
+      ]
+    },
+    "map": {
+      "title": "北京航空航天大学 · 杭州国际校园地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "imageUrl": "https://www.buaa.edu.cn/images/e86f3a90-0fa3-42f.jpg",
+      "date": "校图未标拍摄日期"
+    }
+  },
+  "method": "按校图核对方位。以航拍画面中的檐口与窗头直段求近似消失点，用建筑投影的两端及模型保留高度回推各拐点。两条折线分开定位。各帧来自同一全景，不能作为独立测量。源照片不入包。",
+  "projection": {
+    "frame": "zoom_0-0_15.jpg",
+    "imageSize": [
+      1450,
+      850
+    ],
+    "frontCornersPx": [
+      [
+        389,
+        216
+      ],
+      [
+        955,
+        254
+      ]
+    ],
+    "lowerCornerPx": [
+      416,
+      766
+    ],
+    "vanishingPxApprox": [
+      [
+        1117,
+        265
+      ],
+      [
+        721,
+        6980
+      ]
+    ],
+    "headTurnsPx": [
+      [
+        724,
+        437
+      ],
+      [
+        792,
+        287
+      ]
+    ],
+    "sillTurnsPx": [
+      [
+        829,
+        448
+      ],
+      [
+        896,
+        331
+      ]
+    ],
+    "headTurnsModelX": [
+      36.0,
+      44.65
+    ],
+    "sillTurnsModelX": [
+      51.64,
+      68.78
+    ],
+    "modelUnits": "米。模型 x 向东，z 向南，y 向上。转角按现有模型外轮廓近似。"
+  },
+  "observation": [
+    "西南端南墙可见大小不一的深方孔、两扇外开窗和三行名称。红褐色竖片后有多层横框，上沿先升高，下沿到东端才抬起。",
+    "近处短梯沿露台长边上行。浅色墙底有两个窄凹口，横向浅色条纹铺地外侧有深色栏杆。西侧草地有球形灌木和一条平行球场界线的小路。"
+  ],
+  "limits": "竖片数量、墙板分缝、标高、绿地尺寸及树木数量为近似。远端台地仅表达可见的斜边、栏杆、窗门和挑檐。低处暗口按阴影深度封底，未推断内部空间、开放状态和实际通行路线。"
+}

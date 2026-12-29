@@ -1,0 +1,200 @@
+{
+  "work": "以既有主体和分层为准。二号楼保留南侧后门、三列楼梯窗和壁灯。四号楼中央仍保留两组方格，如实区分两栋楼。",
+  "limits": "门前步道沿用既有校区路网。石材分段、额枋、装饰和树位均为按照片比例估算。步道接坡在模型中平顺衔接，不可作为实际无障碍路线保证。",
+  "sources": {
+    "reopening": {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34327133",
+      "title": "上新了，北航！迎校庆，老楼焕新颜！_澎湃号·政务_澎湃新闻-The Paper",
+      "date": "2026-10",
+      "note": "一号楼门廊逐层托架和檐头。二号楼修缮完毕后的北立面连续短窗，以及南面三条竖向窗带。",
+      "photos": [
+        {
+          "id": 2,
+          "image": "https://imgpai.thepaper.cn/pphimage/20261025/744ce0c9-94cc-423f-b6d4-7a1898c8553e.jpg",
+          "pixel": [
+            1080,
+            608
+          ],
+          "sha256": "47894f6e7bcfbff1224e012183787c8fb75da1664667f0af460b4e43c60c6e41"
+        },
+        {
+          "id": 3,
+          "image": "https://imgpai.thepaper.cn/pphimage/20261025/3475543d-3527-4961-8460-a67e715b374f.jpg",
+          "pixel": [
+            1080,
+            608
+          ],
+          "sha256": "c6ddec468b7b09f14417a316ee4c71186bcf7e556d222df069b07d6b50b869f0"
+        },
+        {
+          "id": 19,
+          "image": "https://imgpai.thepaper.cn/pphimage/20261025/5e7004a9-0b96-4d10-8c12-b7c318916f92.jpg",
+          "pixel": [
+            1080,
+            655
+          ],
+          "sha256": "5c5580df30722701d8243d4d8684bdcd6a023b11f1a466aed20b9d5449a47965"
+        },
+        {
+          "id": 20,
+          "image": "https://imgpai.thepaper.cn/pphimage/20261025/3dcb6437-6cbd-41c2-8c28-ce0e8cc946f9.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "2b8fb3e9d44e32e79ecf81b246206e30b328d672ae2cee2818cac6ad4520ee20"
+        },
+        {
+          "id": 21,
+          "image": "https://imgpai.thepaper.cn/pphimage/20261025/ab285f99-bc3a-4308-9086-96fd5140f950.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "9d7a91dc828438485d06149cbaf9fca530a64694aa6deee008c71694c154e792"
+        },
+        {
+          "id": 22,
+          "image": "https://imgpai.thepaper.cn/pphimage/20261025/1748a046-0f00-43e6-a4d9-385ae005b834.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "8d81c8d6a4fa36bf8efb400370b8d68f2000254b7bfb7cb306a366b42b7b7ede"
+        },
+        {
+          "id": 36,
+          "image": "https://imgpai.thepaper.cn/pphimage/20261025/5de7fc01-8e5d-43de-b247-576cd396bce0.jpg",
+          "pixel": [
+            1080,
+            608
+          ],
+          "sha256": "052816de3b8afa1e4750fecc982199a1287607692118975c55158313ecea88a5"
+        },
+        {
+          "id": 38,
+          "image": "https://imgpai.thepaper.cn/pphimage/20261025/6b8c15b8-8700-45d4-84e0-971eefceb7af.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "a0a27f7e63d4dc509c2fcad46f6e291d7799a64638c9f40533f97ed3016f9750"
+        },
+        {
+          "id": 40,
+          "image": "https://imgpai.thepaper.cn/pphimage/20261025/3e759e58-3824-47d1-9eb8-b051a9197b53.jpg",
+          "pixel": [
+            1080,
+            558
+          ],
+          "sha256": "6322aafb4152f76ce7105273faf0b106d70a1bea6bcb145ec7ecf3293219420c"
+        },
+        {
+          "id": 41,
+          "image": "https://imgpai.thepaper.cn/pphimage/20261025/997156b3-7c78-4cd5-a751-4433b0995d36.jpg",
+          "pixel": [
+            1080,
+            607
+          ],
+          "sha256": "a52ed12c2483b40d32a9283262b49cf58ff9bf3131cdb568187a778c5b323edc"
+        },
+        {
+          "id": 48,
+          "image": "https://imgpai.thepaper.cn/pphimage/20261025/032edb01-1115-4aba-8907-59462b9e158e.jpg",
+          "pixel": [
+            1080,
+            608
+          ],
+          "sha256": "12eb1d5c853c995b98ecad14f138cd2d12518daba5c02cea049b6d6e5e66a18a"
+        }
+      ]
+    },
+    "fourth": {
+      "url": "https://zwb.buaa.edu.cn/info/1538/5263.htm",
+      "title": "四号楼抗震加固及装修改造工程项目介绍-北京航空航天大学总务部",
+      "date": "总务部完工照",
+      "note": "四号楼改造后的南面。平直挑檐，中央有六扇短窗和左右两对红格。未沿用改造前外露的构件。",
+      "photos": [
+        {
+          "id": 5,
+          "image": "https://zwb.buaa.edu.cn/__local/4/24/28/A70D127D2E596494A199FFE7EDB_4B7A1E9F_2EEC7.jpeg",
+          "pixel": [
+            1268,
+            767
+          ],
+          "sha256": "a1bfc159eb61fad984a98e9e678747813780a0be87ffc0a9b97f20855ecf4859"
+        }
+      ]
+    },
+    "fifth": {
+      "url": "https://zwb.buaa.edu.cn/info/1289/3243.htm",
+      "title": "学院路校区五号楼和一馆项目介绍-北京航空航天大学总务部",
+      "date": "总务部竣工照",
+      "note": "五号楼南面玻璃门、石铺地和围合庭院。",
+      "photos": [
+        {
+          "id": 2,
+          "image": "https://zwb.buaa.edu.cn/__local/2/1A/20/D66D7AB42749291A36529014CC0_D33AC0B5_B20D7.png",
+          "pixel": [
+            493,
+            369
+          ],
+          "sha256": "fac33dd693cadba4c73dfcdd8331853a7be41438f8c34f6afb168faadd6f41bf"
+        },
+        {
+          "id": 5,
+          "image": "https://zwb.buaa.edu.cn/__local/2/6A/04/482D179A894948156B6E35AE68D_20EA925E_B52BA.png",
+          "pixel": [
+            503,
+            368
+          ],
+          "sha256": "bf004333df356aaaaa5ca717e077f3acacd43420f910df9fc92fab1244da6e01"
+        }
+      ]
+    },
+    "opening": {
+      "url": "https://www.thepaper.cn/newsDetail_forward_9685220",
+      "title": "上新了，北航！历史建筑焕新颜，又添新成员！68校庆生日礼物！_澎湃号·政务_澎湃新闻-The Paper",
+      "date": "2020-10",
+      "note": "校方落成时实拍。六柱前廊、深色玻璃门、横竖分格和内院挑篷。",
+      "photos": [
+        {
+          "id": 70,
+          "image": "https://imagepphcloud.thepaper.cn/pph/image/95/73/400.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "f9582e13b59f94f3d048e68e96df6e5dcef40a45e7caee1e47b3fa20d8e54f57"
+        },
+        {
+          "id": 71,
+          "image": "https://imagepphcloud.thepaper.cn/pph/image/95/73/401.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "65e3a44862bb25bfb9f47961cdbec46bce31e260c82ba07db24dd0886e76ce89"
+        },
+        {
+          "id": 72,
+          "image": "https://imagepphcloud.thepaper.cn/pph/image/95/73/404.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "278de06e4b28327365651ce506b8e6e6950539ec73635b0ae79c18abb7d0ef0b"
+        },
+        {
+          "id": 73,
+          "image": "https://imagepphcloud.thepaper.cn/pph/image/95/73/405.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "f71484e90612ba6001f24388fa44d946e34795bc4e5cb016311f94c621144297"
+        }
+      ]
+    }
+  }
+}

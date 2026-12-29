@@ -1,0 +1,91 @@
+{
+  "campus": "shahe",
+  "title": "8 号实验楼的砖柱门廊、台阶和西院端墙",
+  "ids": [
+    "JK214"
+  ],
+  "convention": "沿用现有模型的校园平面和标高，x 向校图右侧，z 向下，y 向上。图片仅用于目视比对，未复制进导览。",
+  "sources": {
+    "street": {
+      "title": "北航招生公开全景 · 沙河实验楼门前的路口",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 / 实验楼",
+      "observation": "转看两侧街角。灰砖柱之间是宽台阶，踏面尽头可见红褐色立框和一组深色玻璃门。右边是沿墙的红棕色挑架，左边是低绿篱。隔院的南翼有五个白色大开间、下部低窗和带浅色斜墙的楼梯。",
+      "captures": [
+        {
+          "view": "沿路斜观，台阶与灰砖柱",
+          "sha256": "4bc25ee67b8ca41ca3f5241572ee0e8eb32bcd84dc7168cc36444e2366b04aa9"
+        },
+        {
+          "view": "朝向院子，宽台阶与偏右的挑架",
+          "sha256": "31fd56171bcfd65cf5efd70332f9e3060cf508bb0e1930c7ed7cfb2fe918fa7a"
+        },
+        {
+          "view": "对面格窗与低栏",
+          "sha256": "ec89a1dfb9875119ca1e05552554761488dc2db627428d2a0de24222a8b45931"
+        }
+      ],
+      "limit": "同一机位三个转角作为一个来源。把原模型中遮挡门洞的一根中柱移除，保留两边承托和石材端柱。"
+    },
+    "portal": {
+      "title": "北航 · 沙河校园影像回顾",
+      "url": "https://m.thepaper.cn/newsDetail_forward_2522543",
+      "image": "https://image.thepaper.cn/www/image/11/254/370.jpg",
+      "sha256": "77c0118a02ddbce99d686e768a424e7dfbac83b63c974f38cc80721f360a1bab",
+      "nativePx": [
+        640,
+        427
+      ],
+      "observation": "2018 年公开照片与 2020 年再刊为同一幅图。左侧格窗、红色回墙、灰砖檐、红棕框和转角玻璃用来约束朝向。保留原模型的侧楼梯窗与两扇外翻窗，未恢复旧题字。",
+      "reprint": "https://imagepphcloud.thepaper.cn/pph/image/69/212/217.jpg"
+    },
+    "west": {
+      "title": "北航新闻网 · 一至四号科研楼项目配图右侧的原有实验楼",
+      "url": "https://news.buaa.edu.cn/info/1004/56500.htm",
+      "image": "https://news.buaa.edu.cn/__local/2/96/1C/086682581479F3A7A73CCBB7B9A_FA0C7589_1F7E85.png",
+      "sha256": "019b4702efcfea8412a988b6c333a22f36d2ec84d5847c29d39c8f775c43ff8b",
+      "date": "2022-06-26 报道",
+      "pixels": [
+        1269,
+        687
+      ],
+      "observation": "右侧 8 号实验楼可见两排采光带后方的内院。南翼西端由红色竖带、蓝灰窗和浅色端墙组成，连体窗墙具有较深的白色框架。两排采光带和楼翼关系与卫星图相符。",
+      "limit": "施工期项目介绍图的中部为规划建筑展示，未把拟建建筑作为实拍。仅从右侧既有校园背景辨认轮廓和色块，不据此确定被前排屋面遮挡的底层做法与门位。"
+    },
+    "overview": {
+      "title": "北航总务部 · 沙河校区一至四号楼项目",
+      "url": "https://zwb.buaa.edu.cn/info/1398/4253.htm",
+      "image": "https://zwb.buaa.edu.cn/__local/D/25/45/AA78DCC2C4246B11CD5F402BCCC_15F0AF79_C2537.jpg",
+      "sha256": "f6000b302d6a3871d6920c89983d33363ca12093d392c3faf25e21af56ea2faf",
+      "observation": "2023 年标有蓝色楼号的配图和 2022 年配图来自非常接近或相同的俯视底图，不计为独立实景机位。"
+    },
+    "aerial": {
+      "title": "Vantor / Esri World Imagery · 西南实验楼组团",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.25994237%2C40.14728441%2C116.26380886%2C40.15023985&bboxSR=4326&imageSR=3857&size=1097%2C1097&format=jpg&f=image",
+      "sha256": "9c207f237dcb268dccb23988a27f9c9249dbd82b53b04dc1727a2f25f72d1f10",
+      "acquisition": "2026-01-12",
+      "observation": "2026 年 1 月影像支持北、南两翼之间的东院与西院划分，以及低楼采光带在西侧。影像未给出檐下台阶的级数。"
+    },
+    "notice": {
+      "title": "北京市公共资源交易服务平台 · 沙河校区 8 号实验楼装修改造工程中标结果",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261204/5811649.html",
+      "observation": "2026 年 12 月 4 日公布的中标信息只证明有后续改造项目，不能据此推断已竣工或外墙如何改变。"
+    },
+    "move": {
+      "title": "北航工程训练中心 · 2023 年 9 月搬迁报道",
+      "url": "https://etc.buaa.edu.cn/info/1049/1636.htm",
+      "observation": "学校公告提到原 8 号实验楼办公区搬迁。门楣沿用模型的无题字处理。"
+    }
+  },
+  "registration": "参照 evidence/site-eight-alignment.json 中的旧照片投影测试。局部模型以原灰砖端墙和白框格窗为基准。北侧门洞位置由街景和现有两根边柱约束，西院端墙位置由地块和屋面相互遮挡判断。",
+  "changes": [
+    "移除檐前遮挡入口的一根柱及旧平门组。宽台阶在转角两侧连续，暗色玻璃门退到砖柱后，红棕色挑架移到一侧。",
+    "保留南翼原有十七级台阶与十五组上层格窗，补白色斜墙、落地的窗下矮栏、低窗横档和上方门前平台。",
+    "南翼西端不再全墙排等宽横窗，按图中可见的深浅色带和红色端板重新分区。按照照片的大开间位置重排内院连体窗墙，给每块玻璃补上外层框架。"
+  ],
+  "limits": [
+    "五级踏面、玻璃门分扇、挑架长度和两侧门组的转折深度为视觉近似。上方开窗及台阶级数不能据此判断是否可通行。",
+    "西院仅有远处斜俯参照，未拍清的楼层与地面保留示意。9、10 号楼背墙没有补充证据，第三组未更改这两栋。",
+    "2026 年有新的装修改造中标公告，本轮不推断施工完成或竣工后的墙面变化。"
+  ]
+}

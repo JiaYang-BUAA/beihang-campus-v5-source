@@ -1,0 +1,36 @@
+{
+  "scope": "按现有道路和可见支路修正旧标线。校图和影像用于核对道路相对关系，涂料具体位置、数量、颜色与标高按模型估算。没有增设导航建议。",
+  "sources": {
+    "XY.M": {
+      "title": "北京航空航天大学 学院路校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/xylxq.htm",
+      "date": "图文件修订于2026-10-13"
+    },
+    "SH-26": {
+      "title": "北京航空航天大学 · 沙河校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "date": "2026-10-13（原图文件名）"
+    },
+    "SH-WI": {
+      "title": "Esri World Imagery · Vantor Vivid Advanced 沙河图幅",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.2554941%2C40.1456283%2C116.2730059%2C40.1590517&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "2026-01-12（SRC_DATE）"
+    },
+    "HZ.M": {
+      "title": "北航 · 杭州国际校园地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "date": "查阅日 2026-12-24，图未标日期"
+    }
+  },
+  "localComparison": {
+    "file": "shahe-reg.jpg",
+    "sha256": "c701b242654c3a9adf98ba8851e7879e1bbbbbb95aaf23f3e8e6a68df1bc5684",
+    "note": "旧项目配准图的东部教学与生活区。对照能分辨主路、东西向支路和球场边界。树下及高层阴影区域的具体斑马线位置不明。影像未打包。"
+  },
+  "edits": {
+    "xueyuan": "保留旧模型中七组横道的平面位置和数量。压低方条，去掉与横道相交的虚线段。",
+    "shahe": "清除画在草坪上的标线。按南北道路的实际宽度缩短横道，支路错开处理。四个原实例保留形状，按车道修正标高和落点。两处分支衔接到纵向街道。",
+    "hangzhou": "保留环路与主要南北街的既有标线间距。北区食堂东侧六条由食堂模块单独修订，其余三组横道及内部黄色分隔线、外圈道路标线靠近路面。"
+  },
+  "units": "模型米。标线表面比支持路面高约 1 至 1.5 厘米，减少远看时深度冲突。"
+}

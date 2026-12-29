@@ -32,6 +32,12 @@ def extend(key,area,pack):
  # Only register new places when their geometry is in this build.
  def observed(prefix):
   return any(p.get('code','').startswith('refine-obs-'+prefix) for p in pack['entries'])
+ if key=='xueyuan' and observed('courtacademic-'):
+  import court_academic
+  court_academic.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('courtlink-'):
+  import court_link
+  court_link.catalog(byid,add,ref,pose)
  if key=='xueyuan' and observed('fieldaxis-'):
   import field_axis
   field_axis.catalog(byid,add,ref,pose)
@@ -468,6 +474,12 @@ def extend(key,area,pack):
  if key=='xueyuan' and observed('fieldvenue2-'):
   import field_venue2
   field_venue2.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('courtgarden-'):
+  import court_garden
+  court_garden.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('courthalls-'):
+  import court_halls
+  court_halls.catalog(byid,add,ref,pose)
  if key=='xueyuan' and observed('fieldhall-'):
   import field_hall
   field_hall.catalog(byid,add,ref,pose)
@@ -489,4 +501,37 @@ def extend(key,area,pack):
  if key=='shahe' and observed('fieldsh3-'):
   import field_sh3
   field_sh3.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('courtlife-'):
+  import court_life
+  court_life.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('courtlife2-'):
+  import court_life2
+  court_life2.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('courtlife3-'):
+  import court_life3
+  court_life3.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('courtsh-'):
+  import court_sh
+  court_sh.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('courtsh2-'):
+  import court_sh2
+  court_sh2.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('courtsh3-'):
+  import court_sh3
+  court_sh3.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('courtsh4-'):
+  import court_sh4
+  court_sh4.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('courthz-'):
+  import court_hz
+  court_hz.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('courthz2-'):
+  import court_hz2
+  court_hz2.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('courthz3-'):
+  import court_hz3
+  court_hz3.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('courthz4-'):
+  import court_hz4
+  court_hz4.catalog(byid,add,ref,pose)
  assert len({m['id']for m in area['landmarks']})==len(area['landmarks'])

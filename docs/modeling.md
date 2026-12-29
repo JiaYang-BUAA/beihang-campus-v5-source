@@ -44,3 +44,8 @@ npm ci --ignore-scripts
 - **发布文件**　[三维打包](../tools/pack_geometry.py) 对顶点和索引分块编码，再用 [Zstandard](../tools/pack-zstd.mjs) 压缩并[解码复核](../tools/check-lossless.mjs)。[平面图](../tools/plan_surfaces.py) 从几何提取轮廓，访问平面图无需下载三维场景。只将网站输出目录用于静态托管，保留署名和许可证。
 
 资料及权利说明见 [NOTICE.md](../NOTICE.md)。
+
+
+## 室外精修第三版
+
+[本轮说明](courts.md)对应 `court_*.py`、`evidence/court-*.json` 与 [courts-audit.py](../tools/courts-audit.py)。重建时先更新各校区的建筑、廊桥与道路，再把标线贴合到修正后的路面。模型层检查会独立读取三角面、实例变换和动态生成的机位索引。

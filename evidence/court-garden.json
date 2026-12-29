@@ -1,0 +1,127 @@
+{
+  "work": "五号楼以北、第一馆东侧。将一个泛化包络改为两块低屋面和中间的玻璃采光顶。与五号楼直接相邻的地面补入树池、铺石步道、花境和折面木座。",
+  "limits": "地面外部近似。两期影像存在建筑偏移和树冠遮挡。按五号楼屋角、第一馆长边与已有路网作局部估读，非测绘。两端低屋的具体用途未判定，设施材料与数量为视觉估计。当前不提供室内、地下或通行路线。",
+  "sources": {
+    "works": {
+      "url": "https://zwb.buaa.edu.cn/info/1289/3243.htm",
+      "title": "学院路校区五号楼和一馆项目介绍-北京航空航天大学总务部",
+      "date": "项目竣工实拍",
+      "note": "围合庭院内的木座、树池、石铺地，采光顶四条玻璃带的横截面。",
+      "photos": [
+        {
+          "id": 2,
+          "image": "https://zwb.buaa.edu.cn/__local/2/1A/20/D66D7AB42749291A36529014CC0_D33AC0B5_B20D7.png",
+          "pixel": [
+            493,
+            369
+          ],
+          "sha256": "fac33dd693cadba4c73dfcdd8331853a7be41438f8c34f6afb168faadd6f41bf"
+        },
+        {
+          "id": 4,
+          "image": "https://zwb.buaa.edu.cn/__local/D/94/B0/F36463ACACA06262514A953F1E3_5C151CEE_86FC8.png",
+          "pixel": [
+            303,
+            455
+          ],
+          "sha256": "5c6dafd5628b94c64ae0b6a293cc0c42f6e0811f480b6dfa1c2e0a3963797cae"
+        },
+        {
+          "id": 5,
+          "image": "https://zwb.buaa.edu.cn/__local/2/6A/04/482D179A894948156B6E35AE68D_20EA925E_B52BA.png",
+          "pixel": [
+            503,
+            368
+          ],
+          "sha256": "bf004333df356aaaaa5ca717e077f3acacd43420f910df9fc92fab1244da6e01"
+        }
+      ]
+    },
+    "photos": {
+      "url": "https://www.thepaper.cn/newsDetail_forward_9685220",
+      "title": "上新了，北航！历史建筑焕新颜，又添新成员！68校庆生日礼物！_澎湃号·政务_澎湃新闻-The Paper",
+      "date": "2020-10",
+      "note": "庭院一侧两处独立挑篷、深色外门、窗带、斜木座以及临近的花境。",
+      "photos": [
+        {
+          "id": 69,
+          "image": "https://imagepphcloud.thepaper.cn/pph/image/95/73/397.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "ce8a252f41c19596c7a51da794d5f8259f2aec6ee8897fda92d15c2315c4710c"
+        },
+        {
+          "id": 70,
+          "image": "https://imagepphcloud.thepaper.cn/pph/image/95/73/400.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "f9582e13b59f94f3d048e68e96df6e5dcef40a45e7caee1e47b3fa20d8e54f57"
+        },
+        {
+          "id": 71,
+          "image": "https://imagepphcloud.thepaper.cn/pph/image/95/73/401.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "65e3a44862bb25bfb9f47961cdbec46bce31e260c82ba07db24dd0886e76ce89"
+        },
+        {
+          "id": 72,
+          "image": "https://imagepphcloud.thepaper.cn/pph/image/95/73/404.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "278de06e4b28327365651ce506b8e6e6950539ec73635b0ae79c18abb7d0ef0b"
+        },
+        {
+          "id": 73,
+          "image": "https://imagepphcloud.thepaper.cn/pph/image/95/73/405.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "f71484e90612ba6001f24388fa44d946e34795bc4e5cb016311f94c621144297"
+        },
+        {
+          "id": 75,
+          "image": "https://imagepphcloud.thepaper.cn/pph/image/95/73/409.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "7b24c50c8b6eb313af83fdb1f6fd27cb4f6a095df73f09cc450276131bfd7538"
+        }
+      ]
+    },
+    "aerial": {
+      "title": "Esri World Imagery Wayback · 五号楼北、第一馆东",
+      "date": "影像批次 49999、56102",
+      "url": "https://livingatlas.arcgis.com/wayback/",
+      "tiles": [
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99257/215789",
+          "sha256": "282d56fc6c5f537b652bd3e9be8854ba557c7b7c802b5c572137d08f53c1f3fa"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99257/215790",
+          "sha256": "a3ea17bee871a7ef651997c1d951a1de2d92570b9bf5aad8797efe47215abdcb"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99257/215789",
+          "sha256": "eca9e5413a075a5443fba7b793474db20333e05ab70ed052770bce613b6bf7af"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99257/215790",
+          "sha256": "87b1ba4c0ae1b2bd2ce1da25037b1df03c8b09102469953faa337270a3a18b7c"
+        }
+      ],
+      "note": "两期可见长条对称采光顶和深色分格。两端各有独立浅色块体。校正相对关系，保留五号楼主体位置。"
+    }
+  }
+}

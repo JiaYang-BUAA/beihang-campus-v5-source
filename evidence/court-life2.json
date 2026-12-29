@@ -1,0 +1,219 @@
+{
+  "title": "学院路学生 2、4、9 公寓及楼前通路",
+  "date": "2026-12-29",
+  "module": "tools/court_life2.py",
+  "scope": "沿用六层分层、基础定位和既有屋顶物件。公开图上的门位投影到对应墙段，门窗样式、树列与步道宽度为外观估计。没有按房间推断室内或确认开放情况。",
+  "sources": {
+    "routes": {
+      "title": "北航 · 学生 20、21 公寓周边道路施工通知配图",
+      "url": "https://news.buaa.edu.cn/info/1010/65510.htm",
+      "date": "2025-04-15",
+      "images": [
+        "https://news.buaa.edu.cn/__local/4/67/32/E85AF7AE542779180216F165C3C_8CF431C5_28E0A.png",
+        "https://news.buaa.edu.cn/__local/0/D6/82/FF056A2C72C4974CB64877B2888_332B46DB_4FC03.png"
+      ],
+      "observation": "只读底图。2 公寓南侧短路，4 公寓内凹庭院，9 公寓东端短翼及南、西两段连接路。箭头和工地封闭线未作为常设路线。"
+    },
+    "ortho": {
+      "title": "Esri World Imagery · 学院路冬季影像",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "2026-01-11",
+      "observation": "以工程配准图对照。2 公寓中段向南略伸出，4 公寓为南开口折坡顶，西部可见较深色面块，9 公寓东翼从南侧伸出，长檐边缘有一列浅色短块。影像有偏移，未给短块绑定设备用途。"
+    },
+    "spring": {
+      "title": "Esri Wayback · 学院路学生生活区春季影像",
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99259/215788",
+      "tiles": [
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99259/215787",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99260/215787",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99260/215788"
+      ],
+      "date": "2025-04-23",
+      "observation": "4 公寓院内、9 公寓南边和 2 公寓前后有树冠成片遮挡，9 公寓屋顶北部保留两块浅色矩形。图上看不到每株树的位置。"
+    },
+    "pano": {
+      "title": "北航本科招生办 · 学院路校园全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "date": "2026-12-29 复查，拍摄日期未标",
+      "scenes": [
+        "运动场&体育馆 → 足球场",
+        "新主楼 → 新主楼楼顶C",
+        "知行楼 → 知行楼1"
+      ],
+      "observation": "在足球场朝北看，前排建筑间隙可见后排浅色窗框，高处靠中央是挑出的弧顶。新主楼楼顶全景仅用于核对总体前后关系，知行楼全景没有提供 4、9 公寓的直视近照。未将 1 公寓阳台复制到 2 公寓。"
+    },
+    "pin2": {
+      "title": "OpenStreetMap 贡献者 · 北航学生 2 公寓南侧门位",
+      "url": "https://www.openstreetmap.org/node/12673023121",
+      "way": "https://www.openstreetmap.org/way/190427802",
+      "date": "2026-12-24 数据快照",
+      "observation": "门在南侧长墙，距西端约占整段的 31.3/67.5。依据节点 entrance=yes，仅定位大致开口，通行情况未核实。数据按 ODbL 授权。"
+    },
+    "pin4": {
+      "title": "OpenStreetMap 贡献者 · 北航学生 4 公寓南侧门位",
+      "url": "https://www.openstreetmap.org/node/12673023129",
+      "way": "https://www.openstreetmap.org/way/190427806",
+      "date": "2026-12-24 数据快照",
+      "observation": "门在回折庭院内的南侧墙，距西端约占内墙的 21.2/41.5。未找到原模型两片翼端门的独立标记。依据节点 entrance=yes，仅定位大致开口，通行情况未核实。数据按 ODbL 授权。"
+    },
+    "pin9": {
+      "title": "OpenStreetMap 贡献者 · 北航学生 9 公寓南侧门位",
+      "url": "https://www.openstreetmap.org/node/12673023128",
+      "way": "https://www.openstreetmap.org/way/190427804",
+      "date": "2026-12-24 数据快照",
+      "observation": "门在东部回折之前的南向长墙，距西端约占此段的 34.2/40。按东西总宽换算，东翼宽约 8.3 个模型单位。依据节点 entrance=yes，仅定位大致开口，通行情况未核实。数据按 ODbL 授权。"
+    }
+  },
+  "blocks": {
+    "2": {
+      "facade": "面向 11 公寓的长边中部向外稍稍伸出，中央挑顶下方的南侧通路接到楼前横路。",
+      "roof": "成对的浅色小顶盖位于中央挑顶两侧。中央檐下可见分道的浅色边板。",
+      "limits": "全景只能辨认上端轮廓，南侧门位依据公开地图。局部凸出尺度、窗型、门棚样式与植物位置按图估计。",
+      "sources": [
+        "pin2",
+        "routes",
+        "ortho",
+        "spring",
+        "pano"
+      ]
+    },
+    "4": {
+      "facade": "两端向南伸出，长立面退到庭院内。庭院朝合一楼，通道在车棚前分向两侧。",
+      "roof": "浅色坡顶在庭院左右两处转折，西半边斜面有较深色的区域。",
+      "limits": "屋面颜色分区和两端转折参考影像，未确定深色部分用途。南墙只保留有地图标记的门，窗距、墙色和车棚旁的绕行线为估计。",
+      "sources": [
+        "pin4",
+        "routes",
+        "ortho",
+        "spring"
+      ]
+    },
+    "9": {
+      "facade": "东端有一段较窄的短翼向南伸出。长墙上的门在短翼西侧，门前短路向南接横路，向西接 4 公寓东侧。",
+      "roof": "北半部有一对浅色长方形，南檐边缘有一列小型浅色凸部。",
+      "limits": "门位参考开放地图沿墙段的比例。东翼宽度、外墙开窗和南侧步道位置按图估计，楼号牌与其他入口未获核实。",
+      "sources": [
+        "pin9",
+        "routes",
+        "ortho",
+        "spring"
+      ]
+    }
+  },
+  "views": [
+    [
+      2,
+      "two",
+      "2 公寓南侧通路",
+      [
+        -132.906,
+        7.708,
+        -45.747
+      ],
+      [
+        -138.746,
+        2.592,
+        -26.751
+      ],
+      53,
+      1.21,
+      "pin2",
+      "门在中央挑顶下方略偏西。南侧通路通向 11 公寓前的东西向道路，门窗样式按模型分层估计。"
+    ],
+    [
+      2,
+      "two-roof",
+      "2 公寓中央挑顶",
+      [
+        -131.02,
+        18.393,
+        -48.87
+      ],
+      [
+        -114.211,
+        29.984,
+        -20.267
+      ],
+      43,
+      1.29,
+      "pano",
+      "从南面俯看中央弧形挑顶，两侧是平屋面上的小方盖。挑顶根据运动场远景和航片估计。"
+    ],
+    [
+      4,
+      "four",
+      "4 公寓内院",
+      [
+        -195.082,
+        6.49,
+        -175.912
+      ],
+      [
+        -200.932,
+        2.841,
+        -159.238
+      ],
+      57,
+      1.22,
+      "pin4",
+      "朝北看两端回折的院子。门位按南侧墙段上的公开标记估计，楼前步道在车棚前向两端分开。"
+    ],
+    [
+      4,
+      "four-hip",
+      "4 公寓折坡顶",
+      [
+        -195.421,
+        15.026,
+        -173.49
+      ],
+      [
+        -210.39,
+        43.876,
+        -126.537
+      ],
+      45,
+      1.36,
+      "ortho",
+      "两翼向南，屋面随墙体转折。从上方能看见西侧坡面颜色较深的部分和院子里的树列。"
+    ],
+    [
+      9,
+      "nine",
+      "9 公寓东侧转角",
+      [
+        -117.74,
+        7.301,
+        -171.847
+      ],
+      [
+        -120.237,
+        2.745,
+        -153.358
+      ],
+      54,
+      1.22,
+      "pin9",
+      "沿着南面长墙向东看，靠近折角处是地图标记的门位，右边的短翼继续向南伸出。门窗细节为估计。"
+    ],
+    [
+      9,
+      "nine-lane",
+      "9 公寓南侧小路",
+      [
+        -131.348,
+        4.149,
+        -167.443
+      ],
+      [
+        -153.841,
+        2.331,
+        -158.753
+      ],
+      51,
+      1.31,
+      "routes",
+      "4 公寓和 9 公寓之间的短路向东分出支路，沿树列通向 9 公寓南面。树木数量和路宽为示意。"
+    ]
+  ]
+}
