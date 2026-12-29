@@ -1,0 +1,96 @@
+{
+  "campus": "shahe",
+  "ids": [
+    "JK201-E",
+    "SH-AXIS"
+  ],
+  "title": "天空之镜北端与国实楼一期南立面",
+  "sources": {
+    "detail": {
+      "title": "北航 · 天空之镜建成实景与景观总平",
+      "url": "https://m.thepaper.cn/newsDetail_forward_4264557",
+      "date": "2019 年图集",
+      "observation": "南北池、两侧机房、四排法桐、浅水广场与南侧 200 个喷头。"
+    },
+    "front": {
+      "title": "HoweyYuan · 沙河主楼正面",
+      "url": "https://commons.wikimedia.org/wiki/File:Main_building_of_Beihang_University_Shahe_Campus.jpg",
+      "date": "2024 年 11 月",
+      "observation": "原图 6016 × 4512。A、B 各 33 道竖窗，中跨玻璃和门厅两侧回墙，CC BY-SA 4.0。",
+      "sha256": "e7a1dae67e48a110104cdd7838bd8b025fc97971e95c88284176359e92202bff",
+      "regions": {
+        "porch": [
+          2240,
+          2200,
+          3820,
+          2660
+        ],
+        "lights": [
+          3639,
+          2375,
+          3998,
+          2665
+        ],
+        "pipeBank": [
+          1800,
+          2820,
+          4150,
+          3470
+        ]
+      }
+    },
+    "basin": {
+      "title": "北航总务部 · 主楼景观",
+      "url": "https://zwb.buaa.edu.cn/info/1098/2562.htm",
+      "date": "2026-12-25 核对",
+      "observation": "与总图交叉核对水景面积及开放状态。"
+    }
+  },
+  "frames": [
+    {
+      "url": "https://image.thepaper.cn/www/image/28/468/966.jpg",
+      "sha256": "a9f6e2e148bd8120b5c3bd2ddedbaa6eba402c811b19a9c456059eaf8d32f8f8",
+      "observation": "南端喷水、门廊退进与玻璃分格"
+    },
+    {
+      "url": "https://image.thepaper.cn/www/image/28/468/991.jpg",
+      "sha256": "4074438f72d7cd0f0ec311d961051fee3e38212c0f6a51bef443e5156db70a94",
+      "observation": "夜间从主楼向南，北端跌水每侧三排，每排约六个出水点"
+    },
+    {
+      "url": "https://image.thepaper.cn/www/image/28/469/8.jpg",
+      "sha256": "3cff57439dde25a6075b600a4ed9d9aecb3afa0010218d9201b2a5f1d0d463c5",
+      "observation": "景观总平，玻璃机房基座进深大于面宽"
+    },
+    {
+      "url": "https://image.thepaper.cn/www/image/28/469/59.jpg",
+      "sha256": "112869728ee1e403209393508930378de31776caf2ae0b261a9db7749b25e73f",
+      "observation": "横向远望机房照明与立面"
+    },
+    {
+      "url": "https://image.thepaper.cn/www/image/28/469/68.jpg",
+      "sha256": "316150c1fa729105024be32faa1cf92936a8559fff4ecb4ef2337d3692c28bb4",
+      "observation": "白天南池喷泉正面"
+    },
+    {
+      "url": "https://image.thepaper.cn/www/image/28/469/88.jpg",
+      "sha256": "bf8b36a938b2533035678ac9ea5d29f2006c3bcccbf21e791bad66b7d95dbe38",
+      "observation": "中缝、金属对角线及玻璃灯光"
+    },
+    {
+      "url": "https://image.thepaper.cn/www/image/28/469/90.jpg",
+      "sha256": "b55a1d88390f085fe64c3fb9d63f3dd474523559e5ea2407a86b7971f0956875",
+      "observation": "水景剖面"
+    },
+    {
+      "url": "https://image.thepaper.cn/www/image/28/469/91.jpg",
+      "sha256": "09b69a394696edb5ac026fba0ae57d9eb56ff85232f42486a39a6c96e1f8ca94",
+      "observation": "无喷泉时的反射与近岸卵石"
+    }
+  ],
+  "limits": [
+    "校方明确南池有 200 个喷头。长宽排数沿用 20×10 的底模推定，喷水高度和一瞬间的分组为示意，不构成运行记录。",
+    "北端涌泉按照片取每排六点，分三个高度层。两座机房的长短边结合总平与地面照片估读，底座和玻璃顶分开。",
+    "门廊和窗洞位置沿用 6016 像素正面图标定。幕墙反射为近似光学效果，不提供室内信息。"
+  ]
+}

@@ -414,4 +414,40 @@ def extend(key,area,pack):
  if key=='xueyuan' and observed('village-'):
   import observed_village
   observed_village.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('mainroof-'):
+  import match_main
+  match_main.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('eastmain-'):
+  import match_lane
+  match_lane.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('extxy-'):
+  import exterior_xy
+  exterior_xy.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('exthz-'):
+  import exterior_hz
+  exterior_hz.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('waterfront-'):
+  import match_mirror
+  match_mirror.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('extsh-'):
+  import exterior_sh
+  exterior_sh.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('extxy2-'):
+  import exterior_xy2
+  exterior_xy2.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('exthz2-'):
+  import exterior_hz2
+  exterior_hz2.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('exthz3-'):
+  import exterior_hz3
+  exterior_hz3.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('courtglass-'):
+  import match_canopy
+  match_canopy.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('workshop-'):
+  import match_workshops
+  match_workshops.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('extsh2-'):
+  import exterior_sh2
+  exterior_sh2.catalog(byid,add,ref,pose)
  assert len({m['id']for m in area['landmarks']})==len(area['landmarks'])

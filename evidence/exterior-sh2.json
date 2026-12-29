@@ -1,0 +1,291 @@
+{
+  "campus": "shahe",
+  "sources": {
+    "SH-26": {
+      "title": "北航沙河校区平面图",
+      "date": "2026-10-13（图像文件名）",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "observation": "10 公寓南、东两条缺失车道及交叉口，公寓庭院折角环路、八号楼南面条形花坛、11 公寓南面入口接路，东区食堂以东的生活 14 区。",
+      "image": "https://www.buaa.edu.cn/images/sh20261013.jpg",
+      "sha256": "950dfaa23c7fe1ef69e84b13c3f305932a6007b0c919f0774ddeaf4f36be9412",
+      "pixelToXZ": [
+        [
+          0.2016207885,
+          0.0005917932
+        ],
+        [
+          -9.60485e-05,
+          0.2009845383
+        ],
+        [
+          -754.8085336573,
+          -709.8441280756
+        ]
+      ]
+    },
+    "SH-10": {
+      "title": "北航总务部 · 学生10公寓及八号楼项目",
+      "date": "2022-09-20",
+      "url": "https://zwb.buaa.edu.cn/info/1358/3964.htm",
+      "observation": "八号楼位于学生 10 公寓东面，校方说明八号楼地上共十三层。",
+      "image": {
+        "url": "https://zwb.buaa.edu.cn/__local/C/75/36/E37FFFC4FEED5BBC83A1F25A8D2_376E353B_13708A.png",
+        "size": [
+          1268,
+          424
+        ],
+        "sha256": "5e75d8a9ed0d789b40bdcca87960d51250fa1cb475a72a7a9e5232d45d5bf908"
+      }
+    },
+    "SH-WEST": {
+      "title": "北航新闻网 · 建设现场与西区实景",
+      "date": "2022-06-26",
+      "url": "https://news.buaa.edu.cn/info/1004/56500.htm",
+      "observation": "从东南方向俯看八号楼，南面能辨五组双窗和浅色百叶。东山墙上有三列窄窗，屋顶东侧有金属栏。",
+      "images": [
+        {
+          "image": 4,
+          "url": "https://news.buaa.edu.cn/__local/2/A9/2B/A9348553C453095865F48C616E5_266863E6_17D792.png",
+          "sha256": "7f90005f9ebc68d16af6dd55a8f74b71d783a1e3b54e162a015564a6b7b6a803",
+          "observation": "10公寓两翼小门、玻璃梯间、八号楼南门长挑篷。"
+        }
+      ]
+    },
+    "SH-D10-JAN": {
+      "title": "Esri World Imagery · Vantor · 10公寓、八号楼及工地北缘",
+      "date": "2026-01-12",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.25793875%2C40.15111044%2C116.26099450%2C40.15344605&bboxSR=4326&imageSR=3857&size=867%2C867&format=jpg&f=image",
+      "observation": "食堂西侧车行线向南延伸到10公寓东侧，南边横路位于现有围挡北侧。庭院主环东段带斜角，八号楼广场外围有西南向折线。",
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.2594666%2C40.1522782&inSR=4326&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=json",
+      "sha256": "4952aecee9a9bc1d2d54360c2c91c944299da43a7b30f43e5f6489ddf0db6e31",
+      "centreXZ": [
+        -382.0,
+        -127.0
+      ],
+      "pixels": 867,
+      "sourceResolutionM": 0.34,
+      "statedHorizontalAccuracyM": 8.47
+    },
+    "SH3.B": {
+      "title": "北航国际学院 · 沙河校区留学生手册",
+      "url": "https://global.buaa.edu.cn/__local/3/AC/4B/92F9D99881224EB99D3029CC236_9947A252_2EFC54.pdf",
+      "date": "手册照片，日期未标",
+      "observed": "手册第 5 页《东区食堂》所配唯一外景。用南段架空连桥核对拍摄方向，楼梯间的高低窗靠近主墙，可见三层金色遮片、弯臂路灯及入口前的自行车。",
+      "page": 5,
+      "embedded_photo_sha256": "90ca5b8c31a3fc2e02f3cc3579fec928b3acec660b9b5b8da7525d955ec57340"
+    },
+    "SH3.WA": {
+      "title": "北航总务部 · 新学期，新地标！",
+      "url": "https://zwb.buaa.edu.cn/info/1190/3952.htm",
+      "date": "2022-09-08",
+      "observation": "配文标明沙河校区八号楼（校区服务中心）。正面和西南侧两图显示浅色双层格框、百叶、顶窗、门前旗杆与宽挑篷。门侧近照能辨八号楼字样。",
+      "photographs": [
+        {
+          "id": "WA58",
+          "url": "https://zwb.buaa.edu.cn/__local/7/9A/35/862091B0CBC480B494FDC20E18F_718CAD80_10497.png",
+          "pixels": [
+            831,
+            551
+          ],
+          "sha256": "03b5f02f2f7ba573e8f64d60446cffdef2b80721461795f1bf5729450443c2e9"
+        },
+        {
+          "id": "WA59",
+          "url": "https://zwb.buaa.edu.cn/__local/0/54/33/5EE5670B0FA357C6A0CEF5CB365_8A80F33E_1457F.png",
+          "pixels": [
+            831,
+            553
+          ],
+          "sha256": "ef7146814861de8c7147af2fa26a1acc3aecb6bd21b20c7fb0ba7f49f67725aa"
+        },
+        {
+          "id": "WA60",
+          "url": "https://zwb.buaa.edu.cn/__local/E/8D/A5/94EB32D111CB8D1B6DFAC4042AE_C13E3A40_E144.png",
+          "pixels": [
+            831,
+            553
+          ],
+          "sha256": "7a0c7df46858448753129d33e110e528c5175fba2dc8b8c376c48310739a4039"
+        }
+      ]
+    }
+  },
+  "buildings": [
+    "L208",
+    "ST201"
+  ],
+  "placement": "沿用沙河校区既有米制坐标。x 向东、z 向南、y 为高度。L208 位于学生 10 公寓东侧，南门朝向五至七号楼，和南区 8 号实验楼分开。ST201 位于东区门诊部以北。",
+  "method": "按公开图中立面四角做透视校正，先左上，再顺时针记录原图像素。照片局部被遮挡时延长墙线。只据照片识别可见面，短边、高度与细部尺寸仍用现有底模和图中比例约束。",
+  "controls": [
+    {
+      "id": "L208",
+      "image": "WA58",
+      "facade": "south",
+      "quadPx": [
+        [
+          345,
+          66
+        ],
+        [
+          638,
+          144
+        ],
+        [
+          707,
+          514
+        ],
+        [
+          336,
+          526
+        ]
+      ],
+      "referenceWidthM": 44.6
+    },
+    {
+      "id": "L208",
+      "image": "WA58",
+      "facade": "west",
+      "quadPx": [
+        [
+          303,
+          156
+        ],
+        [
+          345,
+          66
+        ],
+        [
+          336,
+          526
+        ],
+        [
+          285,
+          524
+        ]
+      ],
+      "referenceWidthM": 19.3
+    },
+    {
+      "id": "L208",
+      "image": "WA59",
+      "facade": "front",
+      "quadPx": [
+        [
+          280,
+          102
+        ],
+        [
+          643,
+          78
+        ],
+        [
+          716,
+          544
+        ],
+        [
+          216,
+          534
+        ]
+      ],
+      "referenceWidthM": 44.6
+    },
+    {
+      "id": "ST201",
+      "image": "SH3.B / p5",
+      "facade": "foodstair",
+      "quadPx": [
+        [
+          230,
+          54
+        ],
+        [
+          281,
+          81
+        ],
+        [
+          256,
+          237
+        ],
+        [
+          204,
+          241
+        ]
+      ],
+      "referenceWidthM": 8
+    },
+    {
+      "id": "ST201",
+      "image": "SH3.B / p5",
+      "facade": "foodwest",
+      "quadPx": [
+        [
+          196,
+          84
+        ],
+        [
+          230,
+          54
+        ],
+        [
+          204,
+          241
+        ],
+        [
+          183,
+          233
+        ]
+      ],
+      "referenceWidthM": 19
+    },
+    {
+      "id": "ST201",
+      "image": "SH3.B / p5",
+      "facade": "foodwall",
+      "quadPx": [
+        [
+          275,
+          88
+        ],
+        [
+          420,
+          19
+        ],
+        [
+          415,
+          258
+        ],
+        [
+          264,
+          239
+        ]
+      ],
+      "referenceWidthM": 17
+    }
+  ],
+  "findings": [
+    {
+      "id": "L208",
+      "sources": [
+        "SH3.WA",
+        "SH-10",
+        "SH-WEST",
+        "SH-26",
+        "SH-D10-JAN"
+      ],
+      "directlyVisible": "校方说明八号楼地上 13 层。南面每层 5 组双窗，浅金灰色百叶处在两列窗之间，隔层由浅色横梁切断，顶层窗更高。西山墙 3 列开口，南端有深色楼号。东山墙以 6 月的斜俯照辅助校验。挑篷为浅色双层板，入口玻璃上有方形铜色楼牌。可见 3 根旗杆。",
+      "correction": "以两层为一个单元重排南北两面，顶排单独加高。东西向窄窗取消原有贯穿全高的黑色条带。铜牌文字依近照重画，保留周边花坛、门前步道、设备屋面和街道。",
+      "limits": "南侧照片拍摄于 2022 年。北墙未见完整正面，按南墙上部构图估计。百叶片数、窗扇开合、门扇分格、设备连接、铜牌上小字与旗杆的尺寸和位置未实测。楼牌没有复制校徽。"
+    },
+    {
+      "id": "ST201",
+      "sources": [
+        "SH3.B",
+        "SH3.ED",
+        "SH-26"
+      ],
+      "directlyVisible": "从手册第 5 页的南侧连桥和三层遮阳片识别南面楼梯间。通向主墙的短边可数出 6 个较清楚的开口，较高和较低的窗口交错。连桥下面可以透视到后方，南端墙上有小蓝牌，近处为弯臂灯杆和自行车。",
+      "correction": "把楼梯间南侧开口移向东端，并按可见的楼梯平台节奏重做转角高低窗。按前方影像中挑檐相对西侧楼梯墙的位置，向西延伸南入口的两层圆角挑檐。完善金色遮片旁的窗框、连桥玻璃、石墙勒脚和桥下铺装。原先在建筑前场的 4 株树移到对面同一行树间的空段。",
+      "limits": "底部开口被遮住，西面斜角透视严重，随南面窗位取相近的节奏。挑檐进深、灯杆和车辆只作局部场景示意，未标出不可读的小字，旧图未能证明当前经营情况或停车数量。桥下与南侧的接铺范围按照片和卫星图推定。"
+    }
+  ]
+}

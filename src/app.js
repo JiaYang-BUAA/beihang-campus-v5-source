@@ -1,3 +1,4 @@
+import {pondHeader,pondWaves,pondBed} from './mirror-finish.js';
 import * as ThreeModule from './assets/vendor/three.module.js';
 import {OrbitControls as Orbit} from './assets/vendor/addons/controls/OrbitControls.js';
 import {GLTFLoader as Loader} from './assets/vendor/addons/loaders/GLTFLoader.js';
@@ -138,7 +139,7 @@ function start(THREE,OrbitControls,GLTFLoader,data){
     const reflected=new THREE.PerspectiveCamera(),eye=new THREE.Vector3(),to=new THREE.Vector3();
     const plane=new THREE.Plane(new THREE.Vector3(0,1,0),0),planes=[plane];
     const viewVolume=new THREE.Frustum(),vp=new THREE.Matrix4();
-    const sample={value:null},matrix={value:new THREE.Matrix4()};
+    const sample={value:null},matrix={value:new THREE.Matrix4()},jetLevel={value:0};
     const probe=new THREE.Vector3(),hit=new THREE.Vector3();
     const cache=waterCache={buffer:null,active:'',frames:0};
     const waters=meshes.map(mesh=>{
@@ -154,11 +155,12 @@ function start(THREE,OrbitControls,GLTFLoader,data){
       const zero=selected==='hangzhou'?[0,0]:[-5,-35];
       const focus=lake||marble?[center.x,center.z]:zero;
       // Keep the dry-season residual basin independent from either natural lake.
-      const runoff=layer==='runoff';
+      const runoff=layer==='runoff',pond=layer==='pool'&&selected==='shahe';
       const finish=mat.onBeforeCompile;
       mat.customProgramCacheKey=()=>'campus-reflection-4-'+layer;
       mat.onBeforeCompile=source=>{
         if(marble)finish(source);
+        if(pond){source.uniforms.uJets=jetLevel;source.fragmentShader=pondHeader+source.fragmentShader}
         Object.assign(source.uniforms,{uMirror:sample,uStrength:strength,uPlaneMatrix:matrix});
         source.vertexShader='uniform mat4 uPlaneMatrix; varying vec4 vMirror; varying vec3 vFlat;\n'+source.vertexShader.replace('#include <project_vertex>',[
          '#include <project_vertex>',
@@ -193,16 +195,19 @@ function start(THREE,OrbitControls,GLTFLoader,data){
          'if(uStrength>.001){',
          'vec2 uvR=vMirror.xy/max(.001,vMirror.w)*.5+.5;',
          lake?'uvR+=vec2(.00124,.00315)*wav;':'uvR+=vec2(.00022,.00075)*wav;',
+         pond?pondWaves:'',
          'vec3 ref=texture2D(uMirror,clamp(uvR,.002,.998)).rgb;',
          runoff?'vec3 body=vec3(.102,.067,.035); ref*=vec3(.94,.68,.43);':
          lake?'vec3 body=unlitWater*vec3(.59,.83,.84);':'vec3 body=unlitWater*vec3(.36,.51,.45);',
          lake?'float blend=.204+.549*pow(graze,2.18);':'float blend=(.29+.61*pow(graze,2.6))*'+(runoff?'.615;':'1.;'),
+         pond?pondBed:'',
          'outgoingLight=mix(outgoingLight,mix(body+.011*wav,ref*vec3(.69,.79,.81),blend),uStrength);',
          '}','#include <opaque_fragment>'].join('\n'));
       };
       return {mesh,level,box,focus,strength,layer};
     });
     cache.paint=(r,sc,cam)=>{
+      jetLevel.value=photo.spraying?1:0;
       cache.active='';
       for(const o of waters)o.strength.value=0;
       if(cam.position.y>=210)return;
@@ -344,6 +349,7 @@ function start(THREE,OrbitControls,GLTFLoader,data){
   function setRoof(hidden){
     roofHidden=!!hidden&&roofParts.length>0;
     for(const part of roofParts)part.visible=!roofHidden;
+    photo.setCanopy(!roofHidden);
     const b=$('canopy');b.hidden=!roofParts.length;
     b.setAttribute('aria-pressed',String(roofHidden));
     b.lastElementChild.textContent=roofHidden?'显屋盖':'隐屋盖';
@@ -384,7 +390,7 @@ function start(THREE,OrbitControls,GLTFLoader,data){
     const place=current,link=locationLink(),field=$('copy-value');field.hidden=true;
     try{
       await navigator.clipboard.writeText(link);
-      if(place===current)toast(selectedView?'已复制近景链接':'已复制位置链接');
+      if(place===current)toast(selectedView?(location.protocol==='file:'?'已复制网页版链接，近景以线上版本为准':'已复制近景链接'):'已复制位置链接');
     }catch{
       if(place!==current||link!==locationLink())return;
       field.hidden=false;field.value=link;field.focus();field.select();
@@ -392,7 +398,7 @@ function start(THREE,OrbitControls,GLTFLoader,data){
     }
   };
   function showPage(name,closed=false){
-    closeLens=null;
+    photo.setSpray(false);closeLens=null;
     tdBar(name==='record'?current:name==='home'&&landmarkReturn?byId(landmarkReturn.id):null);
     page=name;for(const s of ['home','directory','record'])$(s).hidden=s!==name;
     panel.dataset.page=name;panel.scrollTop=0;
@@ -536,6 +542,7 @@ function start(THREE,OrbitControls,GLTFLoader,data){
   }
   function overview(instant=false){
     if(!model)return;
+    photo.setSpray(false);
     camera.fov=43;camera.updateProjectionMatrix();
     // Fit the actual perspective projection of all four perimeter corners.
     // Resolve the available rectangle after the panels, including on narrow screens.
@@ -828,6 +835,7 @@ function start(THREE,OrbitControls,GLTFLoader,data){
         if(panel.classList.contains('expanded'))setExpanded();
         if(lens){
           if(photo.active&&typeof lens.dry==='boolean')season(lens.dry);
+          photo.setSpray(lens.spray);
           closeLens=lens;composeView();
           isWhole=false;moveTo(v(target),v(eye),eye[1]<0||camera.position.y<0);
         }else frame(target,eye);
@@ -1062,6 +1070,7 @@ function start(THREE,OrbitControls,GLTFLoader,data){
       return current.near[ix][0];
     }
     if(photo.active&&typeof lens.dry==='boolean')season(lens.dry);
+    photo.setSpray(lens.spray);
     chooseNear($('near').children[ix]);
     closeLens=lens;composeView();
     clearOutline();isWhole=false;moveTo(v(t),v(e),true);
@@ -1141,7 +1150,7 @@ function start(THREE,OrbitControls,GLTFLoader,data){
   $('go').onclick=()=>{
     if(panel.classList.contains('expanded'))setExpanded();
     for(const button of $('near').children)button.removeAttribute('aria-current');
-    closeLens=null;composeView();markHash();clearOutline();locate(current);
+    photo.setSpray(false);closeLens=null;composeView();markHash();clearOutline();locate(current);
   };
   $('refs').onclick=()=>{
     if(mobile()&&!panel.classList.contains('expanded'))setExpanded();
@@ -1250,9 +1259,9 @@ function start(THREE,OrbitControls,GLTFLoader,data){
     }
   }
   if(new URLSearchParams(location.search).has('inspect')){
-    window.inspectSeason=flag=>season(flag);
+    window.inspectSeason=(flag,spray=false)=>{season(flag);photo.setSpray(spray)};
     window.inspectShare=()=>current?locationLink():null;
-    window.inspectWater=()=>({active:waterCache?.active||'',frames:waterCache?.frames||0,targets:waterCache?.buffer?1:0});
+    window.inspectWater=()=>({spray:photo.spraying,dry:photo.drained,active:waterCache?.active||'',frames:waterCache?.frames||0,targets:waterCache?.buffer?1:0});
     window.inspectPlanting=()=>model?.userData?.planting;
     window.inspectLens=()=>({zoom:camera.zoom,near:camera.near,minDistance:controls.minDistance,panSpeed:controls.panSpeed,rotateSpeed:controls.rotateSpeed});
     window.inspectPose=(target,eye,fov=43)=>{isWhole=false;cameraTween=null;controls.autoRotate=false;camera.fov=fov;camera.clearViewOffset();camera.updateProjectionMatrix();moveTo(v(target),v(eye),true);controls.update();photo.refine();renderer.render(scene,camera);renderPending=true;};

@@ -142,7 +142,7 @@ def build(s):
  xy=s.key=='xueyuan';g=s.static
  if xy:newgate(s)
  g.begin('Campus edge | approaches')
- def lane(a,b,w,y,edge=True):
+ def lane(a,b,w,y,edge=True,north_gap=0):
   x,z=a;X,Z=b;dx=X-x;dz=Z-z;d=hypot(dx,dz)
   u=-dz/d;v=dx/d
   body=LineString([a,b]).buffer(w*.5,cap_style=2)
@@ -151,14 +151,15 @@ def build(s):
   if edge:
    for sign in (-1,1):
     L=sign*(w/2+.139);M=sign*(w/2-.342)
-    g.beam([x+L*u,y-.012,z+L*v],[X+L*u,y-.012,Z+L*v],.257,.293,'#b9b8af')
-    g.stroke(x+M*u,z+M*v,X+M*u,Z+M*v,y+.009,.083,'#e1ddce')
+    x0=x+(north_gap if sign==-1 else 0)
+    g.beam([x0+L*u,y-.012,z+L*v],[X+L*u,y-.012,Z+L*v],.257,.293,'#b9b8af')
+    g.stroke(x0+M*u,z+M*v,X+M*u,Z+M*v,y+.009,.083,'#e1ddce')
   for i in np.arange(.937,d-1.842,4.676):
    g.stroke(x+i*v,z-i*u,x+(i+1.761)*v,z-(i+1.761)*u,y+.008,.104,'#e8dfc6')
  if xy:
   for z,z1 in [(-361.2,-361.2),(-195.6,-195.6)]:
    lane((-540.38,z),(-520.58,z1),9.86,.216)
-  lane((503.39,236.4),(535.06,236.4),9.92,.217)
+  lane((503.39,236.4),(535.06,236.4),9.92,.217,north_gap=7.32)
   for x,w in [(74.4,11.83),(259.2,9.913)]:lane((x,530.09),(x,549.224),w,.222)
   for x,w in [(-243.6,8.869),(74.4,11.945)]:lane((x,-547.19),(x,-520.4),w,.205)
   # Kerb-to-step connections on the south of 12 and the approach to 16.

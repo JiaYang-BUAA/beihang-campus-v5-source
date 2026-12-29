@@ -1,0 +1,250 @@
+{
+  "campus": "xueyuan",
+  "id": "JK112",
+  "title": "学院路新主楼外部屋面复核",
+  "sources": {
+    "photo": {
+      "title": "北航 · 三座主楼图集",
+      "url": "https://www.thepaper.cn/newsDetail_forward_2540993",
+      "date": "2018 年图集",
+      "observation": "东侧窗列、露台、石刻楼名和南侧框架。另有北京一号侧照。"
+    },
+    "plan": {
+      "title": "设计图册 · 新主楼",
+      "url": "https://www.archcy.com/focus/3a2/c280e9305d36ca9f",
+      "date": "2026-12-25 核对",
+      "observation": "总平、首层、剖面、东西与北立面和内院实拍。屋面与首层界线不同。"
+    },
+    "recent": {
+      "title": "Esri World Imagery · Vantor Vivid Advanced · WV02",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "影像2026-01-11",
+      "observation": "核对建筑屋面、连通关系、轴向、主要配色及空间关系。0.5米为原始分辨率，服务导出和人工局部配准有误差，SRC_ACC为8.47，不能等同于建筑坐标精度。"
+    },
+    "aerial": {
+      "title": "Esri World Imagery Wayback · 新主楼屋面",
+      "url": "https://livingatlas.arcgis.com/wayback/#active=56102&mapCenter=116.34564%2C39.97898%2C18",
+      "observation": "按两组屋面四角分别校准。影像发布批次和拍摄日期是不同概念，两期下层屋面投影存在视差。"
+    }
+  },
+  "aerialFrames": {
+    "49999": [
+      {
+        "release": 49999,
+        "x": 215791,
+        "y": 99261,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215791",
+        "sha256": "44f97aafbf038ef618a431e3255648dd61286c0b30043ba0073c83ffac73d548"
+      },
+      {
+        "release": 49999,
+        "x": 215791,
+        "y": 99262,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99262/215791",
+        "sha256": "86095dc0e9fc46569741332ee08992327da7bdaeaab57b6bb233ebb956432382"
+      },
+      {
+        "release": 49999,
+        "x": 215791,
+        "y": 99263,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99263/215791",
+        "sha256": "a0b0c8f4949270f88d1258ffe16490958af0b31b134c220628ff8e77e1e460d8"
+      },
+      {
+        "release": 49999,
+        "x": 215792,
+        "y": 99261,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215792",
+        "sha256": "0ac677178965863f19b2ff0b963c0436db92efbbc24c4601d7a02f5b64fc63ec"
+      },
+      {
+        "release": 49999,
+        "x": 215792,
+        "y": 99262,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99262/215792",
+        "sha256": "cf6d49377cd986861dee8850a1708ea1ff0fd74d848d42a8dc92f63131e6b9dd"
+      },
+      {
+        "release": 49999,
+        "x": 215792,
+        "y": 99263,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99263/215792",
+        "sha256": "8c0625ba1a6e34d1bc470edb6ecb4eb58063f20a82f18a4e766e0b5a02e8dd74"
+      },
+      {
+        "release": 49999,
+        "x": 215793,
+        "y": 99261,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215793",
+        "sha256": "f4eee5823d0b0410ee71b72788066b30682130b968e3d7da365b57997aca699d"
+      },
+      {
+        "release": 49999,
+        "x": 215793,
+        "y": 99262,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99262/215793",
+        "sha256": "ab44530cdfdfb6e2a8ade98b9cd7750755266ad66d420c2c568a924dce19dabc"
+      },
+      {
+        "release": 49999,
+        "x": 215793,
+        "y": 99263,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99263/215793",
+        "sha256": "938b4a379783c6e8d56351e3c23cd258b23a93f89226460f6fe40a28c91b7288"
+      }
+    ],
+    "56102": [
+      {
+        "release": 56102,
+        "x": 215791,
+        "y": 99261,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99261/215791",
+        "sha256": "488081f91f7aa7816d99fc160e18622987b56db018c5d28834d1a13564658809"
+      },
+      {
+        "release": 56102,
+        "x": 215791,
+        "y": 99262,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99262/215791",
+        "sha256": "1871d6feb748240c1a43ac810191e9a7e7185420da3dd68161c4d46cf413a1ec"
+      },
+      {
+        "release": 56102,
+        "x": 215791,
+        "y": 99263,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99263/215791",
+        "sha256": "1ff49b0a93528bafdb98cbf345da462c2918e0a450c4e7e2b082d605658cf20e"
+      },
+      {
+        "release": 56102,
+        "x": 215792,
+        "y": 99261,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99261/215792",
+        "sha256": "8cfe6a844cf3bed81f0363b5e2cf01085e0798f861ed0d2cf4ce3644f5aa0a64"
+      },
+      {
+        "release": 56102,
+        "x": 215792,
+        "y": 99262,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99262/215792",
+        "sha256": "5a480800a21e440ed72bf85a1813f01c7fe371dc40e3840c3fd09d27f50ff8de"
+      },
+      {
+        "release": 56102,
+        "x": 215792,
+        "y": 99263,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99263/215792",
+        "sha256": "2b38628e68059563e48353428ab184f8481abeeaee4d4bc7842d0608679276fe"
+      },
+      {
+        "release": 56102,
+        "x": 215793,
+        "y": 99261,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99261/215793",
+        "sha256": "347043111b3120f0be280c6d4258ba453b4a64a56137afd0b83fa758514fd05f"
+      },
+      {
+        "release": 56102,
+        "x": 215793,
+        "y": 99262,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99262/215793",
+        "sha256": "d4abd2f22a6b19b3a980a65e706e57f0b721663d288b80447fb67c6f07b747e4"
+      },
+      {
+        "release": 56102,
+        "x": 215793,
+        "y": 99263,
+        "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99263/215793",
+        "sha256": "88120e039bb4e6ae85a0bcede7fc47ba4f7c779c43728c3a9b97efb5cba712e0"
+      }
+    ]
+  },
+  "alignment": {
+    "cropXY": [
+      40,
+      85
+    ],
+    "tileOrder": "z18, northwest origin 215791 / 99261, three rows and columns",
+    "roofCornersPx": {
+      "49999": [
+        [
+          65,
+          29
+        ],
+        [
+          548,
+          10
+        ],
+        [
+          565,
+          403
+        ],
+        [
+          81,
+          423
+        ]
+      ],
+      "56102": [
+        [
+          82,
+          77
+        ],
+        [
+          565,
+          59
+        ],
+        [
+          581,
+          454
+        ],
+        [
+          98,
+          473
+        ]
+      ]
+    },
+    "cornersLocalXZ": [
+      [
+        278.15,
+        50.4
+      ],
+      [
+        496.85,
+        50.4
+      ],
+      [
+        496.85,
+        228.6
+      ],
+      [
+        278.15,
+        228.6
+      ]
+    ],
+    "method": "将外框四角映向同一座标系，按 4 px/m 读取高区开口。低区另以两侧露出的女儿墙和裙房机房定位，未沿高座直接下投。"
+  },
+  "observations": [
+    "A、G 两座各两口，B、C、E、F 各一口。D 座已有的退台和缺口保留，未计入八口。",
+    "裙房六口，东、西偏外，南面偏西。内侧窄带分格可见，植被类型按局部色块简化。",
+    "H 段两深带之间可数出八道浅色长带。深带下部结构不清，保留桥面。",
+    "校方图集能看清深井的一侧外露钢梯，三面排窗。重复使用为形态推演，台阶级数、完整井深、设备型式和排布未经量测。"
+  ],
+  "frames": [
+    {
+      "url": "https://image.thepaper.cn/www/image/11/418/515.jpg",
+      "sha256": "43ad1bbc7ce88b7f251aca1b179d25b8b6159641b49f3bc23ef526463380d4c8"
+    },
+    {
+      "url": "https://image.thepaper.cn/www/image/11/418/516.jpg",
+      "sha256": "b3bd2ba3bc4adaa453c9d4cc2d62aae33b99656356e2b2f920a6544a0285e853"
+    },
+    {
+      "url": "https://image.thepaper.cn/www/image/11/418/520.jpg",
+      "sha256": "93aa5dc9382cf89c84431f590b84f2fc31f2922d28ed1f0389bc7bf7e46f82f7"
+    },
+    {
+      "url": "https://image.thepaper.cn/www/image/11/418/523.jpg",
+      "sha256": "6a1b40081b467b5ce0e73a437883bad0c395d6e5dda6604fd9a8c6c7ede17960"
+    }
+  ]
+}

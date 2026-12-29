@@ -1,7 +1,7 @@
 // Local site materials. No photographs, billboards or remote assets.
 // Each finish is attached to a distinct mesh in the GLB and remains movable in 3D.
 export function createPhotoLighting(THREE,renderer,scene,camera,sun,hemi,fill,sky){
- const dry={value:0};
+ const dry={value:0},canopy={value:1};
  const saved={sky:sky.material.fragmentShader};
  const common=[
  'varying vec3 vSite;',
@@ -166,6 +166,7 @@ export function createPhotoLighting(THREE,renderer,scene,camera,sun,hemi,fill,sk
  'diffuseColor.rgb*=1.+bright*tame*(.058*(grain(uv*12.9)-.5)+.055*(grain(uv*vec2(1.35,3.57))-.5));'
  ].join('\n')
  };
+ let linkedGlass=[],jets=[];
  let panes=null,pass=null,rails=[],wet=[],campus='',current=false,modeDry=false,drawFacade=null;
  const mirrorUniforms={uBuff:{value:null},uFMat:{value:new THREE.Matrix4()},uFace:{value:0}};
  sky.material.uniforms.uAutumn=dry;
@@ -178,12 +179,13 @@ export function createPhotoLighting(THREE,renderer,scene,camera,sun,hemi,fill,sk
  function define(mat,tag,edit,light=''){
    mat.onBeforeCompile=s=>{
     s.uniforms.uAutumn=dry;
-    if(tag==='mirrorpanel')Object.assign(s.uniforms,mirrorUniforms);
+    if(tag==='site-courtglass')s.uniforms.uCanopy=canopy;
+    if(tag==='mirrorpanel'||tag==='site-porch')Object.assign(s.uniforms,mirrorUniforms);
     if(tag==='returnGlass')Object.assign(s.uniforms,court);
     s.vertexShader='varying vec3 vSite;\n'+s.vertexShader.replace('#include <project_vertex>',[
      '#include <project_vertex>','vec4 site=vec4(transformed,1.);',
      '#ifdef USE_INSTANCING','site=instanceMatrix*site;','#endif','vSite=(modelMatrix*site).xyz;'].join('\n'));
-    const vary=tag==='returnGlass'?returnVars:tag==='mirrorpanel'?'uniform sampler2D uBuff;uniform mat4 uFMat;uniform float uFace;\n':'';
+    const vary=tag==='site-courtglass'?'uniform float uCanopy;\n':tag==='returnGlass'?returnVars:(tag==='mirrorpanel'||tag==='site-porch')?'uniform sampler2D uBuff;uniform mat4 uFMat;uniform float uFace;\n':'';
     s.fragmentShader=common+vary+s.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\n'+edit)
      .replace('#include <opaque_fragment>',light+'\n#include <opaque_fragment>');
    };
@@ -294,9 +296,10 @@ export function createPhotoLighting(THREE,renderer,scene,camera,sun,hemi,fill,sk
     rc.projectionMatrix.copy(cam.projectionMatrix);rc.projectionMatrixInverse.copy(cam.projectionMatrixInverse);rc.updateMatrixWorld();
     mirrorUniforms.uFMat.value.multiplyMatrices(rc.projectionMatrix,rc.matrixWorldInverse);
     const old=r.getRenderTarget(),planes=r.clippingPlanes,need=r.shadowMap.needsUpdate;
+    for(const glass of linkedGlass)glass.visible=false;
     mesh.visible=false;r.clippingPlanes=clip;r.shadowMap.needsUpdate=false;
     try{r.setRenderTarget(tex);r.clear();r.render(sc,rc)}
-    finally{r.setRenderTarget(old);r.clippingPlanes=planes;r.shadowMap.needsUpdate=need;mesh.visible=true}
+    finally{r.setRenderTarget(old);r.clippingPlanes=planes;r.shadowMap.needsUpdate=need;mesh.visible=true;for(const glass of linkedGlass)glass.visible=true}
    };
  }
  function hostWidth(){return renderer.domElement.clientWidth||window.innerWidth}
@@ -392,7 +395,7 @@ export function createPhotoLighting(THREE,renderer,scene,camera,sun,hemi,fill,sk
    sh.updateProjectionMatrix();renderer.shadowMap.needsUpdate=true;
  }
  function begin(c){
-  campus=c;current=true;courtEnabled=c==='xueyuan';rails=[];wet=[];
+  campus=c;current=true;courtEnabled=c==='xueyuan';rails=[];wet=[];linkedGlass=[];jets=[];
  }
  function decorate(o){
   if(!current)return;
@@ -407,7 +410,86 @@ export function createPhotoLighting(THREE,renderer,scene,camera,sun,hemi,fill,sk
   if(layer==='winterrail'||layer==='winterdetail'||layer==='runoff')rails.push(o);
   if(layer==='pool')wet.push(o);
   if(layer==='waterglass'){mat.roughness=.84;mat.metalness=.09}
-  if(layer==='facadeTile'){
+  if(layer==='site-courtglass'){
+   // The C5 and C7 panels see the 4.12 m blades of the suspended roof.
+   // Intersect a reflected ray with the measured curved underside and
+   // filter the lines by their screen footprint. No additional camera.
+   mat.roughness=.218;mat.metalness=.138;
+   define(mat,layer,'',[
+    'vec3 I=normalize(vSite-cameraPosition);',
+    'vec3 N=inverseTransformDirection(normalize(normal),viewMatrix);',
+    'vec3 R=reflect(I,N);',
+    'float angle=1.-clamp(abs(dot(I,N)),.0,1.);',
+    'float expo=1.-step(27.,max(abs(vSite.x),abs(vSite.z)));',
+    'float h=max(R.y,.035);',
+    'float travel=(27.06-vSite.y)/h;',
+    'vec3 p=vSite+R*travel;',
+    'for(int j=0;j<2;++j){',
+    ' float z2=min(p.z*p.z,4489.);',
+    ' travel=(27.06+.0008017*z2-vSite.y)/h;p=vSite+R*travel;',
+    '}',
+    'float over=(1.-smoothstep(76.5,78.,abs(p.x)))*(1.-smoothstep(67.,68.,abs(p.z)))*smoothstep(.015,.086,R.y);',
+    'float thickness=.74+smoothstep(11.,67.,abs(p.z))*1.273;',
+    'float zoff=abs(mod(p.z+2.06,4.12)-2.06);',
+    'float aa=clamp(.77*fwidth(p.z),.018,2.5);',
+    'float blade=1.-smoothstep(thickness*.5-aa,thickness*.5+aa,zoff);',
+    'float pair=abs(abs(mod(p.x,8.4)-4.2)-.2);',
+    'float wa=clamp(.65*fwidth(p.x),.023,1.);',
+    'float wire=(1.-smoothstep(.012,.054+wa,pair))*min(1.,.083/wa);',
+    'vec3 covered=mix(vec3(.445,.58,.676),vec3(.127,.145,.163),max(blade,wire*.62));',
+    'float veg=(1.-smoothstep(-.035,.147,R.y))*(.28+.72*grain(R.xz*9.1+vSite.xz*.096));',
+    'vec3 sky=mix(vec3(.064,.084,.085),vec3(.25,.363,.482),smoothstep(-.095,.259,R.y));',
+    'sky=mix(sky,vec3(.039,.071,.034),veg);',
+    'float vertical=abs(N.x)>.65?vSite.z:vSite.x;',
+    'float marker=floor((vertical+23.4)/2.75294);',
+    'float band=grain(vec2(marker*.918,floor(vSite.y*.325)));',
+    'vec3 base=diffuseColor.rgb*(.346+.32*band)+outgoingLight*.218;',
+    'vec3 reflection=mix(sky,covered,over*uCanopy);',
+    'outgoingLight=base+reflection*(.306+pow(angle,2.35)*.52-expo*.024)*(.82+.18*band);'
+   ].join('\n'));
+  }else if(layer==='site-porch'){
+   // One reflected scene for both depths of the A/B facade. The upper
+   // door glass is 17.9 metres behind the main plane; translate its
+   // virtual eye by twice that difference for the distant reflection.
+   linkedGlass.push(o);
+   mat.roughness=.26;mat.metalness=.127;
+   define(mat,'site-porch','',[
+    'float deep=1.-step(-149.,vSite.z);',
+    'vec3 samplePos=vec3(vSite.xy,-288.38-vSite.z);',
+    'vec4 ndc=uFMat*vec4(samplePos,1.);',
+    'vec2 uv=.5+.5*ndc.xy/max(ndc.w,.001);',
+    'float edge=min(min(uv.x,uv.y),min(1.-uv.x,1.-uv.y));',
+    'float valid=uFace*smoothstep(.0,.055,edge);',
+    'float pane=siteHash(floor(vSite.xy*vec2(.64,.41)));',
+    'uv+=vec2(pane-.5,.5-pane)*vec2(.0011,.0009);',
+    'vec3 r=texture2D(uBuff,clamp(uv,.002,.998)).rgb;',
+    'vec3 view=normalize(cameraPosition-vSite);',
+    'float graz=1.-abs(view.z);',
+    'vec3 sky=mix(vec3(.063,.107,.145),vec3(.29,.51,.66),smoothstep(-.01,.31,-view.y));',
+    'vec3 base=diffuseColor.rgb*(.096+.125*pane);',
+    'vec3 seen=mix(sky*.35,r*vec3(.36,.432,.47),valid);',
+    'seen*=mix(.94,1.052,pane)*(.77+graz*.43);',
+    'float trim=mix(1.,smoothstep(6.62,7.2,vSite.y),deep);',
+    'outgoingLight=base+seen*(.73+.27*trim);'
+   ].join('\n'));
+  }else if(layer==='site-jet'){
+   // This is a still view. A shared instance mesh carries the actual
+   // geometry. A fine, world-anchored variation breaks up the water.
+   jets.push(o);o.visible=false;o.frustumCulled=true;
+   mat.transparent=true;mat.depthWrite=false;mat.forceSinglePass=true;
+   mat.roughness=.19;mat.metalness=.025;
+   define(mat,'site-jet','',[
+    'float order=diffuseColor.r;',
+    'vec2 uv=vec2(vSite.x-vSite.z*.74,vSite.y+vSite.z*.42);',
+    'float fine=1.-smoothstep(.014,.185,length(fwidth(uv)));',
+    'float white=grain(uv*vec2(16.7,36.8));',
+    'float shine=grain(uv*vec2(39.7,99.3));',
+    'float mask=mix(.77,.235+white*.77+shine*.64,fine);',
+    'float foam=1.-smoothstep(.62,.868,vSite.y);',
+    'diffuseColor.a=clamp((.133+order*.67)*mask*(1.+.31*foam),.031,.835);',
+    'outgoingLight=vec3(.81,1.,1.09)*(.56+.51*white)+vec3(.69)*max(.0,shine-.59);'
+   ].join('\n'));
+  }else if(layer==='facadeTile'){
    mat.roughness=.43;mat.metalness=.042;
    define(mat,layer,finishes[layer],'outgoingLight+=diffuseColor.rgb*.059;');
   }else if(layer==='residence'||layer==='coolPane'||layer==='site-pane'){
@@ -625,8 +707,11 @@ export function createPhotoLighting(THREE,renderer,scene,camera,sun,hemi,fill,sk
    for(const a of returns)a.tex.dispose();
    returns=[];courtEnabled=false;court.uWest.value=court.uEast.value=null;court.uWear.value=0;
    if(pass)pass.dispose();pass=null;panes=null;mirrorUniforms.uBuff.value=null;mirrorUniforms.uFace.value=0;
-   wet=[];rails=[];
+   wet=[];rails=[];linkedGlass=[];jets=[];
  }
- function setSeason(flag){modeDry=Boolean(flag);defaults();refine()}
- return {begin,decorate,defaults,refine,end,drawMain,setSeason,paintFacade(){if(drawFacade)drawFacade(renderer,scene,camera);reflectCourt()},get drained(){return modeDry},get active(){return current&&campus==='shahe'&&wet.length>0}};
+ function setSpray(show){
+   for(const jet of jets)jet.visible=Boolean(show)&&!modeDry;
+ }
+ function setSeason(flag){modeDry=Boolean(flag);defaults();refine();setSpray(false)}
+ return {begin,decorate,defaults,refine,end,drawMain,setSeason,setSpray,setCanopy(visible){canopy.value=visible?1:0},paintFacade(){if(drawFacade)drawFacade(renderer,scene,camera);reflectCourt()},get spraying(){return jets.some(jet=>jet.visible)},get drained(){return modeDry},get active(){return current&&campus==='shahe'&&wet.length>0}};
 }

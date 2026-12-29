@@ -2,6 +2,7 @@
 oblique in the 1–4 research buildings completion report. Heights are inferred."""
 from sitekit import *
 import site_east_portico as portico
+import match_workshops as roofs
 IRON='#606e72';EDGE='#d7d6d0';BROWN='#9b877d';LIGHT='#d1d2cb';BLUE='#758889'
 OBLIQUE='https://zwb.buaa.edu.cn/__local/D/25/45/AA78DCC2C4246B11CD5F402BCCC_15F0AF79_C2537.jpg'
 def wall(g,bounds,h,wall,roof,lo=.13,edge=.27):
@@ -56,12 +57,7 @@ class Face:
     self.glass(u-w/2,u+w/2,mid-rise*.25,mid+rise*.258,3,1,C,'#b8bfbb')
     self.box(u,mid-rise*.277,.169,w+.167,.113,.24,EDGE)
   self.line(x,X,h-.512,.195,'#dadacf')
-def hatch(g,x,z,y,w,d):
- g.box(x,y+.225,z,w,.414,d,'#a4aaab')
- g.box(x,y+.48,z,w-.197,.175,d-.225,BLUE)
- for q in (-.5,.5):
-  g.box(x+q*w,y+.471,z,.087,.235,d+.1,EDGE);g.box(x,y+.486,z+q*d,w,.228,.083,EDGE)
- g.box(x,y+.556,z,w-.1,.062,.064,'#bfc6c3')
+# The roof-light frames and glass share a single survey in match_workshops.
 def ac(g,x,z,y,w=1.87):
  g.box(x,y+.61,z,w,1.121,1.27,'#bdc4c4')
  for t in np.arange(.25,1.115,.118):g.box(x,y+t,z+.651,w*.94,.051,.065,'#777e7c')
@@ -121,14 +117,7 @@ def build8(g):
   f.glass(350.68,389.07,1.069,11.485,23,5,'#647b83','#adbabb')
   for z in np.linspace(350.62,389.34,9):f.box(z,6.119,.34,.323,12.06,.699,EDGE)
   for y in [4.898,8.043,11.89]:f.line(350.14,390.1,y,.247,EDGE,.36)
- for x in [-272.53,-256.89]:
-  for z in [361.5,367.5,373.5,379.5,385.5]:
-   g.box(x,12.512,z,8.725,.42,1.386,'#b9b8a9')
-   g.box(x,12.738,z,8.52,.138,1.221,'#868e8c')
-   g.box(x,12.822,z,8.54,.066,.095,EDGE)
-  for z in [369.58,375.58,387.58]:
-   dx=x+(-2.51 if x<-265 else 2.54)
-   g.post(dx,z,12.285,12.859,1.276,'#bfc1b8',14);g.post(dx,z,12.846,12.978,1.041,BLUE,14)
+ roofs.eight(g)
  # The low hall carries two rows of roof lights. The exact south openings
  # remain unobserved; use the hall's transverse bay pitch for the high lights.
  f=Face(g,0,390.18,'s')
@@ -164,15 +153,12 @@ def build9(g):
  f=Face(g,0,309.21,'n');f.panel(-337.702,-317.072,10.86)
  f=Face(g,-337.702,0,'w');f.panel(309.21,354.95,10.86)
  f=Face(g,-317.072,0,'e');f.panel(309.21,354.95,10.86);f.truck(319.59,4.25,4.12)
- for i in range(3):
-  for x in (-330.76,-323.34):hatch(g,x,335.24+i*7.87,10.87,2.73,3.89)
+ # Both roofs are drawn together below so the frames cannot drift.
  for x in (-335.8,-333.42,-328,-321.84,-318.79):g.box(x,10.934,332.23,.044,.051,44.99,'#9b998e')
  wall(g,[-379.14,361.65,-346.19,380.19],15.84,'#9c8577','#9d958b')
  for z,side in [(361.65,'n'),(380.19,'s')]:Face(g,0,z,side).panel(-379.14,-346.19,15.84)
  f=Face(g,-379.14,0,'w');f.panel(361.65,380.19,15.84);f.truck(370.46,4.96,4.059)
- for z in (365.55,375.516):
-  for i in range(4):hatch(g,-374.92+i*9.61,z,15.828,2.9,3.66)
- for x in np.linspace(-376.93,-348.5,7):g.box(x,16.046,370.41,.606,.333,1.639,'#655d54')
+ roofs.nine(g)
  # The set-back service strips are lower than the central hall.
  wall(g,[-379.09,354.98,-346.18,361.64],15.77,'#9c8577','#85847d')
  Face(g,-379.09,0,'w').panel(354.98,361.64,15.77)
@@ -214,6 +200,7 @@ def build10(g):
  for i,(z,Z,h)in enumerate(west):
   x=-429.88+.47*(i%2)
   wall(g,[x,z,-417.93,Z],h,'#978b80' if i%2==0 else '#a49688','#b6b6ad')
+  roofs.ten_west(g,x,z,-417.93,Z,h)
   f=Face(g,x,0,'w');f.panel(z,Z,h)
   if i in [0,3,4]:
    f.glass(z+1.17,min(z+6.15,Z-.8),h-3.24,h-1.36,4,1,'#516471','#7c837e')
@@ -227,6 +214,7 @@ def build10(g):
  for k,(x,z,X,Z,h)in enumerate([(-417.9,284.29,-402.34,297.67,9.71),(-417.9,297.68,-401.16,319.69,10.15),(-417.9,319.71,-404.38,346.27,9.46),(-417.9,346.29,-399.43,356.04,10.34),(-417.9,356.08,-403.19,374.82,7.806),(-414.05,374.85,-405.59,385.05,7.871)]):
   wall(g,[x,z,X,Z],h,'#acaaa1','#a4b0b3',edge=0)
   metal_roof(g,x-.042,z-.035,X+.022,Z+.011,h+.06,'#b4c6cd' if k in (0,1,2) else '#9faeb3',min(1.23,(X-x)*.084))
+  roofs.folded(g,x-.042,z-.035,X+.022,Z+.011,h+.06,min(1.23,(X-x)*.084))
   f=Face(g,X,0,'e')
   for zz in np.arange(z+.342,Z,.902):f.box(zz,h*.5,.042,.036,h-.42,.067,'#909d9e')
   f.line(z,Z,h-.38,.326,EDGE)

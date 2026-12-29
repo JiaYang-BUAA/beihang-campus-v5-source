@@ -54,7 +54,7 @@ def anchor(b):
 data=read('base.json')
 data.update(modelVersion='V5',deliveryEdition='三校区楼名导览')
 # Add each reviewed corridor exactly once; the base survey remains unchanged.
-data.update(modelDate='2026-12-28')
+data.update(modelDate='2026-12-29')
 for key in ['xueyuan','shahe']:
  td=read('td-built-'+key+'.json');info=read('td-'+key+'.json')
  assert td['baseline']==data['campuses'][key]['assets']['lite']['sha256']

@@ -78,6 +78,15 @@ class Course:
    doc['accessors'].append(a);return len(doc['accessors'])-1
   title=name;result=[];counts={}
   def emit_layer(layer,v,f,n,c,uv=None):
+   if feature=='site' and len(f)>1:
+    # Shared rail endpoints can emit the same face twice. Compare only
+    # welded vertex IDs in one finish. Cyclic rotations have the same
+    # winding. Preserve distinct normals, seams, colours and back faces.
+    anchor=f.argmin(axis=1)
+    cycle=np.take_along_axis(f,(anchor[:,None]+np.arange(3))%3,axis=1)
+    keys=np.ascontiguousarray(cycle).view(np.dtype((np.void,3*f.itemsize))).ravel()
+    first=np.unique(keys,return_index=True)[1]
+    if len(first)<len(f):f=f[np.sort(first)]
    pbr=dict(baseColorFactor=[1,1,1,1],roughnessFactor=.72,metallicFactor=.035)
    mat=dict(name=title+' | '+layer,extras={'layer':feature.lower()+'-'+layer},doubleSided=True,pbrMetallicRoughness=pbr)
    if layer=='stone':pbr.update(roughnessFactor=.96,metallicFactor=0)

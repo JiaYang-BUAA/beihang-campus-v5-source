@@ -1,0 +1,160 @@
+{
+  "title": "中央广场、折边和教学四号楼南立面",
+  "campus": "hangzhou",
+  "ids": [
+    "C5",
+    "C7",
+    "HZ-RIPPLES",
+    "ROOF"
+  ],
+  "sources": {
+    "sbp": {
+      "title": "sbp · 杭州国际创新研究院屋面结构和中庭",
+      "note": "中段 159.6 m，宽 168 m，最大跨度 133.2 m。两侧为刚性梁格，结构说明区分拉索和可变宽度铝板。另有航拍、室外地面照片。",
+      "url": "https://www.sbp.de/en/project/hangzhou-international-innovation-institute/",
+      "photos": {
+        "sbp_07": {
+          "file": "sbp_07.jpg",
+          "imageUrl": "https://www.sbp.de/app/uploads/2026/06/DSCF2783_MAX-1920x1440.jpg.pagespeed.ce.GV1Ck9Cgb1.jpg",
+          "size": [
+            1920,
+            1440
+          ],
+          "sha256": "249d4c43e42b45de11637fffaba86c9fec40d266034d2bcbdd88e80232595e50",
+          "observation": "向北望展厅东侧下沉台阶、玻璃栏板和多道弧带。白色座墙朝台阶一侧开口，远处有两株低球形灌木。南侧车道有成对黄边与横向黄框。"
+        },
+        "sbp_08": {
+          "file": "sbp_08.jpg",
+          "imageUrl": "https://www.sbp.de/app/uploads/2026/06/DSCF2931_MAX-1920x1440.jpg.pagespeed.ce.hx4_xSc40c.jpg",
+          "size": [
+            1920,
+            1440
+          ],
+          "sha256": "6d71cd2da7453e25d77a400de64a29323fbcdf33f00cef3531c7eeb86a2ef1f5",
+          "observation": "从中庭向西斜仰看，张索成双进入端部，索端有短粗接头。可对照天光穿过的位置。"
+        },
+        "sbp_09": {
+          "file": "sbp_09.jpg",
+          "imageUrl": "https://www.sbp.de/app/uploads/2026/06/DJI_20250907061112_0050_D_MAX-1920x1438.jpg.pagespeed.ce.CfsDm4wKmi.jpg",
+          "size": [
+            1920,
+            1438
+          ],
+          "sha256": "5bd1b520f4cc6e6eecbace423c8667ea3506e1a038e35b31e97e2d948c81fbed",
+          "observation": "西侧斜航片能辨认圆形树坛中的单株树，以及后方独立的三树水池。"
+        },
+        "sbp_10": {
+          "file": "sbp_10.jpg",
+          "imageUrl": "https://www.sbp.de/app/uploads/2026/06/DJI_20250906072732_0289_D_MAX-1920x1280.jpg.pagespeed.ce.4vcGXjDmwY.jpg",
+          "size": [
+            1920,
+            1280
+          ],
+          "sha256": "daa0057d1b4fa4942e021ae7cede872681a13509958d35e206caedfab1a7d245",
+          "observation": "垂直航片中北在右、东在下。以承索板、采光井和 C5 东侧台阶为基准，区分两处三树水池与两个干铺圆场。"
+        }
+      }
+    },
+    "henn": {
+      "title": "HENN · 杭州国际创新研究院项目与建成实景",
+      "note": "成品屋盖全长 395 m，宽 168 m。用中庭、采光井和侧檐近照复查构件层次。",
+      "url": "https://www.henn.com/en/project/hangzhou-international-innovation-institute",
+      "photos": {
+        "henn_06": {
+          "file": "henn_06.jpg",
+          "imageUrl": "https://www.henn.com/sites/default/files/styles/content__zoomed/public/images/2025-11/1548_img_tf_251013_n27_website.jpg?itok=FED7ftRJ",
+          "size": [
+            1600,
+            1200
+          ],
+          "sha256": "eddf098666da6c85a90e514b930bc4c619489eb465457c925340e5842081d207",
+          "observation": "斜仰视采光井可见横向桁架、上下纵杆、端部承座和亮灰分缝。檐下深色短柱有加宽的柱头。"
+        },
+        "henn_07": {
+          "file": "henn_07.jpg",
+          "imageUrl": "https://www.henn.com/sites/default/files/styles/content__zoomed/public/images/2025-11/1548_img_tf_251013_n25_website.jpg?itok=cGbC9rHl",
+          "size": [
+            1600,
+            1200
+          ],
+          "sha256": "f97a7984b5cd14bc4eb601372f6091c7698a7ccf16794766b48cd7772991094c",
+          "observation": "双索在铝板上方从敞口穿过。前景有黑边镜面水池，后侧是修剪灌木、白色弧墙、草坡和碎石。"
+        },
+        "henn_08": {
+          "file": "henn_08.jpg",
+          "imageUrl": "https://www.henn.com/sites/default/files/styles/content__zoomed/public/images/2025-11/1548_img_tf_251013_n20_website.jpg?itok=EjDSsyqS",
+          "size": [
+            1600,
+            1200
+          ],
+          "sha256": "b5e12fd893633e4cf999f75d8cc0e386d71d03cbb93506f4eba4317cbfa0e45b",
+          "observation": "侧檐底面可分出纵向板缝，横板与边梁交接处有深浅不同的收口。"
+        }
+      }
+    }
+  },
+  "registration": {
+    "image": "sbp_07.jpg",
+    "rect": [
+      713,
+      717,
+      1270,
+      998
+    ],
+    "c7VerticalU": [
+      14,
+      27,
+      41,
+      55,
+      68,
+      82,
+      96,
+      110,
+      124,
+      137,
+      151,
+      165,
+      179,
+      192,
+      206,
+      220,
+      234,
+      247,
+      261,
+      275,
+      289,
+      303,
+      316,
+      330,
+      344,
+      357,
+      371,
+      385,
+      399,
+      413,
+      426,
+      440,
+      454,
+      468,
+      481,
+      495,
+      509,
+      516
+    ],
+    "c7HorizontalV": [
+      22,
+      65,
+      109,
+      153,
+      219
+    ],
+    "method": "竖线的中间 35 条取自 28–166 行亮度的列中值峰。最左一条和末两条紧邻边框，由裁图和 HENN 对侧实景互证。四个纵向层高按照片 66:44:44:43 拟合至既有门厅上方。"
+  },
+  "observations": [
+    "sbp_07、08 两个方向可辨教四南向玻璃、金色端墙、窄横带、局部外推小窗和下方门廊。保留校史馆原有文字。",
+    "sbp_08 与建筑师照片显示 C5 屋面外缘为银色的折面，东北角低。保留原鞍形曲面，细分四面收边。",
+    "用结构方垂直航拍 sbp_10 配合地面视角比对两条横向通道与环路。其中屋面遮挡处衔接位置按原有路轴延伸，坡度和半径为推测，标线为模型示意。",
+    "幕墙取悬挂檩条的格距和顶面曲率，估算反射交点。影像不写入模型纹理。"
+  ],
+  "limits": "场地坐标与楼层标高沿用站点。临时布置、看不清的标语和车道文字没有补绘。"
+}

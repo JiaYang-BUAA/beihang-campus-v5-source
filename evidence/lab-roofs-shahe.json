@@ -1,0 +1,93 @@
+{
+  "title": "沙河西南 8、9、10 号实验楼外部屋面复核",
+  "campus": "shahe",
+  "ids": [
+    "JK214",
+    "JK215",
+    "JK216"
+  ],
+  "sources": {
+    "overhead": {
+      "title": "Esri World Imagery · 西南实验楼屋面",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.25994237%2C40.14728441%2C116.26380886%2C40.15023985&bboxSR=4326&imageSR=3857&size=1097%2C1097&format=jpg&f=image",
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.25994237%2C40.14728441%2C116.26380886%2C40.15023985&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "capture": "2026-01-12",
+      "sha256": "9c207f237dcb268dccb23988a27f9c9249dbd82b53b04dc1727a2f25f72d1f10"
+    },
+    "oblique": {
+      "title": "北航总务部 · 西区工程航拍",
+      "url": "https://zwb.buaa.edu.cn/info/1398/4253.htm",
+      "sha256": "f6000b302d6a3871d6920c89983d33363ca12093d392c3faf25e21af56ea2faf"
+    }
+  },
+  "survey": {
+    "main": {
+      "slitsX": [
+        136.5,
+        158.5,
+        181,
+        203.5,
+        225.5,
+        247.5,
+        269.5,
+        292
+      ],
+      "edgesX": [
+        122,
+        321
+      ],
+      "centresX": [
+        149.5,
+        194,
+        238.75,
+        282
+      ],
+      "edgesY": [
+        623,
+        730
+      ],
+      "centresY": [
+        635,
+        696.5
+      ],
+      "modelZ": [
+        365.55,
+        375.516
+      ],
+      "opening": [
+        2.83,
+        3.897
+      ]
+    },
+    "east": {
+      "edgesX": [
+        375,
+        503
+      ],
+      "centresX": [
+        417.5,
+        462
+      ],
+      "centresY": [
+        454,
+        500.75,
+        546
+      ],
+      "modelZ": [
+        335.24,
+        343.11,
+        350.98
+      ],
+      "opening": [
+        2.63,
+        3.87
+      ]
+    }
+  },
+  "measurement": "校正局部图 612×846，左上为原点。截取高跨 x=126..319、y=621..720 和北伸低翼 x=377..499、y=431..573。按灰度低于 164 的连通分量估读，分别有 8 与 6 个约 15–17 px 宽的深色矩形。按各自两侧女儿墙投影映射横坐标，纵向沿用高低跨原有朝向与组距，深色矩形在整片天窗中偏北。两排之间取 663..674 行的列均值，小于 160 的连续区间共有八条。保留天窗总数，短边分格仅按照片估计。",
+  "limits": [
+    "8 号楼采用影像中两列各五条的节奏，第二、三、五组旁另有较深的圆形轮廓。采光带的剖面和圆形顶盖仅按轮廓推定。",
+    "10 号楼只对可辨的分段平顶与浅青色轻屋面加收边，非测绘尺寸。",
+    "未将改造公告当成竣工照。未根据遮挡猜测各楼的用途或通行状态。"
+  ]
+}

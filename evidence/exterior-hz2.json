@@ -1,0 +1,48 @@
+{
+  "campus": "hangzhou",
+  "subject": "南区田径场西看台与临河步道",
+  "sources": {
+    "article": {
+      "title": "北航国新院 · 体育馆首次启用与室外场地",
+      "url": "https://h3i.buaa.edu.cn/info/1253/1509.htm",
+      "date": "2023-07-15",
+      "sameArticle": "https://zfai.buaa.edu.cn/info/1253/2465.htm"
+    },
+    "air": {
+      "title": "北航国新院 · 西南角斜航拍",
+      "url": "https://h3i.buaa.edu.cn/__local/B/2B/E0/7CF18E140D1FC588CCCC032E7E7_D4659B76_825FCF.jpg",
+      "date": "2023-07-15",
+      "captureSHA256": "de4f0bb66a3a6d5a07e6fb73c71fc4b218e29c17e6cbee9c3beecdb787495a16"
+    },
+    "field": {
+      "title": "北航国新院 · 田径场看台正面",
+      "url": "https://h3i.buaa.edu.cn/__local/0/FF/93/8182DAAB2CBB65CB2B114F20AD3_7CE0E922_417EC6.jpg",
+      "date": "2023-07-15",
+      "captureSHA256": "b8e471139b74c5d8929ee9a0fc84b42973b9c2cf09c94964dee633089ebb31d2"
+    },
+    "panorama": {
+      "title": "北航招生网 · 南区运动场正面全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "date": "全景未标拍摄日",
+      "captureSHA256": "a993b6971c4eee933681a5ce7e5facef49ea4989c36b9563db61d00e58867bbf",
+      "menu": "杭州国际校园 / 体育组团南区 / 南区-运动场"
+    },
+    "survey": {
+      "title": "Esri World Imagery · 杭州国际校园卫星俯视",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.9648060%2C30.3571586%2C119.9796940%2C30.3700414&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "影像范围对应 2025-02-24 和 2025-03-22 两景",
+      "captureSHA256": "becfd13fbd916fa7bfe942e54b66cb283d31313d6ec0e92b419b225e4a2a194d"
+    }
+  },
+  "confirmed": [
+    "校方 2023 年启用报道说明室外看台用膜结构，约可容纳 1700 人。报道中的西南航拍和看台正面照属于同一组材料。",
+    "航拍中看台前缘较直、背面沿河外弯、两端收圆。南区运动场正面全景和看台地面照均可见前檐起拱，中间高于两端，前缘有连续桁架和交替斜杆。",
+    "沿西南航拍的上部连杆可辨八个桅杆，正面全景按七块前排座席分界复核也得到八处。此处修正旧版九处支点的判读。室内和被膜面遮住的节点没有测量资料。",
+    "西看台前可见连续红色缓冲带。航拍中四角有四根体育灯塔，后侧步道与水岸相邻，中央有浅色柱列。旧版本同一场地还叠加了一套早期高杆与一条带虚线的灰色路面。"
+  ],
+  "estimated": [
+    "沿用原分区座席、双窗小室、场地中心与东侧灯塔。西侧两座灯塔避开屋盖收圆部分，按照片移到两端的草坡外。桅杆高差、曲率、桁架格数和灯具尺寸由外景估算，不能用作结构图。",
+    "侧后照片有限，柱廊暗面、窗格、局部岸线和缓冲带宽度为近似。水面仅向东补入看台附近，西侧原边线保持不变。现有场地标线保留，不作实测计距依据。"
+  ],
+  "method": "照片按正立面、斜航拍、卫星俯视交叉对照。仅公开图像及截图散列入档，模型中未嵌入参考图。"
+}

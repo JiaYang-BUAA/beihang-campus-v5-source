@@ -1,0 +1,102 @@
+// Optional. Compare two trusted local, inspect-enabled offline editions.
+// The previous edition is a user-supplied path. No web requests or uploads.
+import fs from 'node:fs';
+import {createRequire} from 'node:module';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {fileURLToPath, pathToFileURL} from 'node:url';
+import {createHash} from 'node:crypto';
+
+const root=fileURLToPath(new URL('../',import.meta.url));
+const file=p=>path.join(root,p);
+const text=p=>fs.readFileSync(file(p),'utf8').replace(/^\uFEFF/,'');
+const read=p=>JSON.parse(text(p));
+const sha=b=>createHash('sha256').update(b).digest('hex');
+const from=process.argv[2];
+if (!from||!fs.existsSync(from)||path.extname(from).toLowerCase()!=='.html') {
+  throw new Error('Run after the full build. Pass the previous offline .html file as the only argument.');
+}
+const base=path.resolve(from),current=file('北航三校区导览-V5楼名导航版.html');
+const previousSha=sha(fs.readFileSync(base)),currentSha=sha(fs.readFileSync(current));
+assert.notEqual(previousSha,currentSha,'The two HTML files must be different.');
+const {chromium}=createRequire(import.meta.url)('playwright');
+const plan={
+  xueyuan:['extxy-music','mainroof-roofs','mainroof-court','eastmain-b','eastmain-cycles','extxy2-court13','extxy2-pass13','extxy2-court15','extxy-ruxin','extxy-clinic'],
+  shahe:['waterfront-south','waterfront-portal','workshop-south','workshop-east','workshop-west','extsh-four-lawn','extsh-three-link','extsh2-flag','extsh2-canopy'],
+  hangzhou:['exthz2-arch','exthz-r2-court','exthz-r1-front','exthz-r2-middle','exthz-r3-middle','courtglass-c7','courtglass-fold','courtglass-edge','exthz3-north']
+};
+const pref=/^refine-obs-(extxy2?|extsh2?|exthz[23]?|mainroof|eastmain|waterfront|workshop|courtglass)-/;
+const cam=read('src/assets/campuses.json').campuses;
+const report={previousSha,currentSha,width:1440,height:900,campuses:{}};
+const browser=await chromium.launch({channel:'chrome',headless:true,args:[
+  '--disable-sync','--disable-background-networking','--mute-audio','--no-first-run',
+  '--num-raster-threads=1','--enable-unsafe-swiftshader'
+]});
+const ctx={viewport:{width:report.width,height:report.height},offline:true,reducedMotion:'reduce'};
+async function render(f,campus,entries) {
+  const p=await browser.newPage(ctx),errors=[];
+  p.setDefaultTimeout(150000);
+  p.on('pageerror',e=>errors.push(e.message));
+  p.on('request',r=>{if(/^https?:/i.test(r.url()))errors.push(r.url())});
+  const out=[];
+  try {
+    await p.goto(pathToFileURL(f).href+'?inspect=1#'+campus,{waitUntil:'domcontentloaded'});
+    await p.waitForFunction(c=>window.campusViewer?.loaded&&window.campusViewer.selected===c&&window.poseReady?.(),campus);
+    await p.addStyleTag({content:'html,body,.app,#viewer,#canvas-host{position:absolute!important;inset:0!important;width:100vw!important;height:100vh!important;padding:0!important;margin:0!important;max-height:none!important;overflow:hidden!important}.app>*:not(#viewer),#viewer>*:not(#canvas-host){display:none!important}'});
+    await p.evaluate(()=>new Promise(ok=>requestAnimationFrame(()=>requestAnimationFrame(ok))));
+    for (const v of entries) {
+      const frame=await p.evaluate(({campus,v})=>{
+        if(campus==='shahe')window.inspectSeason(!!v.dry,!!v.spray);
+        window.inspectPose(v.target,v.eye,v.fov||43);
+        const gl=document.querySelector('#canvas-host canvas'),copy=document.createElement('canvas');
+        copy.width=gl.width;copy.height=gl.height;
+        copy.getContext('2d').drawImage(gl,0,0);
+        const mini=document.createElement('canvas');mini.width=248;mini.height=155;
+        const small=mini.getContext('2d');small.imageSmoothingQuality='high';small.drawImage(gl,0,0,248,155);
+        return {actual:window.getPose(),width:gl.width,height:gl.height,src:copy.toDataURL('image/webp',.87),thumb:mini.toDataURL('image/webp',.78)};
+      },{campus,v});
+      assert.equal(frame.width,report.width);
+      assert.equal(frame.height,report.height);
+      assert.match(frame.src,/^data:image\/webp;base64,/);
+      assert(frame.src.length>1200);
+      out.push(frame);
+    }
+    assert.deepEqual(errors,[]);
+  } finally {await p.close()}
+  return out;
+}
+const data={};
+try {
+  for(const [campus,first] of Object.entries(plan)) {
+    const order=new Map(first.map((code,i)=>['refine-obs-'+code,i]));
+    const entries=read('evidence/site-built-'+campus+'.json').entries.filter(e=>pref.test(e.code));
+    entries.sort((a,b)=>(order.get(a.code)??1000)-(order.get(b.code)??1000));
+    assert.equal(new Set(entries.map(e=>e.code)).size,entries.length);
+    assert(Array.from(order.keys()).every(code=>entries.some(v=>v.code===code)));
+    const before=await render(base,campus,entries),after=await render(current,campus,entries);
+    const audit=report.campuses[campus]=[];
+    data[campus]=entries.map((v,i)=>{
+      const a=before[i],b=after[i];
+      const diff=Math.max(...a.actual.flat().map((x,j)=>Math.abs(x-b.actual.flat()[j])));
+      assert(diff<1e-6,v.code);
+      assert.notEqual(a.src,b.src,v.code);
+      assert.match(v.url,/^https:\/\//);
+      const building=cam[campus].items.find(e=>e.id===v.id);
+      assert(building?.near?.some(([title,,,extra])=>extra?.code===v.code&&title===v.title),v.code);
+      audit.push({id:v.id,code:v.code,fov:v.fov||43,pose:a.actual,maxDelta:diff,
+                  before:sha(a.src),after:sha(b.src)});
+      const name=({L108:'如心楼',L208:'校区服务中心'})[v.id]||building.name.split('（')[0].split(' · ')[0];
+      const {id,code,title,description,url,sourceTitle}=v;
+      return {campus,id,code,name,title,description,url,sourceTitle,thumb:b.thumb,before:a.src,after:b.src};
+    });
+    console.log(campus,entries.length,'aligned pairs');
+  }
+} finally {await browser.close()}
+const page=text('tools/comparison.html')
+  .replace('__ICON__',fs.readFileSync(file('src/assets/favicon.svg')).toString('base64'))
+  .replace('__TWIN_DATA__',()=>JSON.stringify(data).replace(/</g,'\\u003c'));
+const dest=file('北航三校区导览-V5外景前后对照.html');
+fs.writeFileSync(dest,page);
+fs.mkdirSync(file('qa'),{recursive:true});
+fs.writeFileSync(file('qa/compare-poses.json'),JSON.stringify({...report,pageSha:sha(page)},null,2)+'\n');
+console.log(dest,Buffer.byteLength(page));

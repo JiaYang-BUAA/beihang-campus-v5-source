@@ -7,7 +7,7 @@
 | 修改前端、尝试导览 | 当前网页源码和已打包的场景快照 | `npm run build` | `dist/` |
 | 修改模型、资料或入口 | 三个底模、标注、建模脚本、字体 | `python -X utf8 tools/rebuild.py` | `site-rebuild/` 和离线 ZIP |
 
-两条路径都从 [rebuild.py](../tools/rebuild.py) 进入。前端路径使用 [snapshot](../snapshot) 的模型和楼栋信息。完整重建不读取这份快照。修改了模型后，请预览 `site-rebuild/` 里的结果。前端路径始终保留发布时的场景。
+两条路径都从 [rebuild.py](../tools/rebuild.py) 进入。前端路径使用 [snapshot](../snapshot) 的模型和楼栋信息。完整重建不读取这份快照。修改了模型后，请预览 `site-rebuild/` 里的结果。前端路径保留 12 月 29 日的室外场景快照。[本轮资料与导出方法](exterior.md)另列。
 
 ## 完整重建
 
@@ -27,7 +27,7 @@ npm ci --ignore-scripts
 
 **字体**　原版标牌取自 Noto Sans SC Bold，部分题字取自华文行楷。脚本默认从 Windows 字体目录读取，仓库不含字体文件。其他路径可通过环境变量指定，例如在运行脚本前设置 `$env:CAMPUS_FONT` 和 `$env:CAMPUS_MOTTO_FONT`，值为你有权使用且覆盖所需汉字的字体文件绝对路径。字体变化会影响轮廓和三角面，可能需要调整几何检查。只调试网页时，运行前端构建即可。
 
-**核对原版**　`--verify` 适用于未修改的源码。脚本按 [expected.json](../expected.json) 核对参考字体、12 个生成文件、10 个网站文件和离线包内的 3 个条目。参考值来自 [c50b1c7](https://github.com/JiaYang-BUAA/beihang-campus-v5/commit/c50b1c782acfa8896ac8080a7952bf3c5f182a2f)。系统、压缩库或字体版本变化都可能影响摘要。自行修改后去掉 `--verify`，几何、可达性和无损解码检查仍会运行。不要禁用 Python 断言。
+**核对室外精修版**　`--verify` 适用于未修改的源码。脚本按 [expected.json](../expected.json) 核对参考字体、12 个生成文件、10 个网站文件和离线包内的 3 个条目。这些摘要来自本地室外精修版，`parentRelease` 保留原线上版本号。系统、压缩库或字体版本变化都可能影响摘要。自行修改后去掉 `--verify`，几何、可达性和无损解码检查仍会运行。不要禁用 Python 断言。
 
 ## 以沙河 8 号实验楼为例
 

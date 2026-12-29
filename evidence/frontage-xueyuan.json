@@ -1,0 +1,34 @@
+{
+  "title": "新主楼东面 A、B、C 楼门与沿楼道路核对",
+  "id": "JK112",
+  "sources": {
+    "zwb": {
+      "title": "北航总务部 · 新主楼工程图集",
+      "url": "https://zwb.buaa.edu.cn/info/1167/2245.htm",
+      "detail": "https://zwb.buaa.edu.cn/__local/E/3C/93/1A18A71DC266271F0FEE6A1F4C9_F22B5C1A_308FF.jpg",
+      "observation": "东北角仰视。门上四组深色百叶，两端各见石柱。入口北侧黄黑阻车桩，绿篱外自行车和分叉双头灯。"
+    },
+    "school": {
+      "title": "北航 · 三座主楼图集",
+      "url": "https://www.thepaper.cn/newsDetail_forward_2540993",
+      "detail": "https://image.thepaper.cn/www/image/11/418/516.jpg",
+      "observation": "东立面正照显示百叶在三组大门上方重复。对照 B 座前分段台阶、短绿篱、窄车道、转弯标线和树带。"
+    },
+    "lane": {
+      "title": "OpenStreetMap · 新主楼东、南侧沿楼服务路",
+      "url": "https://www.openstreetmap.org/way/103562838",
+      "observation": "2025-06-02 修订记录含沥青路面属性。东段与照片和 2026 年俯视图中部分可见路面相符。© OpenStreetMap contributors，ODbL。"
+    },
+    "spur": {
+      "title": "OpenStreetMap · 学院路一侧支路",
+      "url": "https://www.openstreetmap.org/way/103562834",
+      "observation": "2019-10-28 修订记录。与早年照片相合，近年影像可辨绿带中横向铺地，但现状可能改变。避开外部机动车道，图示止于人行道。© OpenStreetMap contributors，ODbL。"
+    },
+    "aerial": {
+      "title": "Esri World Imagery · 学院路局部",
+      "url": "https://livingatlas.arcgis.com/wayback/#mapCenter=116.3469%2C39.97889%2C19",
+      "observation": "核对现有绿带、树列和横向铺地。与北航图集的年份不同，不照搬临时建筑与旧出入设施。"
+    }
+  },
+  "limits": "以 V5 模型内坐标贴合旧门廊和现状道路。百叶片数、绿篱分段、灯高、车辆、阻车桩位置为估计。未采用机动车开放状态、出行路线或定位功能。"
+}

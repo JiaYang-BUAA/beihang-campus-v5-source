@@ -10,6 +10,13 @@ DEFAULT={'L101':'看北门','L102':'看北门','L103':'看南门','L104':'看南
          'C5':'看前庭','C7':'看入口','C9':'看前庭'}
 SINGLE={
  'L106':('看北门','refine-xy-office-north'),
+ 'L108':('看门楣','refine-obs-extxy-ruxin-sign'),
+ 'PT102':('看三拱','refine-obs-extxy-music'),
+ 'PT108':('看南门','refine-obs-extxy-clinic-entry'),
+ 'L208':('看南面','refine-obs-extsh2-flag'),
+ 'SH-AXIS':('看喷泉','refine-obs-waterfront-south'),
+ 'HZ-STAND':('看膜篷','refine-obs-exthz2-arch'),
+ 'HZ-N-COURTS':('看球场','refine-obs-exthz3-north'),
  'G101':('看门厅','xy3inst'),'G103':('看门廊','refine-obs-north-west'),
  'JK109':('看南门','refine-obs-cottages-wood'),'JK110':('看南面','refine-obs-cottages-entry'),
  'G110':('看南门','refine-xy-irc-south'),
@@ -55,8 +62,8 @@ GROUPS={
  'HZ-CN-S':[('看连廊', 'refine-obs-forum-north-court'), ('看转梯', 'refine-obs-forum-landing')],
  'HZ-CS-N':[('看中厅', 'refine-obs-forum-south-court')],
  'HZ-NG':[('看小院', 'refine-obs-northyard-court'), ('看雨篷', 'refine-obs-northyard-east')],
- 'SS113':[('看平台', 'terrace'), ('看柱廊', 'arcade')],
- 'SS115':[('看平台', 'terrace'), ('看柱廊', 'arcade')],
+ 'SS113':[('看平台', 'terrace'), ('看柱廊', 'arcade'), ('看门洞','refine-obs-extxy2-court13')],
+ 'SS115':[('看平台', 'terrace'), ('看柱廊', 'arcade'), ('东侧门','refine-obs-extxy2-east15')],
  'SS205':[('第一院', 'first'), ('看连廊', 'arcade')],
  'SS206':[('第一院', 'first'), ('看连廊', 'arcade')],
  'SS207':[('第二院', 'second'), ('看连廊', 'arcade')],
@@ -82,7 +89,14 @@ GROUPS={
  'PT106':[('看南门','refine-nine-door'),('看西门','refine-nine-west'),('看东端','refine-nine-east')],
  'JK217':[('看西门','libdoor'),('看南门','refine-sh-library-south')],
  'C1':[('南侧门廊','refine-hz-conference'),('行政大厅','refine-hz-administration'),('看雨篷','refine-obs-studyhall-admin')],
- 'C5':[('看东门','c5east')]
+ 'C5':[('看东门','c5east')],
+ 'ST201':[('南门雨棚','refine-obs-extsh2-canopy'),('看连桥','refine-obs-extsh2-link')],
+ 'R1':[('东南角','refine-obs-exthz-r1-front'),('红色入口','refine-obs-exthz-r1-middle'),
+       ('北端入口','refine-obs-exthz-r1-outer')],
+ 'R2':[('东北角','refine-obs-exthz-r2-front'),('中段入口','refine-obs-exthz-r2-middle'),
+       ('东南角','refine-obs-exthz-r2-outer'),('看院口','refine-obs-exthz-r2-court')],
+ 'R3':[('西北角','refine-obs-exthz-r3-front'),('黄色入口','refine-obs-exthz-r3-middle'),
+       ('西南角','refine-obs-exthz-r3-outer')]
 }
 def options(n):
  bid=n['id'];block=n.get('short','')

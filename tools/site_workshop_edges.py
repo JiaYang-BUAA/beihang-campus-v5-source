@@ -7,17 +7,7 @@ def build(s):
  if s.key!='shahe':return []
  g=s.static
  g.begin('JK215 | threshold and divided rooflights')
- # White framing around dark bands under the skylights. The sill is a
- # shallow projection. The existing two visual arrays remain untouched.
- for row,x0,z0,n,sx,sz,dx,dz,h in [
-   ('main',-374.92,365.55,4,9.61,9.966,2.9,3.66,15.828),
-   ('east',-330.76,335.24,2,7.42,7.87,2.73,3.89,10.87)]:
-  for i in range(n):
-   for j in range(2 if row=='main' else 3):
-    x=x0+sx*i;z=z0+sz*j
-    for sign in (-1,1):
-     g.box(x+sign*(dx*.5+.073),h+.143,z,.105,.233,dz+.276,'#d6d4c5')
-     g.box(x,h+.147,z+sign*(dz*.5+.071),dx+.192,.243,.104,'#d2cfc1')
+ # The skylights and their flashing now come from one roof layout.
  # A thin return and drain around the large door, plus the seams that run
  # down the tall brown walls. The uninterrupted infill is visible in p2.
  f=Panel(g,-379.14,0,'w')

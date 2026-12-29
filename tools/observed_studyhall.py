@@ -319,7 +319,7 @@ def _teaching(g):
                 if i in C4_OPEN:col = '#78909c'
             else:
                 col = ('#496574','#546f7b','#577584','#4f6978')[(i//5+j)%4]
-            f.pane(u,(y+Y)/2,.286,w,h,col)
+            f.pane(u,(y+Y)/2,.286,w,h,'courtglass:'+col)
             if i in C4_OPEN:
                 # Paired short horizontal lights interrupt the pale bays.
                 # Their open angle is not measurable in the frontal photo.

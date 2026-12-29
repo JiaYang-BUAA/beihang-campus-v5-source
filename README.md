@@ -1,30 +1,32 @@
-# 北航三校区导览 · V5
+# 北航三校区导览 · V5 室外精修
 
-[打开三维校园](https://jiayang-buaa.github.io/beihang-campus-v5/) · [轻量平面图](https://jiayang-buaa.github.io/beihang-campus-v5/map.html) · [建模与复现](docs/modeling.md) · [资料和许可](NOTICE.md)
+[本轮模型与实景依据](docs/exterior.md) · [建模与复现](docs/modeling.md) · [资料和许可](NOTICE.md)
 
-从学院路新主楼的 F 座西门，到沙河国实楼和杭州国际校园的大屋盖。这个非官方项目用 Three.js 在浏览器里展示三个校区，支持按楼名、简称和分座查找地点，在三维场景和平面图之间切换，也可以分享特定的近景机位。
+这里是 2026 年 12 月 29 日的本地版本。可以用 Three.js 在学院路、沙河、杭州国际校园之间切换，搜索楼名、简称和分座，查看建筑外观，或在附近景观与轻量平面图之间切换。所有场景采用同一版最新几何。
 
-[![学院路校区。左侧是新主楼，前方是老主楼和东门](docs/overview.jpg)](https://jiayang-buaa.github.io/beihang-campus-v5/)
+![三个校区的同机位模型对照](docs/exterior-compare.jpg)
 
-| 校区 | 楼名与地标标签 | 近景链接 | 试一试 |
+| 校区 | 楼名与地标标签 | 近景链接 | 本地运行后试一试 |
 | --- | ---: | ---: | --- |
-| 学院路 | 304 | 242 | [新主楼 F 座西门](https://jiayang-buaa.github.io/beihang-campus-v5/#xueyuan/JK112?view=refine-obs-halls-f) |
-| 沙河 | 102 | 234 | [国实楼北门](https://jiayang-buaa.github.io/beihang-campus-v5/#shahe/JK201-E?view=refine-obs-guoshi-north-door) |
-| 杭州 | 64 | 133 | [中央大屋盖天窗](https://jiayang-buaa.github.io/beihang-campus-v5/#hangzhou/ROOF?view=refine-obs-hz-well) |
+| 学院路 | 304 | 269 | [新主楼 B 座采光井](http://127.0.0.1:8000/#xueyuan/JK112?view=refine-obs-mainroof-court) |
+| 沙河 | 102 | 260 | [南池喷泉与国实楼](http://127.0.0.1:8000/#shahe/SH-AXIS?view=refine-obs-waterfront-south) |
+| 杭州 | 64 | 159 | [科研二号楼院口](http://127.0.0.1:8000/#hangzhou/R2?view=refine-obs-exthz-r2-court) |
 
 ## 本地运行
 
 需要 Node.js 与 npm、Python 3.10 或更高版本。前端构建只用 Python 标准库和 esbuild，三维页面需要支持 WebGL 2 的浏览器。仓库自带三个校区的模型快照，不用安装建模依赖或字体。
 
+解压本次源码，进入包含 `package.json` 的目录。
+
 ~~~sh
-git clone https://github.com/JiaYang-BUAA/beihang-campus-v5-source.git
-cd beihang-campus-v5-source
 npm ci --ignore-scripts
 npm run build
 npm run serve
 ~~~
 
 打开 [本机导览](http://127.0.0.1:8000/)，点「楼名」搜索「新主F」，选中后点「看西门」。打开 [本机平面图](http://127.0.0.1:8000/map.html) 可以直接查楼。按 Ctrl+C 停止服务。
+
+若只需要三个独立的 GLB，在项目根目录运行 `node tools/export-glb.mjs`。脚本从 `snapshot/` 解码到 `build/glb/`，逐个校验文件摘要。它只需要 Node.js，模型的特殊材质和实例要求见[室外精修说明](docs/exterior.md)。
 
 如果系统用 `python3` 启动 Python，在安装 npm 依赖后分别执行 `python3 -X utf8 tools/rebuild.py --web` 和 `python3 -m http.server 8000 --bind 127.0.0.1 --directory dist`。
 
@@ -42,7 +44,7 @@ npm run serve
 
 ## 版本与复核
 
-本仓库对应[线上发布版本 c50b1c7](https://github.com/JiaYang-BUAA/beihang-campus-v5/commit/c50b1c782acfa8896ac8080a7952bf3c5f182a2f)。在空白工作目录克隆后运行 `npm run verify`，可对照 [expected.json](expected.json) 检查 10 个网站文件。修改后应使用普通构建命令，避免用原版文件摘要来验收新内容。
+本地版本基于[原发布版 c50b1c7](https://github.com/JiaYang-BUAA/beihang-campus-v5/commit/c50b1c782acfa8896ac8080a7952bf3c5f182a2f)和[开源工程 ec45e0a](https://github.com/JiaYang-BUAA/beihang-campus-v5-source/commit/ec45e0a9068daa0add0db3c6d9c31627c7cfe1f2)。[公共导览](https://jiayang-buaa.github.io/beihang-campus-v5/)由独立仓库发布，近景和模型可能不同。在刚解压的本地版本中运行 `npm run verify`，可对照 [expected.json](expected.json) 检查 10 个网站文件。自行改动后请使用普通构建命令。
 
 如发现位置或外观有误，欢迎在 [Issues](https://github.com/JiaYang-BUAA/beihang-campus-v5-source/issues) 留下校区、楼名、视角链接和可公开的参考出处。请勿上传含个人隐私的照片。
 

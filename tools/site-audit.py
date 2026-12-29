@@ -119,6 +119,11 @@ def validate(campus):
    assert np.isfinite(pos).all() and abc.max()<len(pos)
    if i<len(old['nodes']):continue
    new+=n*len(abc)
+   # Blender validates each polygon once irrespective of the winding.
+   # A repeated face on the very same three vertex IDs would disappear.
+   ids=np.sort(abc,axis=1)
+   keys=np.ascontiguousarray(ids).view(np.dtype((np.void,3*ids.itemsize))).ravel()
+   assert len(np.unique(keys))==len(abc),(campus,i,p['material'],'duplicate triangle')
    for k,j in p['attributes'].items():
     u=array(d,b,j);assert len(u)==len(pos) and np.isfinite(u).all()
     if k=='NORMAL':assert np.allclose(np.linalg.norm(u,axis=1),1,atol=2e-4)
