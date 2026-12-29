@@ -1,0 +1,207 @@
+{
+  "campus": "shahe",
+  "title": "教学楼组团的遮阳框、局部砖墙与北院钢梯",
+  "convention": "校图向右为 x 轴正向，向下为 z 轴正向。几何单位沿用模型，数值来自照片拟合和现有模型，未作现场测量。照片只用于观察，未分发照片和提取贴图。",
+  "sources": {
+    "early": {
+      "code": "ART.JUG",
+      "title": "北航沙河校区旧站 · 坐像与北侧楼群",
+      "url": "https://web.archive.org/web/20170527103927im_/http://shxq.buaa.edu.cn/images/content/2013-06/20130606160549401802.jpg",
+      "date": "2017-05-27 存档",
+      "size": [
+        720,
+        479
+      ],
+      "sha256": "9f6d7392d039e653ee9a9f4d1c1d994618425ce38ef35713f2839d22e91d52af",
+      "note": "从坐像后方可见一组九格遮阳架，两侧另有独立竖窗。照片右侧的白色收边与最后一列窄窗均可辨。"
+    },
+    "reader": {
+      "code": "SH26.COURT",
+      "title": "北航官方澎湃号 · 《憧憬》背后的连廊与角厅",
+      "url": "https://image.thepaper.cn/www/image/11/254/384.jpg",
+      "source": "https://m.thepaper.cn/newsDetail_forward_2522543",
+      "date": "2018-10-12",
+      "size": [
+        1080,
+        720
+      ],
+      "sha256": "d4b9fa831a9112740eb3f44d80862567da7b65b104272288e22b07e7a71a345b",
+      "note": "左侧墙体转角为浅色石材、分段灰砖和蓝玻璃。廊端四道浅色横板与灰砖侧壁的颜色、接缝方向不同，院墙在底层上方连续。"
+    },
+    "shade": {
+      "title": "北航官方澎湃号 · 五号教学楼外墙近照",
+      "url": "https://imagepphcloud.thepaper.cn/pph/image/69/212/214.jpg",
+      "source": "https://m.thepaper.cn/newsDetail_forward_7564307",
+      "date": "2020-05-26",
+      "size": [
+        1080,
+        720
+      ],
+      "sha256": "c9c67f0135dd494a374615b118cbebfee5fb42f729291309e99e1ae2565349b5",
+      "note": "浅色水平与竖向遮阳片组成外挑框格。窗面在灰褐色砖墙后，窗下和过梁位置有竖砌砖，窗上部有横梃。两端为无外框的竖窗。"
+    },
+    "night": {
+      "code": "ART.N14P",
+      "title": "北航新闻网 · 2014 届摄影展中的教学楼连廊",
+      "url": "https://news.buaa.edu.cn/__local/B/08/94/322107DE9D77243CAA520BD407B_87E60E7E_2327E.jpg?e=.jpg",
+      "source": "https://news.buaa.edu.cn/info/1007/34754.htm",
+      "date": "2014 年图集",
+      "size": [
+        570,
+        380
+      ],
+      "sha256": "21c5dcbc7c301207b16a2cd3d76229f25cc21602a407acfab8376b3c4200f6e0",
+      "note": "正面夜景可见四道水平楼板、中间两根通柱、深色折返梯和两边玻璃。按现有外廊、近景双窗和通柱间距判断为北院，不把夜景亮度当作白天的材质色。"
+    },
+    "north": {
+      "title": "北航官方澎湃号 · 沙河教学三号楼北面夜景",
+      "url": "https://image.thepaper.cn/www/image/11/254/367.jpg",
+      "source": "https://m.thepaper.cn/newsDetail_forward_2522543",
+      "date": "2018-10-12",
+      "size": [
+        1080,
+        720
+      ],
+      "sha256": "24acc0f787151954f5cf79fb9456040d07d4d9ffa65beaf7775805f657149745",
+      "note": "北侧三处成对宽窗面向路口，后退的楼段有三列窄窗。宽窗的下段横档和中间较高的玻璃分隔可辨。白天的色泽不由夜景取样。"
+    }
+  },
+  "work": [
+    {
+      "id": "JK203",
+      "sources": [
+        "early",
+        "reader"
+      ],
+      "observed": "二号楼北面的九列四行遮阳框，东端三列无框窗，西端另有单列竖窗。",
+      "calibration": {
+        "image": "early",
+        "outerGridTopLeftTopRightBottomRightBottomLeft": [
+          [
+            462,
+            155
+          ],
+          [
+            646,
+            144
+          ],
+          [
+            658,
+            282
+          ],
+          [
+            467,
+            290
+          ]
+        ],
+        "existingGridX": [
+          38.26,
+          62.65
+        ],
+        "newGridX": [
+          42.531,
+          64.941
+        ],
+        "westWindowX": 38.627,
+        "eastWindowX": [
+          66.073,
+          67.924,
+          69.956
+        ]
+      },
+      "estimated": "将照片遮阳框四角拉正，按现有西墙和临空廊之间的净长归一。外框挑深、玻璃色泽、首层玻璃分格及西端余宽属于模型估值。"
+    },
+    {
+      "id": "JK206",
+      "sources": [
+        "shade"
+      ],
+      "observed": "格内各有一樘深色窗。横梃分出上亮子，中竖梃与两侧外框不同，窗洞上下有竖砌砖。",
+      "calibration": {
+        "screenX": [
+          121.18,
+          145.57
+        ],
+        "z": 296.97,
+        "cells": [
+          9,
+          4
+        ],
+        "openingWidth": 1.374,
+        "pitch": 2.71
+      },
+      "estimated": "照片未直接标注朝向。沿用模型南立面和首层玻璃位置，估计不同窗洞和遮阳片的进深。靠近西端的附加窗沿用旧模型，不据此推算室内分隔。"
+    },
+    {
+      "id": "JK204",
+      "sources": [
+        "early",
+        "reader"
+      ],
+      "observed": "角厅向北、向西分别有玻璃格，角厅一侧是灰砖实墙和石材收边，另一侧为开敞连廊。二、三号教学楼间的临空走廊外侧可辨竖窗和横向砖缝。",
+      "estimated": "外廊上部保留原有的四排窄窗及每排二十个洞口，首个洞口稍向南移以避开原有柱墙。角厅下构件、横板宽度和门廊灯具尺寸按画面估计。"
+    },
+    {
+      "id": "JK204",
+      "sources": [
+        "north"
+      ],
+      "observed": "三组宽窗各为双列四排，中部有砖墩，两组过渡墙各有三列窄窗。",
+      "calibration": {
+        "projectingBaysXZ": [
+          [
+            80.08,
+            94.64,
+            129.97
+          ],
+          [
+            106.93,
+            121.79,
+            130.46
+          ],
+          [
+            133.89,
+            148.57,
+            130.91
+          ]
+        ],
+        "returnsXZ": [
+          [
+            97.65,
+            103.71,
+            137.87
+          ],
+          [
+            125.22,
+            131.28,
+            137.87
+          ]
+        ],
+        "oldRoofY": 21.46,
+        "oldCourseY": 21.656,
+        "newCapY": 21.447
+      },
+      "estimated": "窗带内部的六分竖梃及首层窗沿用模型，窗洞进深和金属收边尺度估计。移除原来伸出过渡墙屋面的竖向砖缝，并修整砖窗台和层间墙面重叠的 83 毫米区域。"
+    },
+    {
+      "id": "JK205",
+      "sources": [
+        "night"
+      ],
+      "observed": "四号楼西侧望向北院，前方连廊有两根通柱、四道楼板，折返梯在连廊背后。",
+      "calibration": {
+        "northEdgeOfWalkZ": 188.19,
+        "southEdgeOfLandingZ": 187.31,
+        "gapInExistingModel": 0.88,
+        "levelY": [
+          4.79,
+          8.69,
+          12.59,
+          16.49
+        ],
+        "interruptedRearGuards": 3
+      },
+      "estimated": "照片无法测出接台或栏杆位置。四层接台及栏杆断口依据旧模型钢梯、楼板和扶手的位置补齐，保留原有梯段。没有改变东侧未核实的入口。"
+    }
+  ]
+}

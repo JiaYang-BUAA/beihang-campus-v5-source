@@ -1,0 +1,356 @@
+{
+  "title": "学院路 · 老主楼前两座雕塑与南北静园",
+  "campus": "xueyuan",
+  "sources": {
+    "built": {
+      "url": "https://www.yuanyebei.com/bbs/forum.php?mod=viewthread&tid=20898",
+      "title": "北京航空航天大学学院路校区主楼群室外景观工程",
+      "images": [
+        {
+          "index": 5,
+          "topic": "总平面，含主楼、静园与两处圆形场地",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/26/094459xf6v65q05o28zraq.jpg",
+          "size": [
+            2000,
+            1413
+          ],
+          "sha256": "7381f8abd801a7de862231b72f7f7eb37445f997b4e798293f67cd934686714a"
+        },
+        {
+          "index": 7,
+          "topic": "校风石与东侧近景",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000019d4ftztc4t53et3em.jpg",
+          "size": [
+            1500,
+            992
+          ],
+          "sha256": "fcdacb0fad00d64ff0e4e3168535970f904d780ea3822b2c2d32d0ff6611cbb9"
+        },
+        {
+          "index": 8,
+          "topic": "浅色广场地面嵌板",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000031zrrlsrqlr8ll8ld9.jpg",
+          "size": [
+            2000,
+            1297
+          ],
+          "sha256": "9586dd216b1dd905f8021c707719a825c9ffc579c4ddc08cf10781bbae2dd596"
+        },
+        {
+          "index": 9,
+          "topic": "铜质铺地的拼缝及边缘",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/23/163920ww219vpg4ec0gehs.jpg",
+          "size": [
+            2000,
+            1333
+          ],
+          "sha256": "1ea8b85e8337e8b19af531d908e787b3f85ec4737f43b00a83f09fa2afd3b563"
+        },
+        {
+          "index": 14,
+          "topic": "校徽光带与树阵",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/23/141026fbstrrq5fs1axzs2.jpg",
+          "size": [
+            1500,
+            1000
+          ],
+          "sha256": "5dc8012c4e2dab570343e8f128dfb60dfb07cd5d981c06b1e1e63d6656772af8"
+        },
+        {
+          "index": 15,
+          "topic": "校徽与草坪边界",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/182451h39xsrfs9f3l39fe.jpg",
+          "size": [
+            2000,
+            1125
+          ],
+          "sha256": "305bf56e2060dc539377861372dd2a6fa82622bf22d54f5cb9cb1aad5ad17c21"
+        },
+        {
+          "index": 19,
+          "topic": "建成后的主楼正面、树列和柱灯",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/26/094847qpunjq33zn38d9du.jpg",
+          "size": [
+            2000,
+            1333
+          ],
+          "sha256": "b171e9440a8af5598259b5a6f2fdafe0d544227f3f92c85f0cb0463d793a2c15"
+        },
+        {
+          "index": 21,
+          "topic": "主楼前向东看广场",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/23/141016unyq8hdx8hzg2sg4.jpg",
+          "size": [
+            2000,
+            1130
+          ],
+          "sha256": "cc8b7e01e2b2951725df64198e7a1d5404f08bd100ca13977f20ee290fd60f31"
+        },
+        {
+          "index": 24,
+          "topic": "升旗台正面",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000031doc4yt9yj2j2cz25.jpg",
+          "size": [
+            1500,
+            1000
+          ],
+          "sha256": "db1f593b0520288a5e168661939ad4dcdfaa56e1f3f867ac36367faaf36b72c0"
+        },
+        {
+          "index": 25,
+          "topic": "升旗台转角",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000030um815zleeievlmpv.jpg",
+          "size": [
+            1500,
+            1000
+          ],
+          "sha256": "52321661a42e618605944e3635581f31be24691c859dae212680ed1590c9805b"
+        },
+        {
+          "index": 30,
+          "topic": "围树座椅、木平台、六边形铺石",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000021yfnbysaa5n3rtbb3.jpg",
+          "size": [
+            1500,
+            1000
+          ],
+          "sha256": "40a01e325c364ac356e4fb7ed2db1c93135a238455258f2cfc1ac44c418e0566"
+        },
+        {
+          "index": 35,
+          "topic": "林下弯路与廊架",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000041z2x8qcc8jggrjhva.jpg",
+          "size": [
+            2000,
+            1125
+          ],
+          "sha256": "988de83ecb056a6c59e2811fcdb854169b0df17e49386eadf49ad71a0bcb43ee"
+        },
+        {
+          "index": 36,
+          "topic": "白色弧形座墙与草坡",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000029ub8mffi86zxbs838.jpg",
+          "size": [
+            1500,
+            1387
+          ],
+          "sha256": "7495ef642e601e755de61a29a0b01a1fc461fb5863225409b6c6ff94d9aab21e"
+        },
+        {
+          "index": 37,
+          "topic": "树池和座墙间的步道",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000028hyi4ynf0y4vrynnv.jpg",
+          "size": [
+            1500,
+            876
+          ],
+          "sha256": "a40b3569ed692fc9bd3c6e773d17c0ac992e4c16e9e06fb4a47791750a01ff7e"
+        },
+        {
+          "index": 38,
+          "topic": "木平台、野餐桌和廊架",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000026dizszk37mmd9iyfn.jpg",
+          "size": [
+            1500,
+            1000
+          ],
+          "sha256": "ab4d49031360db01107e5337d3cc1e1a796f216a92f2a4a3216353c1ee5e4241"
+        },
+        {
+          "index": 39,
+          "topic": "廊架列柱、灯带和坐凳",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000036z2hz2u5tw2kkhrwg.jpg",
+          "size": [
+            2000,
+            1333
+          ],
+          "sha256": "eb09fd05b3263ccb0bf039b6e4d4ffb44eb15b8af175c9cb2a97b60a990cd94a"
+        },
+        {
+          "index": 40,
+          "topic": "六边形步石与弧形围合",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000037zb4xbxi4xo447b4m.jpg",
+          "size": [
+            2000,
+            1333
+          ],
+          "sha256": "47a9cf4e5b085f4a96ac65c12ca7af27ea24f1ecc8333b2ced543e9a2f2f9355"
+        },
+        {
+          "index": 41,
+          "topic": "白色折面雕塑改造前后实景，金属交叉撑及圆台",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000048yizixxdbs44gqs1h.jpg",
+          "size": [
+            2000,
+            1109
+          ],
+          "sha256": "eef6446a2a9e18aadb37248f7cad65587a33f3e2514dd3db2c5bbb58731beae6"
+        },
+        {
+          "index": 42,
+          "topic": "中庭改造实景",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000049ksk0s5q54dfq4ps0.jpg",
+          "size": [
+            2370,
+            1333
+          ],
+          "sha256": "c74bcf322dec04aea54ad09f7ffeb6563015d9dc46f06dd36b5af1f39bd4aa98"
+        },
+        {
+          "index": 43,
+          "topic": "主楼西侧庭院",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000030l2wdqsthosal5qk1.jpg",
+          "size": [
+            1500,
+            1000
+          ],
+          "sha256": "e63077e10a3f920d7eb7e71c26773842d0fbc3c2c2c3cdb3b58a6e3627b2d72e"
+        },
+        {
+          "index": 44,
+          "topic": "石材勒脚、上下窗间装饰与花境",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000025kmp4ghm46plzjefj.jpg",
+          "size": [
+            1500,
+            866
+          ],
+          "sha256": "2a634e89011c14924212e8a9ed447394687fa87bc0c687c3841814433c1f17fa"
+        }
+      ]
+    },
+    "plan": {
+      "url": "https://www.yuanyebei.com/bbs/forum.php?mod=viewthread&tid=16975",
+      "title": "北京航空航天大学学院路校区主楼群景观提升工程",
+      "images": [
+        {
+          "index": 3,
+          "topic": "早期总平面，作辅助对照",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202108/27/004130nleorj58xr5q66re.jpg",
+          "size": [
+            1315,
+            929
+          ],
+          "sha256": "5f31a769917b7f5909121ba0f29436dc7f2c09e4279303c30e9a6430a1771c0e"
+        },
+        {
+          "index": 21,
+          "topic": "左侧为北京一号改造前照片，右侧为设计效果",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202108/27/152732h6jprz181pdp8kbr.jpg",
+          "size": [
+            1690,
+            670
+          ],
+          "sha256": "d6f6ddba4ce53ddd65e5d1ea3b025a6f15ff450da59dd60a5725201a11e56532"
+        },
+        {
+          "index": 22,
+          "topic": "左侧为北京二号现状照片，右侧为设计效果",
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202108/27/152755g8ob7v722vpf8v7a.jpg",
+          "size": [
+            1857,
+            599
+          ],
+          "sha256": "4c1fa1fae7bd7b9daa880aae5ecefd46662035fc476ed7338615e2077ee18e1b"
+        }
+      ]
+    },
+    "official": {
+      "url": "https://zwb.buaa.edu.cn/info/1368/3986.htm",
+      "title": "“星空之路”——主楼群室外景观工程项目介绍-北京航空航天大学总务部",
+      "images": [
+        {
+          "index": 0,
+          "topic": "校风石和树列",
+          "image": "https://zwb.buaa.edu.cn/__local/F/D0/22/FCFDE2F3236CFA4430801F858EF_698D8F69_17B1BB.png",
+          "size": [
+            1080,
+            720
+          ],
+          "sha256": "ea2f76f139ebd2c850ee9113d2dad3382745a4f2255b25191c795b2e69ea4c7a"
+        },
+        {
+          "index": 3,
+          "topic": "旗杆附近夜间实景",
+          "image": "https://zwb.buaa.edu.cn/__local/5/D1/28/64368F0B1D7F00097F0DFF51ADD_9AF05219_DC5F1.png",
+          "size": [
+            864,
+            548
+          ],
+          "sha256": "3b5a4dedb11c20b598ada5f28fae32dfd42c7a136ce0667c8119313ec6fda266"
+        },
+        {
+          "index": 4,
+          "topic": "北京一号实拍",
+          "image": "https://zwb.buaa.edu.cn/__local/E/C6/3B/2DCC4ED60A0B8B025C2C5660265_FBE1DFCA_FA523.png",
+          "size": [
+            1080,
+            720
+          ],
+          "sha256": "ef1faee9c28fe768d5f55d7932fe407310eb8dc3aaa5761316572bd966c48ea2"
+        }
+      ]
+    },
+    "osm1": {
+      "url": "https://www.openstreetmap.org/node/8789738102",
+      "title": "© OpenStreetMap contributors · 北京一号",
+      "coordinate": [
+        116.3454308,
+        39.9823457
+      ],
+      "asOf": "2022-11-27"
+    },
+    "osm2": {
+      "url": "https://www.openstreetmap.org/node/8789738101",
+      "title": "© OpenStreetMap contributors · 北京二号",
+      "coordinate": [
+        116.3453858,
+        39.9833224
+      ],
+      "asOf": "2021-06-01"
+    }
+  },
+  "registration": {
+    "plan": "built 05，2000 × 1413 像素。图上为北，像素原点为左上。",
+    "northSculpturePx": [
+      915,
+      378
+    ],
+    "southSculpturePx": [
+      922,
+      954
+    ],
+    "axisPxY": 675,
+    "northStreetPxY": 137,
+    "projectedXZ": {
+      "北京一号": [
+        387.71,
+        -236.25
+      ],
+      "北京二号": [
+        388.19,
+        -344.73
+      ]
+    },
+    "control": "沿用旧工程 xueyuan 坐标框架，原点 116.34096E 39.98016N，平面旋转 2.28° 后加 (-3,-9)。两处地图点均靠近 x=388。建筑模型轴线 z=-279.60，北路取 -357.8，南侧北京一号保留原点 -236.25。",
+    "northFit": "以北路到中轴线为参照推算 z=-322.77。以中轴至北京一号间距推算 z=-325.75。综合取约 -324.3，与旧地图北点南北差约 20.4 米，两处数据不能视为同一精度。",
+    "modelXZ": {
+      "北京一号": [
+        387.71,
+        -236.25
+      ],
+      "北京二号": [
+        388.19,
+        -324.3
+      ]
+    }
+  },
+  "observed": [
+    "设计方建成对照实拍可辨白色尖顶、两片外伸下缘、正中折棱与凹口、背后的第三片、钢梁交叉撑、立柱端灯和收底圆台。校方明确主楼前原有北京一号、北京二号两处雕塑。",
+    "竣工总图能辨两座圆形场地分别在主轴两侧，北侧为方形骨架符号，南侧为圆点带斜向标记。结合校方文字、两张改造前对照和独立地图点进行区分。",
+    "南北静园建成实景可见不同树池、圆形木台、草缝六边形铺地、细弧步道、廊架及带桌椅的木平台。"
+  ],
+  "limits": [
+    "北侧雕塑位置为景观图配准估计，不作为精确导航点。摄影透视与遮挡会影响折面的进深、金属杆截面、背面支撑和设备理解。白色外壳不照抄夜景偏黄的打光。",
+    "圆台、座墙与步道范围采用竣工介绍中总图和实拍校正，局部曲率、跨距、木料分格、桌椅数量及树位为近似。效果图不作建成事实。"
+  ]
+}

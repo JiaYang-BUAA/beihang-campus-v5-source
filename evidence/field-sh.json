@@ -1,0 +1,131 @@
+{
+  "campus": "shahe",
+  "sources": {
+    "SH-J1": {
+      "title": "BoyuZhang1998 · 北京航空航天大学沙河校区一号教学楼",
+      "date": "2018-01-12",
+      "url": "https://commons.wikimedia.org/wiki/File:No.1_Teach_Bldg_BUAA_Shahe.jpg",
+      "sha256": "1288611b84c4a35b74631d22f7e10cda656d9e11cbf543f52cd2f04e671b49dc",
+      "size": [
+        3968,
+        2976
+      ],
+      "note": "西面向门口看，正中四扇玻璃门，两侧固定窗。目测北侧第一扇向外打开，能看见上下横框、回折把手及朝外的深色金属门框。",
+      "portalCropXYWH": [
+        1220,
+        2150,
+        1810,
+        810
+      ],
+      "author": "BoyuZhang1998",
+      "license": "CC BY-SA 4.0，照片仅用于比例及形态观察，不随模型分发",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/c/ca/No.1_Teach_Bldg_BUAA_Shahe.jpg"
+    },
+    "SH-J2": {
+      "title": "BoyuZhang1998 · 北京航空航天大学沙河校区二号教学楼",
+      "date": "2018-01-12",
+      "url": "https://commons.wikimedia.org/wiki/File:No.2_Teach_Bldg_BUAA_Shahe.jpg",
+      "sha256": "f23b411d495370fc4ce28bace34b0da2d2fb808e46e5fcae79e613b46c7b7d54",
+      "size": [
+        3968,
+        2976
+      ],
+      "note": "入口外沿深色包边，门侧光面浅色框体。四扇门均关闭，门上横向把手和两端合页清楚。",
+      "portalCropXYWH": [
+        1220,
+        2150,
+        1810,
+        810
+      ],
+      "author": "BoyuZhang1998",
+      "license": "CC BY-SA 4.0，照片仅用于比例及形态观察，不随模型分发",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/b/ba/No.2_Teach_Bldg_BUAA_Shahe.jpg"
+    },
+    "BO-VR": {
+      "title": "北航招生公开全景 · 沙河校区教学楼",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 > 教学楼",
+      "size": [
+        1450,
+        850
+      ],
+      "localCaptureSha256": "9679df71a86311a38eba65075ef1b3cd66e1b4e1e29a16ee15b833453e8f8e1a",
+      "note": "博苑中间木平台向北看，两束通柱中间的折梯、栏杆、浅色檐板和圆形灯，架空层两侧灰色分缝板与深色窄口。",
+      "date": "公开全景，拍摄日期未标"
+    },
+    "BO-P": {
+      "title": "北航校园漫游 · 博苑",
+      "url": "https://m.thepaper.cn/newsDetail_forward_8251896",
+      "photo": "https://imagepphcloud.thepaper.cn/pph/image/77/463/72.gif",
+      "localFrameSha256": {
+        "0": "4e0da21e4621ad95b6e38802604164132ebe652d19ea12178cb450b271daddf8",
+        "41": "5a7e876d3c61f4f43119e752d9a3d659e8f9b3b45a164b1d2c9b56bc07d07acd",
+        "54": "f5d27fcf8c035c15fe0f7f4e2c6354c09fa07a2f0904220822138e5bc7cd3050",
+        "75": "66a98dc44192aea1b7069d321429da3526d76203b2628d6169de604398cee048"
+      },
+      "note": "木平台向西可见四层蓝色玻璃和顶部白色开口檐架。",
+      "sourceGifSha256": "cf3616c892e932475d08e27983cb061259382c8ee8a78b1ce20f9978ab0c9ad7",
+      "date": "2020 年全景介绍"
+    },
+    "ART.MID": {
+      "title": "二号和四号教学楼之间的步道",
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/44710/19/198197/431468",
+      "date": "2021-04-18 采集",
+      "observation": "四处方形绿色轮廓沿南北向排列，影像不足以识别树种、精确高度或修剪形式。",
+      "sha256": "12de40135ca3326a6b18c603112724d746d4b3e1f4d1359546b40304c4718bdf"
+    }
+  },
+  "ids": [
+    "JK202",
+    "JK203",
+    "JK205",
+    "JK206"
+  ],
+  "coordinates": "既有沙河模型坐标。x 向校图东，z 向南，y 向上，长度以米计。西门中轴分别取 z=280.095 和 z=215.715，沿用既有底图位置。",
+  "method": "在一、二号教学楼各 3968 × 2976 原片上读取门扇、铰链与侧玻璃。截取口左上 (1220,2150)，宽高 1810 × 810 像素。北向钢梯从校方教学楼全景辨认，结合校园漫游里向西回转的画面识别两侧玻璃。树池中心沿用已配准的俯视图。",
+  "findings": [
+    {
+      "subject": "一、二号教学楼西门",
+      "ids": [
+        "JK202",
+        "JK203"
+      ],
+      "sources": [
+        "SH-J1",
+        "SH-J2"
+      ],
+      "observed": "门口均有浅色石材檐板和暗色金属包边，中间四扇带横向拉手，左右各有固定窗。一号楼北边第一扇朝外打开，二号楼原片中四扇均闭合。",
+      "model": "拆去旧门扇、旧拉手和后加的平面遮盖，按原门洞逐扇建模。用同一铰轴确定开门扇的面板、边框、把手和门铰。保留原有大块石墙、铜牌、门前平台、坡道和台阶。",
+      "limits": "开合状态取自 2018 年拍摄时刻，65 度为投影比例估计。没有复制临时横幅，不表示今天是否开放。门内仅有暗色衬面，没有室内路线。"
+    },
+    {
+      "subject": "博苑玻璃连廊和北折梯",
+      "ids": [
+        "JK202",
+        "JK203",
+        "JK205",
+        "JK206"
+      ],
+      "sources": [
+        "BO-VR",
+        "BO-P"
+      ],
+      "observed": "从木平台向北可见两根浅色通柱、横向多层外廊、后部折返梯和两侧石板墙。朝西见四层蓝玻璃，与下沿较浅的色带分开。台面有板缝、靠背木座和竖灯，柱旁有双联垃圾桶。",
+      "model": "旧西廊主玻璃与支撑柱同处 x=78.915，东廊同处 x=106.205。重建西面 88 片、东面 66 片主玻璃和下部窗带，主面分别置于 x=78.971、106.149。原折梯东端平台止于 z=234.40，外廊起点 z=235.19。补齐中间长 0.79 米的连接板，三层栏杆在接台口分开。木平台、灯、梁底和窄凹口轮廓按全景调整。",
+      "limits": "接台尺寸由现有模型边界约束，最后一处顶盖高差、廊柱分缝、木条接缝和墙面窄口位置皆为估计。没有为小开口添加未经核实的房间号或用途。"
+    },
+    {
+      "subject": "二、四号教学楼之间的绿地",
+      "ids": [
+        "JK203",
+        "JK205"
+      ],
+      "sources": [
+        "ART.MID"
+      ],
+      "observed": "狭长步道中部有四处接近方形的绿化点。",
+      "model": "四处保留原来的树池、座缘与中心，仅替换棱角整齐的绿方块。",
+      "limits": "枝条、叶色、树冠高度和树下植物为示意，未指认树种。"
+    }
+  ]
+}

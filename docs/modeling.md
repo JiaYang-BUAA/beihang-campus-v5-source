@@ -7,7 +7,7 @@
 | 修改前端、尝试导览 | 当前网页源码和已打包的场景快照 | `npm run build` | `dist/` |
 | 修改模型、资料或入口 | 三个底模、标注、建模脚本、字体 | `python -X utf8 tools/rebuild.py` | `site-rebuild/` 和离线 ZIP |
 
-两条路径都从 [rebuild.py](../tools/rebuild.py) 进入。前端路径使用 [snapshot](../snapshot) 的模型和楼栋信息。完整重建不读取这份快照。修改了模型后，请预览 `site-rebuild/` 里的结果。前端路径保留 12 月 29 日的室外场景快照。[本轮资料与导出方法](exterior.md)另列。
+两条路径都从 [rebuild.py](../tools/rebuild.py) 进入。前端路径使用 [snapshot](../snapshot) 的模型和楼栋信息。完整重建不读取这份快照。修改了模型后，请预览 `site-rebuild/` 里的结果。前端路径保留 12 月 29 日第二版的室外场景快照。可查阅[本轮资料、模型核验与导出方法](field.md)和[上一轮记录](exterior.md)。
 
 ## 完整重建
 

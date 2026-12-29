@@ -1,0 +1,293 @@
+{
+  "title": "学院路 · 历史主楼、主北与主南东端",
+  "campus": "xueyuan",
+  "sources": {
+    "heritage": {
+      "url": "https://zwb.buaa.edu.cn/info/1259/3332.htm",
+      "title": "主楼历史楼影-北京航空航天大学总务部",
+      "images": [
+        {
+          "index": 1,
+          "image": "https://zwb.buaa.edu.cn/__local/3/4F/BC/6B38801DC3CFA2E1FF09507447F_5B07A33C_150AB.jpg",
+          "size": [
+            1024,
+            926
+          ],
+          "sha256": "10e11ae73170c31e2ec61ceebf0c85c78377c67b18ae199bcc2f38f62f4f2fb5"
+        },
+        {
+          "index": 2,
+          "image": "https://zwb.buaa.edu.cn/__local/8/AD/AA/D4E48A77B806966CA2C44B5635D_CA02A6EA_3A63B3.png",
+          "size": [
+            1701,
+            827
+          ],
+          "sha256": "25c205cbd7967ea71509c623979279b8d35f00e9d73a1882fb41282517357100"
+        },
+        {
+          "index": 4,
+          "image": "https://zwb.buaa.edu.cn/__local/D/5D/E4/0F1BFE633F80CCCD34E0F80C234_4326E667_16E85.jpeg",
+          "size": [
+            1071,
+            764
+          ],
+          "sha256": "efb9a66b1ead82f961c70b8bc5456ae8fe4bd34ade1be0f31e8eac17af0a7b41"
+        }
+      ]
+    },
+    "project": {
+      "url": "https://zwb.buaa.edu.cn/info/1244/3656.htm",
+      "title": "主楼群（主楼、主南、主北）改造工程项目介绍-北京航空航天大学总务部",
+      "images": [
+        {
+          "index": 0,
+          "image": "https://zwb.buaa.edu.cn/__local/2/7E/78/B54242BD5380A63F3BD9C2ADD36_D597E9C4_15719.jpg",
+          "size": [
+            1272,
+            750
+          ],
+          "sha256": "eb5f40ff3750e5c9fb5dec99791a3e5f982850c82f822da77933335bac57d215"
+        },
+        {
+          "index": 1,
+          "image": "https://zwb.buaa.edu.cn/__local/7/DF/3B/6371287DA8187B79CC94BBC450D_9F19E050_50D99.jpg",
+          "size": [
+            1252,
+            835
+          ],
+          "sha256": "d95b91da00d2dbdcb7d234ba0bd90c33b20ac693cfd64e589ee1ad8123e625cf"
+        }
+      ]
+    },
+    "finished": {
+      "url": "https://www.yuanyebei.com/bbs/forum.php?mod=viewthread&tid=20898",
+      "title": "北京航空航天大学学院路校区主楼群室外景观工程",
+      "images": [
+        {
+          "index": 5,
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/26/094459xf6v65q05o28zraq.jpg",
+          "size": [
+            2000,
+            1413
+          ],
+          "sha256": "7381f8abd801a7de862231b72f7f7eb37445f997b4e798293f67cd934686714a"
+        },
+        {
+          "index": 18,
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000051sqdqhhkhoodukd0u.jpg",
+          "size": [
+            2085,
+            1536
+          ],
+          "sha256": "047cf4fded6006b3e332dad13101c7254c787efb52372123d801833a338ed3f9"
+        },
+        {
+          "index": 19,
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/26/094847qpunjq33zn38d9du.jpg",
+          "size": [
+            2000,
+            1333
+          ],
+          "sha256": "b171e9440a8af5598259b5a6f2fdafe0d544227f3f92c85f0cb0463d793a2c15"
+        },
+        {
+          "index": 20,
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000037qiwiewrnorreemwo.jpg",
+          "size": [
+            2000,
+            1333
+          ],
+          "sha256": "b1f770b8fc3454cec32836c70348022dd7c34ae2a089b8dd7da042c40e2456f7"
+        },
+        {
+          "index": 41,
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000048yizixxdbs44gqs1h.jpg",
+          "size": [
+            2000,
+            1109
+          ],
+          "sha256": "eef6446a2a9e18aadb37248f7cad65587a33f3e2514dd3db2c5bbb58731beae6"
+        },
+        {
+          "index": 42,
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000049ksk0s5q54dfq4ps0.jpg",
+          "size": [
+            2370,
+            1333
+          ],
+          "sha256": "c74bcf322dec04aea54ad09f7ffeb6563015d9dc46f06dd36b5af1f39bd4aa98"
+        },
+        {
+          "index": 43,
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000030l2wdqsthosal5qk1.jpg",
+          "size": [
+            1500,
+            1000
+          ],
+          "sha256": "e63077e10a3f920d7eb7e71c26773842d0fbc3c2c2c3cdb3b58a6e3627b2d72e"
+        },
+        {
+          "index": 44,
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000025kmp4ghm46plzjefj.jpg",
+          "size": [
+            1500,
+            866
+          ],
+          "sha256": "2a634e89011c14924212e8a9ed447394687fa87bc0c687c3841814433c1f17fa"
+        },
+        {
+          "index": 45,
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000043kn998oi1awiwnwb9.jpg",
+          "size": [
+            1500,
+            1333
+          ],
+          "sha256": "2cb11e8cba1deafa1b5968c2ba30e1ab7b43242a6597ca0bc049e7aa5934d343"
+        },
+        {
+          "index": 46,
+          "image": "https://www.yuanyebei.com/bbs/data/attachment/forum/202209/22/000042zvvlsz6mtdsd1v6f.jpg",
+          "size": [
+            1366,
+            1536
+          ],
+          "sha256": "9abcb35ef1c4937fcb91d6648bfcf5fe3f9435fe44582bcde12526373436d7d5"
+        }
+      ]
+    },
+    "plant": {
+      "url": "https://news.buaa.edu.cn/info/1002/56010.htm",
+      "title": "老楼焕新颜 植树正当时——北航开展春季义务植树活动-新闻网",
+      "images": [
+        {
+          "index": 0,
+          "image": "https://news.buaa.edu.cn/__local/A/23/BB/90BF32D2414DABBA1E51E6FD524_F1AFD75E_162540.jpg",
+          "size": [
+            3000,
+            1985
+          ],
+          "sha256": "b7381b2d29e1bef8bc0a75c4f42ca1032ca7a313d4460585ec25930c02ec00af"
+        }
+      ]
+    },
+    "overhead": {
+      "title": "Esri World Imagery Wayback · 主北、主南与主楼中庭",
+      "url": "https://livingatlas.arcgis.com/wayback/#active=56102&mapCenter=116.34510%2C39.98306%2C18",
+      "tiles": [
+        {
+          "release": 49999,
+          "x": 215791,
+          "y": 99257,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99257/215791",
+          "sha256": "ea5c0df6ac8a916a83eba1f7bb619b3b2993b6c2745a9144dc5caf010242659e"
+        },
+        {
+          "release": 49999,
+          "x": 215791,
+          "y": 99258,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99258/215791",
+          "sha256": "77f5d55cee94d97fda27d2b01f7bef045161c685a753b1ad735c5450d8cec19e"
+        },
+        {
+          "release": 49999,
+          "x": 215791,
+          "y": 99259,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99259/215791",
+          "sha256": "764b39e914a0ca70cda5715d18f0551861bddf65d09a095d03f7c72b98c4105f"
+        },
+        {
+          "release": 49999,
+          "x": 215792,
+          "y": 99257,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99257/215792",
+          "sha256": "426998a79d6661d540bdabd2dc281f4c0b2ecfdce24d795b717df12ebc34b086"
+        },
+        {
+          "release": 49999,
+          "x": 215792,
+          "y": 99258,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99258/215792",
+          "sha256": "af11b2c437a4fdd05ecb897ef230b3ea8de9dc120ad0e6c55920cc1227ef9317"
+        },
+        {
+          "release": 49999,
+          "x": 215792,
+          "y": 99259,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99259/215792",
+          "sha256": "247831e6cf3dfcac6447bcc76b1f16ba0a949cd4de0202ba62001577e522c665"
+        },
+        {
+          "release": 56102,
+          "x": 215791,
+          "y": 99257,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99257/215791",
+          "sha256": "2ac674f7399005ab96d6de06a677c291c752b1e2c99693520ccb75c791d48d54"
+        },
+        {
+          "release": 56102,
+          "x": 215791,
+          "y": 99258,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99258/215791",
+          "sha256": "e834a10e104d99a59203bd548002a8295da8bc87ddc08f3a6ba2d18ca419f69c"
+        },
+        {
+          "release": 56102,
+          "x": 215791,
+          "y": 99259,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99259/215791",
+          "sha256": "08c7d4ecd79aebee419a81a8e86208c9f191f267fbaad9d234b6a7a61c910a05"
+        },
+        {
+          "release": 56102,
+          "x": 215792,
+          "y": 99257,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99257/215792",
+          "sha256": "2df6ca49ac3f4fb5a96cccb8ec91c46440f8ea8969382e7ae60097c9e059dc14"
+        },
+        {
+          "release": 56102,
+          "x": 215792,
+          "y": 99258,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99258/215792",
+          "sha256": "252d03bfa533a666e61c349f29ed713d1188ee1a3983b550457121f2a45e29d6"
+        },
+        {
+          "release": 56102,
+          "x": 215792,
+          "y": 99259,
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99259/215792",
+          "sha256": "1252892417baf4109e80c376b5abd2b160783fb20b7402afaa758eb5b265e8f8"
+        }
+      ]
+    }
+  },
+  "observed": [
+    "校方历史楼影与改造资料显示东端低楼为三层，正面五开间，高层退到后面。近年竣工总平和两版俯视影像也能辨认两端外伸，主楼背后有两面内院，中部经窄连段抵达主M楼。",
+    "实景见首层大块石材错缝、深色窗套、浅色窗间板。广场两侧分布较高的针叶树，改造后灯柱变深，分枝的灯托向外上卷。",
+    "改造前后的正面灯具形状不同，采用建成实景。中央高段六层、每排十一组，红色校名与正门三组门厅保留既有网格。"
+  ],
+  "fit": {
+    "reference": "景观总平 2000×1413。以西端约 x=155 和中央东墙约 x=735 为东西参照，模型 x 对应 274.8 和 364.8。屋面中央约 100 像素南北宽作为俯视影像另一独立比例尺。",
+    "crossCheck": "中央屋面宽深比约 2.1∶1，按现有南北宽 43.52 米取进深 20.32 米。原前墙、台阶、门廊和题字位置固定，两处内院向东让出。",
+    "roofX": [
+      344.48,
+      364.8
+    ],
+    "pavilionNorth": [
+      355.53,
+      -348.27,
+      371.07,
+      -325.79
+    ],
+    "pavilionSouth": [
+      355.53,
+      -233.26,
+      371.07,
+      -210.78
+    ]
+  },
+  "limits": [
+    "历史照片只能辨体块关系。改造后两端的窗套、窄边窗、连廊上方窗数、主M楼连接段高度以及屋面小构件位置均按图估绘。两期影像用于确认外形，编号指影像版本，并非现场拍摄日期。",
+    "树高、光源数量、花坛和台阶铺地按照片比例近似。门位沿用既有考场图标注，不涉及室内。"
+  ]
+}

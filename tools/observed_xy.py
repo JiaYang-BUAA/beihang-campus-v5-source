@@ -120,27 +120,45 @@ def _flag(g):
             g.quad(a[i-1], a[i], b[i], b[i-1], '#c82b22')
     g.quad(*rows[0], '#b72823')
     g.quad(*rows[-1][::-1], '#b72823')
-    # Recessed lights and granite cheeks flank the short, broad platform.
-    for j, (size, top) in enumerate([(3.88, .578), (3.26, .742), (2.64, .911)]):
-        g.box(x, (top+.38)/2, C, size, top-.38, 5.95, 'stone:#c2beb1')
-        for sign in (-1, 1):
-            edge = x+sign*(size*.5-.065)
-            g.flat(edge, C, .10, 5.88, top+.009, '#ddd6c3')
-            for k in (-2, -1, 0, 1, 2):
-                g.flat(edge, C+k*1.07, .103, .212, top+.018, '#918878')
-            if j == 2:
-                g.flat(edge-sign*.106, C, .038, 5.89, top+.013, '#7c756d')
-    for sign in (-1, 1):
-        z = C+sign*3.161
-        g.box(x, .69, z, 3.88, .65, .365, 'stone:#9f9587')
-        g.box(x, 1.037, z, 3.923, .055, .394, 'stone:#c4b7a6')
-        for j in range(-2, 3):
-            g.flat(x+j*.769, z, .023, .383, 1.074, '#988977')
-    g.post(x, C, .898, .971, .312, 'steel:#737f81', 16)
-    g.post(x, C, .968, 1.13, .16, 'steel:#a3b1b2', 16)
-    for i in range(6):
-        a = math.pi*i/3
-        g.post(x+.233*math.cos(a), C+.233*math.sin(a), .968, 1.016, .028, '#586465', 6)
+    # Photographs 24–26 show two nosings, a continuous centre stripe
+    # and a returned granite seat wall with stepped geometric end caps.
+    for i,(back,front,y) in enumerate(((x+1.886,x-1.936,.556),(x+1.836,x-1.547,.722))):
+        g.box((back+front)*.5,(y+.356)/2,C,back-front,y-.356,5.972,'stone:#d2d0c9')
+        g.box(front+.032,y-.019,C,.109,.055,5.987,'#dcdad1')
+        g.box(front+.008,y-.094,C,.038,.042,5.966,'#706e65')
+        g.flat(front+.081,C,.069,5.96,y+.009,'#b5b3aa')
+        for k in (-1,1):
+            g.flat(front+.184,C+k*1.148,.385,.021,y+.007,'#938f87')
+        g.box(front-.034,y-.078,C,.022,.146,.537,'steel:#635449')
+        length=(.397 if not i else 3.361)
+        g.flat(front+length/2,C,length,.557,y+.013,'steel:#776757')
+        g.flat(front+length/2,C,length,.067,y+.019,'#c1d2c8')
+    for u in (-.638,.18,1.021):
+        for k in (-1,1):
+            g.flat(x+u,C+k*1.62,.016,2.642,.731,'#a6a292')
+    for k in (-1,1):
+        g.flat(x+.112,C+k*1.783,3.33,.012,.729,'#a6a292')
+        z=C+k*3.161
+        g.box(x,.712,z,3.885,.704,.366,'stone:#b4afa2')
+        g.box(x,1.094,z,3.912,.079,.386,'stone:#d2d1cc')
+        g.box(x-.047,.636,C+k*2.983,3.46,.093,.062,'#6a645e')
+        # Nested right angles incised at the ends of the side walls.
+        end=x-1.958
+        g.box(end,.668,z,.056,.571,.34,'#c4bdae')
+        for j in range(4):
+            w=.068+j*.068
+            y=.489+j*.101
+            u=z-k*.146
+            g.box(end-.033,y,u+k*w*.5,.013,.018,w,'#867f73')
+            g.box(end-.033,(.396+y)/2,u+k*w,.013,y-.396,.015,'#867f73')
+    g.box(x+1.796,.73,C,.311,.66,5.986,'stone:#afa99d')
+    g.box(x+1.796,1.086,C,.343,.097,5.979,'stone:#d2d1ca')
+    g.post(x,C,.723,.786,.326,'steel:#494e4a',24)
+    g.post(x,C,.783,.817,.296,'steel:#a3aaa3',24)
+    g.post(x,C,.814,1.136,.178,'steel:#888376',16)
+    for j in range(6):
+        a=j*math.pi/3
+        g.post(x+.249*math.cos(a),C+.249*math.sin(a),.811,.842,.017,'#65665e',6)
 
 
 def _motto(g):

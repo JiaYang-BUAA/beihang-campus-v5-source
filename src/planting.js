@@ -2,7 +2,7 @@
 // the downloaded model. Rebuild the small shared plant prototypes for the web
 // view only, including woody forks and sprigs that do not turn with the camera.
 export function buildPlanting(T){
- const selected=/^(Broadleaf grove [0-9]+|(?:Shahe pair of evergreens|South Lake willow|Braced sapling|Way tree|Privet|Tuft|New North flower spikes|Dwarf maple|Yellow privet|Spirea) \| paint)$/;
+ const selected=/^(Broadleaf grove [0-9]+|(?:Shahe pair of evergreens|Courtyard cedar|South Lake willow|Braced sapling|Way tree|Privet|Tuft|New North flower spikes|Dwarf maple|Yellow privet|Spirea) \| paint)$/;
  const tau=Math.PI*2,V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z);
  const rand=seed=>()=>((seed=Math.imul(1664525,seed)+1013904223>>>0)/4294967296);
  function broadleaf(){
@@ -59,7 +59,8 @@ export function buildPlanting(T){
  let atlas;
  function fromSurvey(o){
   const key=o.material.name,grass=key.startsWith('Tuft'),spikes=key.startsWith('New North'),braced=key.startsWith('Braced');
-  const spruce=key.startsWith('Shahe pair of evergreens'),willow=key.startsWith('South Lake'),tall=key.startsWith('Way'),low=key.startsWith('Privet')||key.startsWith('Yellow')||key.startsWith('Spirea');
+  const cedar=key.startsWith('Courtyard cedar');
+  const spruce=cedar||key.startsWith('Shahe pair of evergreens'),willow=key.startsWith('South Lake'),tall=key.startsWith('Way'),low=key.startsWith('Privet')||key.startsWith('Yellow')||key.startsWith('Spirea');
   const autumn=key.startsWith('Dwarf'),grove=key.startsWith('Broadleaf');
   const seed=(key.match(/[0-9]+/)||[braced?53:tall?192:low?29:78])[0]*812873;
   const r=rand(seed),a=[],n=[],f=[],uv=[],co=[],base=o.geometry;
@@ -154,24 +155,29 @@ export function buildPlanting(T){
   }else if(spruce){
    // The paired conifers have broad, nearly horizontal tiers. Needles are
    // short, crossed, depth-tested sprays attached to fixed branch positions.
-   for(let tier=0;tier<7;tier++){
-    const yy=1.179+tier*.497,reach=1.944-.215*tier;
-    const count=9-Math.floor(tier/2);
+   const tiers=cedar?17:7;
+   for(let tier=0;tier<tiers;tier++){
+    const yy=cedar?2.37+tier*.852:1.179+tier*.497;
+    const reach=cedar?(2.811*(1-Math.pow(tier/17,1.34))+.051):1.944-.215*tier;
+    const count=cedar?(11-Math.floor(tier/3)):9-Math.floor(tier/2);
     for(let i=0;i<count;i++){
      const t=tier*.723+tau*(i+.13*r())/count,main=V(Math.cos(t),0,Math.sin(t)),axis=V(-main.z,0,main.x);
      const len=reach*(.79+.33*r());
      const p=V(.007,yy-.14,0),m=p.clone().addScaledVector(main,len*.52),tip=p.clone().addScaledVector(main,len);
      m.y+=.038+.13*r();tip.y+=.311+.166*r();
-     limb(p,m,.044-.003*tier,.023,4);limb(m,tip,.024,.007,3);
+     if(cedar){
+      p.y+=.46;m.y+=.16;tip.y+=.71*r()-.32;
+      limb(p,m,.055-.0026*tier,.019,4);limb(m,tip,.018,.006,3)
+     }else{limb(p,m,.044-.003*tier,.023,4);limb(m,tip,.024,.007,3)}
      for(let j=0;j<11;j++){
       const a0=.13+.079*j,start=p.clone().lerp(tip,a0),side=j===10?0:j%2?1:-1;
       const end=start.clone().addScaledVector(main,.342+.33*r()).addScaledVector(axis,side*(.13+.383*r())*(1.14-.052*tier));
-      end.y+=.241+.17*r();
+      end.y+=cedar?.204+.702*r():.241+.17*r();
       const nn=main.clone().multiplyScalar(.54).addScaledVector(axis,side*.37);nn.y=.516;nn.normalize();
       for(let layer=0;layer<2;layer++){
        const ortho=axis.clone().applyAxisAngle(end.clone().sub(start).normalize(),layer*1.45+r()*.381);
-       const width=.201+.163*r(),ix=a.length/3;
-       const tone=new T.Color([0x426941,0x4f783e,0x4e703c,0x638348,0x4b663e][(i+tier+j)%5]).multiplyScalar(.71+.08*tier);
+       const width=cedar?(.333+.32*r())*(1-.027*tier):.201+.163*r(),ix=a.length/3;
+       const tone=new T.Color([0x426941,0x4f783e,0x4e703c,0x638348,0x4b663e][(i+tier+j)%5]).multiplyScalar(cedar?.71+.022*tier:.71+.08*tier);
        for(const [k,s] of [[0,-1],[0,1],[1,1],[1,-1]]){
         const v=(k?end:start).clone().addScaledVector(ortho,s*width*(1.18-.31*k));
         vert(v,nn,s<0?.051:.988,k,tone.clone().multiplyScalar(k?1.47:.65))

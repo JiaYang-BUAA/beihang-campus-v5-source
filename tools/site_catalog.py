@@ -32,6 +32,12 @@ def extend(key,area,pack):
  # Only register new places when their geometry is in this build.
  def observed(prefix):
   return any(p.get('code','').startswith('refine-obs-'+prefix) for p in pack['entries'])
+ if key=='xueyuan' and observed('fieldaxis-'):
+  import field_axis
+  field_axis.catalog(byid,add,ref,pose)
+  k=1+next(i for i,o in enumerate(area['landmarks'])if o.get('id')=='XY-PLANE')
+  b=byid['XY-BJ2']
+  area['landmarks'].insert(k,dict(id=b['id'],title='北京二号（推定）',target=b['target'],eye=b['view'][1]))
  if key=='shahe' and observed('sh-'):
   import observed_sh
   observed_sh.catalog(add,ref,pose)
@@ -450,4 +456,37 @@ def extend(key,area,pack):
  if key=='shahe' and observed('extsh2-'):
   import exterior_sh2
   exterior_sh2.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('fieldmain-'):
+  import field_main
+  field_main.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('fieldgate-'):
+  import field_gate
+  field_gate.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('fieldvenue-'):
+  import field_venue
+  field_venue.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('fieldvenue2-'):
+  import field_venue2
+  field_venue2.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('fieldhall-'):
+  import field_hall
+  field_hall.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('fieldsh-'):
+  import field_sh
+  field_sh.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('fieldsh2-'):
+  import field_sh2
+  field_sh2.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('fieldhz-'):
+  import field_hz
+  field_hz.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('fieldhz2-'):
+  import field_hz2
+  field_hz2.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('fieldhz3-'):
+  import field_hz3
+  field_hz3.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('fieldsh3-'):
+  import field_sh3
+  field_sh3.catalog(byid,add,ref,pose)
  assert len({m['id']for m in area['landmarks']})==len(area['landmarks'])

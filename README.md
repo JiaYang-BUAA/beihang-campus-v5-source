@@ -1,16 +1,16 @@
-# 北航三校区导览 · V5 室外精修
+# 北航三校区导览 · V5 室外精修第二版
 
-[本轮模型与实景依据](docs/exterior.md) · [建模与复现](docs/modeling.md) · [资料和许可](NOTICE.md)
+[本轮模型与实景依据](docs/field.md) · [前一轮记录](docs/exterior.md) · [建模与复现](docs/modeling.md) · [资料和许可](NOTICE.md)
 
-这里是 2026 年 12 月 29 日的本地版本。可以用 Three.js 在学院路、沙河、杭州国际校园之间切换，搜索楼名、简称和分座，查看建筑外观，或在附近景观与轻量平面图之间切换。所有场景采用同一版最新几何。
+本地第二版在 2026 年 12 月 29 日第一版的基础上增加了 74 个外景机位。可以用 Three.js 在学院路、沙河、杭州国际校园之间切换，搜索楼名、简称和分座，查看建筑外观，或在附近景观与轻量平面图之间切换。所有场景采用同一版最新几何。
 
-![三个校区的同机位模型对照](docs/exterior-compare.jpg)
+![三个校区的同机位模型对照](docs/field-compare.jpg)
 
 | 校区 | 楼名与地标标签 | 近景链接 | 本地运行后试一试 |
 | --- | ---: | ---: | --- |
-| 学院路 | 304 | 269 | [新主楼 B 座采光井](http://127.0.0.1:8000/#xueyuan/JK112?view=refine-obs-mainroof-court) |
-| 沙河 | 102 | 260 | [南池喷泉与国实楼](http://127.0.0.1:8000/#shahe/SH-AXIS?view=refine-obs-waterfront-south) |
-| 杭州 | 64 | 159 | [科研二号楼院口](http://127.0.0.1:8000/#hangzhou/R2?view=refine-obs-exthz-r2-court) |
+| 学院路 | 308 | 312 | [北京二号的白色折面](http://127.0.0.1:8000/#xueyuan/XY-BJ2?view=refine-obs-fieldaxis-beijing2) |
+| 沙河 | 102 | 279 | [博苑木平台与北廊](http://127.0.0.1:8000/#shahe/JK203?view=refine-obs-fieldsh-terrace) |
+| 杭州 | 64 | 171 | [南区食堂东墙](http://127.0.0.1:8000/#hangzhou/S-CANTEEN?view=refine-obs-fieldhz3-corner) |
 
 ## 本地运行
 
@@ -44,7 +44,7 @@ npm run serve
 
 ## 版本与复核
 
-本地版本基于[原发布版 c50b1c7](https://github.com/JiaYang-BUAA/beihang-campus-v5/commit/c50b1c782acfa8896ac8080a7952bf3c5f182a2f)和[开源工程 ec45e0a](https://github.com/JiaYang-BUAA/beihang-campus-v5-source/commit/ec45e0a9068daa0add0db3c6d9c31627c7cfe1f2)。[公共导览](https://jiayang-buaa.github.io/beihang-campus-v5/)由独立仓库发布，近景和模型可能不同。在刚解压的本地版本中运行 `npm run verify`，可对照 [expected.json](expected.json) 检查 10 个网站文件。自行改动后请使用普通构建命令。
+本版继续使用上一轮室外精修版 `262ef4f` 的底模和相机链接。项目基于[原发布版 c50b1c7](https://github.com/JiaYang-BUAA/beihang-campus-v5/commit/c50b1c782acfa8896ac8080a7952bf3c5f182a2f)和[开源工程 ec45e0a](https://github.com/JiaYang-BUAA/beihang-campus-v5-source/commit/ec45e0a9068daa0add0db3c6d9c31627c7cfe1f2)。[公共导览](https://jiayang-buaa.github.io/beihang-campus-v5/)由独立仓库发布，近景和模型可能不同。在刚解压的本地版本中运行 `npm run verify`，可对照 [expected.json](expected.json) 检查 10 个网站文件。自行改动后请使用普通构建命令。
 
 如发现位置或外观有误，欢迎在 [Issues](https://github.com/JiaYang-BUAA/beihang-campus-v5-source/issues) 留下校区、楼名、视角链接和可公开的参考出处。请勿上传含个人隐私的照片。
 
