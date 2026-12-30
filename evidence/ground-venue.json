@@ -1,0 +1,197 @@
+{
+  "scope": "学院路校区体育馆、游泳馆北侧广场。车道、车身数量及颜色、铺装规格、路缘开口和设施位置按实景估计。",
+  "sources": {
+    "pano": {
+      "title": "北航招生办 · 校园全景 · 运动场与体育馆 · 体育馆游泳馆、体育馆（秋）",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "date": "公开全景，拍摄时间未标",
+      "note": "向南可见跨两馆的步桥，停车区中间留出车道。树边能看见自行车、成组的石球与分类桶，路口有短柱及黄色路缘。"
+    },
+    "air": {
+      "title": "Esri World Imagery Wayback · 两馆北侧广场",
+      "url": "https://livingatlas.arcgis.com/wayback/#active=49999",
+      "date": "归档编号 49999，拍摄时间未核定",
+      "note": "以游泳馆长边、体育馆步桥与外阶为参照，广场前有并行的停车带与两侧缺口。单辆车的位置不作核定。",
+      "tiles": [
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215789",
+          "sha256": "a6b4546d439aff4cb3647cdf93035a795e146c210d7635d3ff1ad1e4c19de742"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99262/215789",
+          "sha256": "daef1bbcfe35b861ae2cdda7f43615859cfb594f506b90e00aa8222a24ec5d29"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215790",
+          "sha256": "15264a2c0cd286690a56ffac9172595599981bc04f540571a21bb2bbae072352"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99262/215790",
+          "sha256": "8bcef32175971337bc1178fdab699227d877dec92da59dce6d016184440ea3b1"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99261/215791",
+          "sha256": "44f97aafbf038ef618a431e3255648dd61286c0b30043ba0073c83ffac73d548"
+        },
+        {
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99262/215791",
+          "sha256": "86095dc0e9fc46569741332ee08992327da7bdaeaab57b6bb233ebb956432382"
+        }
+      ]
+    }
+  },
+  "views": [
+    {
+      "id": "PT104",
+      "key": "arrival",
+      "title": "两馆之间的路口",
+      "target": [
+        135.576,
+        2.816,
+        65.709
+      ],
+      "eye": [
+        135.451,
+        2.723,
+        22.027
+      ],
+      "fov": 43,
+      "aspect": 1.59,
+      "description": "两季全景可见步道在两馆之间让出路口。桥下的圆柱、边侧停放的车辆和远处的小路连成一线。",
+      "source": "pano"
+    },
+    {
+      "id": "PT103",
+      "key": "bins",
+      "title": "分类桶与提示带",
+      "target": [
+        144.664,
+        1.018,
+        35.894
+      ],
+      "eye": [
+        142.264,
+        1.669,
+        32.006
+      ],
+      "fov": 38,
+      "aspect": 1.34,
+      "description": "低檐下并排四个分类投放口。路口旁有红黄短柱和浅色的石球。",
+      "source": "pano"
+    },
+    {
+      "id": "PT104",
+      "key": "lane",
+      "title": "从桥下回望广场",
+      "target": [
+        135.14,
+        1.419,
+        39.188
+      ],
+      "eye": [
+        133.76,
+        2.31,
+        76.076
+      ],
+      "fov": 49,
+      "aspect": 1.3,
+      "description": "桥下露出两馆入口、石质挡车球和一排横向车位。车辆分布为示意。",
+      "source": "pano"
+    },
+    {
+      "id": "PT104",
+      "key": "rack",
+      "title": "单车与桥边外梯",
+      "target": [
+        126.188,
+        1.62,
+        53.635
+      ],
+      "eye": [
+        131.46,
+        2.389,
+        48.281
+      ],
+      "fov": 51,
+      "aspect": 1.48,
+      "description": "游泳馆的东侧外梯旁能看到自行车，桥下车道留空。",
+      "source": "pano"
+    },
+    {
+      "id": "PT103",
+      "key": "kerb",
+      "title": "北广场的树池和路缘",
+      "target": [
+        154.891,
+        1.266,
+        32.458
+      ],
+      "eye": [
+        132.268,
+        2.376,
+        27.766
+      ],
+      "fov": 46,
+      "aspect": 1.45,
+      "description": "路缘边有铺砖、树池和黄色地面提示带，车道在台阶之前转向。",
+      "source": "pano"
+    },
+    {
+      "id": "PT103",
+      "key": "parking",
+      "title": "两排车位和中间通道",
+      "target": [
+        181.283,
+        1.465,
+        47.244
+      ],
+      "eye": [
+        175.426,
+        31.75,
+        19.51
+      ],
+      "fov": 56,
+      "aspect": 1.58,
+      "description": "航片里能看出广场前两排车位与中间车道，馆名石前保留开口。",
+      "source": "air"
+    },
+    {
+      "id": "PT104",
+      "key": "pool",
+      "title": "游泳馆前的石球",
+      "target": [
+        107.413,
+        3.8,
+        56.74
+      ],
+      "eye": [
+        106.945,
+        1.746,
+        34.243
+      ],
+      "fov": 55,
+      "aspect": 1.54,
+      "description": "从广场边看游泳馆，台阶与玻璃门对着步行间隙。",
+      "source": "pano"
+    },
+    {
+      "id": "PT104",
+      "key": "bird",
+      "title": "游泳馆西北侧",
+      "target": [
+        114.93,
+        2.357,
+        50.599
+      ],
+      "eye": [
+        90.24,
+        27.79,
+        23.872
+      ],
+      "fov": 53,
+      "aspect": 1.42,
+      "description": "两侧的宽台阶通向二层平台，停车带沿广场的北边展开。",
+      "source": "air"
+    }
+  ]
+}

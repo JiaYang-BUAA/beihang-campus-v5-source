@@ -21,15 +21,18 @@ const previousSha=sha(fs.readFileSync(base)),currentSha=sha(fs.readFileSync(curr
 assert.notEqual(previousSha,currentSha,'The two HTML files must be different.');
 const {chromium}=createRequire(import.meta.url)('playwright');
 const plan={
-  xueyuan:['walkvision-entry','walklife-passage','walkarts-north','walkarts-entry','walkpark-front',
-    'walklife4-guards','walkinst-west','walkinst-north','walkinst-taper','walkvision-drive',
-    'walkpark-eave','walklife3-eight-ridge','walklife3-six-loop','walklife2-turn','walkarts-street'],
-  shahe:['walksh-front','walksh3-three','walksh4-cross','walksh2-two','walksh2-street',
-    'walksh4-avenue','walksh2-sign','walksh4-seat','walksh3-four'],
-  hangzhou:['walkhz2-front','walkhz-entry','walkhz3-letters','walkhz4-wing','walkhz-gold',
-    'walkhz2-flowers','walkhz3-turn','walkhz4-turn','walkhz2-bands']
+  xueyuan:['groundpav-mound','groundpod-front','groundlife3-tiers','groundvolley-bronze',
+    'groundpav-name','groundfeng-front','groundvenue-arrival','groundlife-row','groundlife2-light',
+    'groundlife2-time','groundpod-angle','groundcourtart-garden','groundlife4-arc','groundpav-hollow',
+    'groundlife3-pergola','groundpav-roof','groundpod-strips','groundvenue-bins','groundlife4-nine'],
+  shahe:['groundsh-along','groundsh5-north','groundsh3-six','groundsh4-pair','groundsh-steps',
+    'groundsh2-opening','groundsh5-hook','groundsh4-fields','groundsh3-rim','groundsh5-school',
+    'groundsh2-south','groundsh4-row','groundsh-shell'],
+  hangzhou:['groundhz3-reach','groundhz3-arch','groundhz-court','groundhz2-rails',
+    'groundhz4-blue','groundhz5-garden','groundhz5-seats','groundhz-bridge','groundhz4-windows',
+    'groundhz2-piers','groundhz3-shore','groundhz4-bend','groundhz5-turn']
 };
-const pref=/^refine-obs-walk(?:arts|inst|vision|park|life[234]?|sh[234]?|hz[234]?)-/;
+const pref=/^refine-obs-ground[a-z0-9]+-/;
 const cam=read('src/assets/campuses.json').campuses;
 const report={previousSha,currentSha,width:1440,height:900,campuses:{}};
 const browser=await chromium.launch({channel:'chrome',headless:true,args:[

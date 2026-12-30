@@ -1,0 +1,131 @@
+{
+  "campus": "shahe",
+  "title": "田径场围网、看台前后场地和东南健身区",
+  "ids": [
+    "SPORT-STAND",
+    "SH-SPORT"
+  ],
+  "sources": {
+    "track": {
+      "title": "北航招生公开全景 · 体育场",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 / 运动场 / 体育场",
+      "observation": "从看台北端望向场内。草坪两侧有临时小球门，北弯道一侧有蓝色低垫，西直道外侧能看到绿色长方垫。朝场外看，北端围网处有自行车、双格垃圾桶和告示板。",
+      "captures": [
+        {
+          "rotation": 2,
+          "sha256": "9cb203f926e3e5cc1edc4d2fd9609e07ced65844c841ff7baa66afc8e56cf549"
+        },
+        {
+          "rotation": 3,
+          "sha256": "383a824e5973fcc5cd439f9f1b16eb812a4f6f775b8aa1ce0a613ce9a1a53bb3"
+        },
+        {
+          "rotation": 4,
+          "sha256": "4b379f5ac120d859c89948c1a35499254d4d155ec5c300a4fd0f9ad884bb60a9"
+        }
+      ],
+      "limit": "同一场景的多个转向只算一个全景机位。全景作品内需切换至对应场景，照片拍摄时间未标明。"
+    },
+    "back": {
+      "title": "北航招生公开全景 · 体育场",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 / 运动场 / 体育场",
+      "observation": "向南及向西转，看台背后有浅灰色铺装、低灯、幼树支架和树荫。健身区与体育馆之间有一块狭长的低绿篱花坛和小型展板。",
+      "captures": [
+        {
+          "rotation": 4,
+          "sha256": "4b379f5ac120d859c89948c1a35499254d4d155ec5c300a4fd0f9ad884bb60a9"
+        },
+        {
+          "rotation": 5,
+          "sha256": "9c30e1bebb92496df6c9b1a2c437d9a69b4e4827da2c245901f84d8c2b6878d5"
+        }
+      ],
+      "limit": "同一场景的多个转向只算一个全景机位。全景作品内需切换至对应场景，照片拍摄时间未标明。"
+    },
+    "area": {
+      "title": "北航招生公开全景 · 体育场",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 / 运动场 / 体育场",
+      "observation": "院内一侧为低姿蓝色框架和黄色部件，靠排球网一侧是几组较高的直杆。硬地中间有浅色线。",
+      "captures": [
+        {
+          "rotation": 1,
+          "sha256": "328ce2eed00da1877245f71c6ec20123624f656c75f5ea34c1673ee764677562"
+        },
+        {
+          "rotation": 2,
+          "sha256": "9cb203f926e3e5cc1edc4d2fd9609e07ced65844c841ff7baa66afc8e56cf549"
+        },
+        {
+          "rotation": 6,
+          "sha256": "3c7534513564f2fbd217e29d26a84bd00a4c1b26415566a05f136c3f87940136"
+        }
+      ],
+      "limit": "同一场景的多个转向只算一个全景机位。全景作品内需切换至对应场景，照片拍摄时间未标明。"
+    },
+    "aerial": {
+      "title": "Esri World Imagery / Vantor · 沙河体育区",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26720559%2C40.14957276%2C116.27068437%2C40.15223177&bboxSR=4326&imageSR=3857&size=987%2C987&format=jpg&f=image",
+      "sha256": "95d412945312f83e795a4aee8f58ff111a95f97845c42bc24998b222362d282d",
+      "acquisition": "2026-01-12",
+      "observation": "北端的蓝垫、南弯道内的三角草坪和浅色弧线、西直道外的两块深色长方形区域、西看台背面浅色道路、北面的条形绿地、树带和东南运动场地的相对位置可见。",
+      "limit": "只用于平面和颜色估计，不用于测高或逐座计数。"
+    },
+    "across": {
+      "title": "北航 · 沙河校园影像回顾",
+      "url": "https://m.thepaper.cn/newsDetail_forward_2522543",
+      "photo": "http://image.thepaper.cn/www/image/11/254/375.jpg",
+      "sha256": "0be8b2db9dd3866fad3bf84ca4c4fe0467c12f4b09aeaa1827aaf6c7063840d8",
+      "observation": "从跑道另一侧看向看台。旧照中可见白色小球门和两侧围网，不能由此确认当前球门数量。"
+    },
+    "field": {
+      "title": "北航新闻网 · 沙河高校联盟共建班级运动会",
+      "url": "https://news.buaa.edu.cn/info/1004/58476.htm",
+      "photo": "https://news.buaa.edu.cn/__local/5/42/A0/61E5061F622BBC7681DA65ACBF3_88817C79_171447.png",
+      "pixels": [
+        1166,
+        775
+      ],
+      "sha256": "50aba9fc61d2ee748170833e60b11d9c854a445438c48fed347963a60f3f7410",
+      "observation": "现场拼图中可辨一段弧形白漆线，树木成排。未采用现场活动搭设的临时标志。"
+    }
+  },
+  "registration": {
+    "sportPhotoPx": [
+      987,
+      987
+    ],
+    "controlsPx": [
+      [
+        645,
+        277
+      ],
+      [
+        867,
+        256
+      ],
+      [
+        900,
+        610
+      ],
+      [
+        675,
+        631
+      ]
+    ],
+    "method": "由现有足球场本地宽长 67.3 × 104.9 与影像四角求平面仿射，仅作相邻场坪的相对定位。三角区可见顶点约在图上 (704,648)、(778,641)、(770,681)。看台沿用上一组的局部配准。",
+    "exterior": "原跑道两侧多株模型树干正落在拟补场坪上，调整时只平移相应的一对树干和树冠，并在场外增加少量行道树。"
+  },
+  "changes": [
+    "保留原有八道示意线和足球场角界，撤下两端与实景明显不同的同形沙坑。补两端地面、三角区和靠西侧的长方垫。",
+    "看台前的台阶接到跑道边硬地，背面浅色路转向健身区。围网在北面和看台端部留出间隔。",
+    "校正原来排满单一梯架的运动场地，按公开照片改为成排的高低蓝黄框架，补回场边绿篱和路口小展板。"
+  ],
+  "limits": [
+    "全景各转角为同一机位，不能视为独立来源。未辨识的门牌内容、临时布置和照明细节从略。",
+    "围网高度、立柱间隔、开口宽度、植被、过渡铺地和可移动球门的数量位置为近似。所见开口不代表一定开放。",
+    "健身器械仅表现外部色块和线条，以公共场地近景作示意，没有据此还原内部构造或用途。"
+  ]
+}

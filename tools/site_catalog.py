@@ -66,22 +66,40 @@ def extend(key,area,pack):
  if key=='shahe' and observed('park-'):
   import observed_park
   observed_park.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('groundvolley-'):
+  import ground_volley
+  ground_volley.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('groundcourtart-'):
+  import ground_court_art
+  ground_court_art.catalog(byid,add,ref,pose)
+ def add_refinement(b,row):
+  code=row['code'];name=row['title']
+  assert re.fullmatch(r'[a-z0-9-]+',code)
+  assert not any((q[3] or {}).get('code')==code for q in (b.get('near') or []) if len(q)>3),(b['id'],code)
+  v=pose(name,row['target'],row['eye'],row['fov'],row.get('aspect',1.24),code)
+  b['near']=[*(b.get('near') or []),v]
+  b['aliases']=list(dict.fromkeys([*(b.get('aliases') or []),name]))
+  b.setdefault('fieldNotes',[]).append([name,row['description']])
+  source=own_source(b,row['url'])
+  if not source:
+   source='SITE.'+short.upper()+'.'+code.removeprefix('refine-').upper()
+   assert source not in refs
+   ref(source,row.get('sourceTitle',name+' · 图像资料'),row['url'],row['description'])
+  if source not in b['sourceIds']:b['sourceIds'].insert(0,source)
+ late_views=[]
  for row in pack['entries']:
-  id=row['id'];b=byid[id];name=row['title']
+  id=row['id'];name=row['title']
   code=row.get('code','')
+  # These three entries attach their own cameras to the finished records.
+  if key=='xueyuan' and id in ('XY-BASKET','XY-SPORT','XY-DY-GARDEN') and code.startswith('refine-obs-groundlife'):
+   continue
+  # The later gates and sports areas have no record at this point.
+  if id not in byid and code.startswith('refine-obs-ground'):
+   late_views.append(row)
+   continue
+  b=byid[id]
   if code.startswith('refine-'):
-   assert re.fullmatch(r'[a-z0-9-]+',code)
-   assert not any((q[3] or {}).get('code')==code for q in (b.get('near') or []) if len(q)>3),(id,code)
-   v=pose(name,row['target'],row['eye'],row['fov'],row.get('aspect',1.24),code)
-   b['near']=[*(b.get('near') or []),v]
-   b['aliases']=list(dict.fromkeys([*(b.get('aliases') or []),name]))
-   b.setdefault('fieldNotes',[]).append([name,row['description']])
-   source=own_source(b,row['url'])
-   if not source:
-    source='SITE.'+short.upper()+'.'+code.removeprefix('refine-').upper()
-    assert source not in refs
-    ref(source,row.get('sourceTitle',name+' · 图像资料'),row['url'],row['description'])
-   if source not in b['sourceIds']:b['sourceIds'].insert(0,source)
+   add_refinement(b,row)
    continue
   lab=id in ('JK214','JK215','JK216')
   code='wings' if lab else 'entrance'
@@ -558,6 +576,18 @@ def extend(key,area,pack):
  if key=='xueyuan' and observed('walklife4-'):
   import walk_life4
   walk_life4.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('groundpav-'):
+  import ground_pavilion
+  ground_pavilion.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('groundvenue-'):
+  import ground_venue
+  ground_venue.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('groundfeng-'):
+  import ground_feng
+  ground_feng.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('groundpod-'):
+  import ground_pod
+  ground_pod.catalog(byid,add,ref,pose)
  if key=='shahe' and observed('walksh-'):
   import walk_sh
   walk_sh.catalog(byid,add,ref,pose)
@@ -582,4 +612,47 @@ def extend(key,area,pack):
  if key=='hangzhou' and observed('walkhz4-'):
   import walk_hz4
   walk_hz4.catalog(byid,add,ref,pose)
+ for row in late_views:add_refinement(byid[row['id']],row)
+ if key=='xueyuan' and observed('groundlife-'):
+  import ground_life
+  ground_life.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('groundlife2-'):
+  import ground_life2
+  ground_life2.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('groundlife3-'):
+  import ground_life3
+  ground_life3.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('groundlife4-'):
+  import ground_life4
+  ground_life4.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('groundsh-'):
+  import ground_sh
+  ground_sh.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('groundsh2-'):
+  import ground_sh2
+  ground_sh2.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('groundsh3-'):
+  import ground_sh3
+  ground_sh3.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('groundsh4-'):
+  import ground_sh4
+  ground_sh4.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('groundsh5-'):
+  import ground_sh5
+  ground_sh5.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('groundhz-'):
+  import ground_hz
+  ground_hz.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('groundhz2-'):
+  import ground_hz2
+  ground_hz2.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('groundhz3-'):
+  import ground_hz3
+  ground_hz3.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('groundhz4-'):
+  import ground_hz4
+  ground_hz4.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('groundhz5-'):
+  import ground_hz5
+  ground_hz5.catalog(byid,add,ref,pose)
  assert len({m['id']for m in area['landmarks']})==len(area['landmarks'])

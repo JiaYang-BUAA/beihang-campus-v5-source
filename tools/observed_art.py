@@ -49,12 +49,12 @@ def orient(yaw):
  return np.array([[c,0,t],[0,1.,0],[-t,0,c]])
 
 class Studio(Geometry):
- def __init__(self,g,key):
+ def __init__(self,g,key,frame=None,title=None):
   super().__init__('xueyuan')
   self.host=g;self.tag=key
-  x,y,z,yaw=FRAMES[key]
+  x,y,z,yaw=FRAMES[key] if frame is None else frame
   self.point=np.array([x,y,z]);self.axes=orient(yaw)
-  g.begin('Xueyuan | '+NAMES[key])
+  g.begin('Xueyuan | '+(title or NAMES[key]))
  def xyz(self,v):
   return np.asarray(v,dtype='d')@self.axes+self.point
  def raw(self,v,f,mat):
@@ -377,21 +377,7 @@ def _bell(g):
     '会议中心上方的大平台上，锻铜钟的顶端有镂空云纹，钟体高约 3.1 米。近旁草地嵌着石径和庭灯。')]
 
 def _pod(g):
- for a in np.linspace(0,2*pi,6,endpoint=False):
-  g.post(1.3*cos(a),1.3*sin(a),-.054,.022,.081,'#525553',10)
- g.box(0,-.024,1.42,.724,.064,.093,'patina:#6c522e')
- # The metallic can has small perimeter fasteners, a raised octagonal collar
- # at the upper joint, and paired narrow vents on the lower right.
- for j in range(30):
-  a=j*2*pi/30
-  for y,r in ((.635,1.24),(2.414,.626)):
-   g.round((r*cos(a),y,r*sin(a)),(.011,.011,.012),'#6c716a',6,4)
- for angle in np.linspace(0,2*pi,7,endpoint=False):
-  p=(.192*cos(angle),1.68+.191*sin(angle),1.118-.035*sin(angle))
-  g.round(p,(.010,.01,.011),'#606662',7,4)
- g.box(1.416,.145,1.076,.154,.387,.155,'#565854')
- g.box(1.416,.35,1.076,.175,.093,.168,'#3e4443')
- g.box(1.416,.334,1.166,.118,.041,.018,'#eae7cf')
+ # Keep the existing view. ground_pod supplies the photo-matched shell.
  return [g.tour('pod','返回舱的舷窗与支腿',[0,1.306,.103],[.446,1.577,4.986],42,
    '新主楼平台上能看到返回舱模型。小圆舷窗下方是金色星形标志，舱身下端有小孔，旁边是矮庭灯和低绿篱。')]
 
@@ -485,24 +471,8 @@ def landscaping(s):
    q=t[ok];g.raw(q.reshape(-1,3),np.arange(len(q)*3).reshape(-1,3),'lawn:#98b469')
   return ok
  s.edit({59},to_grass,'XY new main | lawn finish only')
- def foliage(mat,t,lo,hi,mid):
-  ok=np.zeros(len(t),dtype=bool)
-  for xx in (370.57,404.43):
-   for zz in (117.205,125.235,133.265,141.295,149.325):
-    ok|=((lo[:,0]>xx-9.31)&(hi[:,0]<xx+9.31)&(lo[:,2]>zz-.754)&(hi[:,2]<zz+.754)&
-         (lo[:,1]>=5.173)&(hi[:,1]<=5.787)&(hi[:,0]-lo[:,0]+hi[:,2]-lo[:,2]>1.32)&
-         ((hi[:,1]>5.784)|(lo[:,1]<5.176)))
-  if ok.any():
-   q=t[ok];g.raw(q.reshape(-1,3),np.arange(len(q)*3).reshape(-1,3),'hedge:#6a843c')
-  return ok
- s.edit({59},foliage,'XY new main | terrace hedges')
- # Break up the four near hedge crests, without widening their planted bed.
- for xc in (370.57,404.43):
-  for zc in (117.205,125.235):
-   for i in range(30):
-    xx=xc-8.68+.596*i
-    zz=zc+.336*sin(i*1.719)
-    s.place('Privet',xx,5.395+.026*cos(i*4.8),zz,2.399*i,.72+.09*sin(i*1.66))
+ import ground_terrace
+ ground_terrace.build(s)
  # A thin naturalistic fringe below the two works in the new main gardens.
  for key in ('WHEEL','FIT'):
   x,y,z,_=FRAMES[key]

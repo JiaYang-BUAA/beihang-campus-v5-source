@@ -32,7 +32,7 @@ export function createNavigation({viewer,norm,project,go,details,redraw,change})
     canvas.hidden=bar.hidden=status.hidden=!on;
     clearSelection();change(on)
   }
-  const streetView=code=>code.startsWith('refine-obs-walk');
+  const streetView=code=>code.startsWith('refine-obs-walk')||code.startsWith('refine-obs-ground');
   function entrances(n,q){
     const doors=n.doors||[];
     if(doors.length<2||!q)return doors;

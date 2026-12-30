@@ -1,0 +1,63 @@
+{
+  "campus": "shahe",
+  "title": "世纪之声铜钟两面题字、回钩和石台边角",
+  "ids": [
+    "SH-BELL"
+  ],
+  "sources": {
+    "north": {
+      "title": "北航沙河校区介绍存档 · 教学楼前的世纪之声",
+      "url": "https://web.archive.org/web/20170527103927im_/http://shxq.buaa.edu.cn/images/content/2013-06/20130606160607832951.jpg",
+      "page": "https://web.archive.org/web/20170527103927/http://shxq.buaa.edu.cn/xqgk/xqjs/index.htm",
+      "size": [
+        720,
+        476
+      ],
+      "sha256": "69504281e8372cdff64b3736a5a9e6c2600526f5712b34bd42b1bc0b2e68bb64",
+      "date": "校方 2013 年路径，2017-05-27 存档",
+      "observation": "教学楼居左，西侧门架和石台角部作方位参照。北面右列“德才兼备”，左列“知行合一”。两排文字上方有弯曲的回钩，下面是装饰带。"
+    },
+    "south": {
+      "title": "Wikimedia Commons · 沙河大钟和国实楼",
+      "url": "https://commons.wikimedia.org/wiki/File:Campus_view_of_Beihang_University_Shahe_Campus.jpg",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Campus_view_of_Beihang_University_Shahe_Campus.jpg/960px-Campus_view_of_Beihang_University_Shahe_Campus.jpg",
+      "date": "2024-11-10",
+      "observedPixels": [
+        960,
+        720
+      ],
+      "sha256": "21747f8d49b4b3a0cb4b9c0af3b10681136a8e8aab847c6b17eddf4ff6083369",
+      "observation": "用北面的国实楼和秋季中轴作背景核对方位。南面右列“尚德务实”，左列“求真拓新”。可看见右脚翻起、小射灯和三层灰石台。记录的是本地存档预览图的哈希值。"
+    },
+    "close": {
+      "title": "北航 · 2018 年沙河校区影像回顾",
+      "url": "https://m.thepaper.cn/newsDetail_forward_2522543",
+      "photo": "http://image.thepaper.cn/www/image/11/254/386.jpg",
+      "sha256": "28c66d23224db016fbb3d7a396cf5354718434b0e701836607c2f550edebe229",
+      "observation": "较近的南面斜仰视图中可辨上方两层透空、靠西一列较大的圆钉和内侧有回纹的横带。未复原合照人物。"
+    },
+    "square": {
+      "title": "北航招生公开全景 · 世纪之声",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 / 世纪之声",
+      "observation": "用教学楼西立面的门架和远方中轴交叉核对两个可见面的方位。全景中的小字不可辨认。",
+      "sha256": "b667d385b0076d7f4046e0c3ba4c87d2ae3225549199042f7ce503526efdccc6"
+    }
+  },
+  "registration": {
+    "centreXZ": [
+      -2.21,
+      242.42
+    ],
+    "stoneTop": 0.908,
+    "caption": "沿用既有模型的大钟中轴、总高与三层石台。按照片中钟脚、北面回钩、南面左边圆钉和教学楼门架的相对位置确定朝向。"
+  },
+  "changes": [
+    "南面沿用原两列题字，北面由空面补回校训，字底沿钟壁弧度铺设。",
+    "按两面照片重做前后错开的两层卷云、铜钟曲肩和外翻钟脚，补近地小灯、两道回纹横带和钟体下缘几何纹带。"
+  ],
+  "limits": [
+    "两面文字按实拍判读，字形为项目通用字体，不复刻篆刻笔画。未辨清的细密纹饰只作示意。",
+    "沿用原模型尺度，卷云前后距离、钟脚曲率、装饰和灯具位置为估算。没有套用学院路同名雕塑的高度，也不表示对场地的实测。"
+  ]
+}

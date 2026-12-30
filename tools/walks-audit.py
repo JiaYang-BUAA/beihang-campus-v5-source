@@ -38,6 +38,9 @@ def catalog(k,c):
     for b in c['items']:
         for view in b.get('near',[]):
             code=(view[3]or{}).get('code','') if len(view)>3 else ''
+            # Verify the earlier two sets against their original digests.
+            # The newer ground views are checked in grounds-audit.py.
+            if code.startswith('refine-obs-ground'):continue
             if not code.startswith(PREFIX):
                 prior.append([b['id'],view])
                 continue

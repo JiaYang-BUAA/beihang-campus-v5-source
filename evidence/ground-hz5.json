@@ -1,0 +1,61 @@
+{
+  "campus": "hangzhou",
+  "subject": "北区教师发展中心前庭和 A3 西南角",
+  "module": "tools/ground_hz5.py",
+  "sources": {
+    "gallery": {
+      "title": "北航招生网 · 杭州国际校园全景（北区生活区组团 / 北区-教师公寓外景）",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "menu": "杭州国际校园 / 北区生活区组团 / 北区-教师公寓外景",
+      "date": "全景未注明拍摄日期，2026-12-30 复核",
+      "frames": [
+        {
+          "file": "vp_0-5_2.jpg",
+          "sha256": "11816b3752e50af9686f14a0bed1cece7f6d4874d85addb1a036a4b9b58ecae4",
+          "observation": "向东望。左手 A3 西南角有架空柱廊，中央小楼上方有横向玻璃窗。暖色方砖路的两边交错伸出石木矮座，可见红叶小树、两处排水格栅和左侧的暗色弯道。"
+        },
+        {
+          "file": "vp_0-5_3.jpg",
+          "sha256": "8b63904c6d46d718109aa23a1e3e1d3199be8a2493e523fa03207fdc83e4838a",
+          "observation": "向南回望。A2 与 D10 夹着一段浅色的铺地，入口转弯处是浅色路缘和窄黄边。"
+        },
+        {
+          "file": "vp_0-5_4.jpg",
+          "sha256": "a21ac5e9c35a7a3c987d6e2d1b935b7f4c967ad749135176dfcc1bca1418e0d9",
+          "observation": "向西看。穿过小路是两栋宿舍之间的分隔绿篱，核对交叉口位置，保留西侧已建部分。"
+        }
+      ]
+    },
+    "map": {
+      "file": "hangzhou-map.jpg",
+      "px": [
+        3000,
+        3830
+      ],
+      "sha256": "801d45278d673a1ddedaaecfc938265c60f538ced27bb8de7a81a1e7968b43ea",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "title": "北航 · 杭州国际校园地图",
+      "date": "查阅日 2026-12-24，图未标日期",
+      "imageUrl": "https://www.buaa.edu.cn/images/e86f3a90-0fa3-42f.jpg",
+      "observation": "根据校图的北箭头和图例定位。A1 位于 D8 以东、校园北路北侧，A2 位于 D10 以东、A5 以南，A3 在 A5 北面。图上没有画教师公寓逐门位置。"
+    },
+    "air": {
+      "file": "dorm-20261227.jpg",
+      "px": [
+        675,
+        625
+      ],
+      "sha256": "d2ee5cdcd92a65a498199d6c14bf345ae975f90a89a84885cbcd6d722b7c281d",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.9726941%2C30.3647558%2C119.9755131%2C30.3670078&bboxSR=4326&imageSR=3857&size=675%2C625&format=jpg&f=image",
+      "title": "Esri World Imagery · 北生活区",
+      "date": "2026-12-27 取图，像片采集年代未核实。",
+      "observation": "沿用前次核实的同一幅北生活区影像，仅取 A2 和 A3 之间的暗色回转轮廓。树影与建筑遮挡严重，不据此定座椅和铺地分格。"
+    }
+  },
+  "method": "沿用 A3 柱廊、A2 西北角和 A5 西门三个已核实的位置，按同一全景的三个方向对照。用西门和原树根确定前庭纵深，按方砖路宽与座椅之间的空隙调整地面轮廓，航片只辅助判断树后转向。",
+  "observation": [
+    "西面望向教师发展中心时，两侧绿地伸入方砖铺地，窄木板包住矮座的一端，有些座面平行人行方向，有些横向摆放。",
+    "A3 架空角与前庭之间的黑色弧形路段从南北向通道转出。入口处分布浅色路缘和两块格栅。"
+  ],
+  "limits": "门位和小楼编号沿用校图与已有全景匹配。坐凳进深、板条缝、铺地色差和栽植种类均为目估，北侧弯道远端被树遮挡，连接位置按俯视轮廓估计。未补看不清的标牌文字，也未推断车辆通行权限、建筑内部或设备功能。"
+}

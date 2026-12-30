@@ -1,0 +1,125 @@
+{
+  "scope": "主体比例按党委宣传部公布的高度与正面照片，两位跃起的运动员和近侧接球者分开塑形。未发现可证明精确点位或朝向的近年影像。示意落在广场西缘，不作为确定点位或导航终点。",
+  "location": {
+    "confidence": "plaza only",
+    "surveyed": false,
+    "orientation": "inferred",
+    "occludedGeometry": "inferred"
+  },
+  "views": [
+    {
+      "id": "XY-VOLLEY-ART",
+      "key": "bronze",
+      "title": "永恒的搏击 · 正面",
+      "target": [
+        89.649,
+        2.063,
+        55.85
+      ],
+      "eye": [
+        94.82,
+        2.249,
+        55.867
+      ],
+      "fov": 44,
+      "aspect": 1.02,
+      "description": "两人跃起争球，近处队员屈膝伸臂。校方资料仅定位到游泳馆广场，落点示意。",
+      "source": "xcb"
+    },
+    {
+      "id": "XY-VOLLEY-ART",
+      "key": "gold",
+      "title": "球与指尖",
+      "target": [
+        89.676,
+        3.405,
+        55.915
+      ],
+      "eye": [
+        91.912,
+        3.795,
+        56.632
+      ],
+      "fov": 31,
+      "aspect": 1.24,
+      "description": "球位于两只举高的手掌之间，旁边还有一只张开的手。",
+      "source": "xcb"
+    },
+    {
+      "id": "XY-VOLLEY-ART",
+      "key": "bend",
+      "title": "屈膝接球",
+      "target": [
+        89.795,
+        1.982,
+        55.597
+      ],
+      "eye": [
+        93.672,
+        2.036,
+        54.209
+      ],
+      "fov": 33,
+      "aspect": 1.21,
+      "description": "前方的运动员压低身体接球，托球的双臂合在一起。侧面进深按正面照片估计。",
+      "source": "xcb"
+    },
+    {
+      "id": "XY-VOLLEY-ART",
+      "key": "name",
+      "title": "基座上的题名",
+      "target": [
+        90.173,
+        0.623,
+        55.85
+      ],
+      "eye": [
+        91.684,
+        0.864,
+        56.109
+      ],
+      "fov": 34,
+      "aspect": 1.31,
+      "description": "浅色石质基座正中嵌着小块金属题名牌。校方记载基座高 60 厘米。",
+      "source": "xcb"
+    },
+    {
+      "id": "XY-VOLLEY-ART",
+      "key": "side",
+      "title": "从侧前方看攻防",
+      "target": [
+        89.613,
+        2.086,
+        55.92
+      ],
+      "eye": [
+        93.614,
+        2.362,
+        52.9
+      ],
+      "fov": 45,
+      "aspect": 1.1,
+      "description": "三人错身形成前后层次。照片遮挡的手脚和侧面轮廓是近似处理。",
+      "source": "xcb"
+    }
+  ],
+  "sources": {
+    "xcb": {
+      "url": "https://xcb.buaa.edu.cn/info/1032/1293.htm",
+      "title": "北航体育精神雕塑《永恒的搏击》-党委宣传部",
+      "date": "2019-04-04",
+      "note": "校方记载雕塑于 2005 年揭幕，原体育部东侧草坪，页面注明现游泳馆广场。三位排球运动员，锡铜主体高 3 米、基座高 60 厘米。正面实拍可见手势、屈膝姿态、金色球与题名牌。",
+      "photos": [
+        {
+          "id": 0,
+          "image": "https://xcb.buaa.edu.cn/__local/2/31/0D/324CC7618C04968B52104C0E0B2_D73DEE39_16E3C.jpg",
+          "pixel": [
+            512,
+            768
+          ],
+          "sha256": "eda4d275016e307fd38a7b0ebebe87ebd8b80a9410810acd824dcbde33bf40e6"
+        }
+      ]
+    }
+  }
+}

@@ -31,6 +31,8 @@ def bridge_lines(key):
    yield ([(loc,a),(loc,b)] if axis else [(a,loc),(b,loc)]),width
   for a,b,width in BRIDGES:
    yield [a,b],width
+  from ground_hz3 import BRIDGE
+  yield BRIDGE
  if key=='xueyuan':
   x,z=GARDEN
   yield [(x+t*math.sin(.27),z+t*math.cos(.27)) for t in (-7.08,7.08)],2.85

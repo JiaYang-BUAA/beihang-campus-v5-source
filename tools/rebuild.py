@@ -14,7 +14,8 @@ BASELINE = json.loads((ROOT / 'expected.json').read_text('utf8'))
 GEOMETRY = ['td_build.py', 'site_build.py', 'names.py', 'pack_geometry.py', 'pack-zstd.mjs']
 CHECKS = ['check-lossless.mjs', 'td-audit.py', 'site-audit.py', 'history-audit.py',
           'arrival-detail-audit.py', 'courtyard-audit.py', 'walkability-check.py', 'verge-audit.py',
-          'exterior-audit.py', 'field-audit.py', 'courts-audit.py', 'walks-audit.py']
+          'exterior-audit.py', 'field-audit.py', 'courts-audit.py', 'walks-audit.py',
+          'grounds-audit.py']
 
 
 def digest(path):

@@ -163,6 +163,87 @@ GROUPS={
  'R3':[('西北角','refine-obs-exthz-r3-front'),('黄色入口','refine-obs-exthz-r3-middle'),
        ('西南角','refine-obs-exthz-r3-outer')]
 }
+# Extra views stay after the original door links and never attach to a wing.
+GROUNDS={
+ 'XY-PAVILION':[('看全亭','refine-obs-groundpav-mound'),
+                 ('看匾额','refine-obs-groundpav-name'),
+                 ('看屋脊','refine-obs-groundpav-roof'),
+                 ('看花格','refine-obs-groundpav-seat'),
+                 ('看卵石沟','refine-obs-groundpav-hollow'),
+                 ('看红径','refine-obs-groundpav-path')],
+ 'PT104':[('看广场','refine-obs-groundvenue-arrival'),
+           ('看石球','refine-obs-groundvenue-pool'),
+           ('看车架','refine-obs-groundvenue-rack')],
+ 'PT103':[('看树池','refine-obs-groundvenue-kerb'),
+           ('看停车带','refine-obs-groundvenue-parking')],
+ 'XY-VOLLEY-ART':[('看正面','refine-obs-groundvolley-bronze'),
+                   ('看排球','refine-obs-groundvolley-gold'),
+                   ('看题名','refine-obs-groundvolley-name')],
+ 'XY-FENG':[('看铜像','refine-obs-groundfeng-front'),
+             ('看领带','refine-obs-groundfeng-suit'),
+             ('看铺地','refine-obs-groundfeng-bricks')],
+ 'XY-POD':[('看舱体','refine-obs-groundpod-front'),
+            ('看舷窗','refine-obs-groundpod-window'),
+            ('看舱顶','refine-obs-groundpod-top'),
+            ('看赠牌','refine-obs-groundpod-plaque')],
+ 'JK112':[('看草坪','refine-obs-groundpod-garden'),
+           ('看采光井','refine-obs-groundpod-strips')],
+ 'XY-BELL':[('看石径','refine-obs-groundpod-hedge')],
+ 'XY-FLIGHT-ART':[('看雕塑','refine-obs-groundcourtart-garden'),
+                   ('看庭院','refine-obs-groundcourtart-setting')],
+ 'XY-BASKET':[('看场边','refine-obs-groundlife-row'),
+               ('看东门','refine-obs-groundlife-link'),
+               ('看球场','refine-obs-groundlife-basket-over')],
+ 'XY-SPORT':[('看方钟','refine-obs-groundlife2-time'),
+              ('看灯塔','refine-obs-groundlife2-light'),
+              ('看弯道','refine-obs-groundlife2-north')],
+ 'XY-DY-GARDEN':[('看全貌','refine-obs-groundlife3-tiers'),
+                  ('看花架','refine-obs-groundlife3-pergola'),
+                  ('看花坛','refine-obs-groundlife3-oval'),
+                  ('看台阶','refine-obs-groundlife3-arc')],
+ 'SS137':[('看窗组','refine-obs-groundlife4-seven')],
+ 'SS138':[('看窗组','refine-obs-groundlife4-eight')],
+ 'SS139':[('看窗组','refine-obs-groundlife4-nine')],
+ 'SS140':[('看窗组','refine-obs-groundlife4-ten'),
+           ('看庭院','refine-obs-groundlife4-arc')],
+ 'SPORT-STAND':[('看座席','refine-obs-groundsh-along'),
+                 ('看席间台阶','refine-obs-groundsh-steps'),
+                 ('看外阶','refine-obs-groundsh-entry'),
+                 ('看树带','refine-obs-groundsh2-trees')],
+ 'SH-SPORT':[('北侧入口','refine-obs-groundsh2-opening'),
+              ('看南弯道','refine-obs-groundsh2-south'),
+              ('看健身区','refine-obs-groundsh2-court')],
+ 'SH-WEST-GAMES':[('看篮球场','refine-obs-groundsh3-six'),
+                   ('看双向篮架','refine-obs-groundsh3-double'),
+                   ('看篮圈','refine-obs-groundsh3-rim'),
+                   ('看球门','refine-obs-groundsh4-pair'),
+                   ('看自行车','refine-obs-groundsh4-row'),
+                   ('看西区','refine-obs-groundsh4-fields')],
+ 'NORTH-03':[('看横窗','refine-obs-groundsh4-windows')],
+ 'SH-BELL':[('看校训','refine-obs-groundsh5-north'),
+             ('看南面','refine-obs-groundsh5-south'),
+             ('看回钩','refine-obs-groundsh5-hook'),
+             ('看教学楼','refine-obs-groundsh5-school')],
+ 'L2':[('看前庭','refine-obs-groundhz-court'),
+        ('看连廊','refine-obs-groundhz-bridge'),
+        ('看条纹铺地','refine-obs-groundhz-seats')],
+ 'HZ-S2':[('看桥栏','refine-obs-groundhz2-rails'),
+           ('看桥墩','refine-obs-groundhz2-piers'),
+           ('看小亭','refine-obs-groundhz2-hut')],
+ 'L4':[('看水道','refine-obs-groundhz3-reach'),
+        ('看小桥','refine-obs-groundhz3-arch'),
+        ('看台阶','refine-obs-groundhz3-steps')],
+ 'D1':[('看岸边','refine-obs-groundhz3-shore')],
+ 'L1':[('看蓝道','refine-obs-groundhz4-blue'),
+        ('看外开窗','refine-obs-groundhz4-windows'),
+        ('看转角','refine-obs-groundhz4-bend')],
+ 'L3':[('看桥下','refine-obs-groundhz4-east')],
+ 'A5':[('看前庭','refine-obs-groundhz5-garden'),
+        ('看坐凳','refine-obs-groundhz5-seats'),
+        ('看门前','refine-obs-groundhz5-entry')],
+ 'A3':[('看弯道','refine-obs-groundhz5-turn')]
+}
+
 def options(n):
  bid=n['id'];block=n.get('short','')
  if bid=='JK112':
@@ -173,7 +254,7 @@ def options(n):
   for a in 'BCDEFG':
    if block in ('',a+'座'):
     out.append(('看平台' if a=='D' else '看东门' if a in 'BC' else '看西门',base+a.lower()))
-  return out
+  return out if block else out+GROUNDS.get(bid,[])
  if bid=='JK201-E' and block in ('','A座','B座'):
   return [('看南门','refine-sh-main-ab','一期共用南门'),('看北门','refine-obs-guoshi-north-door','一期共用北门')]
  if bid=='JK201-W':
@@ -193,9 +274,13 @@ def options(n):
  out=[]
  if bid in SINGLE:out.append(SINGLE[bid])
  if bid in DEFAULT:out.append((DEFAULT[bid],'entrance'))
- return out+GROUPS.get(bid,[])
+ return out+GROUPS.get(bid,[])+GROUNDS.get(bid,[])
 
 TIPS={
+ 'XY-VOLLEY-ART':'仅定位到游泳馆广场，雕塑点位和朝向待现场核对。',
+ 'XY-FLIGHT-ART':'推定在新主楼下层花园，具体位置和现状待核。',
+ 'XY-DY-GARDEN':'花架与广场之间有台阶，实际通行请看现场指引。',
+ 'SH-WEST-GAMES':'图中保留施工围挡，场地开放情况以学校通知为准。',
  'G104':'入口方向按西墙地图点推定，门面和层高为示意。',
  'G105':'北面入口参考地图点。南侧小屋仍与主楼分开。',
  'G111':'入口在东侧，南墙按公开轮廓推定，开放情况请看现场。',

@@ -1,0 +1,83 @@
+{
+  "campus": "shahe",
+  "title": "西区篮球场、双向篮架和北面围挡",
+  "ids": [
+    "SH-WEST-GAMES"
+  ],
+  "sources": {
+    "basket": {
+      "title": "北航招生公开全景 · 西区篮球场",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 / 运动场 / 西区篮球场",
+      "observation": "蓝色内场、橘红色篮下和中圈、翠绿色空地及断续深色细线。相对的篮架共用蓝色包垫立柱，横梁有上斜撑，柱顶照明分成三块。场边围网有黄色节点。",
+      "captures": [
+        {
+          "rotation": 0,
+          "sha256": "a14d2fa07b9881a08e87ecda385c356af25d62f46de8788b4d50d9c5a1724953"
+        },
+        {
+          "rotation": 1,
+          "sha256": "cff6ddaacd1ef59cc3e95c5e3b77355762af7656408f8a7ee705dbc837661fc5"
+        },
+        {
+          "rotation": 5,
+          "sha256": "0a370cd78ab938a119ff2f8b66ee22c8ad1e93b57752cfbd6570196d5e980090"
+        },
+        {
+          "rotation": 6,
+          "sha256": "52fa2525dd05f94c9de55e44faa2ddf4594310c9b81ab2313020a26f9456af42"
+        }
+      ],
+      "limit": "同一场景的多个转向只算一个全景机位。全景作品内需切换至对应场景，照片拍摄时间未标明。"
+    },
+    "history": {
+      "title": "北航招生公开全景 · 西区排球场",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 / 运动场 / 西区排球场",
+      "observation": "全景内蓝色排球场和围网与西区篮球场相邻，为历史状态。图像不能证明此次围挡之后现场是否仍保留这些设施。",
+      "captures": [
+        {
+          "rotation": 0,
+          "sha256": "21514b27dabfb1ae725ebcc424c899884c2e3f47fb42bc8b9cb428c8cabf3493"
+        },
+        {
+          "rotation": 6,
+          "sha256": "9c79d82e9100983363e3e44672953cd9a020fc01595664b1fa59a7071cf3f2ed"
+        }
+      ],
+      "limit": "同一场景的多个转向只算一个全景机位。全景作品内需切换至对应场景，照片拍摄时间未标明。"
+    },
+    "notice": {
+      "title": "北航新闻网 · 关于沙河校区新建学生12-17公寓围挡施工的通知",
+      "url": "https://news.buaa.edu.cn/info/1010/68301.htm",
+      "photo": "https://news.buaa.edu.cn/__local/D/AE/27/42160A6D5E4C0611D121B92A662_771935E0_6B14C.png",
+      "sha256": "3d734eeb40b2bd4d6fec8354d0067a46662e0ce4d522cf0c48ebe3c3c4fdc410",
+      "date": "2026-03-10",
+      "observation": "校方通知 3 月 13 日起围挡，图示西南角沿篮球场转折，原排球场落在闭合范围内。通知只说明施工范围，未说明旧网拆除与否。"
+    },
+    "plan": {
+      "title": "北京航空航天大学 · 沙河校区地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "photo": "https://www.buaa.edu.cn/images/sh20261013.jpg",
+      "sha256": "950dfaa23c7fe1ef69e84b13c3f305932a6007b0c919f0774ddeaf4f36be9412",
+      "date": "2026-10-13",
+      "observation": "北部地区以建设区绘制。西区球场保留成 L 形分布的六片篮球场和两片小足球场。校园示意图不能用于测量现场尺寸。"
+    },
+    "prior": {
+      "title": "Esri World Imagery / Vantor · 沙河北部",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26037484%2C40.15419745%2C116.26269025%2C40.15596713&bboxSR=4326&imageSR=3857&size=657%2C657&format=jpg&f=image",
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.26037484%2C40.15419745%2C116.26269025%2C40.15596713&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "sha256": "9330f0346f78d62ae6c7e81b170b23323797f7542827d6f1264d6217f4bc87d3",
+      "acquisition": "2026-01-12",
+      "observation": "围挡公告之前的历史俯视图。可见北面原有排球场、南侧相邻篮球区和两片足球场。仅用于核对平面排列及与周围道路的位置关系。"
+    }
+  },
+  "changes": [
+    "保留篮球区原球场中心、白色划线、篮板和篮圈位置。校正绿色边带和橘红色面层，重做带上斜撑的双向篮架和三联照明外观。",
+    "按 2026 年校方地图修正球场范围，旧排球场不再作为当前场地绘制。保留围挡和历史名称的检索入口。"
+  ],
+  "limits": [
+    "篮球场分色和篮架外观以公开全景为依据。围网高度、开口方位、立柱及灯具间距为比例估计，未实测。小字从略。",
+    "尚未取得围挡后可核实原排球场实体状况的照片。模型省略该处运动设施，不表示已核实拆除。"
+  ]
+}

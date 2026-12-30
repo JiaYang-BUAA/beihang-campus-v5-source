@@ -1,0 +1,89 @@
+{
+  "scope": "图集只证实在新主楼。按圆柱、反光幕墙、方格网栏及楼梯排列，暂放在中央会议厅东北侧的下层草地。相片中的楼梯有玻璃反射可能。背面、尺寸、存续状态和精确位置待实景核对。",
+  "location": {
+    "confidence": "site and structure only",
+    "surveyed": false,
+    "basis": "对照北侧东桥与西南桥，照片中圆柱至网栏收头约 10–12 个模型米，前者 11.39，后者 3.39。两处模型构件也有估计误差。"
+  },
+  "sources": {
+    "article": {
+      "title": "航空学院“摄影寻宝”第二弹 · 新主楼雕塑",
+      "url": "https://www.sohu.com/a/549932669_121124011",
+      "date": "2022-05-23",
+      "image": "https://p8.itc.cn/q_70/images03/20220523/fb93bec8c0f9441c8d59411ac2bfb4f4.jpeg",
+      "note": "第九图为挑战杯吉祥物雕塑，深色金属表面、椭圆底座与方形石台，周边有低矮地被。未注明庭院内精确点位。"
+    },
+    "court": {
+      "title": "北航总务部 · 新主楼庭院",
+      "url": "https://zwb.buaa.edu.cn/info/1167/2245.htm",
+      "date": "公开现场照片",
+      "image": "https://zwb.buaa.edu.cn/__local/9/45/73/35AB73A8F1FAE7A25036F8578FA_BA3F3BB6_63F639.jpg",
+      "note": "会议厅的格栅挑檐、镜面玻璃和护栏与照片背景相近，用于区域判断。不能直接定位雕塑。"
+    },
+    "name": {
+      "title": "第十一届挑战杯新闻发布会 · 会徽和吉祥物",
+      "url": "https://old.tiaozhanbei.net/article/48/",
+      "date": "2009",
+      "note": "参照活动介绍校对名称及如意、蜻蜓元素。"
+    }
+  },
+  "views": [
+    {
+      "id": "XY-FLIGHT-ART",
+      "key": "garden",
+      "title": "下层庭院的挑战杯雕塑",
+      "target": [
+        434.61,
+        1.396,
+        114.54
+      ],
+      "eye": [
+        437.577,
+        1.551,
+        112.907
+      ],
+      "fov": 39,
+      "aspect": 1.11,
+      "description": "活动图集里的小型金属雕塑立在低矮的种植带内。庭院东北侧为推定位置。",
+      "source": "article"
+    },
+    {
+      "id": "XY-FLIGHT-ART",
+      "key": "base",
+      "title": "石台与椭圆底座",
+      "target": [
+        434.597,
+        0.917,
+        114.575
+      ],
+      "eye": [
+        436.517,
+        1.307,
+        115.61
+      ],
+      "fov": 39,
+      "aspect": 1.41,
+      "description": "石台比椭圆底座宽，两侧金属饰片向上翘起。小牌字迹没有可靠的近照。",
+      "source": "article"
+    },
+    {
+      "id": "XY-FLIGHT-ART",
+      "key": "setting",
+      "title": "步桥下的花园",
+      "target": [
+        433.62,
+        1.436,
+        114.935
+      ],
+      "eye": [
+        439.594,
+        2.512,
+        113.818
+      ],
+      "fov": 44,
+      "aspect": 1.51,
+      "description": "圆包柱、护网和下层花园用于比对背景。照片没有核准具体点位。",
+      "source": "court"
+    }
+  ]
+}

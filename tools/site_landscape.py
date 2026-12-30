@@ -198,7 +198,9 @@ def xueyuan(s):
   for i,(a,b)in enumerate(zip(pts,pts[1:])):
    g.post(a.x,a.y,.026,1.067,.058,'#6d6453')
    for y in [.68,1.018]:g.beam((a.x,y,a.y),(b.x,y,b.y),.061,.059,'#7a634b')
- dawn=d['dawn'];walks(s,'Reading Garden',dawn['paths'],.348,dawn['color'],dawn['features'])
+ from ground_pavilion import paths as pavilion_paths
+ dawn=d['dawn'];garden_rows,garden_features=pavilion_paths(dawn)
+ walks(s,'Reading Garden',garden_rows,.348,dawn['color'],garden_features)
  south=d['south'];small=Polygon(south['features'][1]['polygon']).buffer(0)
  small=small.difference(s.buildings.buffer(.5));s.protect(small,'Weishi pond',.21)
  walks(s,'Weishi Garden',south['paths'],.228,south['color'],south['features'],small.buffer(.4))

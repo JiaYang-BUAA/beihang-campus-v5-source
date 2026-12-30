@@ -1,0 +1,132 @@
+{
+  "campus": "shahe",
+  "title": "东南田径场西看台、前沿外阶与弧形座席",
+  "ids": [
+    "SPORT-STAND"
+  ],
+  "sources": {
+    "panorama": {
+      "title": "北航招生公开全景 · 体育场",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 / 运动场 / 体育场",
+      "observation": "在北端向南转看，蓝椅有弧形靠背和前唇。五段颜色依次为蓝、黄、红、黄、蓝。后侧三道白栏连续，前面较低的白栏杆在席间通道处转下去。",
+      "captures": [
+        {
+          "rotation": 2,
+          "sha256": "9cb203f926e3e5cc1edc4d2fd9609e07ced65844c841ff7baa66afc8e56cf549"
+        },
+        {
+          "rotation": 3,
+          "sha256": "383a824e5973fcc5cd439f9f1b16eb812a4f6f775b8aa1ce0a613ce9a1a53bb3"
+        },
+        {
+          "rotation": 4,
+          "sha256": "4b379f5ac120d859c89948c1a35499254d4d155ec5c300a4fd0f9ad884bb60a9"
+        },
+        {
+          "rotation": 5,
+          "sha256": "9c30e1bebb92496df6c9b1a2c437d9a69b4e4827da2c245901f84d8c2b6878d5"
+        }
+      ],
+      "limit": "同一场景的多个转向只算一个全景机位。全景作品内需切换至对应场景，照片拍摄时间未标明。"
+    },
+    "meet": {
+      "title": "北航新闻网 · 2023 年沙河高校联盟共建班级运动会",
+      "url": "https://news.buaa.edu.cn/info/1004/58476.htm",
+      "photo": "https://news.buaa.edu.cn/__local/4/7D/35/999F94884C9DAD4FC3C2426927C_C9DEAB46_143B37.png",
+      "pixels": [
+        1269,
+        730
+      ],
+      "sha256": "72a4dca64473d65f433e4136553e0f42ccd103cbcdcd9a4d71837a45467b3c40",
+      "observation": "报道明确比赛在沙河校区体育场。第二幅组照上部可以看见红色椅面、弯起的椅背、各自独立的黑色支腿，阶梯与白扶栏分列两侧。未复原临时背景板。"
+    },
+    "front": {
+      "title": "北航新闻网 · 2026 年 9 月沙河校区运动场图片",
+      "url": "https://news.buaa.edu.cn/info/1002/69774.htm",
+      "photo": "https://news.buaa.edu.cn/__local/B/C2/DA/247068152224DE68F1D3297EE55_D80B019E_6E9918.jpg",
+      "pixels": [
+        6670,
+        4447
+      ],
+      "sha256": "dc4aaf51ac2e78d02e986dbd93daf3fd1cc0885d57d2f215455968f256e03105",
+      "observation": "两地活动的组图中，本张背景可见沙河3、4公寓的灰墙和红褐窗下板，近处为蓝色座区、浅色实体矮墙、低窗及跑道边的外阶。只用建筑轮廓，不录入人物或临时布置。"
+    },
+    "across": {
+      "title": "北航 · 2018 年沙河校园影像回顾",
+      "url": "https://m.thepaper.cn/newsDetail_forward_2522543",
+      "photo": "http://image.thepaper.cn/www/image/11/254/375.jpg",
+      "sha256": "0be8b2db9dd3866fad3bf84ca4c4fe0467c12f4b09aeaa1827aaf6c7063840d8",
+      "observation": "从田径场东面回望，五段色带和看台下浅色墙可以辨认。体育馆与公寓的位置可与全景反向校对。"
+    },
+    "aerial": {
+      "title": "Esri World Imagery / Vantor · 沙河体育区",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26720559%2C40.14957276%2C116.27068437%2C40.15223177&bboxSR=4326&imageSR=3857&size=987%2C987&format=jpg&f=image",
+      "sha256": "95d412945312f83e795a4aee8f58ff111a95f97845c42bc24998b222362d282d",
+      "acquisition": "2026-01-12",
+      "observation": "卫星影像与既有模型的体育场长轴接近，西看台为蓝黄红黄蓝五段，背后为路和树带。",
+      "limit": "只用于平面和颜色估计，不用于测高或逐座计数。"
+    }
+  },
+  "registration": "沿用原看台座区的斜向轴线，朝跑道为正横轴，向南为正纵轴。两种实景中都能看到前沿高出跑道，在原模型前排脚下补实体短墙和向下的梯段。",
+  "changes": [
+    "分段浅灰看台上设独立蓝、黄、红色壳椅，保留原有颜色顺序和示意排数。椅面与支腿相接。",
+    "面向场地的栏杆在四个通道处断开，设白色扶栏外阶。每片色区之间的排间小台阶和后栏分别保留。",
+    "根据能与沙河建筑定位的照片在台阶旁添加低窗和浅色分格。"
+  ],
+  "limits": [
+    "全景与学校活动图像拍摄时间不同。位置沿用原看台脚印，新增台阶、平台深度、柱脚高度和窗数均以照片和既有模型近似。",
+    "模型中一排每段21席、共9排，不代表现场容量。未据此确认任何通道的开放状态。"
+  ],
+  "fit": {
+    "image": "987 × 987 像素的体育区同日底图",
+    "pitchCornersPx": [
+      [
+        645,
+        277
+      ],
+      [
+        867,
+        256
+      ],
+      [
+        900,
+        610
+      ],
+      [
+        675,
+        631
+      ]
+    ],
+    "seatBandEdgesPx": [
+      [
+        537,
+        371
+      ],
+      [
+        565.8,
+        366
+      ],
+      [
+        585,
+        563
+      ],
+      [
+        554,
+        567
+      ]
+    ],
+    "method": "以足球场四角与现有模型的场地长宽作局部仿射比对。影像中色带远近两端中心相距约58至59模型米。全图和局部两种配准的看台中部约相差一米，来自同一影像，不能当作独立来源。",
+    "standOriginXZ": [
+      350.57,
+      269.06
+    ],
+    "oldOriginXZ": [
+      352.82,
+      275.12
+    ],
+    "newLength": 58.56,
+    "oldLength": 62.56,
+    "limit": "原先沿长边的色块跨度和中心线相对球场有偏离。修改保持原朝向和五段顺序，沿长边小幅缩短，中心向北偏西。影像有投影与遮挡误差。"
+  }
+}

@@ -210,7 +210,7 @@ def catalog(g):
     # Baseline at 376e2d0. Canonicalise JSON so indentation and object key
     # order do not affect the comparison. Preserve order within a building.
     prior=sorted([[q['id'],v]for q in campus['items']for v in q.get('near')or[]
-        if len(v)<4 or not (v[3]or{}).get('code','').startswith(prefix)],key=lambda a:a[0])
+        if len(v)<4 or not (v[3]or{}).get('code','').startswith((prefix,'refine-obs-groundsh'))],key=lambda a:a[0])
     def digest(data):
         canonical=json.dumps(data,sort_keys=True,ensure_ascii=False,separators=(',',':'))
         return hashlib.sha256(canonical.encode('utf8')).hexdigest()

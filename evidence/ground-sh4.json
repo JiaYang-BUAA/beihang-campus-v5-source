@@ -1,0 +1,91 @@
+{
+  "campus": "shahe",
+  "title": "西区小足球场、树带和球场北侧附房",
+  "ids": [
+    "SH-WEST-GAMES",
+    "NORTH-03"
+  ],
+  "sources": {
+    "pitch": {
+      "title": "北航招生公开全景 · 西区足球场",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 / 运动场 / 西区足球场",
+      "observation": "两片球场被高围网隔开，绿色草带交替、白球门前有弧形白线和白色点位，门后的背景能看到篮球场。向西回望可见场地之间的硬质铺地和垂枝乔木。",
+      "captures": [
+        {
+          "rotation": 0,
+          "sha256": "b5895602c5a84369d51dc070d09fbf9f03cde647fb44d6f2c9ae137ca37f0ab0"
+        },
+        {
+          "rotation": 2,
+          "sha256": "6fe575583edecd0b6259076ac5e7da8bd021a8de3d25643fee4b6f803e3dfb2a"
+        },
+        {
+          "rotation": 4,
+          "sha256": "051b21a734b4ded781d9499fe5957c91eb75ce2d16871d17634319a482450c2c"
+        }
+      ],
+      "limit": "同一场景的多个转向只算一个全景机位。全景作品内需切换至对应场景，照片拍摄时间未标明。"
+    },
+    "trees": {
+      "title": "北航招生公开全景 · 西区足球场",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 / 运动场 / 西区足球场",
+      "observation": "靠路围网有带斜撑的门扇。场外有停放的自行车和树干局部刷白的林荫带。深绿灯杆上为三片并列灯具。",
+      "captures": [
+        {
+          "rotation": 2,
+          "sha256": "6fe575583edecd0b6259076ac5e7da8bd021a8de3d25643fee4b6f803e3dfb2a"
+        },
+        {
+          "rotation": 3,
+          "sha256": "c23752b8b5b1e277ad726f4e6986ca50f3d87190f6c0a668af1643b21f7ad496"
+        },
+        {
+          "rotation": 4,
+          "sha256": "051b21a734b4ded781d9499fe5957c91eb75ce2d16871d17634319a482450c2c"
+        }
+      ],
+      "limit": "同一场景的多个转向只算一个全景机位。全景作品内需切换至对应场景，照片拍摄时间未标明。"
+    },
+    "front": {
+      "title": "北航招生公开全景 · 西区足球场",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "scene": "沙河校区 / 运动场 / 西区足球场",
+      "observation": "迎向球场的白色小楼能清楚看到三排浅色框窗，横窗下分成两格，部分下缘附近有浅灰色外挑小箱。树梢遮挡建筑两端。",
+      "captures": [
+        {
+          "rotation": 0,
+          "sha256": "b5895602c5a84369d51dc070d09fbf9f03cde647fb44d6f2c9ae137ca37f0ab0"
+        },
+        {
+          "rotation": 4,
+          "sha256": "051b21a734b4ded781d9499fe5957c91eb75ce2d16871d17634319a482450c2c"
+        },
+        {
+          "rotation": 5,
+          "sha256": "c610ab3056295b7bcb9fbfc6218aff93c8cee3ce8400732250146ada08f1f987"
+        }
+      ],
+      "limit": "同一场景的多个转向只算一个全景机位。全景作品内需切换至对应场景，照片拍摄时间未标明。"
+    },
+    "aerial": {
+      "title": "Esri World Imagery / Vantor · 沙河北部",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26037484%2C40.15419745%2C116.26269025%2C40.15596713&bboxSR=4326&imageSR=3857&size=657%2C657&format=jpg&f=image",
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.26037484%2C40.15419745%2C116.26269025%2C40.15596713&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "sha256": "9330f0346f78d62ae6c7e81b170b23323797f7542827d6f1264d6217f4bc87d3",
+      "acquisition": "2026-01-12",
+      "observation": "可核对两片小足球场、球场北边白色短楼、两场间巷道和球场南面的道路弯角。拍摄时段有大面积阴影，未用来统计窗格、灯杆或树木。"
+    }
+  },
+  "changes": [
+    "清除旧版偏移的白线与球门。保留原有的两片球场位置，排除新旧叠影，重画门前弧线和深浅草带。",
+    "补南面树列、场边铺地、沿网停放的自行车、北侧场地间的树和侧门。篮球场和足球场共用的一段网只保留一层。西南和南侧三处原模型相邻直线段在外弯留下三角形空缺，按原有路宽和高程接齐沥青、人行道和路缘石。",
+    "北侧附房保留原有墙线和屋面，校正两排通用窗，按球场全景改成浅色框的三排窗。"
+  ],
+  "limits": [
+    "全景各转角来自相同机位，分条记录只为区分观察方向，不能视为多份独立来源。",
+    "场地尺寸、弧线、植被、灯杆距离、网高和开口均为模型比例近似。器物和临时停放车辆只表现公共外观。没有核验可通行时间。",
+    "仅核对附房朝球场一侧可见的三排窗。其余立面在原有窗轴上按相同层数延续，门位、窗数、窗框尺寸、外挑箱的数量和位置为近似。附房没有正式楼名依据，不推断楼内情况。"
+  ]
+}

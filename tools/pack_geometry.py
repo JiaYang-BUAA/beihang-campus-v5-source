@@ -27,8 +27,16 @@ def streams(arr,group):
   yield 1,arr.itemsize,a.T
  # Negative lag is the zigzag form, positive lag the historic unsigned form.
  # The first row of each block is absolute in both cases.
- if group in ('vec','index'):yield -1,1,zigzag(arr).view('u1').T
+ if group in ('vec','index'):
+  folded=zigzag(arr)
+  yield -1,1,folded.view('u1').T
  yield 0,0,arr
+ if group=='vec' and arr.itemsize==4:
+  # Reuse the two existing differences. Half-word lanes separate the
+  # high and low halves of VEC components using the same worker buffer.
+  yield 0,2,arr.view('u2').T
+  yield 1,2,a.view('u2').T
+  yield -1,4,folded.T
 def decode(b,lag,lane,count,typ,cols):
  x=np.frombuffer(b,dtype='u'+str(lane)).reshape(-1,count).T.copy().view(typ).reshape(count,cols)
  if lag<0:
@@ -39,10 +47,10 @@ def decode(b,lag,lane,count,typ,cols):
 # Bound the single scratch allocation in the browser/worker. Component order
 # and integer differences are selected for each *local* part of the array:
 # a roof, trees and lettering have quite different repeated float patterns.
-PACK_VERSION=4
+PACK_VERSION=5
 # Per-campus rows for large accessors, chosen by comparing the Zstandard
 # frame plus its range table. Keep the same low-memory browser decoder.
-BLOCK_ROWS={'xueyuan':6144,'shahe':12288,'hangzhou':49152}
+BLOCK_ROWS={'xueyuan':12288,'shahe':12288,'hangzhou':49152}
 def windows(arr,rows):
  if arr.nbytes<=920000:
   yield 0,arr,arr[:65000]
@@ -67,7 +75,12 @@ def repack(blob,rows=49152):
   group='index' if cols==1 else 'vec'
   level=2 if arr.nbytes>920000 else 4
   for offset,part,sample in windows(arr,rows):
-   results=[(len(zlib.compress(q.tobytes(),level)),i,l,unit) for i,(l,unit,q) in enumerate(streams(sample,group))]
+   results=[]
+   for i,(l,unit,q) in enumerate(streams(sample,group)):
+    score=len(zlib.compress(q.tobytes(),level))
+    results.append((score,i,l,unit))
+    # Keep blocks which were best as raw bytes out of the range table.
+    if not unit and not min(results)[3]:break
    _,i,lag,lane=min(results)
    if not lane:continue
    p=start+offset*width*cols;q=p+part.nbytes

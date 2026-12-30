@@ -1,0 +1,248 @@
+{
+  "scope": "学院路晨读园北段。保留旧模型的亭心。六柱、单层六角攒尖顶、红色步道和卵石沟的上下关系来自实景，尺寸、匾额朝向、石阶及木栏走向按图估计。",
+  "sources": {
+    "garden": {
+      "url": "https://zwb.buaa.edu.cn/info/1309/3502.htm",
+      "title": "晨读园绿化改造工程简介-北京航空航天大学总务部",
+      "date": "2020-03-12",
+      "note": "总务部竣工照里的单檐亭、抬高的土坡、卵石沟、红色园路和窄收边。",
+      "photos": [
+        {
+          "id": 1,
+          "image": "https://zwb.buaa.edu.cn/__local/8/D5/45/9E4B73978B60E6ACA03604B5333_68095F17_E305.jpg",
+          "pixel": [
+            554,
+            415
+          ],
+          "sha256": "bcec7d1ea42259181040aa480d0212bb5d5bb1ecbfcbc60ad9c7f34ae0d5b840"
+        },
+        {
+          "id": 2,
+          "image": "https://zwb.buaa.edu.cn/__local/B/B9/37/B4BC81F22167208155E916CA32B_37017AFB_C1CF.jpg",
+          "pixel": [
+            554,
+            415
+          ],
+          "sha256": "bf682c13bd99af5e00ac2a0cf8c96febf576edcaeb1bc9de73205b889b06caad"
+        }
+      ]
+    },
+    "autumn": {
+      "title": "北航招生办 · 校园全景 · 晨读园秋景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "date": "公开全景，拍摄时间未标",
+      "note": "从红色园路望向坡顶，可读粤港亭匾额，见浅色方柱、彩梁、青蓝瓦、黄脊、花格及阶石。反向可见木栏围起的卵石沟。"
+    }
+  },
+  "views": [
+    {
+      "id": "XY-PAVILION",
+      "key": "mound",
+      "title": "从红径看粤港亭",
+      "target": [
+        238.72,
+        3.057,
+        -319.39
+      ],
+      "eye": [
+        242.709,
+        2.159,
+        -309.531
+      ],
+      "fov": 56,
+      "aspect": 1.23,
+      "description": "红色步道两侧能看见卵石沟，亭子在沟头的土坡上。",
+      "source": "garden"
+    },
+    {
+      "id": "XY-PAVILION",
+      "key": "name",
+      "title": "粤港亭匾额",
+      "target": [
+        237.818,
+        5.478,
+        -318.71
+      ],
+      "eye": [
+        235.341,
+        4.368,
+        -314.433
+      ],
+      "fov": 32,
+      "aspect": 1.41,
+      "description": "匾额悬在两根浅色方柱间，上方是蓝绿彩绘梁枋。",
+      "source": "autumn"
+    },
+    {
+      "id": "XY-PAVILION",
+      "key": "roof",
+      "title": "青瓦与黄脊",
+      "target": [
+        238.99,
+        6.65,
+        -320.38
+      ],
+      "eye": [
+        243.464,
+        10.159,
+        -313.622
+      ],
+      "fov": 41,
+      "aspect": 1.43,
+      "description": "六条黄色脊饰收向宝顶，蓝瓦铺到弧形檐口。",
+      "source": "autumn"
+    },
+    {
+      "id": "XY-PAVILION",
+      "key": "steps",
+      "title": "登亭石阶",
+      "target": [
+        236.94,
+        2.183,
+        -317.23
+      ],
+      "eye": [
+        232.164,
+        1.689,
+        -313.114
+      ],
+      "fov": 39,
+      "aspect": 1.35,
+      "description": "坡顶的石阶接入亭台，坐凳之间留出通行位置。梯段数按高差估计。",
+      "source": "autumn"
+    },
+    {
+      "id": "XY-PAVILION",
+      "key": "seat",
+      "title": "石凳下的花格",
+      "target": [
+        239.714,
+        2.549,
+        -318.76
+      ],
+      "eye": [
+        240.816,
+        2.879,
+        -316.222
+      ],
+      "fov": 35,
+      "aspect": 1.32,
+      "description": "石凳下留空，细绿杆组成回折的格子。",
+      "source": "autumn"
+    },
+    {
+      "id": "XY-PAVILION",
+      "key": "eave",
+      "title": "翘檐下的斗拱",
+      "target": [
+        238.802,
+        5.949,
+        -317.63
+      ],
+      "eye": [
+        241.16,
+        4.228,
+        -315.014
+      ],
+      "fov": 39,
+      "aspect": 1.24,
+      "description": "青蓝托木从柱头逐层挑出，檐外能看见黄色圆瓦当。",
+      "source": "autumn"
+    },
+    {
+      "id": "XY-PAVILION",
+      "key": "hollow",
+      "title": "木栏围合的卵石沟",
+      "target": [
+        243.336,
+        0.577,
+        -303.481
+      ],
+      "eye": [
+        238.18,
+        2.296,
+        -307.725
+      ],
+      "fov": 56,
+      "aspect": 1.29,
+      "description": "红径对面是铺卵石的浅沟，旁边木栏沿边缘转折。沟形和木栏长度按全景估计。",
+      "source": "autumn"
+    },
+    {
+      "id": "XY-PAVILION",
+      "key": "brook",
+      "title": "坡脚的干沟",
+      "target": [
+        239.611,
+        1.03,
+        -314.026
+      ],
+      "eye": [
+        236.206,
+        1.736,
+        -309.32
+      ],
+      "fov": 42,
+      "aspect": 1.39,
+      "description": "坡面卵石带在红色步道前转弯。步道中间保持平整。",
+      "source": "garden"
+    },
+    {
+      "id": "XY-PAVILION",
+      "key": "glade",
+      "title": "亭边小径",
+      "target": [
+        238.72,
+        2.757,
+        -319.39
+      ],
+      "eye": [
+        229.09,
+        16.713,
+        -307.531
+      ],
+      "fov": 41,
+      "aspect": 1.4,
+      "description": "沿着林间红径转到亭侧，石阶、台基和坡边自然相接。",
+      "source": "garden"
+    },
+    {
+      "id": "XY-PAVILION",
+      "key": "ceiling",
+      "title": "亭内仰看彩梁",
+      "target": [
+        239.308,
+        4.678,
+        -319.313
+      ],
+      "eye": [
+        237.35,
+        3.43,
+        -321.443
+      ],
+      "fov": 73,
+      "aspect": 1.09,
+      "description": "从亭内仰看六角形顶棚、横梁和透空花格，顶棚色带按全景近似。",
+      "source": "autumn"
+    },
+    {
+      "id": "XY-PAVILION",
+      "key": "path",
+      "title": "红径与坡脚",
+      "target": [
+        237.464,
+        2.033,
+        -314.08
+      ],
+      "eye": [
+        233.04,
+        1.851,
+        -305.392
+      ],
+      "fov": 54,
+      "aspect": 1.22,
+      "description": "卵石沟在园路两边断开，红径保持平整通行。",
+      "source": "garden"
+    }
+  ]
+}
