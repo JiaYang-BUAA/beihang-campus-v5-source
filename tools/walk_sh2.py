@@ -190,9 +190,10 @@ def _street(s):
     cross=box(242.331,-64.041,410.178,-58.941)
     arm=box(322.486,-58.99,329.655,9.473)
     surface=cross.union(arm)
-    g.poly(surface,.171,'road:#697276',.098)
-    g.quad((322.486,.171,9.473),(322.486,.124,11.881),
-           (329.655,.124,11.881),(329.655,.171,9.473),'road:#697276')
+    from shahe_lanes import LEFT,RIGHT,PAVEMENT
+    g.poly(surface,.171,PAVEMENT,.098)
+    g.quad((322.486,.171,9.473),(322.486,.151,11.881),
+           (329.655,.151,11.881),(329.655,.171,9.473),PAVEMENT)
     # Along the main lane, the pale double border stops at the side road.
     for x,X in ((242.331,322.486),(329.655,410.178)):
         g.tile([x,-58.941,X,-56.223],.178,stone)
@@ -201,10 +202,12 @@ def _street(s):
         for z in (-58.976,-59.093):
             g.flat((x+X)/2,z,X-x,.061,.182,'#ecece4')
     # Keep the existing tree on the opposite side in its tree pit.
-    g.poly(box(242.331,-66.157,410.178,-64.042).difference(
-        box(343.239,-66.212,344.521,-65.207)),.174,stone)
+    north=box(242.331,-66.157,410.178,-64.041)
+    g.poly(north.difference(box(343.239,-66.212,344.521,-65.207))
+           .difference(box(LEFT,-66.2,RIGHT,-64.)),.174,stone)
     for z in (-63.856,-64.009):
-        g.flat(326.255,z,167.847,.068,.181,'#ebece3')
+        for a,b in ((242.331,LEFT),(RIGHT,410.178)):
+            g.flat((a+b)/2,z,b-a,.068,.181,'#ebece3')
     for x0 in (242.331,329.655):
         end=322.486 if x0<300 else 410.178
         for u in np.arange(x0+.891,end,.891):

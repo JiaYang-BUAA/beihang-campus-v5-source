@@ -27,7 +27,6 @@ GARDEN=[ELBOW,*(box(328.447,z-2.459,333.196,z+2.459)for z in SQUARES),LOOP]
 WALK=box(309.76,-130.536,334.935,-66.157)
 EAST=Polygon([(340.421,-66.157),(347.787,-66.157),(347.787,-98.16),
               (345.167,-102.257),(345.167,-130.536),(340.421,-130.536)])
-ROAD=box(334.935,-130.536,340.421,-63.701)
 
 
 def _plaza(g):
@@ -40,15 +39,8 @@ def _plaza(g):
                     (330.232,-130.536),(324.868,-130.536)])
     g.poly(throat,.212,'tile:#b1aba1',.302)
     g.poly(box(242.422,-68.796,309.76,-66.157),.167,'tile:#a6a79f',.252)
-    # A raised joint across the entrance road used to continue over the
-    # footway. The side road now meets the east-west carriageway directly.
-    g.poly(ROAD,.193,'road:#717775',.121)
-    for x in (335.087,340.269):
-        for z,Z in ((-130.536,-107.798),(-103.13,-65.243)):
-            g.flat(x,(z+Z)*.5,.071,Z-z,.205,'#e3e2d8')
-    # Taper the final stone strip between the two existing hedge ends.
-    g.quad((336.855,.232,-134.461),(336.124,.212,-130.536),
-           (339.956,.212,-130.536),(339.655,.232,-134.461),'tile:#b4afa5')
+    # The cross-court lane now runs all the way to the northern curb.
+    # Its grade and flush edge strips are built together in shahe_lanes.
     # Narrow ramps at the surviving transverse path north of No.4.
     for left,right in ((308.396,309.76),(345.167,346.586)):
         a,b=(.124,.184)if left<320 else(.184,.125)

@@ -15,7 +15,7 @@ GEOMETRY = ['td_build.py', 'site_build.py', 'names.py', 'pack_geometry.py', 'pac
 CHECKS = ['check-lossless.mjs', 'td-audit.py', 'site-audit.py', 'history-audit.py',
           'arrival-detail-audit.py', 'courtyard-audit.py', 'walkability-check.py', 'verge-audit.py',
           'exterior-audit.py', 'field-audit.py', 'courts-audit.py', 'walks-audit.py',
-          'grounds-audit.py', 'sights-audit.py']
+          'grounds-audit.py', 'sights-audit.py', 'street-audit.py']
 
 
 def digest(path):

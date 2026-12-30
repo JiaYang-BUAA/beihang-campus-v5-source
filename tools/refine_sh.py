@@ -254,7 +254,8 @@ def _north_court(s):
     # middle of the court and retain the trees, lamps and rails on both sides.
     apron=Polygon([(303.08,-145.59),(324.9,-145.59),(330.2,-143.59),(350.91,-143.59),
                    (350.91,-134.41),(330.2,-134.41),(324.9,-136.41),(303.08,-136.41)])
-    g.poly(apron,.218,'#c3beaf',.245)
+    from shahe_lanes import COURT
+    g.poly(apron.difference(COURT),.218,'#c3beaf',.245)
     for x in (305.16,308.33,311.5,314.67,317.84,321.01,324.18,331.1,334.27,340.91,344.08,347.25):
         z=-141 if x<325 else -139
         g.flat(x,z,.103,9.154,.229,'#9d9e94')
@@ -295,8 +296,8 @@ def _east_paths(s):
         ([(421.22,-216.83),(421.22,25.39)],6.422),
         ([(248.82,18.62),(303.,18.1),(407.2,15.36)],2.821),
         ([(248.82,18.62),(248.82,11.17)],2.6)]
-    paths=sh.union_all([LineString(line).buffer(w/2,cap_style='flat') for line,w in lines])
-    g.poly(paths,.113,'#9e9c92',.184)
+    from shahe_lanes import lane
+    paths=lane(s,[LineString(line).buffer(w/2,cap_style='flat') for line,w in lines])
     # Two entrances and their connecting approach form a single, paved court.
     # Keep the short western access arm and two inset corners shown on the plan.
     plaza=Polygon([(293.01,-25.24),(306.83,-25.24),(309.26,-27.57),(309.26,-32.921),
@@ -305,6 +306,7 @@ def _east_paths(s):
                    (347.211,-12.45),(347.211,-8.93),(355.68,-8.93),(355.68,-5.071),
                    (307.151,-5.071),(307.151,-12.99),(293.01,-12.99)])
     edges=paths.buffer(1.05,quad_segs=4).difference(paths).difference(plaza)
+    edges=edges.difference(box(328.,-225.,347.,-218.761)).difference(box(319.,26.26,333.,29.8))
     g.poly(edges,.143,'#c2c0b3',.207)
     g.poly(plaza.difference(paths),.153,'#b8b6a8',.219)
     for x in (321.76,330.38):

@@ -14,8 +14,13 @@ def build(c):
    entries=importlib.import_module(name).build(g)
    if entries:site.entries.extend(entries)
  clear_trees(site)
- import observed_verges
+ if site.key=='shahe':
+  import shahe_west_road,shahe_east
+  shahe_west_road.build(site)
+  shahe_east.build(site)
+ import observed_verges,lamp_clearance
  observed_verges.build(site)
+ lamp_clearance.build(site)
  from sight_faces import retire
  retire(site)
  return site.finish()

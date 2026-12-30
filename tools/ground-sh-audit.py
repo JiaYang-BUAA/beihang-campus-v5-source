@@ -269,12 +269,11 @@ def bends(g):
     tests={}
     # Radial traces along the centre of each former wedge, and a fan of arcs
     # across both joins on each bend. Keep the raised curb out of the traces.
-    for tag,centre,direction in (('sw',(-147.05,-263.5),(-2.958,2.53)),
-                                ('middle',(-115.6,-258.4),(-.408,5.067)),
+    for tag,centre,direction in (('middle',(-115.6,-258.4),(-.408,5.067)),
                                 ('east',(-57.8,-258.4),(.294,-5.083))):
         phi=atan2(direction[1],direction[0])
         # Cover the open wedge plus a short overlap on each existing strip.
-        half={'sw':.741,'middle':.117,'east':.094}[tag]
+        half={'middle':.117,'east':.094}[tag]
         nodes=[]
         angles=np.linspace(phi-half,phi+half,149)
         for radius in (1.,3.,4.84,5.58,6.92,7.861):
@@ -288,6 +287,62 @@ def bends(g):
         curb=hits(t,[np.array(centre)+5.226*np.array([cos(phi),sin(phi)])])
         assert np.allclose(curb,.26,atol=.002)
         tests[tag]=dict(samples=len(nodes)+1,min=round(min(nodes),4),max=round(max(nodes),4))
+    # The former southwest wedge is now open to the dining drive. Intersect
+    # the emitted material directly, independently of the centreline builder.
+    import shapely as sh
+    rect=(-293.1,-329.,-124.,-119.)
+    surface=g.region(rect,.1069,.1071,[g.static],'Site | road')
+    flat=surface[np.all(abs(surface[:,:,1]-.107)<.0001,axis=1)]
+    faces=sh.polygons(flat[:,:,[0,2]])
+    road=sh.union_all(faces)
+    assert road.geom_type=='Polygon' and not road.interiors
+    assert 3140.<road.area<3160. and abs(sh.area(faces).sum()-road.area)<.0001
+    # Include one station on each untouched straight beyond the cut.
+    axis=[(-288.13,-120.64),(-279.194,-141.935),(-273.614,-152.382),
+          (-266.194,-161.613),(-229.048,-199.902),(-218.573,-208.938),
+          (-206.665,-215.98),(-153.882,-241.172),(-151.044,-243.058),
+          (-148.844,-245.661),(-147.458,-248.774),(-146.995,-252.15),
+          (-147.05,-263.5),(-147.364,-328.3)]
+    traces=[]
+    for a,b in [*zip(axis,axis[1:]),(axis[-2],(-124.62,-259.863))]:
+        u=np.subtract(b,a)
+        normal=np.array([-u[1],u[0]])/np.linalg.norm(u)
+        line=np.linspace(a,b,1+int(np.ceil(np.linalg.norm(u)*10)))
+        traces.extend(line+off*normal for off in (-4.55,-2.3,0.,2.3,4.55))
+    # The western branch is narrower. Probe past the old grass gap through
+    # the previous pole and across a section of retained road west of the cut.
+    for dz in (-3.05,-1.5,0.,1.5,3.05):
+        traces.append(np.linspace((-164.,-310.25+dz),(-147.278,-310.25+dz),335))
+    pts=np.concatenate(traces)
+    t=g.region(rect,-.2,.41)
+    y=hits(t,pts)
+    assert np.all((y>.101)&(y<.125)),(pts[y.argmin()],y.min(),pts[y.argmax()],y.max())
+    # No hidden stripe or old high kerb may cross the new throat. Check the
+    # hard edges of both fillets and the two outer sweeps separately.
+    centre=np.array(axis[-2])
+    theta=np.linspace(0,2*pi,125)
+    centre_ring=centre+np.stack((np.cos(theta),np.sin(theta)),axis=1)*4.49
+    assert np.allclose(hits(t,centre_ring),.107,atol=.0001)
+    west=np.array([-147.278,-310.25])+np.stack((np.cos(theta),np.sin(theta)),axis=1)*3.0
+    assert np.allclose(hits(t,west),.107,atol=.0001)
+    lamp=g.placements('Street standard')[96]
+    assert np.allclose(lamp[::2],[-153.96,-322.25],rtol=0,atol=.001)
+    assert np.allclose(hits(t,[lamp[::2]]),.074,atol=.001)
+    assert np.allclose(hits(t,[[-153.96,-310.]]),.107,atol=.001)
+    kerbs=[(-268.908,-149.273),(-215.282,-204.357),(-144.378,-242.859),
+           (-140.94,-268.724),(-140.423,-255.75),(-153.661,-314.91),(-153.602,-305.604)]
+    assert np.allclose(hits(t,kerbs),.26,atol=.001)
+    paths=[(-139.508,-269.95),(-139.198,-254.317),(-154.997,-316.239),(-154.931,-304.268)]
+    assert np.allclose(hits(t,paths),.074,atol=.001)
+    # Include every instanced trunk and the original north street light.
+    trunks=[array(g.d,g.data,g.d['nodes'][i]['extensions']['EXT_mesh_gpu_instancing']['attributes']['TRANSLATION'])
+            for i in (1,8,10,11,12,13)]
+    trunks.extend(g.placements(key)for key in ('Way tree','Braced sapling','Street standard'))
+    margin=sh.distance(sh.points(np.vstack(trunks)[:,[0,2]]),road).min()
+    assert margin>.52,margin
+    tests['sw']=dict(samples=len(pts)+len(centre_ring)+len(west),carriagewayArea=round(road.area,3),
+                     clearance=round(float(margin),3),curbStations=len(kerbs),
+                     min=round(float(y.min()),4),max=round(float(y.max()),4))
     return tests
 
 

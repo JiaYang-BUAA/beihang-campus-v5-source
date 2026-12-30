@@ -1,38 +1,39 @@
 {
-  "revision": "V5-sights-20261230",
-  "parentRelease": "V5-grounds-20261230",
+  "revision": "V5-shahe-road-20261230",
+  "parentRelease": "V5-sights-20261230",
   "site": {
     ".nojekyll": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
     "assets/art/sky.76578643d4a229.bin": "76578643d4a229eb4fc1a15a0489144b2aef32b27ae226deccbbbaa91d9693e1",
     "assets/art/sz.245c8541cc9b16.bin": "245c8541cc9b1663b0b93aa5f0bf84a09f6abfe4ba62cfb6f891d02d775d7313",
     "assets/licenses.txt": "c6e7feb336f9235c68af4c37804f031b1b6801163ed5ac16cfa9996f5a8b54f5",
-    "assets/models/hangzhou.e7818fca431f4e.bin": "e7818fca431f4ebffe594d67094e43cb9b64e6bb8608bd889220430978ce161f",
-    "assets/models/shahe.01792e9753683f.bin": "01792e9753683fc5b12f69708b966ebd3fd9f2e2a9297db8f951f6a96907c87e",
-    "assets/models/xueyuan.5bc8b7d9c298b6.bin": "5bc8b7d9c298b6b3351fcc6c6a1ae7662a7a27b0551dcdce228d6e81034f4abc",
-    "assets/viewer.245cb8a0255962.js": "245cb8a0255962179dcb89b41edd9309f358c145b674a29c2d7a37167ae216c1",
-    "index.html": "15dd70deafd989c12dc7e59df11b8accc3a017bdee0aac9ae784f4f332e58e17",
-    "map.html": "1cc7d5f6df62527161c7cea80be28df88c19cf5d7fd55a94f21288c7e99fccc8"
+    "assets/models/hangzhou.e159aceb66c7dc.bin": "e159aceb66c7dc23c57a24e39d0406e7eef35d3d3a36641887879b96e12cd63f",
+    "assets/models/shahe.fe884c3679bddb.bin": "fe884c3679bddbe20e63633a20abb7e3a507c313dba60c56823a187b77fa9505",
+    "assets/models/xueyuan.89f23ca8a7efed.bin": "89f23ca8a7efedf68e2fda9df736b17cd1a3501cf9ccffee467dd5698e71c487",
+    "assets/viewer.ab358df825f1bc.js": "ab358df825f1bc0c14fb6906100a7efe77268edf2e637c000300fff3be76190b",
+    "index.html": "fd0aad85c2f0e55b5748b7c9ef7580dcd3d759f617d57328c8c449d85d7ca15a",
+    "map.html": "c0d8046cd1e9591c55d699da87a5a586651f65ad12aee539953262cd737280c8"
   },
   "offline": {
-    "北航三校区导览-V5楼名导航版.html": "5b3f56de35e41f9f3aae1aae97c28b89edd02e42fc878602e3bf4951e8f98591",
-    "map.html": "975f21650b6cc171f4234fab37b02193d77465dfd015804b236f62a5d6c4d23d",
-    "先读我.txt": "a0c65e4d45013011067de4a10c0fb0859f3a767d05db500a3279da9efa2ecbca"
+    "北航三校区导览-V5楼名导航版.html": "e7eb3223b6b12143cf3873b7c4918923df3ce7b40fe9cccb69612a7fb9801fa8",
+    "map.html": "32fc0dadc58999e80379696aaa2e8931ceb8a524967fd46ad3a9debd75573c5f",
+    "先读我.txt": "c19002a284936182a56f28f3a9b21e99d2014bc78bfbc93720d6c4c573be6d1f"
   },
   "derived": {
-    "evidence/plan.json": "dc6d931eefcb9648f1f42697cd3400d0324a8a8dc9eed65c4bd81b6db1b9c830",
-    "evidence/site-built-hangzhou.json": "612309cbac59bde8197173087d530b8e41ec7a9f8d45ccdbcd687430285cee00",
-    "evidence/site-built-shahe.json": "705c53a558b1aa1f7023235b27d9f872e09efdc976ef5777b5d5f4f523037212",
-    "evidence/site-built-xueyuan.json": "301a3dbf5b1708cb906f8760941d66d5370fb63bd471911fb4d3e00efb5dd42f",
+    "evidence/plan.json": "c101be98c478b95c550bebf753d9743897333d7738dfbe9580d814d571401bc4",
+    "evidence/site-built-hangzhou.json": "6827adb7c974fbf7c206c77f8838c111c67d554b6c4e41cfba307cfae883728b",
+    "evidence/site-built-shahe.json": "00ce668ab651058d944b6c50e6168459c22bb693f3e648c715a6ce48d04ccabc",
+    "evidence/site-built-xueyuan.json": "7011534d7c52635dedc0b104da813d6061315773c6a17fa474015b9301659cde",
     "evidence/td-built-shahe.json": "e278dd4bdafa6b9eb139a83ef608e0edcac47847f3c0ef8b2a6c903c1761b49e",
     "evidence/td-built-xueyuan.json": "09074b2739287ea803c580b0e2b08e29794be693491763900252ac53cbdd908d",
-    "src/assets/campuses.json": "93d43dfc2a2848e4de786e73146e570f3edb22de38baf0cdfa2b729a84476c49",
-    "src/assets/models/hangzhou-site.glb.gz": "64d6c5bee105c2197c3f95823f540cf9fdbcc8e659890d50d178288e7bdd9886",
+    "src/assets/campuses.json": "d5c716faec98523af23c8cf986d9311fe67ce3e79f4f93625f4fe60ca27cfcac",
+    "src/assets/models/hangzhou-site.glb.gz": "8b3615ad41e7392af87063e9f97ea669a07c4bd65df63bf9ea5e73e7a78c6a1b",
     "src/assets/models/shahe-lite.glb.gz": "b888fe5e7ed1476d1236c9f1d581a85c7cb21909efec9ed03f27140f7d62fe73",
-    "src/assets/models/shahe-site.glb.gz": "585c51546e37a81d26e97658476f713052d03c50856269d080ae0124389c6f80",
+    "src/assets/models/shahe-site.glb.gz": "80f477ffe0907969f6a4546c7f711cbbe84df218bc5079c571dc8ae78bd50e52",
     "src/assets/models/xueyuan-lite.glb.gz": "c2bb4d0b9d06fc7bf7738ae9566b55ddcf39ec49fade75441b24c052525c3280",
-    "src/assets/models/xueyuan-site.glb.gz": "4e890e68d8e27a1061722e861ad02298d5f29448b225d0cf92c77ae26172972a",
-    "qa/grounds-audit.json": "41aa4249a1b42fd8d6322d4c052590af67918902ac4f51d6e9b91b4266d719a2",
-    "qa/sights-audit.json": "dfbd5ed3af97c4ec7c166c8032c00c6902b6eadde3e7067c49477b6f3796caf6"
+    "src/assets/models/xueyuan-site.glb.gz": "444c9bded2e3fa2798c4da619cf9740f6bd654557fcb7f42f8af15f4e7940697",
+    "qa/grounds-audit.json": "822d920a7a6b069a1f10a8590c4fbac0e34c6b3185e017ebd77e8d177034f5b4",
+    "qa/sights-audit.json": "5481028d768532604cb54ba2cad5f12b94ffdabe0c0e9413ce10785143ca06c6",
+    "qa/street-audit.json": "d23f932a992e952c3167e27cc50e5e5fb508183c912604548a67cc507ad13f63"
   },
   "fonts": {
     "CAMPUS_FONT": [

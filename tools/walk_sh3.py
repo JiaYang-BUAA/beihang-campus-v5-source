@@ -143,37 +143,45 @@ def _seats(g,x,z):
 
 def _court(s):
     g=s.static
+    from shahe_lanes import COURT,LEFT,RIGHT,trim_beds
+    trim_beds(s)
     g.begin('Shahe | dormitory passage, seats and clipped beds')
     # No new surface over the treads. The far edges of both landings
     # are supported by the same paved aprons as their approaches.
     for x,X,z in ((296.015,324.926,-141.),(330.17,359.985,-139.)):
-        g.poly(box(x,z-8.47,X,z+8.47),.202,'tile:#b8b3a9',.31)
+        g.poly(box(x,z-8.47,X,z+8.47).difference(COURT),.202,'tile:#b8b3a9',.31)
         for sign in (-1,1):
-            g.flat((x+X)*.5,z+sign*7.967,X-x,.367,.216,'tile:#d1cec3')
+            edge=z+sign*7.967
+            g.poly(box(x,edge-.1835,X,edge+.1835).difference(COURT),.216,'tile:#d1cec3')
     outline=Polygon([(303.49,-145.583),(324.9,-145.583),(330.2,-143.583),(349.881,-143.583),
                      (349.881,-134.417),(330.2,-134.417),(324.9,-136.417),(303.49,-136.417)])
-    g.poly(outline,.241,'tile:#97968e',.029)
+    g.poly(outline.difference(COURT),.241,'tile:#97968e',.029)
     stations=((303.494,-141.),(324.9,-141.),(330.2,-139.),(349.871,-139.))
     for (x,z),(X,h) in zip(stations,stations[1:]):
         for a in (-1,0,1):
             w=1.91 if not a else .079
             u=3.577*a
-            g.quad((x,.253,z+u-w*.5),(X,.253,h+u-w*.5),(X,.253,h+u+w*.5),(x,.253,z+u+w*.5),
-                   'tile:#c7c2b5' if not a else '#b5b1a9')
+            strip=Polygon([(x,z+u-w*.5),(X,h+u-w*.5),(X,h+u+w*.5),(x,z+u+w*.5)])
+            g.poly(strip.difference(COURT),.253,'tile:#c7c2b5' if not a else '#b5b1a9')
         for xx in np.arange(x+.732,X-.019,1.172):
+            if LEFT-.01<xx<RIGHT+.01:continue
             zz=z+(xx-x)/(X-x)*(h-z)
             g.flat(xx,zz,.018,9.092,.259,'#868783')
     for j,(z,row)in enumerate(zip(Z,BEDS)):
         for sign in (-1,1):
             for x in row:
                 edge=z+sign*5.79
-                g.box(x,.149,edge,4.296,.234,1.839,'#898c7c')
-                g.box(x,.267,edge,4.342,.058,1.871,'#b9b4a3')
+                inside=x in (333.5,342.1)
+                width=2.49 if inside else 4.342
+                g.box(x,.149,edge,width-.046,.234,1.839,'#898c7c')
+                g.box(x,.267,edge,width,.058,1.871,'#b9b4a3')
+                if inside:g.box(x,.587,edge,width-.102,.618,1.72,'#767450')
                 # Surface supporting the feet of the existing low rack.
                 g.box(x,.253,z+sign*4.707,2.259,.123,.344,'#96998f')
-                for k in range(6):
-                    s.place('Privet',x-1.763+.712*k,.703,edge+.153*np.sin(k*1.682),angle=k,scale=.838)
-            for x in LIGHTS[j]:
+                for k,offset in enumerate(np.linspace(-.732,.732,4) if inside else np.arange(6)*.712-1.763):
+                    s.place('Privet',x+offset,.703,edge+.153*np.sin(k*1.682),angle=k,scale=.838)
+            # LIGHTS retains the original selection coordinates for _retire.
+            for x in (LIGHTS[0] if j==0 else (331.14,347.6)):
                 s.place('Garden disc lights',x,.216,z+sign*5.23,scale=1.032)
             for x in ((310.434,318.167)if j==0 else (332.425,345.985)):
                 _seats(g,x,z+sign*7.43)

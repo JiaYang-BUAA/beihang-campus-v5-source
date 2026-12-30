@@ -245,6 +245,9 @@ GROUNDS={
 }
 
 SIGHTS={
+ 'JK204':[('看东门','refine-obs-sightsh-east-j3')],
+ 'JK205':[('看东门','refine-obs-sightsh-east-j4')],
+ 'JK206':[('看东门','refine-obs-sightsh-east-j5')],
  'XY-GREEN':[('石拱桥','refine-obs-sightbridge-lake'),('看叠水','refine-obs-sightspring-falls'),('看荷塘','refine-obs-sightislet-summer'),('看石阶','refine-obs-sightshore-curve')],
  'XY-ISLET':[('野鸭岛','refine-obs-sightislet-reed'),('看水鸟','refine-obs-sightislet-pair')],
  'XY-WEISHI':[('看木台','refine-obs-sightweishi-steps'),('红色环座','refine-obs-sightweishi-seat'),('看双圆','refine-obs-sighthill-two'),('看坡顶','refine-obs-sighthill-letter'),('楼顶视角','refine-obs-sightfan-grove')],

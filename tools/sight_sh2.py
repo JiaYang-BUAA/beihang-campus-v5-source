@@ -24,14 +24,24 @@ def _join(s):
     # Three original curbs run across the existing horizontal streets as
     # single spans. Clip at the new mouths only; retain all outer coordinates.
     g=s.static
-    def side(t,u,sign):
+    from shahe_lanes import SOUTH,MOUTH
+    def clip_edge(t,u,sign):
         result=[]
         for a,b in zip(t,np.roll(t,-1,axis=0)):
             ia=(a[0]-u)*sign>=0
             ib=(b[0]-u)*sign>=0
             if ia:result.append(a)
             if ia!=ib:result.append(a+(b-a)*(u-a[0])/(b[0]-a[0]))
-        if len(result)>2:g.raw(result,[[0,i,i+1]for i in range(1,len(result)-1)],STONE)
+        return np.asarray(result)
+    def side(t,u,sign):
+        cut=clip_edge(t,u,sign)
+        if len(cut)<3:return
+        # Leave space on the same street for the SS201/SS202 approach.
+        if sign<0 and u==416.714:
+            pieces=(clip_edge(cut,SOUTH[0]-MOUTH,-1),clip_edge(cut,SOUTH[1]+MOUTH,1))
+        else:pieces=(cut,)
+        for row in pieces:
+            if len(row)>2:g.raw(row,[[0,i,i+1]for i in range(1,len(row)-1)],STONE)
     def clip(mat,t,l,h,c):
         q=(l[:,0]<415)&(h[:,0]>430)&(l[:,2]>24)&(h[:,2]<128)&(h[:,1]<.29)
         for v in t[q]:

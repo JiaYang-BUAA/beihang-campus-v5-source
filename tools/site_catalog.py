@@ -742,6 +742,9 @@ def extend(key,area,pack):
  if key=='shahe' and observed('sightsh8-'):
   import sight_sh8
   sight_sh8.catalog(byid,add,ref,pose)
+ if key=='shahe' and any(r.get('section')=='East entrance J4' for r in pack['notes']):
+  import shahe_east
+  shahe_east.catalog(byid,pose)
  if key=='hangzhou' and observed('sighthz-'):
   import sight_hz
   sight_hz.catalog(byid,add,ref,pose)

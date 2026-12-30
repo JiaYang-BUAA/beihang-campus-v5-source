@@ -27,6 +27,9 @@ def digest(v):
     return hashlib.sha256(json.dumps(v,sort_keys=True,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()
 
 def catalog(key,area,refs):
+    from shahe_east import CODES
+    east=CODES if key=='shahe' else {}
+    additional={};shortcuts={}
     model=read(ROOT/'evidence'/('site-built-'+key+'.json'))
     assert model['model']['sha256']==area['assets']['lite']['sha256']
     entries=[v for v in model['entries'] if v.get('code','').startswith(PREFIX)]
@@ -36,6 +39,10 @@ def catalog(key,area,refs):
         bid=item['id']
         for p in item.get('near') or []:
             code=(p[3]or{}).get('code','')if len(p)>3 else ''
+            if code==east.get(bid):
+                assert bid not in additional and p[0].endswith('教学楼东门')
+                additional[bid]=p[0]
+                continue
             if not code.startswith(PREFIX):
                 prior.append([bid,original_view(bid,p)])
                 continue
@@ -53,6 +60,10 @@ def catalog(key,area,refs):
     for n in area['names']:
         for item in n.get('doors',[]):
             _,code,title=item
+            if code==east.get(n['id']):
+                assert n['id'] not in shortcuts and item[0]=='看东门'
+                shortcuts[n['id']]=title
+                continue
             if not code.startswith(PREFIX):
                 old.append([n['key'],original_link(n['key'],item)])
                 continue
@@ -65,7 +76,9 @@ def catalog(key,area,refs):
     assert seen.keys()==expected.keys() and len(entries)==len(seen)
     assert (len(seen),len(new))==COUNTS[key]
     assert set(new.values())=={i[0] for i in seen.values()}
+    assert additional==shortcuts and additional.keys()==east.keys()
     return dict(sha256=model['model']['sha256'],previousViews=a,previousShortcuts=b,
+                streetEntrances=additional,
                 correctedPoses=2 if key=='xueyuan' else 0,newViews=len(seen),newShortcuts=len(new),
                 places=sorted(set(new.values())),landmarks=len(area['landmarks']))
 

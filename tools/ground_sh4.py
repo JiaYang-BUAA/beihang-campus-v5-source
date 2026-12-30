@@ -75,10 +75,8 @@ def _football(s):
 
 
 def _road_bends(g):
-    # Three old axis-aligned road strips stopped at their centreline joints.
-    # Fill ONLY their uncovered outside wedges. Match asphalt, curbs and path.
-    for origin,a,b in [((-147.05,-263.5),(-152.149963,-263.475128),(-147.866364,-258.465759)),
-                       ((-115.6,-258.4),(-116.416364,-253.365759),(-115.6,-253.3)),
+    # The western bend is a three-arm junction in shahe_west_road.
+    for origin,a,b in [((-115.6,-258.4),(-116.416364,-253.365759),(-115.6,-253.3)),
                        ((-57.8,-258.4),(-57.8,-263.5),(-57.21263,-263.46606))]:
         x,z=origin
         u=np.array([a,b])-origin
