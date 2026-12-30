@@ -1,0 +1,78 @@
+{
+  "campus": "hangzhou",
+  "subject": "会议中心南侧入口、两侧坡墙与前场",
+  "module": "tools/walk_hz3.py",
+  "sources": {
+    "gallery": {
+      "title": "北航招生网 · 会议中心入口和大台阶西侧",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110397",
+      "menu": "杭州国际校园 / 会议中心 / 会议中心入口、中央组团南区 / 大台阶",
+      "date": "全景未注明拍摄日期，2026-12-30 复核",
+      "frames": [
+        {
+          "file": "face-5-0_1.jpg",
+          "sha256": "c42b1bff3a8d3232759b4a5262ad152b918a5837ac2dfaf8ec80590b244f4a4f",
+          "observation": "入口全貌、门扇和三语文字"
+        },
+        {
+          "file": "face-5-0_2.jpg",
+          "sha256": "d9be755ef1c3b727f5a3b97fcc7106520e1125fc727b382fd4da9e693fbb4814",
+          "observation": "从门前向西看高低百叶和铺地交线"
+        },
+        {
+          "file": "face-5-0_3.jpg",
+          "sha256": "f179254f8e51eb10959c7383d8407b69ac94c5ee3183907555672adce2cfafd7",
+          "observation": "台阶上沿格栅、坡道开口和条带小路"
+        },
+        {
+          "file": "wings-5-0_1.jpg",
+          "sha256": "8c6ffbea0b150fc4c523152165cddf680b25f6dde991edeafb9458dda0cd35c5",
+          "observation": "东墙长百叶和东侧斜向墙头"
+        },
+        {
+          "file": "wings-5-0_2.jpg",
+          "sha256": "b801a0b85d82e19a3b1caf128eb47ef4c862770259666ab1da145cea0dca7532",
+          "observation": "朝向大路的条带铺地和草地"
+        },
+        {
+          "file": "wings-5-0_3.jpg",
+          "sha256": "626ef083ca0c58fb9cba289b27c2a6c27ea9e35fc8e825573fae9bed901957b3",
+          "observation": "西侧矮墙缺口、扶手和排水沟"
+        },
+        {
+          "file": "wings-5-0_5.jpg",
+          "sha256": "25ae0aa7f886c20c4d70d7b6a3b8e7e0e4ac7862bc1245f183ac6e44699d454b",
+          "observation": "西侧两处百叶、幕墙、挑檐与入口的位置关系"
+        },
+        {
+          "file": "wings-4-0_3.jpg",
+          "sha256": "7f02ce2c0155b833d956ed4533596d063aa5602522c2aa4c044d388dcdaa577b",
+          "observation": "从大台阶西望会议中心两侧草坡的范围"
+        }
+      ]
+    },
+    "old": {
+      "title": "杭州北航国际创新研究院 · 新校园试运行体验",
+      "url": "https://h3i.buaa.edu.cn/info/1253/1512.htm",
+      "imageUrl": "https://h3i.buaa.edu.cn/__local/2/59/02/783FBE869C4BF520167E84959CF_B38B62A1_6883F1.jpg",
+      "date": "2023-08-11 发布，合影标示 2023-08-09",
+      "frame": {
+        "file": "camp_29.jpg",
+        "sha256": "b9c8af03dd86402dfe274165998b8aac98546ae666b700aa643941581b7dd5c4",
+        "detail": "2023 年合影左缘可辨西翼草坡上方斜向玻璃栏板、浅色面板和窗框，仅作前后关系参考。"
+      }
+    },
+    "map": {
+      "title": "北京航空航天大学 · 杭州国际校园地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/hzgjxy.htm",
+      "date": "未标拍摄日期"
+    }
+  },
+  "method": "按大台阶西翼与两侧低层幕墙的相对位置对位。用同一组入口全景的左视、正视、右视和朝南回看图核实门窗、墙板和铺装，屋盖下的行政中心入口未改。全景只供对照，不放进模型。",
+  "observation": [
+    "会议中心三语名称用浅色支架托在玻璃挑檐上。窗后可透过字间隙。下方有六扇玻璃门和通长蓝色横条。",
+    "西侧石墙有一横一竖两处百叶，东侧墙面只有一处较长的横百叶。西侧平台的矮墙有一处带扶手的缺口。",
+    "排水格栅横在短梯上沿，小路有浅、深色纵条和横缝，两边草地上有矮石条。"
+  ],
+  "limits": "坡度、墙面分缝、窗格、铺装和石条的数量与间距是估计值。西侧回转段被墙面遮挡，按窄口、扶手和高差推断折返形式。未核定内部布局、设施用途或现场路线。"
+}

@@ -1,0 +1,256 @@
+{
+  "scope": "校园北路南侧七号楼、学术交流厅及两者之间的步道。楼面有遮挡，门窗尺寸为按图估计。",
+  "sources": {
+    "lettering": {
+      "url": "https://www.thepaper.cn/newsDetail_forward_7564307",
+      "title": "可以，这很北航！你不在的日子，这些楼有了新名字！精准定位！_澎湃号·政务_澎湃新闻-The Paper",
+      "date": "2020-06",
+      "note": "白色金属板、格栅和弧面上的两列金字。保留已有曲面题字。",
+      "photos": [
+        {
+          "id": 9,
+          "image": "https://imagepphcloud.thepaper.cn/pph/image/69/212/91.jpg",
+          "pixel": [
+            1080,
+            720
+          ],
+          "sha256": "68c1a56c4d46771e4077463e44da9a204be13ac19811af3cc93d22ec0bbbbef9"
+        }
+      ]
+    },
+    "plan": {
+      "title": "北京航空航天大学 · 学院路校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/xylxq.htm",
+      "note": "独立核对校园北路南侧七号楼与学术交流厅的次序及相邻道路，建筑色块仅用于定位。",
+      "date": "图文件修订于 2026-10-13"
+    },
+    "seven": {
+      "title": "北航招生办 · 校园全景 · 教学楼 1，转向南侧",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "date": "公开全景，拍摄时间未标",
+      "note": "在五号楼门前回看七号楼。银灰转角、六排开窗、两排为一组的金属百叶和窄立窗可辨，低层有树遮挡。"
+    },
+    "auditorium": {
+      "title": "北航招生办 · 校园全景 · 教学楼 2，街角西南方",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "date": "公开全景，拍摄时间未标",
+      "note": "学术交流厅有一段深灰砖墙，北侧两层短窗，东侧有台阶、金属扶手和高出雨篷的横格。与教学楼 1 同一套全景，分别记录机位。"
+    },
+    "west": {
+      "title": "OpenStreetMap 贡献者 · 七号楼西端入口",
+      "url": "https://www.openstreetmap.org/node/12672763754",
+      "note": "该节点位于建筑 265006590 西端的凹角，保留其相对墙段，未作实测。",
+      "date": "公开地图快照"
+    },
+    "east": {
+      "title": "OpenStreetMap 贡献者 · 学术交流厅东门",
+      "url": "https://www.openstreetmap.org/node/12672763792",
+      "note": "学术交流厅 814254435 的东侧节点。沿坐标归一至本模型的东墙，门位与全景一致。",
+      "date": "公开地图快照"
+    },
+    "archive": {
+      "title": "北航档案馆 · 本馆地址与导航图",
+      "url": "https://archives.buaa.edu.cn/info/1013/1004.htm",
+      "date": "历史导航图",
+      "note": "仅用于辨认学术交流厅和档案馆之间的相对方位。"
+    },
+    "bar": {
+      "title": "Esri World Imagery Wayback · 七号楼屋面与附翼",
+      "date": "存档图层 49999",
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99258/215789",
+      "note": "和 56102、12718 两期对照，核对长楼退位、折边附翼与东侧浅色三角区，不把色差当作楼层依据。"
+    }
+  },
+  "views": [
+    {
+      "id": "L107",
+      "key": "north",
+      "title": "七号楼北面",
+      "target": [
+        114.98,
+        10.98,
+        -343.83
+      ],
+      "eye": [
+        138.912,
+        7.93,
+        -369.228
+      ],
+      "fov": 53,
+      "aspect": 1.401,
+      "description": "校园北路对面望过去，六排开窗分成三道，白色格栅跨过两排窗。",
+      "source": "seven"
+    },
+    {
+      "id": "L107",
+      "key": "slats",
+      "title": "七号楼百叶与窗框",
+      "target": [
+        112.28,
+        16.82,
+        -344.23
+      ],
+      "eye": [
+        119.19,
+        13.798,
+        -353.812
+      ],
+      "fov": 41,
+      "aspect": 1.235,
+      "description": "横片向窗外探出，边框与凹窗之间留有空隙。",
+      "source": "seven"
+    },
+    {
+      "id": "L107",
+      "key": "corner",
+      "title": "七号楼东北角",
+      "target": [
+        128.241,
+        10.652,
+        -341.823
+      ],
+      "eye": [
+        145.28,
+        6.626,
+        -357.24
+      ],
+      "fov": 56,
+      "aspect": 1.21,
+      "description": "东面窄窗一直排到檐口，与北面成组的宽窗相接。",
+      "source": "seven"
+    },
+    {
+      "id": "L107",
+      "key": "west",
+      "title": "七号楼西侧退口",
+      "target": [
+        97.253,
+        3.525,
+        -339.734
+      ],
+      "eye": [
+        86.85,
+        2.927,
+        -340.771
+      ],
+      "fov": 49,
+      "aspect": 1.201,
+      "description": "入口点在长楼西端向内退进的位置。门扇、雨篷和台阶为示意。",
+      "source": "west"
+    },
+    {
+      "id": "L107",
+      "key": "stepped",
+      "title": "七号楼主楼与附翼",
+      "target": [
+        110,
+        9.33,
+        -328.85
+      ],
+      "eye": [
+        133.5,
+        43.4,
+        -290.191
+      ],
+      "fov": 46,
+      "aspect": 1.281,
+      "description": "从南面看北侧横楼和圆端附翼的连接。",
+      "source": "bar"
+    },
+    {
+      "id": "XY-E-ARCH",
+      "key": "entry",
+      "title": "学术交流厅东门",
+      "target": [
+        190.643,
+        4.284,
+        -330.973
+      ],
+      "eye": [
+        204.726,
+        2.724,
+        -332.86
+      ],
+      "fov": 51,
+      "aspect": 1.275,
+      "description": "沿路靠近交流厅，台阶向两边展开，花台分列门前。",
+      "source": "auditorium"
+    },
+    {
+      "id": "XY-E-ARCH",
+      "key": "flight",
+      "title": "学术交流厅东侧扶手",
+      "target": [
+        193.98,
+        1.496,
+        -332.6
+      ],
+      "eye": [
+        198.34,
+        2.511,
+        -336.987
+      ],
+      "fov": 46,
+      "aspect": 1.221,
+      "description": "栏杆从大平台向下转折，顺着踏步一直落到路边。",
+      "source": "auditorium"
+    },
+    {
+      "id": "XY-E-ARCH",
+      "key": "bricks",
+      "title": "交流厅北面灰砖转角",
+      "target": [
+        187.26,
+        5.318,
+        -341.981
+      ],
+      "eye": [
+        196.59,
+        3.921,
+        -351.31
+      ],
+      "fov": 47,
+      "aspect": 1.225,
+      "description": "浅色檐带下可以看到北侧的白框短窗和两层灰砖墙。",
+      "source": "auditorium"
+    },
+    {
+      "id": "XY-E-ARCH",
+      "key": "canopy",
+      "title": "学术交流厅门头",
+      "target": [
+        190.668,
+        6.869,
+        -330.897
+      ],
+      "eye": [
+        196.15,
+        4.747,
+        -329.53
+      ],
+      "fov": 52,
+      "aspect": 1.203,
+      "description": "从侧面看薄雨棚和门上方的三列横向格栅。",
+      "source": "auditorium"
+    },
+    {
+      "id": "L107",
+      "key": "street",
+      "title": "校园北路的树撑与雨水箅",
+      "target": [
+        119.36,
+        1.541,
+        -352.42
+      ],
+      "eye": [
+        128.783,
+        2.054,
+        -355.718
+      ],
+      "fov": 47,
+      "aspect": 1.295,
+      "description": "树池靠着步道外侧，斜木撑在树干上收拢，条形雨水箅沿路缘布置。",
+      "source": "seven"
+    }
+  ]
+}

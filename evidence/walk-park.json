@@ -1,0 +1,246 @@
+{
+  "scope": "知春路沿街面、外侧挑篷和四角塔楼屋面。绝对尺寸和左右两侧入口异同尚需地面复测，未制作室内。",
+  "sources": {
+    "street": {
+      "url": "https://www.zhizhendasha.com/",
+      "title": "致真大厦 - 欢迎访问",
+      "date": "拍摄日期未注明",
+      "note": "面朝知春路的高塔有红字、长窄竖框、镜像凹窗。门前有深挑篷、圆柱、台地、栏柱和绿化。楼座编号与东段文字没有足够清晰的同框图。",
+      "photos": [
+        {
+          "id": 0,
+          "image": "https://www.zhizhendasha.com/images/1.jpg",
+          "pixel": [
+            780,
+            520
+          ],
+          "sha256": "70c11925586acbc2c63f0ba38b1f048409945f59d33d1c04a967b98266eccb78"
+        },
+        {
+          "id": 1,
+          "image": "https://www.zhizhendasha.com/images/2.jpg",
+          "pixel": [
+            780,
+            520
+          ],
+          "sha256": "74c387c4842420f0bd7b2b19cc713f03a0c28a251a372da78819b65c83262d03"
+        },
+        {
+          "id": 2,
+          "image": "https://www.zhizhendasha.com/images/3.jpg",
+          "pixel": [
+            780,
+            520
+          ],
+          "sha256": "bdeb1b7eadd087dfd4c00b31b284a77ed51d09155a891a240f87d1b133d5bc6c"
+        }
+      ]
+    },
+    "outer": {
+      "url": "https://www.zhizhends.cn/",
+      "title": "致真大厦-欢迎入驻！",
+      "date": "拍摄日期未注明",
+      "note": "斜视临街塔楼可见竖片的侧向折边和凹窗上横档。",
+      "photos": [
+        {
+          "id": 0,
+          "image": "https://www.zhizhends.cn/static/picture/1.jpg",
+          "pixel": [
+            1280,
+            960
+          ],
+          "sha256": "f709464703c756c949bec60a8e8e913e05e584c56c356a2dd9dcec0c48ad8efa"
+        }
+      ]
+    },
+    "door": {
+      "url": "https://www.bt-ds.cn/",
+      "title": "北航致真大厦 - 欢迎您",
+      "date": "拍摄日期未注明",
+      "note": "仅参考门廊外侧圆柱、顶板横梁和玻璃转门。与其他租赁页面有同组图，不按多个独立实景计数。",
+      "photos": [
+        {
+          "id": 2,
+          "image": "https://www.bt-ds.cn/images/0loupantu/3.jpg",
+          "pixel": [
+            831,
+            623
+          ],
+          "sha256": "3c71b9f0a215668d643eed1e484e13f6881bbad1737366969ed435d95ae6160c"
+        }
+      ]
+    },
+    "property": {
+      "title": "北航物业 · 致真大厦项目介绍",
+      "url": "https://zhongwan.buaa.edu.cn/info/1017/1152.htm",
+      "note": "仅用于复核主体地上层数和高度，裙房、短塔、连廊各自按模型尺度处理。",
+      "date": "项目介绍"
+    },
+    "north": {
+      "title": "北航招生办 · 校园全景 · 新主楼楼顶 B",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "date": "公开全景，拍摄时间未标",
+      "note": "从校园向南可辨较低两塔、后排高塔英文顶带及基座低区。"
+    },
+    "roof": {
+      "title": "Esri World Imagery · 致真大厦屋面",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "note": "用于四角楼顶亮色折线与深色条带的位置。顶面设施为简化体量，未据此给出用途。",
+      "date": "2026-01-11 影像"
+    }
+  },
+  "views": [
+    {
+      "id": "KJ104",
+      "key": "front",
+      "title": "知春路一侧的双塔",
+      "target": [
+        356,
+        44,
+        499.12
+      ],
+      "eye": [
+        361.448,
+        34.367,
+        631.61
+      ],
+      "fov": 53,
+      "aspect": 1.47,
+      "description": "两座高塔向着知春路，深色长窗靠近两边。中间的连廊比塔楼低。",
+      "source": "street"
+    },
+    {
+      "id": "KJ104",
+      "key": "eave",
+      "title": "致真大厦临街挑篷",
+      "target": [
+        308.489,
+        6.339,
+        506.296
+      ],
+      "eye": [
+        294.917,
+        3.791,
+        524.15
+      ],
+      "fov": 42,
+      "aspect": 1.37,
+      "description": "从侧面可看见方柱和圆柱，以及挑篷底部的分格和灯。",
+      "source": "street"
+    },
+    {
+      "id": "KJ104",
+      "key": "lobby",
+      "title": "致真大厦转门",
+      "target": [
+        308.5,
+        3.773,
+        505.98
+      ],
+      "eye": [
+        308.5,
+        2.615,
+        517.922
+      ],
+      "fov": 49,
+      "aspect": 1.324,
+      "description": "两根金属柱之间是外露的弧形转门和两侧的玻璃扇。",
+      "source": "door"
+    },
+    {
+      "id": "KJ104",
+      "key": "slots",
+      "title": "高塔外侧凹窗",
+      "target": [
+        420.123,
+        57.38,
+        503.413
+      ],
+      "eye": [
+        443.84,
+        47.09,
+        530.311
+      ],
+      "fov": 57,
+      "aspect": 1.207,
+      "description": "竖框在长方形凹窗上方重新出现，玻璃向后退入一层。",
+      "source": "outer"
+    },
+    {
+      "id": "KJ104",
+      "key": "letters",
+      "title": "致真大厦南侧顶带",
+      "target": [
+        308.54,
+        92,
+        502.914
+      ],
+      "eye": [
+        293.524,
+        83.962,
+        542.857
+      ],
+      "fov": 46,
+      "aspect": 1.322,
+      "description": "红色校名下面是连续的竖向浅框和深色玻璃。",
+      "source": "street"
+    },
+    {
+      "id": "KJ104",
+      "key": "link",
+      "title": "知春路侧的连廊",
+      "target": [
+        355.989,
+        7.883,
+        497.812
+      ],
+      "eye": [
+        350.747,
+        6.616,
+        527.47
+      ],
+      "fov": 47,
+      "aspect": 1.359,
+      "description": "连廊在左右高塔之间向里退，檐下保留玻璃横带。",
+      "source": "street"
+    },
+    {
+      "id": "KJ104",
+      "key": "tops",
+      "title": "致真大厦四角屋面",
+      "target": [
+        357.68,
+        50.949,
+        468.199
+      ],
+      "eye": [
+        445.575,
+        185.68,
+        379.149
+      ],
+      "fov": 61,
+      "aspect": 1.32,
+      "description": "上方能看到两排屋面浅色长条、四角折线和中间的连通低区。",
+      "source": "roof"
+    },
+    {
+      "id": "KJ104",
+      "key": "approach",
+      "title": "致真大厦南侧前场",
+      "target": [
+        406.912,
+        3.642,
+        511.059
+      ],
+      "eye": [
+        420.755,
+        2.67,
+        521.222
+      ],
+      "fov": 47,
+      "aspect": 1.313,
+      "description": "近看门前的金属短柱、铺石和树池。位置按实景比例估计。",
+      "source": "street"
+    }
+  ]
+}

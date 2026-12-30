@@ -510,6 +510,18 @@ def extend(key,area,pack):
  if key=='xueyuan' and observed('courtlife3-'):
   import court_life3
   court_life3.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('walkarts-'):
+  import walk_arts
+  walk_arts.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('walkinst-'):
+  import walk_institutes
+  walk_institutes.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('walkvision-'):
+  import walk_vision
+  walk_vision.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('walkpark-'):
+  import walk_park
+  walk_park.catalog(byid,add,ref,pose)
  if key=='shahe' and observed('courtsh-'):
   import court_sh
   court_sh.catalog(byid,add,ref,pose)
@@ -534,4 +546,40 @@ def extend(key,area,pack):
  if key=='hangzhou' and observed('courthz4-'):
   import court_hz4
   court_hz4.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('walklife-'):
+  import walk_life
+  walk_life.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('walklife2-'):
+  import walk_life2
+  walk_life2.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('walklife3-'):
+  import walk_life3
+  walk_life3.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('walklife4-'):
+  import walk_life4
+  walk_life4.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('walksh-'):
+  import walk_sh
+  walk_sh.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('walksh2-'):
+  import walk_sh2
+  walk_sh2.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('walksh3-'):
+  import walk_sh3
+  walk_sh3.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('walksh4-'):
+  import walk_sh4
+  walk_sh4.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('walkhz-'):
+  import walk_hz
+  walk_hz.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('walkhz2-'):
+  import walk_hz2
+  walk_hz2.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('walkhz3-'):
+  import walk_hz3
+  walk_hz3.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('walkhz4-'):
+  import walk_hz4
+  walk_hz4.catalog(byid,add,ref,pose)
  assert len({m['id']for m in area['landmarks']})==len(area['landmarks'])

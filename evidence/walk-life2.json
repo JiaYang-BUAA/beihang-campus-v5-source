@@ -1,0 +1,196 @@
+{
+  "title": "学生 5 公寓及东西两处室外连接",
+  "date": "2026-12-30",
+  "module": "tools/walk_life2.py",
+  "sources": {
+    "roof": {
+      "title": "北航招生办 · 新主楼楼顶 C 全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "date": "2026-12-30 复核，拍摄时间未标",
+      "scene": "学院路校区 → 新主楼 → 新主楼楼顶C，向体育馆屋顶及公寓方向",
+      "observation": "学五的浅色板墙朝东，墙上有两列并排窄窗。绕到南面能看见四列较深的水平窗带、临近东南角的一列多格窗、一段较暗的转角。按上层透视估读分格，首层被树冠挡住。"
+    },
+    "field": {
+      "title": "北航外国语学院 · 第 64 届师生运动会",
+      "url": "https://fld.buaa.edu.cn/info/1013/2143.htm",
+      "date": "2026 年运动会",
+      "observation": "操场方向的照片可见较高的浅色板墙和带状窗顶，近处树冠挡住出入口。只取轮廓、灰窗带与浅色分隔的对比。",
+      "sourceIndex": "evidence/second-xy.json / sources.sportMain.images"
+    },
+    "map": {
+      "title": "OpenStreetMap 贡献者 · 学生 5 公寓",
+      "url": "https://www.openstreetmap.org/way/190427809",
+      "date": "2025-05-28 的图元版本，本地快照 2026-12-24",
+      "observation": "共七层。东端北折的宽度相当于全楼东西长的 7.7/63.6。主门节点 12810978522 位于北墙自西向东约 20.2/55.3 处，标记自动门、有出入限制。按模型相应墙段等比配准。数据依 ODbL 提供。",
+      "nodes": [
+        "https://www.openstreetmap.org/node/12810978522",
+        "https://www.openstreetmap.org/way/1383685770"
+      ]
+    },
+    "corner": {
+      "title": "OpenStreetMap 贡献者 · 学五东南侧门位和地面小路",
+      "url": "https://www.openstreetmap.org/node/12673023142",
+      "date": "2025-05-28 的图元版本，本地快照 2026-12-24",
+      "observation": "此点属于 5 公寓及地下一层的商业设施边界。室外小路在墙边起始，向东折接校园东路西侧。台阶图元标为室内，仅画地面外墙和门前平台。数据依 ODbL 提供。",
+      "edges": [
+        "https://www.openstreetmap.org/way/1368385731",
+        "https://www.openstreetmap.org/way/1383685771",
+        "https://www.openstreetmap.org/way/1383685772",
+        "https://www.openstreetmap.org/way/1390875755"
+      ]
+    },
+    "market": {
+      "title": "北航官网 · 超市",
+      "url": "https://www.buaa.edu.cn/info/1065/1759.htm",
+      "date": "2026-12-30 查阅",
+      "observation": "物美超市学 5 店在 5 公寓地下一层。未据页面中的合一楼店照片推断学五店门面，不设商铺招牌或店内模型。"
+    },
+    "route": {
+      "title": "北航总务部、安保部 · 学院路校区南区公寓周边道路",
+      "url": "https://news.buaa.edu.cn/info/1010/65510.htm",
+      "image": "https://news.buaa.edu.cn/__local/0/D6/82/FF056A2C72C4974CB64877B2888_332B46DB_4FC03.png",
+      "date": "2025-04-15",
+      "observation": "图二底图标明公寓在学二食堂南侧。东端折翼向北，内巷在 5、11 公寓之间向南接校园南路。沿用地图中的永久道路，旧商铺名称不作为现况。"
+    },
+    "paths": {
+      "title": "OpenStreetMap 贡献者 · 5 公寓西侧内巷",
+      "url": "https://www.openstreetmap.org/way/1383685768",
+      "date": "2025-06-02 的图元版本，本地快照 2026-12-24",
+      "observation": "内巷向南接沿路人行道。西口支路接地下服务设施，地面铺装止于地下轮廓西北角，未把地下商业轮廓拉成地上体块。数据依 ODbL 提供。",
+      "edges": [
+        "https://www.openstreetmap.org/way/1383685775",
+        "https://www.openstreetmap.org/way/1383685767",
+        "https://www.openstreetmap.org/way/1383685769"
+      ]
+    },
+    "ortho": {
+      "title": "Esri World Imagery · 操场北侧条形公寓影像",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "2026-01-11 的影像批次",
+      "observation": "东端北折宽度明显小于旧版，主体三块浅色屋面和既有投影相合。东南道路旁有成列树冠。"
+    }
+  },
+  "buildings": {
+    "SS105": {
+      "facade": "东端是浅色板墙和两列窄窗。南面四列深窗带旁有一列多格窗，东南角接向校园东路。公寓主门在北侧。",
+      "roof": "东端有较窄的北折短翼，平屋面中央保留三组浅色屋顶构筑物。",
+      "limits": "门位按地图中对应墙段投影。南面上层参考全景，底层、北面、门前高差和树木位置为估计。只画室外，地下店铺和室内台阶未建。",
+      "aliases": [
+        "学五公寓",
+        "学5公寓",
+        "五公寓北侧",
+        "物美超市学5店",
+        "学五地下商铺",
+        "学五物美"
+      ],
+      "change": "缩窄东北折翼，分开北侧公寓门和东南角开口。重做窗台、端墙与沿路转角。",
+      "sources": [
+        "ortho",
+        "route",
+        "field",
+        "paths",
+        "map",
+        "roof",
+        "corner",
+        "market"
+      ]
+    }
+  },
+  "views": [
+    [
+      "SS105",
+      "north",
+      "5 公寓北侧门前",
+      [
+        18.647,
+        3.806,
+        -16.619
+      ],
+      [
+        12.739,
+        2.245,
+        -29.281
+      ],
+      52,
+      1.294,
+      "map",
+      "北侧小路从横路接到门前。门扇退入墙内，短雨篷上方可看到竖向窗列。"
+    ],
+    [
+      "SS105",
+      "turn",
+      "5 公寓东南角小路",
+      [
+        57.354,
+        3.589,
+        0.198
+      ],
+      [
+        64.358,
+        2.227,
+        9.581
+      ],
+      53,
+      1.312,
+      "corner",
+      "沿校园东路西侧步道转到 5 公寓南面，右端开口紧挨多格长窗，室外平台往东连接人行道。"
+    ],
+    [
+      "SS105",
+      "recess",
+      "5 公寓南面深窗带",
+      [
+        49.372,
+        13.439,
+        0.057
+      ],
+      [
+        38.479,
+        11.879,
+        10.817
+      ],
+      48,
+      1.266,
+      "roof",
+      "浅色板面连续折到窗台下，窗玻璃向后退。靠转角的一列窗分格更细。"
+    ],
+    [
+      "SS105",
+      "face",
+      "5 公寓东侧窄窗",
+      [
+        60.97,
+        12.812,
+        -6.93
+      ],
+      [
+        73.984,
+        12.816,
+        7.882
+      ],
+      53,
+      1.26,
+      "roof",
+      "东墙有两列并排窄窗。浅灰色板缝沿楼层和窗口两侧分开。"
+    ],
+    [
+      "SS105",
+      "wing",
+      "5 公寓东北短翼",
+      [
+        47.539,
+        14.788,
+        -15.586
+      ],
+      [
+        66.022,
+        34.263,
+        -41.832
+      ],
+      51,
+      1.364,
+      "ortho",
+      "北侧转角旁是一段窄翼，顺着檐口能看到较长的一段北墙。"
+    ]
+  ]
+}

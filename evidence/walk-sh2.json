@@ -1,0 +1,102 @@
+{
+  "campus": "shahe",
+  "title": "学生1、2公寓的相对山墙与入院步道",
+  "ids": [
+    "SS201",
+    "SS202"
+  ],
+  "sources": {
+    "campus": {
+      "title": "北京航空航天大学 · 沙河校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "date": "2026-10-13（原图文件名）",
+      "observed": "校图标出1、2公寓北翼之间的路和两楼中部相向的正门。街口所在的横路从3、4公寓以南通过。",
+      "photo": "https://www.buaa.edu.cn/images/sh20261013.jpg",
+      "sha256": "950dfaa23c7fe1ef69e84b13c3f305932a6007b0c919f0774ddeaf4f36be9412",
+      "pixels": [
+        11118,
+        6299
+      ],
+      "transform_uv_to_xz": [
+        [
+          0.2016207885,
+          0.0005917932
+        ],
+        [
+          -9.60485e-05,
+          0.2009845383
+        ],
+        [
+          -754.8085336573,
+          -709.8441280756
+        ]
+      ],
+      "control_point_count": 25,
+      "registration_rms_m": 1.469
+    },
+    "aerial": {
+      "title": "Esri World Imagery · Vantor · 东区生活建筑",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26603150%2C40.15274534%2C116.26973376%2C40.15557503&bboxSR=4326&imageSR=3857&size=1050%2C1050&format=jpg&f=image",
+      "date": "2026-01-12",
+      "observed": "1、2公寓北翼之间有南北向道路通向内院，两院门厅不在最外侧的山墙上。屋顶轮廓与楼间路用于对正方向。",
+      "imageProvider": "Esri World Imagery / Vantor",
+      "acquisition": "20260112",
+      "sourceResolution_m": 0.34,
+      "nominalAccuracy_m": 8.47,
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.26603150%2C40.15274534%2C116.26973376%2C40.15557503&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "sha256": "154f22a9747decb5316e0cd6ddf65fe7fd9ea3c4d1f2a655f4103a809b34f9ae"
+    },
+    "panorama": {
+      "title": "北航招生网公开导览 · 沙河校区全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "date": "无统一拍摄日期",
+      "observed": "生活区的“学生公寓”视角可以同时读到 1 和 2 号山墙小牌，画面显示米灰砖、红褐窗间墙、弧臂路灯与步道边线。实验楼场景用于路面与人行道颜色，楼号不清的入口未指定给单栋。",
+      "scene": "沙河校区 / 生活区 / 学生公寓",
+      "sha256": "15d9a0bba0db58d8ca6b2e5a86960f56a5a915d72374795fd888f6775689ea07",
+      "observation": "公寓1在照片左侧、2在右侧，两块牌号都在灰色山墙靠北的部位。2号北墙可见四格小方窗，侧墙向南有窄竖窗槽、赭色短翼与下部斜边。近路口有双白线、黄色边线、弯臂灯和小路牌。两侧横路皆有展板。",
+      "captures": [
+        {
+          "sha256": "dbd188635e82daee623dd8bf1822cd8fb7de2b33f2a91d457fdd6da6b49dfa03",
+          "view": "沿北路向西"
+        },
+        {
+          "sha256": "13a0c4dc1c372eee01bf3c28ed49d4374ec65535e8dd9d83128832857e340bad",
+          "view": "1公寓及宣传栏"
+        },
+        {
+          "sha256": "fbc6048d00f66a354647578e170a8c7fa11eff934cb1a748cd7b063b99cb69a4",
+          "view": "面向南方，1、2两块小牌同框"
+        }
+      ],
+      "limit": "三个转向为同一公开全景机位。锚点为到访时的入口，打开后需在沙河校区的生活区菜单中选取学生公寓。"
+    },
+    "renovation": {
+      "title": "北航总务部 · 学生1、2公寓改造",
+      "url": "https://zwb.buaa.edu.cn/info/1408/4322.htm",
+      "date": "2023-09-15",
+      "observed": "2023 年 8 月两座公寓移交。改造前后对照图用于墙面色彩、白框长窗及红棕窗下板。未用这张照片判断两座楼各自的门扇数量。",
+      "photo": "https://zwb.buaa.edu.cn/__local/A/63/EA/AE197EFD4D4EA4C2CA7A22BBF65_4B7E613C_25F161.png",
+      "sha256": "37de5f05d63d682b4f510e332ea73d69ca25b6789b31be662acb8e1ef558ed34"
+    },
+    "court": {
+      "title": "北京航空航天大学官方澎湃号 · 校园建筑基础命名图集",
+      "url": "https://m.thepaper.cn/newsDetail_forward_7564307",
+      "date": "2020-05-26",
+      "observed": "图集“学生1公寓”原图。两侧长翼夹住中间的门厅，浅灰凸出面上能看到四道横窗、蓝色楼名和高出前院的台阶。照片未覆盖背面。",
+      "photo": "https://imagepphcloud.thepaper.cn/pph/image/69/212/218.jpg",
+      "sha256": "c08dc082716097b9fd0e2fe5e6865e24cc064474f3c6649a3dee5992115eeeba"
+    }
+  },
+  "limits": [
+    "门厅来自此前依据历史照片所作复原。两栋公寓的实拍与改造照片没有统一拍摄日期。",
+    "路口、门前铺地与立面补充限于公共外观，路口标牌的字样和车行、步行规则均不作推定。",
+    "照片看不到北侧每一段路边，展板数量、沿街标线的长度、小窗分格与转角深度均按比例近似。灰墙、砖面色彩受光照影响。"
+  ],
+  "registration": "根据全景中同时出现的两座公寓号码及1公寓门厅旧照判断朝向。原山墙、楼上分缝和门厅均保留，楼号移至更靠近横路的一端，路灯移近绿篱。",
+  "changes": [
+    "调整2公寓北墙开口，区分朝北的四格窗和临内街的双联窗。两栋山墙均补内凹窗槽与转角下方砖色斜墙。",
+    "门前横路改深色路面，配窄白边、金色镶带、转角绿篱、小路牌和成组宣传栏。展板内容省略。",
+    "门厅前的亮色铺地和少量自行车以1公寓历史照片为参照。",
+    "回读道路高程时发现旧版标高0.333模型米的一整块铺装横穿1、2公寓及楼间路。仅撤下该旧板的12个三角面，保留下层院落与台阶。把遮住2公寓方窗和路牌的一棵树连同树冠移入附近展板后的绿地。"
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "campus": "shahe",
+  "title": "从学生1、2公寓北侧路口到3、4公寓门前",
+  "ids": [
+    "SS203",
+    "SS204"
+  ],
+  "sources": {
+    "campus": {
+      "title": "北京航空航天大学 · 沙河校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "date": "2026-10-13（原图文件名）",
+      "observed": "3、4公寓以南的横路、沿4公寓西侧向北的支路、路口的折形绿地与三处方形绿地。靠近两楼入口的北段有一块围合绿地。",
+      "photo": "https://www.buaa.edu.cn/images/sh20261013.jpg",
+      "sha256": "950dfaa23c7fe1ef69e84b13c3f305932a6007b0c919f0774ddeaf4f36be9412",
+      "pixels": [
+        11118,
+        6299
+      ],
+      "transform_uv_to_xz": [
+        [
+          0.2016207885,
+          0.0005917932
+        ],
+        [
+          -9.60485e-05,
+          0.2009845383
+        ],
+        [
+          -754.8085336573,
+          -709.8441280756
+        ]
+      ],
+      "control_point_count": 25,
+      "registration_rms_m": 1.469,
+      "crop": {
+        "pixels": [
+          1660,
+          1560
+        ],
+        "sha256": "26f43c92d2980d23b4a5e804b39997c5cce04e5d06cc99c882b14cdd2f224ac9",
+        "note": "校图东北角裁片上的绿色填充边界。第一个为折形，第二至第四个为由南到北的方形，第五个为靠近公寓入口的围合绿地。",
+        "boxesPx": [
+          [
+            700,
+            728,
+            760,
+            913
+          ],
+          [
+            771,
+            864,
+            796,
+            890
+          ],
+          [
+            771,
+            807,
+            796,
+            833
+          ],
+          [
+            771,
+            751,
+            796,
+            775
+          ],
+          [
+            700,
+            572,
+            794,
+            693
+          ]
+        ],
+        "localControl": "为对接现有建筑，按3与4公寓的内侧长墙 x≈296、360 和两条横路 z≈−105.4、−61.5 将图面局部换算。沿用的全校图配准信息和本次局部拟合有所差异，不能用来反推实地尺寸。"
+      }
+    },
+    "aerial": {
+      "title": "Esri World Imagery · Vantor · 东区生活建筑",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26603150%2C40.15274534%2C116.26973376%2C40.15557503&bboxSR=4326&imageSR=3857&size=1050%2C1050&format=jpg&f=image",
+      "date": "2026-01-12",
+      "observed": "公寓入口之间有一段向北的树荫步道。东侧可见较宽的南北向硬质路面与公寓屋顶之间的间距。浅色带受阴影和树冠影响，绿地轮廓以校图为主。",
+      "imageProvider": "Esri World Imagery / Vantor",
+      "acquisition": "20260112",
+      "sourceResolution_m": 0.34,
+      "nominalAccuracy_m": 8.47,
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.26603150%2C40.15274534%2C116.26973376%2C40.15557503&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "sha256": "154f22a9747decb5316e0cd6ddf65fe7fd9ea3c4d1f2a655f4103a809b34f9ae"
+    },
+    "panorama": {
+      "title": "北航招生网公开导览 · 沙河校区全景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110358",
+      "date": "无统一拍摄日期",
+      "observed": "从1、2公寓北面的街口回望3、4公寓。铺地从树下向北延伸，左侧有石脚棕色条凳、低绿篱和橙黄色花带，右边是树池、带斜撑的幼树、弧臂灯、深色支路和沿楼停放的自行车。",
+      "scene": "沙河校区 / 生活区 / 学生公寓",
+      "sha256": "15d9a0bba0db58d8ca6b2e5a86960f56a5a915d72374795fd888f6775689ea07",
+      "captures": [
+        {
+          "sha256": "7b8448ff502b0ba7ce203895e971509c44e62d3f8d59946116e49f531b6391da",
+          "view": "朝北看树下的条凳与支路"
+        },
+        {
+          "sha256": "dbd188635e82daee623dd8bf1822cd8fb7de2b33f2a91d457fdd6da6b49dfa03",
+          "view": "向西转看弯臂路灯与花带"
+        },
+        {
+          "sha256": "248527e61705ec7fde237b789e4f15991a86a03f4f7df56854471171ba1f9899",
+          "view": "转向东北看支路和东侧楼翼"
+        }
+      ],
+      "limit": "在北航招生公开全景中选择沙河校区、生活区、学生公寓。与1、2公寓照片为同一机位，转动视角不计入新的独立来源。"
+    },
+    "four": {
+      "title": "北航总务部 · 学生4公寓改造",
+      "url": "https://zwb.buaa.edu.cn/info/1509/5142.htm",
+      "date": "2025-06-10",
+      "observed": "冬季正面照片作为3、4公寓之间浅色石脚条凳、矮绿篱和人行铺装的细部参照。",
+      "photo": "https://zwb.buaa.edu.cn/__local/5/B5/D1/484552E2207F29F24544CAB2E0C_7F812353_CF709.jpeg",
+      "sha256": "aacdd7d15ec3ef5ada8db87c814d51a90cf536b7a2448b53fd3dbcbc0d058661"
+    }
+  },
+  "changes": [
+    "沿既有主楼端墙和路口方向补连续铺地。支路在北端接门前横向铺地，校图中的方形绿地与树池分列在步道东边。",
+    "西侧树干位置保留。左侧绿篱和台阶前的短凳分开处理，支路两侧加弧臂灯、少量停放的自行车。"
+  ],
+  "limits": [
+    "校图平面和全景拍摄时间不同。同一张全景只用于判断看得见的区域。灯具、座椅、花材、树木和自行车的位置及数量只取近似。",
+    "围合绿地北沿与旧版两栋公寓的铺地紧邻，作局部内收。台阶与铺装高差为模型接合值，不能作为现场通行依据。"
+  ]
+}

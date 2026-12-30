@@ -32,13 +32,19 @@ export function createNavigation({viewer,norm,project,go,details,redraw,change})
     canvas.hidden=bar.hidden=status.hidden=!on;
     clearSelection();change(on)
   }
+  const streetView=code=>code.startsWith('refine-obs-walk');
   function entrances(n,q){
     const doors=n.doors||[];
     if(doors.length<2||!q)return doors;
     if(n.id==='L102'&&q.includes('后门'))q='南门';
     if(n.id==='JK112'&&q.endsWith('a座西门'))q='ah门';
     if(n.id==='JK112'&&q.endsWith('g座东门'))q='gh门';
-    const exact=doors.filter(([name])=>q.endsWith(norm(name.replace(/^看/,''))));
+    // A bare place such as 南门 or 南区大台阶 can itself be a view label.
+    // Only a more specific query should hide its other street views.
+    const exact=doors.filter(([name,code])=>{
+      const part=norm(name.replace(/^看/,''));
+      return q.endsWith(part)&&(!streetView(code)||q.length>part.length);
+    });
     return exact.length===1?exact:doors
   }
   function choose(n,focus=true){
@@ -61,7 +67,7 @@ export function createNavigation({viewer,norm,project,go,details,redraw,change})
         direct.textContent=name;direct.title=title;direct.onclick=()=>details(n,code)
       }else if(doors.length>1){
         const menu=n.id==='SH-WEST'?'选庭院':n.id==='XY-NORTH'?'选楼梯':
-          (n.id==='G109'||n.id==='PT201')?'选近景':'选入口';
+          (n.id==='G109'||n.id==='PT201'||doors.some(([,code])=>streetView(code)))?'选近景':'选入口';
         picker.setAttribute('aria-label',menu==='选近景'?'选择近景':menu+'近景');
         picker.add(new Option(menu,'',true,true));picker.options[0].disabled=true;
         for(const [,code,title] of doors)picker.add(new Option(title,code));

@@ -1,0 +1,251 @@
+{
+  "title": "学院路学生 6、8 公寓与南区东侧支路",
+  "module": "tools/walk_life3.py",
+  "date": "2026-12-30",
+  "sources": {
+    "route": {
+      "title": "北航总务部、安保部 · 学院路校区南区公寓周边道路",
+      "url": "https://news.buaa.edu.cn/info/1010/65510.htm",
+      "image": "https://news.buaa.edu.cn/__local/0/D6/82/FF056A2C72C4974CB64877B2888_332B46DB_4FC03.png",
+      "date": "2025-04-15",
+      "observation": "校方绕行图底图标出 6 公寓东南端向外伸，8 公寓有两段向南的折翼。8、10 公寓南侧的横路向东接校园东路，纵向内巷位于 6、7、21 公寓东侧。未沿用临时标线。"
+    },
+    "ortho": {
+      "title": "Esri World Imagery · 操场北侧条形公寓影像",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "2026-01-11 的影像批次",
+      "observation": "6 公寓东端折翼应窄于旧模型，屋顶中央及两侧的浅色长块保留。8 公寓浅色折坡顶的内角和外角分明，两段翼长略有差别。影像只支持近似投影。"
+    },
+    "earlier": {
+      "title": "Esri Wayback · 6 公寓旧影像",
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99260/215788",
+      "date": "2025-04-23 批次，与 2022-02-05 影像复核",
+      "observation": "两期影像均保留较窄的东南短翼和三处浅色屋面条块。树荫覆盖南侧入口，未据此辨认玻璃样式。",
+      "other": [
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99260/215788"
+      ]
+    },
+    "hip": {
+      "title": "Esri Wayback · 学生 8 公寓折坡顶",
+      "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99259/215789",
+      "date": "2022-02-05 批次，与 2025-04-23 影像复核",
+      "observation": "拼接相邻两片后，屋面中部纵深明显小于两端，东端同样有折线和独立坡尖。沿用现有模型檐高和脊高，两端长短与宽度按底图和影像折中。",
+      "other": [
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99259/215788",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99259/215788",
+        "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99259/215789"
+      ]
+    },
+    "six": {
+      "title": "OpenStreetMap 贡献者 · 6 公寓与南侧入口节点",
+      "url": "https://www.openstreetmap.org/node/12673023120",
+      "date": "2025-05-28 的节点版本，本地快照 2026-12-24",
+      "observation": "节点位于 190427811 南墙自西向东约 41.1/62 处，可与两端区分。模型保留原楼长和朝向，按约 9.9/71.9 楼长配准东翼宽度。数据依 ODbL 提供。",
+      "other": [
+        "https://www.openstreetmap.org/way/190427811",
+        "https://www.openstreetmap.org/way/1383746720"
+      ]
+    },
+    "loop": {
+      "title": "OpenStreetMap 贡献者 · 6 公寓门前的回弯短路",
+      "url": "https://www.openstreetmap.org/way/1383746721",
+      "date": "2025-05-05 的图元版本，本地快照 2026-12-24",
+      "observation": "北侧人行支路在 6 公寓入口西侧，两个端点都接南面的同一横路。按原路灯位置调整圆弧，不推断树池或固定座椅。数据依 ODbL 提供。"
+    },
+    "eight": {
+      "title": "OpenStreetMap 贡献者 · 8 公寓南向两处门位",
+      "url": "https://www.openstreetmap.org/way/190430062",
+      "date": "2025-05-30 的图元版本，本地快照 2026-12-24",
+      "observation": "12874700687、12673023126 都在两翼之间朝南的长墙，约在本段从西起 4.2/41.8 和 32.9/41.8 处。西边门接 1390875760 步道，东侧门前短路走向按相邻连接关系推定。数据依 ODbL 提供。",
+      "other": [
+        "https://www.openstreetmap.org/node/12874700687",
+        "https://www.openstreetmap.org/node/12673023126",
+        "https://www.openstreetmap.org/way/1390875760"
+      ]
+    },
+    "east": {
+      "title": "OpenStreetMap 贡献者 · 公寓区东侧纵向支路",
+      "url": "https://www.openstreetmap.org/way/578293937",
+      "date": "2025-05-29 的图元版本，本地快照 2026-12-24",
+      "observation": "南北向支路连到两条横路，从 6、7、21 公寓东侧通过。南北两段按现有 21 公寓东侧人行道中心线拼接。只表达室外路面，不判断车型或通行许可。数据依 ODbL 提供。",
+      "other": [
+        "https://www.openstreetmap.org/way/578293943",
+        "https://www.openstreetmap.org/way/578293942"
+      ]
+    }
+  },
+  "buildings": {
+    "SS106": {
+      "facade": "南侧入口位于长墙靠东处，门前铺石路接南侧横路。入口西边另有一条折回原路的短支路。",
+      "roof": "东南角折出一段窄翼，主屋面保留三组浅色凸部和其间平行的细条。",
+      "limits": "入口按地图墙段定位。独立正面实拍不足，沿用旧版层高，门窗、雨篷与沿路树木按同组建筑比例估计。",
+      "change": "缩窄东南短翼，以南墙登记的入口替换两处重复居中门，连接人行步道。",
+      "aliases": [
+        "六公寓",
+        "6公寓南侧",
+        "学六楼"
+      ],
+      "sources": [
+        "route",
+        "earlier",
+        "ortho",
+        "loop",
+        "east",
+        "six"
+      ]
+    },
+    "SS108": {
+      "facade": "东西两段短翼朝南围合院落，内侧长墙上有两处门。长墙南面的横路向西接 10 公寓。",
+      "roof": "一条长屋脊连接两头短脊，东翼向南多伸出一段，两个内角可见折线。",
+      "limits": "门位和屋顶轮廓参照开放地图、校方底图与三期影像。未见足以辨明完整正面的近照，窗格、雨篷、树木及东口短路按比例估计。",
+      "change": "拆开重复墙面和旧居中入口，恢复两翼间两个门位，连接横路并补齐不同长度的屋面转角。",
+      "aliases": [
+        "八公寓",
+        "8公寓南侧",
+        "学八楼"
+      ],
+      "sources": [
+        "route",
+        "hip",
+        "ortho",
+        "east",
+        "eight"
+      ]
+    }
+  },
+  "views": [
+    [
+      "SS106",
+      "six",
+      "6 公寓南侧入口",
+      [
+        -27.691,
+        3.614,
+        -48.923
+      ],
+      [
+        -30.877,
+        1.938,
+        -34.919
+      ],
+      51,
+      1.303,
+      "six",
+      "南侧小路通向较长的一面墙，门前短平台与雨篷都靠近铺石路的尽头。"
+    ],
+    [
+      "SS106",
+      "six-loop",
+      "6 公寓西侧弯道",
+      [
+        -46.426,
+        1.22,
+        -34.71
+      ],
+      [
+        -54.083,
+        9.676,
+        -26.827
+      ],
+      55,
+      1.311,
+      "loop",
+      "横路旁有一条短弯道，绕过中间的绿地，再接回同一条路。"
+    ],
+    [
+      "SS106",
+      "six-return",
+      "6 公寓东南短翼",
+      [
+        -14.288,
+        9.392,
+        -48.894
+      ],
+      [
+        3.981,
+        13.444,
+        -29.497
+      ],
+      54,
+      1.326,
+      "earlier",
+      "主楼向东延伸，靠近内巷时往南折出一段较窄的短翼。"
+    ],
+    [
+      "SS108",
+      "eight-west",
+      "8 公寓内院西侧",
+      [
+        13.525,
+        3.612,
+        -174.371
+      ],
+      [
+        18.585,
+        2.441,
+        -161.682
+      ],
+      51,
+      1.341,
+      "eight",
+      "站在两翼之间向西北看，西边一处门靠近转角，前方短路接到横路。"
+    ],
+    [
+      "SS108",
+      "eight-east",
+      "8 公寓内院东侧",
+      [
+        41.505,
+        3.786,
+        -174.376
+      ],
+      [
+        37.917,
+        2.144,
+        -161.281
+      ],
+      52,
+      1.278,
+      "eight",
+      "东边的门也在两翼之间。两侧墙面向南折出，屋顶的转折沿着内院展开。"
+    ],
+    [
+      "SS108",
+      "eight-ridge",
+      "8 公寓折坡顶内角",
+      [
+        42.66,
+        20.1,
+        -175.151
+      ],
+      [
+        20.548,
+        43.265,
+        -152.891
+      ],
+      47,
+      1.278,
+      "hip",
+      "长屋脊在东端转为南北向短脊，坡面沿着内院的凹角分开。"
+    ],
+    [
+      "SS108",
+      "lane",
+      "8 公寓南面的横路",
+      [
+        20.961,
+        3.578,
+        -157.147
+      ],
+      [
+        1.421,
+        2.251,
+        -155.85
+      ],
+      58,
+      1.381,
+      "route",
+      "从 10 公寓方向向东看，横路沿着 8 公寓南面延伸。左侧两翼之间的石路分别通往两处门。"
+    ]
+  ]
+}

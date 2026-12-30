@@ -49,6 +49,22 @@ def validate(campus):
   assert int(sel.sum())==22528
   p[sel,2]+=np.float32(5.591)
   restored[ai]=p
+  # The ten young trees in front of Building 7 and the auditorium share
+  # original meshes. Replay precisely the two changes of scale, check their
+  # location, and still compare *every* instance row and accessor field.
+  if any(r.get('code')=='refine-obs-walkarts-street' for r in report['entries']):
+   for no,ratio in ((3,(.396,.477,.396)),(4,(.352,.636,.352))):
+    attrs=old['nodes'][no]['extensions']['EXT_mesh_gpu_instancing']['attributes']
+    ai=attrs['SCALE']
+    original=array(old,b0,ai)
+    pts=array(old,b0,attrs['TRANSLATION'])[:,[0,2]]
+    sel=(pts[:,0]>90)&(pts[:,0]<199)&(pts[:,1]>-353)&(pts[:,1]<-351)
+    assert np.array_equal(np.flatnonzero(sel),np.arange(889,899))
+    target=original.copy()
+    target[sel]*=np.array(ratio,dtype='f')
+    assert np.array_equal(target,array(d,b,ai)),('street-tree dimensions',no)
+    assert d['accessors'][ai]==dict(old['accessors'][ai],min=target.min(0).tolist(),max=target.max(0).tolist())
+    skip.add(ai)
  masks={}
  trim=report.get('compaction',{'sets':[],'pruned':0})
  byindex={q['indices']:q for q in old['meshes'][0]['primitives']}

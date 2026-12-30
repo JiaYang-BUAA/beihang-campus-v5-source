@@ -1,0 +1,212 @@
+{
+  "scope": "唯实大厦室外。落客区车辆为静态尺度参照，不表达车位余量和通行权限。",
+  "sources": {
+    "hotel": {
+      "url": "https://m.beijingvision.cn/picture-1.html",
+      "title": "酒店照片_酒店相册_酒店图片_酒店相片_北京唯实酒店相册",
+      "date": "网页未注明拍摄年",
+      "note": "酒店照片中可读两排题字、格栅灯、玻璃檐边、石柱、转门和东端玻璃墙。只参考建筑外观，未复制临时电子屏。",
+      "photos": [
+        {
+          "id": 0,
+          "image": "https://dimg04.c-ctrip.com/images/0AD3z120008vrnvl4EE2A_R_960_660_R5_D.jpg",
+          "pixel": [
+            960,
+            660
+          ],
+          "sha256": "f60fd4ce0c31e79dd8fb27eaeb8cb6471e345b2db12f5ca06cb36026ca66773f"
+        },
+        {
+          "id": 1,
+          "image": "https://dimg04.c-ctrip.com/images/hotel/72000/71969/c7441d5a50fa4066aee0b112d82235ea_R_960_660_R5_D.jpg",
+          "pixel": [
+            800,
+            660
+          ],
+          "sha256": "3a61cc6516f1cb5251f5ae6a79d633e50cd3ec0623dc5fdea17334b6bc139423"
+        }
+      ]
+    },
+    "property": {
+      "url": "https://zhongwan.buaa.edu.cn/info/1017/1165.htm",
+      "title": "唯实大厦-北京中湾智地物业管理有限公司",
+      "date": "物业介绍",
+      "note": "用于核对主体、顶牌和局部凸出的中腰玻璃。",
+      "photos": [
+        {
+          "id": 0,
+          "image": "https://zhongwan.buaa.edu.cn/__local/2/7E/62/A9ACEC2A318CD2AC5DADBA964A9_5AA8D507_C8CA.jpg",
+          "pixel": [
+            600,
+            320
+          ],
+          "sha256": "b2a4b6365e4874ad90f237668882dc4e2be19056595133203e0e820fa228064c"
+        }
+      ]
+    },
+    "garden": {
+      "url": "https://news.buaa.edu.cn/info/1002/24977.htm",
+      "title": "胜日寻芳北航处 无边光景时时新-新闻网",
+      "date": "北航新闻网图集",
+      "note": "从唯实园可见沿西面转折的凸窗和底层深色玻璃。",
+      "photos": [
+        {
+          "id": 4,
+          "image": "https://news.buaa.edu.cn/__local/8/E0/16/DBC5ACCF6A0F89853D7656EFBEA_F3026071_51B4D.jpg?e=.jpg",
+          "pixel": [
+            570,
+            380
+          ],
+          "sha256": "eccba3bf85177b5344888b94e7b3416fcfdd4cc64332b8276d85528e5952fe69"
+        }
+      ]
+    },
+    "roof": {
+      "title": "北航招生办 · 校园全景 · 新主楼楼顶 B",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110279",
+      "date": "公开全景，拍摄时间未标",
+      "note": "从高处向东南看，北门上方有薄雨篷和题字，北侧有多排停车带。屋面西端有两个亮色半球。"
+    },
+    "overhead": {
+      "title": "Esri World Imagery · 唯实大厦西部屋面",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "2026-01-11 影像",
+      "note": "仅按位置关系核对屋顶长条、白色圆形附体及楼前场地，未假定用途。"
+    }
+  },
+  "views": [
+    {
+      "id": "KJ103",
+      "key": "entry",
+      "title": "唯实酒店北面雨篷",
+      "target": [
+        452.431,
+        4.848,
+        294.138
+      ],
+      "eye": [
+        441.213,
+        2.416,
+        279.523
+      ],
+      "fov": 45,
+      "aspect": 1.352,
+      "description": "从西北侧靠近，可见金属方格底、浅色石柱和两行立体字。",
+      "source": "hotel"
+    },
+    {
+      "id": "KJ103",
+      "key": "name",
+      "title": "唯实国际文化交流中心题字",
+      "target": [
+        452.423,
+        6.467,
+        290.401
+      ],
+      "eye": [
+        452.427,
+        4.316,
+        277.618
+      ],
+      "fov": 44,
+      "aspect": 1.547,
+      "description": "近看玻璃边上的中文名和下排英文，后方细撑与檐口相接。",
+      "source": "hotel"
+    },
+    {
+      "id": "KJ103",
+      "key": "turn",
+      "title": "唯实酒店入口近景",
+      "target": [
+        452.371,
+        1.987,
+        295.136
+      ],
+      "eye": [
+        449.38,
+        1.773,
+        288.929
+      ],
+      "fov": 53,
+      "aspect": 1.266,
+      "description": "两根石柱夹着中间的弧形转门，门头未设置临时活动字样。",
+      "source": "hotel"
+    },
+    {
+      "id": "KJ103",
+      "key": "screen",
+      "title": "唯实大厦学院路一侧",
+      "target": [
+        508.29,
+        43.694,
+        315.128
+      ],
+      "eye": [
+        606.607,
+        42.887,
+        255.883
+      ],
+      "fov": 52,
+      "aspect": 1.204,
+      "description": "从东北角比较整面蓝灰玻璃和北侧浅色窗格。",
+      "source": "hotel"
+    },
+    {
+      "id": "KJ103",
+      "key": "corner",
+      "title": "唯实园方向看西北转角",
+      "target": [
+        448.124,
+        28.562,
+        302.269
+      ],
+      "eye": [
+        382.789,
+        26.914,
+        264.921
+      ],
+      "fov": 56,
+      "aspect": 1.234,
+      "description": "楼面方窗带在西北角转折，底部的大框架跨过雨篷。",
+      "source": "garden"
+    },
+    {
+      "id": "KJ103",
+      "key": "drive",
+      "title": "唯实大厦门前场地",
+      "target": [
+        466.681,
+        2.72,
+        278.788
+      ],
+      "eye": [
+        418.102,
+        35.633,
+        257.475
+      ],
+      "fov": 48,
+      "aspect": 1.281,
+      "description": "北侧落客车道和成排停车带朝向门廊。图中车位和车辆为示意。",
+      "source": "roof"
+    },
+    {
+      "id": "KJ103",
+      "key": "cap",
+      "title": "唯实大厦屋面",
+      "target": [
+        472.217,
+        86.291,
+        315.441
+      ],
+      "eye": [
+        431.782,
+        128.924,
+        381.191
+      ],
+      "fov": 47,
+      "aspect": 1.282,
+      "description": "两处浅色半球位于长条屋面西侧，中央有一条凸起。",
+      "source": "overhead"
+    }
+  ]
+}

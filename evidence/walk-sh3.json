@@ -1,0 +1,76 @@
+{
+  "campus": "shahe",
+  "title": "东区3、4公寓门廊、台阶和门前相向步道",
+  "ids": [
+    "SS203",
+    "SS204"
+  ],
+  "sources": {
+    "campus": {
+      "title": "北京航空航天大学 · 沙河校区平面图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "date": "2026-10-13（原图文件名）",
+      "observed": "定位 1、2 公寓相向的院门，3、4 公寓内院的四个圆环与斜向支路，实验楼组两侧南北路及连廊下横路。",
+      "photo": "https://www.buaa.edu.cn/images/sh20261013.jpg",
+      "sha256": "950dfaa23c7fe1ef69e84b13c3f305932a6007b0c919f0774ddeaf4f36be9412",
+      "pixels": [
+        11118,
+        6299
+      ],
+      "transform_uv_to_xz": [
+        [
+          0.2016207885,
+          0.0005917932
+        ],
+        [
+          -9.60485e-05,
+          0.2009845383
+        ],
+        [
+          -754.8085336573,
+          -709.8441280756
+        ]
+      ],
+      "control_point_count": 25,
+      "registration_rms_m": 1.469
+    },
+    "aerial": {
+      "title": "Esri World Imagery · Vantor · 东区生活建筑",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26603150%2C40.15274534%2C116.26973376%2C40.15557503&bboxSR=4326&imageSR=3857&size=1050%2C1050&format=jpg&f=image",
+      "date": "2026-01-12",
+      "observed": "两座偏在院内的门厅、两翼、弧形步道、食堂南端连桥与浅色前场。",
+      "imageProvider": "Esri World Imagery / Vantor",
+      "acquisition": "20260112",
+      "sourceResolution_m": 0.34,
+      "nominalAccuracy_m": 8.47,
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.26603150%2C40.15274534%2C116.26973376%2C40.15557503&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "sha256": "154f22a9747decb5316e0cd6ddf65fe7fd9ea3c4d1f2a655f4103a809b34f9ae"
+    },
+    "three": {
+      "title": "北航总务部 · 学生3公寓改造",
+      "url": "https://zwb.buaa.edu.cn/info/1498/4992.htm",
+      "date": "2024-12-10",
+      "observed": "总务部改造前后组合图。右侧改造后照片定位红褐色窗下横带、门楣斜边和入口位置，左侧历史照片补充高窗、灰色横梁及上层平台的护栏。",
+      "photo": "https://zwb.buaa.edu.cn/__local/6/A2/09/97B6FE099DB0F5F8DE978BC3E64_459B8206_15902D.png",
+      "sha256": "a0763b7521348bf6029d53a1ac79d813907923a70707f988ce0a1b0d9b033234"
+    },
+    "four": {
+      "title": "北航总务部 · 学生4公寓改造",
+      "url": "https://zwb.buaa.edu.cn/info/1509/5142.htm",
+      "date": "2025-06-10",
+      "observed": "冬季正面图可读学生4公寓。上方另有连续玻璃高窗，门前下方是宽台阶及短下阶。人行道中间为浅色纵向镶带，两侧停放自行车并有短绿篱、石脚条凳和庭院灯。",
+      "photo": "https://zwb.buaa.edu.cn/__local/5/B5/D1/484552E2207F29F24544CAB2E0C_7F812353_CF709.jpeg",
+      "sha256": "aacdd7d15ec3ef5ada8db87c814d51a90cf536b7a2448b53fd3dbcbc0d058661"
+    }
+  },
+  "registration": "保留楼间原有两米错位的门前轴线和已有台阶、楼名及屋面。窗下横梁相对位置根据照片中门与上窗的比例推断。",
+  "changes": [
+    "移去落到3公寓楼梯上的一根柱及柱脚，在台阶护栏以外放置同类石脚方柱。补齐两栋的柱顶至檐底和平台面到栏杆的缺口。",
+    "调整原来通高四米多的成排模板门，下方为较矮门组，横梁以上为一排固定窗。玻璃门的分扇数不作现状承诺。",
+    "在庭院步道两侧补齐地坪、灯、座椅和自行车，保留原有主要树木和栏杆。移除横穿两栋公寓的166米旧长条板。"
+  ],
+  "limits": [
+    "门柱尺寸与位置、门扇数、上部窗格、路灯高度及门前铺装尺度均取近似值。复原只涉及外观。",
+    "3公寓使用同页改造前与改造后照片，后者有树冠遮挡，下层参考旧照。4公寓室外照片没有统一拍摄时间。两侧小品数量不能用于实际设施盘点。"
+  ]
+}

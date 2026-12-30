@@ -7,7 +7,7 @@
 | 修改前端、尝试导览 | 当前网页源码和已打包的场景快照 | `npm run build` | `dist/` |
 | 修改模型、资料或入口 | 三个底模、标注、建模脚本、字体 | `python -X utf8 tools/rebuild.py` | `site-rebuild/` 和离线 ZIP |
 
-两条路径都从 [rebuild.py](../tools/rebuild.py) 进入。前端路径使用 [snapshot](../snapshot) 的模型和楼栋信息。完整重建不读取这份快照。修改了模型后，请预览 `site-rebuild/` 里的结果。前端路径保留 12 月 29 日第二版的室外场景快照。可查阅[本轮资料、模型核验与导出方法](field.md)和[上一轮记录](exterior.md)。
+两条路径都从 [rebuild.py](../tools/rebuild.py) 进入。前端路径使用 [snapshot](../snapshot) 的模型和楼栋信息。完整重建不读取这份快照。修改了模型后，请预览 `site-rebuild/` 里的结果。前端路径保留 12 月 30 日第四版的室外场景快照。可查阅[本轮资料与模型核验](walks.md)和[上轮记录](courts.md)。
 
 ## 完整重建
 
@@ -27,7 +27,7 @@ npm ci --ignore-scripts
 
 **字体**　原版标牌取自 Noto Sans SC Bold，部分题字取自华文行楷。脚本默认从 Windows 字体目录读取，仓库不含字体文件。其他路径可通过环境变量指定，例如在运行脚本前设置 `$env:CAMPUS_FONT` 和 `$env:CAMPUS_MOTTO_FONT`，值为你有权使用且覆盖所需汉字的字体文件绝对路径。字体变化会影响轮廓和三角面，可能需要调整几何检查。只调试网页时，运行前端构建即可。
 
-**核对室外精修版**　`--verify` 适用于未修改的源码。脚本按 [expected.json](../expected.json) 核对参考字体、12 个生成文件、10 个网站文件和离线包内的 3 个条目。这些摘要来自本地室外精修版，`parentRelease` 保留原线上版本号。系统、压缩库或字体版本变化都可能影响摘要。自行修改后去掉 `--verify`，几何、可达性和无损解码检查仍会运行。不要禁用 Python 断言。
+**核对室外精修版**　`--verify` 适用于未修改的源码。脚本按 [expected.json](../expected.json) 核对参考字体、12 个生成文件、10 个网站文件和离线包内的 3 个条目。这些摘要来自本地室外精修版，`parentRelease` 记录上轮快照版本号。系统、压缩库或字体版本变化都可能影响摘要。自行修改后去掉 `--verify`，几何、可达性和无损解码检查仍会运行。不要禁用 Python 断言。
 
 ## 以沙河 8 号实验楼为例
 
@@ -48,4 +48,13 @@ npm ci --ignore-scripts
 
 ## 室外精修第三版
 
-[本轮说明](courts.md)对应 `court_*.py`、`evidence/court-*.json` 与 [courts-audit.py](../tools/courts-audit.py)。重建时先更新各校区的建筑、廊桥与道路，再把标线贴合到修正后的路面。模型层检查会独立读取三角面、实例变换和动态生成的机位索引。
+[第三版说明](courts.md)对应 `court_*.py`、`evidence/court-*.json` 与 [courts-audit.py](../tools/courts-audit.py)。重建时先更新各校区的建筑、廊桥与道路，再把标线贴合到修正后的路面。模型层检查会独立读取三角面、实例变换和动态生成的机位索引。
+
+
+## 室外精修第四版
+
+[第四版说明](walks.md)按校区列出实景和推断范围。建模入口仍在 [site_build.py](../tools/site_build.py)。每个新模块的 `build` 负责几何和近景，`catalog` 负责地标说明、轮廓或来源。[快捷入口](../tools/entrance_index.py)引用近景的稳定编号。
+
+[walks-audit.py](../tools/walks-audit.py)会读取模型文件，核对地面、踏步、题字、树木、窗格实例和机位。三校所有旧近景的楼号、标题和相机参数与第三版清单做顺序摘要比对。报告位于 `qa/walks-audit.json`。如要单独复现，先在同一工作区完成整套重建。
+
+[打包程序](../tools/pack_geometry.py)按校区调整大数组的分块行数。学院路使用 6,144 行，沙河使用 12,288 行，杭州使用 49,152 行。压缩不降低精度，解包后对 GLB 做整文件校验。

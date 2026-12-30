@@ -1,6 +1,6 @@
 """Build the public site or the local two-file bundle, from the same latest GLBs."""
 from pathlib import Path
-import json, re, subprocess, shutil, hashlib, gzip, base64, os, sys, html
+import json, re, subprocess, shutil, hashlib, gzip, base64, os, sys, html, time
 root=Path(__file__).resolve().parents[1]
 os.chdir(root)
 src=root/'src';build=root/'build'
@@ -68,7 +68,15 @@ exe=os.environ.get('ESBUILD_BINARY_PATH') or shutil.which('esbuild')
 if not exe:raise RuntimeError('Set ESBUILD_BINARY_PATH to esbuild 0.28.2')
 os.environ['GOMAXPROCS']='1'
 def compile_file(filename,output,args):
- subprocess.run([str(exe),filename,'--minify','--charset=utf8','--legal-comments=inline','--target=es2020','--log-level=warning','--outfile=build/'+output,*args],check=True)
+ # On Windows the next launch of the same binary can briefly fail with
+ # error 5. Retry only creation of this process, never a build failure.
+ for attempt in range(4):
+  try:
+   subprocess.run([str(exe),filename,'--minify','--charset=utf8','--legal-comments=inline','--target=es2020','--log-level=warning','--outfile=build/'+output,*args],check=True)
+   break
+  except PermissionError as exc:
+   if getattr(exc,'winerror',None)!=5 or attempt==3:raise
+   time.sleep(.18*(2**attempt))
  return get(build/output)
 js=compile_file('src/app.js','viewer.min.js',['--bundle','--format=iife','--alias:three=./src/assets/vendor/three.module.js'])
 css=compile_file('src/style.css','style.min.css',[])

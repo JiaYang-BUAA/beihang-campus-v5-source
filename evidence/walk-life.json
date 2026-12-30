@@ -1,0 +1,194 @@
+{
+  "title": "学院路南区 11 公寓与南北向室外步道",
+  "date": "2026-12-30",
+  "module": "tools/walk_life.py",
+  "sources": {
+    "route": {
+      "title": "北航总务部、安保部 · 学院路校区南区公寓周边道路",
+      "url": "https://news.buaa.edu.cn/info/1010/65510.htm",
+      "image": "https://news.buaa.edu.cn/__local/0/D6/82/FF056A2C72C4974CB64877B2888_332B46DB_4FC03.png",
+      "date": "2025-04-15",
+      "observation": "图二平面图上，东、西两翼向操场突出，中段向北退进。南北向小路在中段接近南墙。只采用永久建筑和已有小路，不采用临时封闭区或导流箭头。"
+    },
+    "athletics": {
+      "title": "北航外国语学院 · 第 64 届师生运动会",
+      "url": "https://fld.buaa.edu.cn/info/1013/2143.htm",
+      "date": "2026 年运动会",
+      "observation": "向北望，运动场后排浅灰面板上有分缝，窗旁深色竖带中有一块块浅色罩板。树冠遮挡底部，穿廊收边、门窗样式与位置未逐户测量。",
+      "sourceIndex": "evidence/second-xy.json / sources.sportMain.images"
+    },
+    "field": {
+      "title": "北航人文社会科学学院 · 第 64 届师生运动会",
+      "url": "https://hss.buaa.edu.cn/info/1013/3723.htm",
+      "date": "2026 年运动会",
+      "observation": "从侧向核对 11 公寓浅色顶边、窄窗及转角侧窗。不同公寓的屋顶在赛场视线中互相重叠，未将后排弧顶归入本楼。",
+      "sourceIndex": "evidence/second-xy.json / sources.sportAlt.images"
+    },
+    "ortho": {
+      "title": "Esri World Imagery · 操场北侧条形公寓影像",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.3321676%2C39.9734032%2C116.3497524%2C39.9869168&bboxSR=4326&imageSR=3857&size=2560%2C2560&format=jpg&f=image",
+      "date": "2026-01-11 的影像批次",
+      "observation": "俯视可辨东西两翼大致等长，中央部分北移，三个灰色屋面以浅色薄边相连。确认南面树带及北侧横路。"
+    },
+    "walls": {
+      "title": "OpenStreetMap 贡献者 · 11 公寓轮廓与东北、西北两处出入口",
+      "url": "https://www.openstreetmap.org/way/190427568",
+      "date": "2025-05-29 的图元版本，本地快照 2026-12-24",
+      "observation": "两翼北墙上的节点 12673023118、12673023119 标有 entrance=yes、access=permit。将各节点按所在墙段的相对位置投影到模型，未对门禁开放作推断。数据依 ODbL 提供。",
+      "nodes": [
+        "https://www.openstreetmap.org/node/12673023118",
+        "https://www.openstreetmap.org/node/12673023119"
+      ]
+    },
+    "walk": {
+      "title": "OpenStreetMap 贡献者 · 11 公寓中部穿楼步道",
+      "url": "https://www.openstreetmap.org/way/1390654633",
+      "date": "2025-05-30 的图元版本，本地快照 2026-12-24",
+      "observation": "图元标记为 highway=footway、tunnel=building_passage、surface=paving_stones。端点 12873266806、12872760914 与 11 公寓北墙和南墙共用，向两端延续至 1390716801、1316321960 两条人行道。仅据此开通架空层，孔洞大小、柱头与檐底灯具为估计。数据依 ODbL 提供。",
+      "extensions": [
+        "https://www.openstreetmap.org/way/1390716801",
+        "https://www.openstreetmap.org/way/1316321960",
+        "https://www.openstreetmap.org/way/1383685775"
+      ]
+    }
+  },
+  "buildings": {
+    "SS111": {
+      "facade": "左右两翼朝向操场，灰色竖带间是浅色面板和成对的窗。中段往北退，底层有一条南北向穿廊，两翼北面各有一处门。",
+      "limits": "穿廊及两处门位参照地图。底部受树木遮挡，门扇样式、铺石、灯具和穿廊净空均按模型比例估计。室内未建，门禁及通行情况以现场为准。",
+      "roof": "三段平屋面在两端转折，边缘有连续的浅色压顶。",
+      "aliases": [
+        "11公寓东",
+        "11公寓西",
+        "十一公寓穿廊",
+        "11公寓穿楼步道",
+        "学十一楼"
+      ],
+      "change": "纠正中段进深和两翼门朝向，按共用墙节点打通南北向架空步道，补齐两侧步道和路边绿化。",
+      "sources": [
+        "route",
+        "athletics",
+        "field",
+        "ortho",
+        "walls",
+        "walk"
+      ]
+    }
+  },
+  "views": [
+    [
+      "SS111",
+      "passage",
+      "11 公寓中段穿廊",
+      [
+        -82.23,
+        2.075,
+        -20.94
+      ],
+      [
+        -82.53,
+        1.553,
+        -6.327
+      ],
+      57,
+      1.284,
+      "walk",
+      "沿南边的铺石步道向北看，穿廊在两翼之间，下方能望到另一侧的横路。"
+    ],
+    [
+      "SS111",
+      "north",
+      "11 公寓北面步道",
+      [
+        -82.218,
+        4.136,
+        -23.409
+      ],
+      [
+        -82.534,
+        1.974,
+        -35.997
+      ],
+      53,
+      1.291,
+      "walk",
+      "南北步道越过横路后接入公寓中段下方。两边是浅色墙板，中央留有贯通的开口。"
+    ],
+    [
+      "SS111",
+      "east",
+      "11 公寓东翼门前",
+      [
+        -33.783,
+        3.951,
+        -16.871
+      ],
+      [
+        -27.116,
+        2.161,
+        -29.451
+      ],
+      52,
+      1.334,
+      "walls",
+      "东翼出入口位于北墙。铺石小路从横路接到门廊下的短平台。"
+    ],
+    [
+      "SS111",
+      "west",
+      "11 公寓西翼门前",
+      [
+        -127.201,
+        3.811,
+        -17.14
+      ],
+      [
+        -132.076,
+        2.173,
+        -28.646
+      ],
+      52,
+      1.339,
+      "walls",
+      "西翼出入口也在北侧，朝向 2 公寓。入口外的短路穿过两侧种植带。"
+    ],
+    [
+      "SS111",
+      "silver",
+      "11 公寓的灰色窗间格",
+      [
+        -41.796,
+        14.491,
+        -2.11
+      ],
+      [
+        -32.571,
+        12.596,
+        7.073
+      ],
+      49,
+      1.269,
+      "athletics",
+      "两排浅色面板中间有较深的灰色竖带，格片分层排列，旁边的窄窗退在窗台以内。"
+    ],
+    [
+      "SS111",
+      "overview",
+      "11 公寓与操场之间",
+      [
+        -82.01,
+        6.15,
+        -11.1
+      ],
+      [
+        -61.155,
+        49.324,
+        59.938
+      ],
+      53,
+      1.369,
+      "ortho",
+      "临操场的东西两翼突出，后方中段北移。两翼之间的小路向南接上校园南路一侧的人行道。"
+    ]
+  ]
+}

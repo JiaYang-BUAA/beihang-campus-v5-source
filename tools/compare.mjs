@@ -21,15 +21,15 @@ const previousSha=sha(fs.readFileSync(base)),currentSha=sha(fs.readFileSync(curr
 assert.notEqual(previousSha,currentSha,'The two HTML files must be different.');
 const {chromium}=createRequire(import.meta.url)('playwright');
 const plan={
-  xueyuan:['courtlink-end','courtacademic-facade','courtgarden-benches','courtacademic-wing',
-    'courthalls-front1','courthalls-new2','courthalls-pairs4','courthalls-entry5','courtgarden-court',
-    'courtlink-arc','courtlink-span','courtlife-apron','courtlife2-four','courtlife3-corner','courtlife3-one-north'],
-  shahe:['courtsh3-approach','courtsh4-four','courtsh2-seven-north','courtsh-west-turn',
-    'courtsh2-court','courtsh4-three','courtsh4-garden','courtsh3-return','courtsh3-stair'],
-  hangzhou:['courthz-corner','courthz4-mark','courthz2-court','courthz3-wing','courthz4-portal',
-    'courthz-landing','courthz2-turn','courthz3-ramp']
+  xueyuan:['walkvision-entry','walklife-passage','walkarts-north','walkarts-entry','walkpark-front',
+    'walklife4-guards','walkinst-west','walkinst-north','walkinst-taper','walkvision-drive',
+    'walkpark-eave','walklife3-eight-ridge','walklife3-six-loop','walklife2-turn','walkarts-street'],
+  shahe:['walksh-front','walksh3-three','walksh4-cross','walksh2-two','walksh2-street',
+    'walksh4-avenue','walksh2-sign','walksh4-seat','walksh3-four'],
+  hangzhou:['walkhz2-front','walkhz-entry','walkhz3-letters','walkhz4-wing','walkhz-gold',
+    'walkhz2-flowers','walkhz3-turn','walkhz4-turn','walkhz2-bands']
 };
-const pref=/^refine-obs-court(?:link|academic|halls|garden|life[23]?|sh[234]?|hz[234]?)-/;
+const pref=/^refine-obs-walk(?:arts|inst|vision|park|life[234]?|sh[234]?|hz[234]?)-/;
 const cam=read('src/assets/campuses.json').campuses;
 const report={previousSha,currentSha,width:1440,height:900,campuses:{}};
 const browser=await chromium.launch({channel:'chrome',headless:true,args:[

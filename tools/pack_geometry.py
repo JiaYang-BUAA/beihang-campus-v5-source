@@ -39,16 +39,19 @@ def decode(b,lag,lane,count,typ,cols):
 # Bound the single scratch allocation in the browser/worker. Component order
 # and integer differences are selected for each *local* part of the array:
 # a roof, trees and lettering have quite different repeated float patterns.
-PACK_VERSION=3
-def windows(arr):
+PACK_VERSION=4
+# Per-campus rows for large accessors, chosen by comparing the Zstandard
+# frame plus its range table. Keep the same low-memory browser decoder.
+BLOCK_ROWS={'xueyuan':6144,'shahe':12288,'hangzhou':49152}
+def windows(arr,rows):
  if arr.nbytes<=920000:
   yield 0,arr,arr[:65000]
   return
- for k in range(0,len(arr),49152):
-  part=arr[k:k+49152];L=len(part)
+ for k in range(0,len(arr),rows):
+  part=arr[k:k+rows];L=len(part)
   sample=part if L<13792 else np.vstack([part[j:j+4416] for j in (0,((L//2-2208)//48)*48,L-4416)])
   yield k,part,sample
-def repack(blob):
+def repack(blob,rows=49152):
  n=struct.unpack_from('<I',blob,12)[0]
  o=json.loads(blob[20:20+n]);out=bytearray(blob);done=set();table=[]
  for a in o['accessors']:
@@ -63,7 +66,7 @@ def repack(blob):
   arr=np.frombuffer(blob,dtype='u'+str(width),offset=start,count=a['count']*cols).reshape(-1,cols)
   group='index' if cols==1 else 'vec'
   level=2 if arr.nbytes>920000 else 4
-  for offset,part,sample in windows(arr):
+  for offset,part,sample in windows(arr,rows):
    results=[(len(zlib.compress(q.tobytes(),level)),i,l,unit) for i,(l,unit,q) in enumerate(streams(sample,group))]
    _,i,lag,lane=min(results)
    if not lane:continue
@@ -90,10 +93,10 @@ def main():
    old=cache/Path(meta[key]['path']).name
    if old.is_file() and sha(old.read_bytes())==meta[key]['packedSha256']:continue
   before=(src/a['parts'][0]).read_bytes();blob=gzip.decompress(before);assert sha(blob)==a['sha256']
-  compressed,ranges=repack(blob)
+  compressed,ranges=repack(blob,BLOCK_ROWS[key])
   digest=sha(compressed);path=key+'.'+digest[:14]+'.bin';(cache/path).write_bytes(compressed)
   meta[key]=dict(path='./assets/models/'+path,ranges=ranges,sha256=a['sha256'],packedSha256=digest,codec='gzip',bytes=len(compressed),rawBytes=len(blob),triangles=a['triangles'])
-  report[key]=dict(packVersion=PACK_VERSION,maxScratchBytes=max(r[1]*r[2]*r[3] for r in ranges),before=len(before),after=len(compressed),raw=len(blob),sha256=a['sha256'],ranges=len(ranges))
+  report[key]=dict(packVersion=PACK_VERSION,blockRows=BLOCK_ROWS[key],maxScratchBytes=max(r[1]*r[2]*r[3] for r in ranges),before=len(before),after=len(compressed),raw=len(blob),sha256=a['sha256'],ranges=len(ranges))
   print(key,report[key],flush=True)
  (root/'qa/pack.json').write_text(json.dumps(report,indent=2),'utf8')
  (root/'build/geometry.json').write_text(json.dumps(meta,separators=(',',':')),'utf8')

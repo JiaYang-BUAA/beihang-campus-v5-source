@@ -1,0 +1,45 @@
+{
+  "campus": "shahe",
+  "title": "沙河门诊部入口与东区食堂南侧铺地",
+  "ids": [
+    "PT202"
+  ],
+  "sources": {
+    "clinic": {
+      "title": "北航国际学院 · 沙河校区留学生手册",
+      "url": "https://global.buaa.edu.cn/__local/3/AC/4B/92F9D99881224EB99D3029CC236_9947A252_2EFC54.pdf",
+      "date": "手册照片，日期未标",
+      "observed": "手册校医院图，沿前景可见浅褐色石板、灰色纵带、石阶和转角花池。门前有两级矮台阶，弧形立面上方有七处金色横叶，中央悬挑底边高于白底红字门牌。入口右侧实墙旁有窄窗，左侧是几组双窗。",
+      "page": 11,
+      "embedded_photo_sha256": "0a3f16b722c9978fa35a9c476e6b4dc9afed60502efcbc5b9a32e24a84466ee1",
+      "sizePx": [
+        1183,
+        798
+      ]
+    },
+    "aerial": {
+      "title": "Esri World Imagery · Vantor · 东区生活建筑",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26603150%2C40.15274534%2C116.26973376%2C40.15557503&bboxSR=4326&imageSR=3857&size=1050%2C1050&format=jpg&f=image",
+      "date": "2026-01-12",
+      "observed": "食堂南端架空连接处的西侧浅色场地向南延续，包围圆弧体量。南侧路面与停放车辆处没有清晰分界。",
+      "imageProvider": "Esri World Imagery / Vantor",
+      "acquisition": "20260112",
+      "sourceResolution_m": 0.34,
+      "nominalAccuracy_m": 8.47,
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.26603150%2C40.15274534%2C116.26973376%2C40.15557503&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "sha256": "154f22a9747decb5316e0cd6ddf65fe7fd9ea3c4d1f2a655f4103a809b34f9ae",
+      "limits": "与模型比较时需留出主楼轮廓和地面错位，不能据此量取台阶或车位。"
+    }
+  },
+  "registration": "沿用旧模型的七段弧墙及台阶上口标高，局部横轴沿弧段，外侧为正深度。与从西南面拍摄的手册图像比较。图中同一分格内的高宽关系用于调整右侧短窗、门牌上缘和开口比例。",
+  "changes": [
+    "移除相互穿插的七段台阶盒，接合各段踏面和竖面，按照片保留两个明显高差。",
+    "把原门楣上的三个红字放回中央百叶下方。下层成对短窗之间保留石色短墙，入口右边从整幅空白补出窄窗。",
+    "补回原缺失的门前石材铺装、镶条和西侧小绿篱，北接食堂连桥下方的原铺地。"
+  ],
+  "limits": [
+    "照片未注明拍摄日期，沿用其外观和门牌。不据此推断现状经营项目、开放时间或医疗服务。",
+    "门扇数量、横档与拉手、踏步高度、石板尺度、花池位置和广场外缘均取近似值，未纳入移动物体或辨读不清的小字。",
+    "不改变建筑背面、上层金色百叶与连桥结构，示意图不作为无障碍通行依据。"
+  ]
+}
