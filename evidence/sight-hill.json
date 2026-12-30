@@ -1,0 +1,268 @@
+{
+  "scope": "新主楼楼顶俯拍中的双圆台与唯实园的两幅地面全景互相核对。H 仅作铺地纹样，不据此推断用途。",
+  "sources": {
+    "roof": {
+      "title": "北航招生办 · 新主楼楼顶B",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110310",
+      "menu": "学院路校区 / 新主楼 / 新主楼楼顶B",
+      "note": "从新主楼屋顶向南俯看，西侧台阶、红色环座和快递站朝向清楚。右侧草坡绕一圈石墙，主路分岔。"
+    },
+    "hill": {
+      "title": "北航招生办 · 唯实园2",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110287",
+      "menu": "学院路校区 / 唯实园 / 唯实园2",
+      "note": "小丘上有深色圆环和 H 字，往下可见绕坡园路、石阶及种植池。"
+    },
+    "fall": {
+      "title": "北航招生办 · 唯实园秋景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110288",
+      "menu": "学院路校区 / 唯实园 / 唯实园秋景",
+      "note": "六角灰砖及环内的深色 H 字。圆形铺装与石板路位于浅色矮墙之内。"
+    },
+    "sat": {
+      "title": "Esri Wayback · 唯实园",
+      "url": "https://livingatlas.arcgis.com/wayback/#active=49999&mapCenter=116.34484%2C39.97747%2C18",
+      "note": "利用三版影像辨认圆场、木台与红色环座的位置关系。",
+      "tiles": [
+        {
+          "name": "geo12718_18_99263_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99263/215791",
+          "sha256": "82d8797c714040aadef01cb1c75cdf4fdc4ad901eaa45bcf29ab59a78cc8e096"
+        },
+        {
+          "name": "geo12718_18_99264_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99264/215791",
+          "sha256": "accef62c0788664aa33aa9138db2da8bdf67842ec3e22c8bdba492fa8dcd7cb0"
+        },
+        {
+          "name": "geo12718_18_99263_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99263/215792",
+          "sha256": "5efe1eec8c6990dfd2da1bc70f2bfbf784dff6afd7893ae45f821653e3d08a84"
+        },
+        {
+          "name": "geo12718_18_99264_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99264/215792",
+          "sha256": "82d5529c298932987067bb7fdbc2ba35fd28b059335ac45e75efbd60dcebb90d"
+        },
+        {
+          "name": "geo49999_18_99263_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99263/215791",
+          "sha256": "a0b0c8f4949270f88d1258ffe16490958af0b31b134c220628ff8e77e1e460d8"
+        },
+        {
+          "name": "geo49999_18_99264_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99264/215791",
+          "sha256": "6407c467d57547a361bc6d181e98d2f34223ea71292ded6fdb03054f858de50a"
+        },
+        {
+          "name": "geo49999_18_99263_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99263/215792",
+          "sha256": "8c0625ba1a6e34d1bc470edb6ecb4eb58063f20a82f18a4e766e0b5a02e8dd74"
+        },
+        {
+          "name": "geo49999_18_99264_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99264/215792",
+          "sha256": "2c55fab41500b82a352da64948b58cb3c0a8aadec81b6a971d8b4850bb245ae2"
+        },
+        {
+          "name": "geo56102_18_99263_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99263/215791",
+          "sha256": "1ff49b0a93528bafdb98cbf345da462c2918e0a450c4e7e2b082d605658cf20e"
+        },
+        {
+          "name": "geo56102_18_99264_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99264/215791",
+          "sha256": "958e7f44c1c5ff8965c445d9a9812d5d4b34560c9990871122371b04e66d3dfb"
+        },
+        {
+          "name": "geo56102_18_99263_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99263/215792",
+          "sha256": "2b38628e68059563e48353428ab184f8481abeeaee4d4bc7842d0608679276fe"
+        },
+        {
+          "name": "geo56102_18_99264_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99264/215792",
+          "sha256": "f1b48d1ea5592a9c83c4d6753d973a936e989613315b606fa044734709c8a3cc"
+        }
+      ]
+    }
+  },
+  "views": [
+    {
+      "id": "XY-WEISHI",
+      "key": "letter",
+      "title": "六角砖上的 H 字",
+      "target": [
+        391.36,
+        1.924,
+        304.773
+      ],
+      "eye": [
+        399.24,
+        4.135,
+        304.673
+      ],
+      "fov": 54,
+      "aspect": 1.42,
+      "source": "hill",
+      "description": "浅色六角砖中嵌着一圈深色石材，圆环中间是 H 字。"
+    },
+    {
+      "id": "XY-WEISHI",
+      "key": "two",
+      "title": "东侧两块相连的圆场",
+      "target": [
+        381.232,
+        0.939,
+        304.3
+      ],
+      "eye": [
+        381.351,
+        22.208,
+        273.752
+      ],
+      "fov": 49,
+      "aspect": 1.55,
+      "source": "roof",
+      "description": "绿坡上有两块浅色铺地，一侧是小树池，另一侧画着 H 字。"
+    },
+    {
+      "id": "XY-WEISHI",
+      "key": "tile",
+      "title": "深色石圈的砖缝",
+      "target": [
+        391.93,
+        1.882,
+        307.969
+      ],
+      "eye": [
+        393.43,
+        3.259,
+        308.834
+      ],
+      "fov": 45,
+      "aspect": 1.38,
+      "source": "fall",
+      "description": "深色弧线横过灰砖。相邻六边形互相错开。"
+    },
+    {
+      "id": "XY-WEISHI",
+      "key": "hill",
+      "title": "沿步道上到圆场",
+      "target": [
+        378.946,
+        1.226,
+        298.321
+      ],
+      "eye": [
+        379.122,
+        2.71,
+        288.682
+      ],
+      "fov": 49,
+      "aspect": 1.21,
+      "source": "roof",
+      "description": "小路从绿地中间穿过，一条短阶爬上两处圆场之间。"
+    },
+    {
+      "id": "XY-WEISHI",
+      "key": "hedge",
+      "title": "越过绿篱看新主楼",
+      "target": [
+        395.23,
+        13.27,
+        226.91
+      ],
+      "eye": [
+        391.829,
+        3.829,
+        303.374
+      ],
+      "fov": 49,
+      "aspect": 1.37,
+      "source": "hill",
+      "description": "站在圆环旁，越过常绿树丛，能看见新主楼南侧横向伸展的屋顶框架。"
+    },
+    {
+      "id": "XY-WEISHI",
+      "key": "seats",
+      "title": "树池与踏石小路",
+      "target": [
+        371.513,
+        2.149,
+        304.32
+      ],
+      "eye": [
+        379.03,
+        4.597,
+        302.693
+      ],
+      "fov": 56,
+      "aspect": 1.3,
+      "source": "roof",
+      "description": "另一边是小树池。几块独立的浅色踏石把两片铺地接起来。"
+    }
+  ],
+  "comparisons": [
+    {
+      "code": "refine-obs-sighthill-letter",
+      "title": "六角砖上的 H 字",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110287",
+      "sourceTitle": "北航招生办 · 唯实园2",
+      "direction": "向下看脚边的圆圈和深色字。",
+      "compare": "圆形外环、H 字和周围的六角砖。",
+      "limits": "图案按照片描形，砖数和高差为估计。未据此判定场地用途。",
+      "menu": "学院路校区 / 唯实园 / 唯实园2"
+    },
+    {
+      "code": "refine-obs-sighthill-two",
+      "title": "东侧两块相连的圆场",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110310",
+      "sourceTitle": "北航招生办 · 新主楼楼顶B",
+      "direction": "从新主楼楼顶向下看，找中间偏左的两处浅色圆场。",
+      "compare": "左右两块铺地、绿坡和小路的相对位置。",
+      "limits": "小径位置依据俯视和全景估计，未测量坡面高度。",
+      "menu": "学院路校区 / 新主楼 / 新主楼楼顶B"
+    },
+    {
+      "code": "refine-obs-sighthill-tile",
+      "title": "深色石圈的砖缝",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110288",
+      "sourceTitle": "北航招生办 · 唯实园秋景",
+      "direction": "将视角压低，观察深灰弧线与浅色铺砖交界处。",
+      "compare": "砖面排列和圆环收边。",
+      "limits": "小径位置依据俯视和全景估计，未测量坡面高度。",
+      "menu": "学院路校区 / 唯实园 / 唯实园秋景"
+    },
+    {
+      "code": "refine-obs-sighthill-hill",
+      "title": "沿步道上到圆场",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110310",
+      "sourceTitle": "北航招生办 · 新主楼楼顶B",
+      "direction": "俯视两处弧形铺地之间的小台阶。",
+      "compare": "北侧步道与坡顶之间的连接。",
+      "limits": "小径位置依据俯视和全景估计，未测量坡面高度。",
+      "menu": "学院路校区 / 新主楼 / 新主楼楼顶B"
+    },
+    {
+      "code": "refine-obs-sighthill-hedge",
+      "title": "越过绿篱看新主楼",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110287",
+      "sourceTitle": "北航招生办 · 唯实园2",
+      "direction": "朝新主楼方向转动，透过常绿灌木看墙顶。",
+      "compare": "浅色矮墙和新主楼之间的绿化层次。",
+      "limits": "小径位置依据俯视和全景估计，未测量坡面高度。",
+      "menu": "学院路校区 / 唯实园 / 唯实园2"
+    },
+    {
+      "code": "refine-obs-sighthill-seats",
+      "title": "树池与踏石小路",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110310",
+      "sourceTitle": "北航招生办 · 新主楼楼顶B",
+      "direction": "看 H 字旁边较小的圆形铺地和中间的踏石。",
+      "compare": "两块铺地之间的小径与树池位置。",
+      "limits": "树池和踏石可见，坐席、树种与具体数量为估计。",
+      "menu": "学院路校区 / 新主楼 / 新主楼楼顶B"
+    }
+  ]
+}

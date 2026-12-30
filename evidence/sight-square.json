@@ -1,0 +1,189 @@
+{
+  "scope": "从办公楼台阶到两座小楼之间的石地，以及靠旧步道一端的树池、拼缝、井圈和格栅。",
+  "sources": {
+    "office": {
+      "title": "北航招生办 · 办公楼",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110289",
+      "menu": "学院路校区 / 办公楼 / 办公楼",
+      "note": "朝办公楼看，门廊两边为西小楼和东小楼。反向能辨认八号楼综合服务大厅，故金字正门朝南。"
+    }
+  },
+  "views": [
+    {
+      "id": "L106",
+      "key": "stones",
+      "title": "前庭石地与井盖",
+      "target": [
+        145.358,
+        0.233,
+        -60.17
+      ],
+      "eye": [
+        146.425,
+        3.86,
+        -53.447
+      ],
+      "fov": 46,
+      "aspect": 1.42,
+      "source": "office",
+      "description": "贴近路面能看清灰粉色铺地、深色井盖和分格排水口。"
+    },
+    {
+      "id": "L106",
+      "key": "well",
+      "title": "前庭树池的石边",
+      "target": [
+        149.864,
+        0.721,
+        -65.739
+      ],
+      "eye": [
+        144.375,
+        1.49,
+        -61.134
+      ],
+      "fov": 42,
+      "aspect": 1.42,
+      "source": "office",
+      "description": "轴线东边有一棵独立的树，低矮的浅石边围着树干。"
+    },
+    {
+      "id": "L106",
+      "key": "board",
+      "title": "小楼外的绿篱与展板",
+      "target": [
+        157.613,
+        1.474,
+        -61.58
+      ],
+      "eye": [
+        150.271,
+        1.842,
+        -54.009
+      ],
+      "fov": 43,
+      "aspect": 1.4,
+      "source": "office",
+      "description": "广场两侧种着低矮的绿篱，后方立有一组浅框展板。"
+    },
+    {
+      "id": "L106",
+      "key": "lamp",
+      "title": "门廊前的两列矮灯",
+      "target": [
+        135.106,
+        2.292,
+        -72.777
+      ],
+      "eye": [
+        138.254,
+        1.771,
+        -63.852
+      ],
+      "fov": 43,
+      "aspect": 1.37,
+      "source": "office",
+      "description": "路灯杆是浅色的，上端收一道深色短环，伞形灯罩朝下。"
+    },
+    {
+      "id": "L106",
+      "key": "porch",
+      "title": "铺地接上台阶",
+      "target": [
+        142.52,
+        0.736,
+        -87.188
+      ],
+      "eye": [
+        146.486,
+        1.356,
+        -80.761
+      ],
+      "fov": 40,
+      "aspect": 1.43,
+      "source": "office",
+      "description": "宽石阶前的铺地一直延伸到两侧绿篱，前庭中间没有台阶阻断。"
+    },
+    {
+      "id": "L106",
+      "key": "garden",
+      "title": "前庭右侧的小楼",
+      "target": [
+        158.871,
+        3.217,
+        -70.897
+      ],
+      "eye": [
+        141.721,
+        2.143,
+        -56.452
+      ],
+      "fov": 42,
+      "aspect": 1.42,
+      "source": "office",
+      "description": "由南向北，两侧小楼被树木掩映，东小楼在右手。"
+    }
+  ],
+  "comparisons": [
+    {
+      "code": "refine-obs-sightsquare-stones",
+      "title": "前庭石地与井盖",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110289",
+      "sourceTitle": "北航招生办 · 办公楼",
+      "direction": "从办公楼门楣移到画面最下方，看小路边缘",
+      "compare": "比较前庭入口两处排水格栅、井盖和浅色铺地的相对位置。",
+      "limits": "按全景与旧照确定树列、铺地方向及门廊相对关系。绿篱与树池、排水口和拼缝位置均为近似。",
+      "menu": "学院路校区 / 办公楼 / 办公楼"
+    },
+    {
+      "code": "refine-obs-sightsquare-well",
+      "title": "前庭树池的石边",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110289",
+      "sourceTitle": "北航招生办 · 办公楼",
+      "direction": "正面偏右，注意广场上单独一株大树",
+      "compare": "树池紧贴方砖，后面是小楼前的绿篱和公告栏。",
+      "limits": "按全景与旧照确定树列、铺地方向及门廊相对关系。绿篱与树池、排水口和拼缝位置均为近似。",
+      "menu": "学院路校区 / 办公楼 / 办公楼"
+    },
+    {
+      "code": "refine-obs-sightsquare-board",
+      "title": "小楼外的绿篱与展板",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110289",
+      "sourceTitle": "北航招生办 · 办公楼",
+      "direction": "从正门向右转，看小楼开头的蓝色展板",
+      "compare": "看成排展板、银色边框和绿篱的高差。",
+      "limits": "树冠遮住部分展板，只概括其框架和色块，不复刻旧宣传内容。",
+      "menu": "学院路校区 / 办公楼 / 办公楼"
+    },
+    {
+      "code": "refine-obs-sightsquare-lamp",
+      "title": "门廊前的两列矮灯",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110289",
+      "sourceTitle": "北航招生办 · 办公楼",
+      "direction": "从正门向左转到西侧的浅色灯杆",
+      "compare": "圆帽和深色灯圈沿路排开，较远的一盏在门廊前。",
+      "limits": "按全景与旧照确定树列、铺地方向及门廊相对关系。绿篱与树池、排水口和拼缝位置均为近似。",
+      "menu": "学院路校区 / 办公楼 / 办公楼"
+    },
+    {
+      "code": "refine-obs-sightsquare-porch",
+      "title": "铺地接上台阶",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110289",
+      "sourceTitle": "北航招生办 · 办公楼",
+      "direction": "朝正门放大画面下沿的台阶",
+      "compare": "近端石地到最下一级台阶相连，向内逐级变窄。",
+      "limits": "按全景与旧照确定树列、铺地方向及门廊相对关系。绿篱与树池、排水口和拼缝位置均为近似。",
+      "menu": "学院路校区 / 办公楼 / 办公楼"
+    },
+    {
+      "code": "refine-obs-sightsquare-garden",
+      "title": "前庭右侧的小楼",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110289",
+      "sourceTitle": "北航招生办 · 办公楼",
+      "direction": "从正门右转，看蓝色展板之后的红砖小楼",
+      "compare": "广场在前，树及展板在中，后面能看到东小楼的红砖墙。",
+      "limits": "按全景与旧照确定树列、铺地方向及门廊相对关系。绿篱与树池、排水口和拼缝位置均为近似。",
+      "menu": "学院路校区 / 办公楼 / 办公楼"
+    }
+  ]
+}

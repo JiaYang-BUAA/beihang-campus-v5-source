@@ -21,18 +21,25 @@ const previousSha=sha(fs.readFileSync(base)),currentSha=sha(fs.readFileSync(curr
 assert.notEqual(previousSha,currentSha,'The two HTML files must be different.');
 const {chromium}=createRequire(import.meta.url)('playwright');
 const plan={
-  xueyuan:['groundpav-mound','groundpod-front','groundlife3-tiers','groundvolley-bronze',
-    'groundpav-name','groundfeng-front','groundvenue-arrival','groundlife-row','groundlife2-light',
-    'groundlife2-time','groundpod-angle','groundcourtart-garden','groundlife4-arc','groundpav-hollow',
-    'groundlife3-pergola','groundpav-roof','groundpod-strips','groundvenue-bins','groundlife4-nine'],
-  shahe:['groundsh-along','groundsh5-north','groundsh3-six','groundsh4-pair','groundsh-steps',
-    'groundsh2-opening','groundsh5-hook','groundsh4-fields','groundsh3-rim','groundsh5-school',
-    'groundsh2-south','groundsh4-row','groundsh-shell'],
-  hangzhou:['groundhz3-reach','groundhz3-arch','groundhz-court','groundhz2-rails',
-    'groundhz4-blue','groundhz5-garden','groundhz5-seats','groundhz-bridge','groundhz4-windows',
-    'groundhz2-piers','groundhz3-shore','groundhz4-bend','groundhz5-turn']
+  xueyuan:['sightportico-front','sightbridge-lake','sightlife8-facade','sightcafe-main','sightislet-reed','sightweishi-steps','sightdepot-front','sighthill-two','sightoffice-return','sightlife8-porch','sighttea-fork','sightspring-falls','sightshore-curve','sightlife-bands','sightlife2-porch','sightlife3-east','sightlife4-shades','sightislet-pair','sightbridge-baluster'],
+  shahe:['sightsh-glass','sightsh4-one','sightsh4-wings','sightsh6-walk','sightsh8-corner','sightsh-tail','sightsh2-lane','sightsh3-glass','sightsh5-star','sightsh5-label','sightsh7-nine'],
+  hangzhou:['sighthz2-garden','sighthz3-entry','sighthz-deck','sighthz7-seats','sighthz4-start','sighthz5-corner','sighthz6-bend','sighthz-front','sighthz3-pairs','sighthz4-rows']
 };
-const pref=/^refine-obs-ground[a-z0-9]+-/;
+const pref=/^refine-obs-sight[a-z0-9]+-/;
+const sources=new Map();
+for(const input of fs.readdirSync(file('evidence')).filter(p=>/^sight-.*\.json$/.test(p)).sort()){
+  const content=read('evidence/'+input);
+  for(const row of content.comparisons){
+    assert(pref.test(row.code)&&!sources.has(row.code),input+' '+row.code);
+    for(const k of ['sourceTitle','url','compare','direction','limits'])assert(row[k]?.trim(),input+' '+row.code+' '+k);
+    for(const u of [row.url,row.sourcePage].filter(Boolean)){
+      const url=new URL(u);
+      assert.equal(url.protocol,'https:');
+      assert(!url.username&&!url.password);
+    }
+    sources.set(row.code,row);
+  }
+}
 const cam=read('src/assets/campuses.json').campuses;
 const report={previousSha,currentSha,width:1440,height:900,campuses:{}};
 const browser=await chromium.launch({channel:'chrome',headless:true,args:[
@@ -95,13 +102,22 @@ try {
       audit.push({id:v.id,code:v.code,fov:v.fov||43,pose:a.actual,maxDelta:diff,
                   before:sha(a.src),after:sha(b.src)});
       const name=({L108:'如心楼',L208:'校区服务中心'})[v.id]||building.name.split('（')[0].split(' · ')[0];
-      const {id,code,title,description,url,sourceTitle}=v;
-      return {campus,id,code,name,title,description,url,sourceTitle,thumb:b.thumb,before:a.src,after:b.src};
+      const {id,code,title,description}=v;
+      const ref=sources.get(code);
+      assert(ref,code);
+      if(ref.title)assert.equal(title,ref.title,code);
+      const {url,sourceTitle,sourcePage,compare,direction,limits,menu}=ref;
+      const search=[building.name,...(building.aliases||[]).filter(a=>a.length<=15&&!building.near.some(n=>n[0]===a))].join(' ');
+      return {campus,id,code,name,title,description,search,url,sourceTitle,sourcePage,compare,direction,limits,menu,
+              thumb:b.thumb,before:a.src,after:b.src};
     });
     console.log(campus,entries.length,'aligned pairs');
   }
 } finally {await browser.close()}
+assert.equal(Object.values(data).flat().length,sources.size);
 const page=text('tools/comparison.html')
+  .replace('/*__REVIEW_CSS__*/',()=>text('tools/comparison.css'))
+  .replace('__REVIEW_JS__',()=>text('tools/comparison.js'))
   .replace('__ICON__',fs.readFileSync(file('src/assets/favicon.svg')).toString('base64'))
   .replace('__TWIN_DATA__',()=>JSON.stringify(data).replace(/</g,'\\u003c'));
 const dest=file('北航三校区导览-V5外景前后对照.html');

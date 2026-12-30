@@ -1,0 +1,89 @@
+{
+  "campus": "shahe",
+  "title": "八公寓东南玻璃转角及临街木座",
+  "ids": [
+    "SS208"
+  ],
+  "sources": {
+    "side": {
+      "title": "北航招生公开全景 · 西区食堂外景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "image": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "menu": "沙河校区 → 西区食堂 → 西区食堂外景",
+      "sha256": "d5a0c14e6caf5d4602ca60963faae180ac99ecbb8a03ae9239dd07188a5107ea",
+      "observation": "转到车道对面，沿灰色铺装和木座往左看。浅色长靠背两头斜落。靠背上方为横向窗带，往左与楼角竖向玻璃相接。朝右可见深色窄窗和橙色凹边。",
+      "limit": "摘要对应本次转向截图。公开链接指向该全景原始机位，转动视角能看到不同方向。全景未注明拍摄日期。"
+    },
+    "other": {
+      "title": "北航招生公开全景 · 西区学生生活区外景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "image": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "menu": "沙河校区 → 生活区 → 西区学生生活区外景",
+      "sha256": "82b4741009f0f5694a75684ab6f0ca08d3c71bae286581fe6abe30d35c3cc6e5",
+      "observation": "向右看过 8 公寓门洞。橙色窗带两旁有深色竖向玻璃，远端玻璃在街角转折，窗下为矮篱、草边及灯。",
+      "limit": "摘要对应本次转向截图。公开链接指向该全景原始机位，转动视角能看到不同方向。全景未注明拍摄日期。"
+    }
+  },
+  "changes": [
+    "移除东南端原有的一列小窗，按食堂一侧视角补入街角玻璃、相邻两列水平窗和百叶栏板。",
+    "转角南侧和过厅旁的另一条玻璃带增加横向分段、深色小格和可见窗框。在临街草地增加木面长座、低篱、环形灯和石板缝。"
+  ],
+  "limits": "两个机位展示的是同一街角的不同侧面。尺寸和色彩来自画面估计，楼高、窗列主轴、入户通道及路沿采用既有模型。长凳支架、木条分片、绿化种类和灯位均为示意。",
+  "comparisons": [
+    {
+      "code": "refine-obs-sightsh8-corner",
+      "title": "临街玻璃转角",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "sourceTitle": "北航招生公开全景 · 西区食堂外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "direction": "从食堂门前转身，看车道对面。沿木座上方的横窗向左找最外侧的玻璃竖带。",
+      "compare": "楼角一列深色玻璃衔接两列水平窗。下方沿路设置低篱。",
+      "limits": "全景有透视拉伸，转角的深度和两列窗宽按原有楼体估计。",
+      "menu": "沙河校区 → 西区食堂 → 西区食堂外景"
+    },
+    {
+      "code": "refine-obs-sightsh8-row",
+      "title": "朝向食堂的成排窗带",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "sourceTitle": "北航招生公开全景 · 西区食堂外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "direction": "看食堂背面的车道对面，沿八公寓窗下的浅色栏板向右看。",
+      "compare": "横窗在两列橙色凹边附近收窄，中央为一条瘦长的深色竖窗。",
+      "limits": "窗跨和层数沿用原模型。窗面反射和竖带细分按全景估计。",
+      "menu": "沙河校区 → 西区食堂 → 西区食堂外景"
+    },
+    {
+      "code": "refine-obs-sightsh8-seat",
+      "title": "人行道边的长木座",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "sourceTitle": "北航招生公开全景 · 西区食堂外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "direction": "转向车道对面，在浅色人行道和绿篱之间找一条木色长座。",
+      "compare": "座板嵌在浅色长靠背前，两端有斜边。石板路横过座前。",
+      "limits": "木条与底下支撑的位置按侧面阴影近似。",
+      "menu": "沙河校区 → 西区食堂 → 西区食堂外景"
+    },
+    {
+      "code": "refine-obs-sightsh8-slope",
+      "title": "从长座看绿篱和街角",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "sourceTitle": "北航招生公开全景 · 西区食堂外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "direction": "转到能看到长木座的方向，朝左端看。在靠背斜边上方寻找楼角和草坪。",
+      "compare": "深色玻璃一直落到草坡后方，绿色低篱在步道边转弯。",
+      "limits": "步道在模型中沿原路缘延续，座凳长度与灯位只作示意。",
+      "menu": "沙河校区 → 西区食堂 → 西区食堂外景"
+    },
+    {
+      "code": "refine-obs-sightsh8-glass",
+      "title": "从广场看两道玻璃",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "sourceTitle": "北航招生公开全景 · 西区学生生活区外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "direction": "转向 8 公寓架空过厅右边。以左侧门洞为起点，朝西区食堂方向数两道玻璃带。",
+      "compare": "深色玻璃中的窄窗上下对齐。两道玻璃之间夹着一列带橙色凹边的水平窗。",
+      "limits": "窗面暗格的深度和分段按照片近似，不解释其用途。",
+      "menu": "沙河校区 → 生活区 → 西区学生生活区外景"
+    }
+  ]
+}

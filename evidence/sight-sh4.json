@@ -1,0 +1,146 @@
+{
+  "campus": "shahe",
+  "title": "两架校史展机、植草圆台与常绿树带",
+  "ids": [
+    "SH-AIR06",
+    "SH-AIR07"
+  ],
+  "sources": {
+    "one": {
+      "title": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "url": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "image": "https://n.sinaimg.cn/spider20250509/87/w1123h564/20250509/72ed-60c79299be1b9de7844521c6effb58c1.jpg",
+      "sha256": "6df1faba2d0ff7d25cb18b41ab47167f399d616bdb9ec13a5b3fb543c9d738ce",
+      "pixels": [
+        1123,
+        564
+      ],
+      "observation": "北京一号双叶桨近乎竖直。红色圈缘和机头两条细线可见，弧形机头上方是由浅色竖框隔开的斜窗，下部为浅色植草砖。"
+    },
+    "five": {
+      "title": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "url": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "image": "https://n.sinaimg.cn/spider20250509/789/w1029h560/20250509/f1b2-f15a231cc54cf1557b811e4fa6ae723e.jpg",
+      "sha256": "c01a335b877f3f46c487ddc5da543e0f92bd3fcb6373889efdcdc95710cd35e0",
+      "pixels": [
+        1029,
+        560
+      ],
+      "observation": "北京五号低角度侧前方的斜照。短下翼的前缘有两道较窄的浅色带。可以分辨高处的窗框、小圆窗与近地细立杆，背景有常绿树。"
+    },
+    "class": {
+      "title": "“空天报国，敢为人先”——航空科学与工程学院党委开展传承“北京一号”精神主题党日活动-新闻网",
+      "url": "https://news.buaa.edu.cn/info/1004/65397.htm",
+      "image": "https://news.buaa.edu.cn/__local/7/22/EB/7E3C638E07C0F312E0D61EB707A_5876B827_2CF167.png",
+      "sha256": "b44c3fa773705eb2da231a6226d8c40a087a43b72f851297dc22b29618402ae1",
+      "pixels": [
+        1271,
+        848
+      ],
+      "observation": "校方活动照片能核对北京一号的红色腰带、小窗和浅色铺地。人物遮挡部分的窗形、字号不照搬。"
+    },
+    "garden": {
+      "title": "北京航空航天大学 · 沙河馆夏季全貌",
+      "url": "https://m.thepaper.cn/newsDetail_forward_33472569",
+      "date": "2026-06",
+      "observation": "由北向南，身后是宿舍。展机、草坪、球场与右下方圆台的相对位置可辨。",
+      "image": "https://imgpai.thepaper.cn/pphimage/20260628/daccaa78-2020-4d5b-882d-bf5d30ee41e3.jpg",
+      "sha256": "7893a3ead3529d5ce1a1bc3191102c256ab12565f836531bfa9e37f82c803814",
+      "size": [
+        918,
+        611
+      ]
+    }
+  },
+  "changes": [
+    "两架展品沿用原有位置与主要外形。调整北京一号弧形机头和前窗，重新贴合两道细红色线，红色窗带内改用圆角小窗。",
+    "补北京五号可见的几何分色和两道浅色短带，重画侧面圆窗和上部窗棂。圆形铺地加边缝，园路侧补常绿树。"
+  ],
+  "limits": [
+    "校史展品的名称依据校方报道与图注。窗扇数、条带尺寸和被遮挡部分按实拍比例近似，未补写看不清的正式标记。",
+    "不同季节树木疏密差异较大，按模型夏季状态表示，植草砖和地灯没有现场计数。",
+    "仅按公开实拍调整校园室外静态展陈。沿用原模型的相对位置，比例、颜色和细部均为美术近似，未作现场测绘。图像仅用于对照，不打包原图。"
+  ],
+  "comparisons": [
+    {
+      "code": "refine-obs-sightsh4-one",
+      "title": "北京一号的圆头与闪电纹",
+      "url": "https://n.sinaimg.cn/spider20250509/87/w1123h564/20250509/72ed-60c79299be1b9de7844521c6effb58c1.jpg",
+      "sourceTitle": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "sourcePage": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "direction": "在画面右半边找到白色机头，横向对照从侧窗下方一直延伸到尖端的红色线条。",
+      "compare": "红色腰带折成闪电形，前面两条细线沿圆头收拢。",
+      "limits": "外壳弧度和涂色宽度为近似，未照搬标记的原字形。"
+    },
+    {
+      "code": "refine-obs-sightsh4-windows",
+      "title": "红色窗带上的四扇小窗",
+      "url": "https://news.buaa.edu.cn/__local/7/22/EB/7E3C638E07C0F312E0D61EB707A_5876B827_2CF167.png",
+      "sourceTitle": "“空天报国，敢为人先”——航空科学与工程学院党委开展传承“北京一号”精神主题党日活动-新闻网",
+      "sourcePage": "https://news.buaa.edu.cn/info/1004/65397.htm",
+      "direction": "看参观者后面，沿机头文字向后找到红色窗带。",
+      "compare": "小窗分布在红带内，斜上方是颜色更深的前窗。",
+      "limits": "圆角和窗间距依据局部实拍与原模型估计。"
+    },
+    {
+      "code": "refine-obs-sightsh4-screen",
+      "title": "近看北京一号的斜窗",
+      "url": "https://n.sinaimg.cn/spider20250509/87/w1123h564/20250509/72ed-60c79299be1b9de7844521c6effb58c1.jpg",
+      "sourceTitle": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "sourcePage": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "direction": "放大白色机身上方的玻璃，留意侧面的浅色窗框。",
+      "compare": "侧面几格长窗与前端较窄的斜窗连续转折。",
+      "limits": "玻璃反光、框线倾角和宽度按照片近似。"
+    },
+    {
+      "code": "refine-obs-sightsh4-cowl",
+      "title": "植草铺地前的红圈",
+      "url": "https://n.sinaimg.cn/spider20250509/87/w1123h564/20250509/72ed-60c79299be1b9de7844521c6effb58c1.jpg",
+      "sourceTitle": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "sourcePage": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "direction": "从画面中间竖起的两片黑色桨叶开始看。",
+      "compare": "红圈内有一道较深的圆环。下方是黑轮、黄色轮挡和浅色铺地。",
+      "limits": "照片中背光的细部和轮挡位置是外观近似。"
+    },
+    {
+      "code": "refine-obs-sightsh4-side",
+      "title": "北京五号前窗与舷窗",
+      "url": "https://n.sinaimg.cn/spider20250509/789/w1029h560/20250509/f1b2-f15a231cc54cf1557b811e4fa6ae723e.jpg",
+      "sourceTitle": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "sourcePage": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "direction": "看深绿色机头后方，先找上翼前面的小窗，再往下找圆窗。",
+      "compare": "前端浅色斜窗在上，机身侧面的小圆窗顺着轮廓排列。",
+      "limits": "玻璃色泽和反光取近似，未补写无法核实的标志文字。"
+    },
+    {
+      "code": "refine-obs-sightsh4-wings",
+      "title": "北京五号两翼之间的白带",
+      "url": "https://n.sinaimg.cn/spider20250509/789/w1029h560/20250509/f1b2-f15a231cc54cf1557b811e4fa6ae723e.jpg",
+      "sourceTitle": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "sourcePage": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "direction": "看右边两层翼面之间，较短的下翼前缘有两处浅色标记。",
+      "compare": "对照浅色短带、翼间斜线和下方细支撑。",
+      "limits": "标记位置、支撑间距按斜视图估计。"
+    },
+    {
+      "code": "refine-obs-sightsh4-five",
+      "title": "从圆形铺地看北京五号",
+      "url": "https://n.sinaimg.cn/spider20250509/789/w1029h560/20250509/f1b2-f15a231cc54cf1557b811e4fa6ae723e.jpg",
+      "sourceTitle": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "sourcePage": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "direction": "看展机下面的圆形植草铺地和后方的红色公寓。",
+      "compare": "较长的上翼越过下翼，草地边可见常绿树和地灯。",
+      "limits": "保留原有展位。周围植物采用夏季场景，疏密取近似。"
+    },
+    {
+      "code": "refine-obs-sightsh4-trees",
+      "title": "从公寓侧看两块圆形铺地",
+      "url": "https://imgpai.thepaper.cn/pphimage/20260628/daccaa78-2020-4d5b-882d-bf5d30ee41e3.jpg",
+      "sourceTitle": "北京航空航天大学 · 沙河馆夏季全貌",
+      "sourcePage": "https://m.thepaper.cn/newsDetail_forward_33472569",
+      "direction": "在图下半部找弯曲步道和两块圆形展位，白色和绿色展机被树冠部分遮挡。",
+      "compare": "两块铺地之间是园路，贴近拍照方向的一侧有树带。",
+      "limits": "树冠遮挡处仅表示相对位置，没有逐株测量。"
+    }
+  ]
+}

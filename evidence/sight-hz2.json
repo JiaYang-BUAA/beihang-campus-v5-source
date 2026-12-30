@@ -1,0 +1,126 @@
+{
+  "campus": "hangzhou",
+  "subject": "湿地园西岸庭院、桥头与树岛",
+  "module": "tools/sight_hz2.py",
+  "sources": {
+    "designer": {
+      "title": "HENN · 杭州国际校园项目纵剖、总图与实景",
+      "url": "https://www.henn.com/en/project/hangzhou-international-innovation-institute",
+      "date": "页面未标拍摄日",
+      "frames": [
+        {
+          "file": "henn_00.jpg",
+          "sha256": "15d0f4bbb65ca4d49177803484890c40fd67b4343380f62ce0c1e14defa7f00f",
+          "observation": "西河向校园看，两座长桥之间有浅色环路、草坪、横卧景石和两端成片绿植。白桥旁可见南岸弧台。"
+        }
+      ]
+    },
+    "top": {
+      "title": "Esri World Imagery · 湿地园与西河俯视",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.96947817%2C30.36193894%2C119.97593309%2C30.36356056&bboxSR=4326&imageSR=3857&size=1610%2C468&format=jpg&f=image",
+      "date": "2025 年影像，2026-12-30 复核",
+      "frames": [
+        {
+          "file": "hzpark.jpg",
+          "sha256": "7e1ddce08b217fbab0232460dcc9cfdd9853a1f3c57f932c5b53717bac26bcd4",
+          "observation": "西面两座人行桥之间的环路轮廓，白桥衔接扇形铺地和中心树岛，南面岸边的弧形小台。"
+        }
+      ]
+    },
+    "work": {
+      "title": "杭州北航中法航空学院景观 · 湿地园白桥",
+      "url": "https://www.lgwu.net/hangzhoubeiai.html",
+      "date": "2023 年项目资料",
+      "frames": [
+        {
+          "file": "hzland-4.jpg",
+          "sha256": "fb0f36684e6b6747e714d3c7f442b32a49f7b1497538d0b355e2a40e4705b382",
+          "observation": "向东看，白桥右侧可见深色弧面和弯曲低栏。"
+        }
+      ]
+    }
+  },
+  "method": "比对设计方沿西河鸟瞰、景观方水岸照片和正射影像。西侧两座人行桥沿用原有位置和桥跨，仅调整园内端引坡和护栏，保留三座白桥的实腹外形。两桥间的直路及虚线按实景改为绿地和步道。",
+  "observation": [
+    "河边小路分成两支，包住一片细长草坪。再往里是白色拱桥和有树的圆岛。",
+    "石头横卧在开阔的草坪上，两端是灌木丛，靠河的一段步道向外弯。",
+    "长桥靠园内的一端落在浅色铺地上，步道沿水向右转入草坪外圈。",
+    "桥头小路在水边转弯，内外两支步道在草地南端汇合。",
+    "圆环靠东一侧展开成扇形，临水边缘留有一片新月形绿地。",
+    "白色实腹桥跨过窄水面，旁边的弧形亲水台比桥面低，深色外沿上有一道浅色栏杆。",
+    "弧台探向水面，浅色栏杆沿着弯道延伸，两端接回岸边小路。"
+  ],
+  "limits": "景石、园灯与绿化作简化，未重写未辨清的刻字。桥面高度、步道宽度和弧台细部是模型衔接值，校门实际通行规定请以校方通知为准。",
+  "comparisons": [
+    {
+      "title": "从西河看湿地园",
+      "source": "designer",
+      "direction": "找从河面向园内拍的鸟瞰图，两座长桥分列画面两边。",
+      "compare": "河边小路分成两支，包住一片细长草坪。再往里是白色拱桥和有树的圆岛。",
+      "limits": "两桥位置沿用校图。河岸坡度和植物分布按影像估计。",
+      "code": "refine-obs-sighthz2-garden",
+      "url": "https://www.henn.com/en/project/hangzhou-international-innovation-institute",
+      "sourceTitle": "HENN · 杭州国际校园项目纵剖、总图与实景"
+    },
+    {
+      "title": "草坪上的浅色景石",
+      "source": "designer",
+      "direction": "看西河航拍图，放大正对河面的那块浅色长石。",
+      "compare": "石头横卧在开阔的草坪上，两端是灌木丛，靠河的一段步道向外弯。",
+      "limits": "石面刻字辨认不全，模型留白。植株和园灯数量是示意。",
+      "code": "refine-obs-sighthz2-stone",
+      "url": "https://www.henn.com/en/project/hangzhou-international-innovation-institute",
+      "sourceTitle": "HENN · 杭州国际校园项目纵剖、总图与实景"
+    },
+    {
+      "title": "西3门桥头望园内",
+      "source": "designer",
+      "direction": "在西河航拍图中看左侧的长桥，顺着桥面找到分叉的浅色步道。",
+      "compare": "长桥靠园内的一端落在浅色铺地上，步道沿水向右转入草坪外圈。",
+      "limits": "护栏样式沿用已有模型，引坡高度依两端地面估算。",
+      "code": "refine-obs-sighthz2-arrive",
+      "url": "https://www.henn.com/en/project/hangzhou-international-innovation-institute",
+      "sourceTitle": "HENN · 杭州国际校园项目纵剖、总图与实景"
+    },
+    {
+      "title": "西2门旁的滨水环路",
+      "source": "top",
+      "direction": "看俯视图左侧，沿下方的长桥向右，在桥头向上看。",
+      "compare": "桥头小路在水边转弯，内外两支步道在草地南端汇合。",
+      "limits": "树冠遮住部分铺装，桥头收窄位置和转弯半径为近似。",
+      "code": "refine-obs-sighthz2-loop",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.96947817%2C30.36193894%2C119.97593309%2C30.36356056&bboxSR=4326&imageSR=3857&size=1610%2C468&format=jpg&f=image",
+      "sourceTitle": "Esri World Imagery · 湿地园与西河俯视"
+    },
+    {
+      "title": "树岛东面的扇形铺地",
+      "source": "top",
+      "direction": "在左侧园内找到三座白桥，留意中间圆形草坪的右边。",
+      "compare": "圆环靠东一侧展开成扇形，临水边缘留有一片新月形绿地。",
+      "limits": "按顶视图估计铺地外缘。树木、接缝和花带疏密作了简化。",
+      "code": "refine-obs-sighthz2-island",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.96947817%2C30.36193894%2C119.97593309%2C30.36356056&bboxSR=4326&imageSR=3857&size=1610%2C468&format=jpg&f=image",
+      "sourceTitle": "Esri World Imagery · 湿地园与西河俯视"
+    },
+    {
+      "title": "白桥边的低栏木台",
+      "source": "work",
+      "direction": "在湿地园的水面照片中看向白桥，沿右边水岸找弧形木台。",
+      "compare": "白色实腹桥跨过窄水面，旁边的弧形亲水台比桥面低，深色外沿上有一道浅色栏杆。",
+      "limits": "栏杆截面、木板分缝和台面高度按照片比例估计。",
+      "code": "refine-obs-sighthz2-white",
+      "url": "https://www.lgwu.net/hangzhoubeiai.html",
+      "sourceTitle": "杭州北航中法航空学院景观 · 湿地园白桥"
+    },
+    {
+      "title": "南岸弧台与岸边小路",
+      "source": "designer",
+      "direction": "看向校园的西河航拍图，右侧白桥旁有一段弯曲的深色台面。",
+      "compare": "弧台探向水面，浅色栏杆沿着弯道延伸，两端接回岸边小路。",
+      "limits": "平台内缘有树木遮挡，用俯视图估计弧度及两端接点。",
+      "code": "refine-obs-sighthz2-pier",
+      "url": "https://www.henn.com/en/project/hangzhou-international-innovation-institute",
+      "sourceTitle": "HENN · 杭州国际校园项目纵剖、总图与实景"
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "scope": "根据办公楼全景中相对的综合服务大厅及两侧小楼纠正入口方向。U 形楼体的开口朝北，正门、三角山花、金字与四柱门廊都在朝南的一面。",
+  "sources": {
+    "office": {
+      "title": "北航招生办 · 办公楼",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110289",
+      "menu": "学院路校区 / 办公楼 / 办公楼",
+      "note": "朝办公楼看，门廊两边为西小楼和东小楼。反向能辨认八号楼综合服务大厅，故金字正门朝南。"
+    },
+    "plan": {
+      "title": "北航新闻网 · 学院路校区位置示意图",
+      "url": "https://news.buaa.edu.cn/info/1010/51874.htm",
+      "note": "图1中六号楼南侧依次是东、西小楼和八、九号楼。"
+    },
+    "hall": {
+      "title": "北京航空航天大学 · 校园卡使用指引",
+      "url": "https://cce.buaa.edu.cn/info/1020/1144.htm",
+      "note": "八号楼（如心楼）综合服务大厅是全景反向定向依据。"
+    },
+    "early": {
+      "title": "时光航迹 · 2009 年办公楼正面",
+      "url": "https://timecampus.asia/assets/L106%E5%85%AD%E5%8F%B7%E6%A5%BC_2009_001-BOjqBU7S.jpg",
+      "note": "核对中部三列挑窗、金字门廊与近处小楼的相对位置。花池与当时的陈设不作为现状。"
+    },
+    "side": {
+      "title": "时光航迹 · 2009 年办公楼侧面",
+      "url": "https://timecampus.asia/assets/L106%E5%85%AD%E5%8F%B7%E6%A5%BC_2009_002-Cd_G9qEO.jpg",
+      "note": "核对中部三列挑窗、金字门廊与近处小楼的相对位置。花池与当时的陈设不作为现状。"
+    }
+  },
+  "views": [
+    {
+      "id": "L106",
+      "key": "front",
+      "title": "从两座小楼间看正门",
+      "target": [
+        143,
+        9.914,
+        -90.908
+      ],
+      "eye": [
+        143.814,
+        3.077,
+        -53.92
+      ],
+      "fov": 42,
+      "aspect": 1.49,
+      "source": "office",
+      "description": "从东、西小楼之间望向北面，办公楼的山花和金字落在前庭中轴上。"
+    },
+    {
+      "id": "L106",
+      "key": "door",
+      "title": "四柱与三开间",
+      "target": [
+        143,
+        3.744,
+        -89.36
+      ],
+      "eye": [
+        144.976,
+        2.04,
+        -75.594
+      ],
+      "fov": 43,
+      "aspect": 1.5,
+      "source": "office",
+      "description": "四柱之间有三开间。中间是门，旁边两扇高窗下有石窗台。"
+    },
+    {
+      "id": "L106",
+      "key": "pediment",
+      "title": "浅色山花和旗杆",
+      "target": [
+        143,
+        19.12,
+        -90.94
+      ],
+      "eye": [
+        151.9,
+        11.433,
+        -72.07
+      ],
+      "fov": 37,
+      "aspect": 1.46,
+      "source": "early",
+      "description": "中段檐口略高，两条浅色斜边合成低山花，屋脊上立一根细旗杆。"
+    },
+    {
+      "id": "L106",
+      "key": "windows",
+      "title": "办公楼窗下的挑板",
+      "target": [
+        138.313,
+        11.407,
+        -90.604
+      ],
+      "eye": [
+        132.713,
+        7.571,
+        -77.031
+      ],
+      "fov": 46,
+      "aspect": 1.32,
+      "source": "side",
+      "description": "深灰立面中部的浅色挑板分层布置，两列竖框从中间一直延伸到檐口下。"
+    },
+    {
+      "id": "L106",
+      "key": "column",
+      "title": "门楣和石柱收口",
+      "target": [
+        147.279,
+        4.127,
+        -89.232
+      ],
+      "eye": [
+        151.483,
+        2.046,
+        -84.179
+      ],
+      "fov": 45,
+      "aspect": 1.38,
+      "source": "office",
+      "description": "柱身分缝延伸到柱帽。柱顶上方是齐平的门楣和出挑的压顶。"
+    },
+    {
+      "id": "L106",
+      "key": "approach",
+      "title": "从西小楼这边看门廊",
+      "target": [
+        142.873,
+        5.625,
+        -89.836
+      ],
+      "eye": [
+        130.341,
+        2.687,
+        -70.58
+      ],
+      "fov": 47,
+      "aspect": 1.46,
+      "source": "side",
+      "description": "西小楼旁的绿篱和雪松勾出前庭边线。台阶最外一级比门廊宽。"
+    }
+  ],
+  "comparisons": [
+    {
+      "code": "refine-obs-sightportico-front",
+      "title": "从两座小楼间看正门",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110289",
+      "sourceTitle": "北航招生办 · 办公楼",
+      "direction": "在“办公楼”全景中朝有金字的正门看，背后是综合服务大厅",
+      "compare": "核对前庭中心的门廊、两侧树列和左右两栋小楼。",
+      "limits": "正门方向以校图与正反全景核对。外挑尺度、柱宽、台阶标高和树木高度从照片估计。",
+      "menu": "学院路校区 / 办公楼 / 办公楼"
+    },
+    {
+      "code": "refine-obs-sightportico-door",
+      "title": "四柱与三开间",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110289",
+      "sourceTitle": "北航招生办 · 办公楼",
+      "direction": "对准正门，放大金字下面的窗扇",
+      "compare": "中央门和两侧高窗的下沿不同，两边高窗下有窗台。",
+      "limits": "正门方向以校图与正反全景核对。外挑尺度、柱宽、台阶标高和树木高度从照片估计。",
+      "menu": "学院路校区 / 办公楼 / 办公楼"
+    },
+    {
+      "code": "refine-obs-sightportico-pediment",
+      "title": "浅色山花和旗杆",
+      "url": "https://timecampus.asia/assets/L106%E5%85%AD%E5%8F%B7%E6%A5%BC_2009_001-BOjqBU7S.jpg",
+      "sourceTitle": "时光航迹 · 2009 年办公楼正面",
+      "direction": "在整栋楼上方找三角山花",
+      "compare": "中间的三列窗上方有一段浅色带，低山花在浅色带上面。",
+      "limits": "正门方向以校图与正反全景核对。外挑尺度、柱宽、台阶标高和树木高度从照片估计。"
+    },
+    {
+      "code": "refine-obs-sightportico-windows",
+      "title": "办公楼窗下的挑板",
+      "url": "https://timecampus.asia/assets/L106%E5%85%AD%E5%8F%B7%E6%A5%BC_2009_002-Cd_G9qEO.jpg",
+      "sourceTitle": "时光航迹 · 2009 年办公楼侧面",
+      "direction": "放大正面中轴左手的挑窗",
+      "compare": "窗框分为长竖扇和上端的小亮窗，浅色外挑板在向阳面成排出现。",
+      "limits": "正门方向以校图与正反全景核对。外挑尺度、柱宽、台阶标高和树木高度从照片估计。"
+    },
+    {
+      "code": "refine-obs-sightportico-column",
+      "title": "门楣和石柱收口",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110289",
+      "sourceTitle": "北航招生办 · 办公楼",
+      "direction": "转向沿侧路看到的近端柱子",
+      "compare": "看门楣前沿和侧面柱帽，窗台高出平台。",
+      "limits": "正门方向以校图与正反全景核对。外挑尺度、柱宽、台阶标高和树木高度从照片估计。",
+      "menu": "学院路校区 / 办公楼 / 办公楼"
+    },
+    {
+      "code": "refine-obs-sightportico-approach",
+      "title": "从西小楼这边看门廊",
+      "url": "https://timecampus.asia/assets/L106%E5%85%AD%E5%8F%B7%E6%A5%BC_2009_002-Cd_G9qEO.jpg",
+      "sourceTitle": "时光航迹 · 2009 年办公楼侧面",
+      "direction": "注意档案照片左侧小楼的墙角，再看中段柱廊",
+      "compare": "比较小楼、树与门廊的相对位置。",
+      "limits": "老照片中的临时圆形花坛与侧墙细部未沿用。当前铺地参考较近的招生全景。"
+    }
+  ],
+  "checks": {
+    "landmarks": [
+      "JK109",
+      "JK110",
+      "L108",
+      "PT106"
+    ],
+    "registration": "从正面全景转身，带综合服务大厅题字的八号楼在左手边，对面的红楼靠东侧。按校图，八号楼在六号楼以南。",
+    "portalPlane": -92,
+    "retainedKeys": [
+      "xy3office",
+      "refine-xy-office-north"
+    ]
+  }
+}

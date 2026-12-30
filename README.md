@@ -1,18 +1,18 @@
-# 北航三校区导览 · V5 室外精修第五版
+# 北航三校区导览 · V5 室外精修第六版
 
-[本轮实景依据与验证](docs/grounds.md) · [第四版记录](docs/walks.md) · [建模与复现](docs/modeling.md) · [资料和许可](NOTICE.md)
+[本轮实景依据和验证](docs/sights.md) · [第五版记录](docs/grounds.md) · [建模与复现](docs/modeling.md) · [资料和许可](NOTICE.md)
 
-从晨读园坡脚抬头看粤港亭，绕到沙河铜钟背面读校训，或沿着杭州实验四号楼前的水道走到小桥。三校区新增 **122 个近景**、**77 个搜索快捷入口**，保留第四版的 963 条近景链接。三维导览和平面图共用 479 个楼名、地标和分座标签。
+从东、西小楼之间看办公楼正门，沿沙河露天展区看运八机头，或从杭州湿地园西侧走到临水平台。这一版增加 **210 个近景和 87 个搜索快捷入口**，涉及 41 个地点。第五版的 1,085 个近景链接全部可用，其中两个办公楼机位已转向南侧正门。
 
-![粤港亭、沙河西看台与杭州实验四号楼前水道的同机位对照](docs/grounds-compare.jpg)
+![学院路办公楼正门、沙河运八展机和杭州湿地园的新旧模型同机位对照](docs/sights-compare.jpg)
 
 | 校区 | 楼名与地标标签 | 近景链接 | 本地运行后试一试 |
 | --- | ---: | ---: | --- |
-| 学院路 | 313 | 479 | [粤港亭与卵石沟](http://127.0.0.1:8000/#xueyuan/XY-PAVILION?view=refine-obs-groundpav-mound) |
-| 沙河 | 102 | 369 | [沿东南田径场西看台看彩色座席](http://127.0.0.1:8000/#shahe/SPORT-STAND?view=refine-obs-groundsh-along) |
-| 杭州 | 64 | 237 | [实验四号楼与一号公寓间的水道](http://127.0.0.1:8000/#hangzhou/L4?view=refine-obs-groundhz3-reach) |
+| 学院路 | 315 | 598 | [办公楼南侧前庭](http://127.0.0.1:8000/#xueyuan/L106?view=refine-obs-sightportico-front) |
+| 沙河 | 102 | 420 | [运八机头与斜窗](http://127.0.0.1:8000/#shahe/SH-AIR01?view=refine-obs-sightsh-glass) |
+| 杭州 | 64 | 277 | [从西河看湿地园](http://127.0.0.1:8000/#hangzhou/HZ-WET?view=refine-obs-sighthz2-garden) |
 
-两处新增雕塑只确认到区域。《永恒的搏击》在校方介绍中位于游泳馆广场，“飞翔宝宝”见于新主楼图集。图中具体位置、朝向和现状待核实。
+两处雕塑只确认到区域。《永恒的搏击》在校方介绍中位于游泳馆广场，“飞翔宝宝”见于新主楼图集。图中具体位置、朝向和现状待核实。
 
 ## 本地运行
 
@@ -46,7 +46,7 @@ npm run serve
 
 ## 版本与复核
 
-本版在室外精修第四版 `bbf5cd5` 的基础上更新地面、建筑外部和地标。项目基于[原发布版 c50b1c7](https://github.com/JiaYang-BUAA/beihang-campus-v5/commit/c50b1c782acfa8896ac8080a7952bf3c5f182a2f)和[开源工程 ec45e0a](https://github.com/JiaYang-BUAA/beihang-campus-v5-source/commit/ec45e0a9068daa0add0db3c6d9c31627c7cfe1f2)。[公共导览](https://jiayang-buaa.github.io/beihang-campus-v5/)由独立仓库发布，近景和模型可能不同。在刚解压的本地版本中运行 `npm run verify`，可对照 [expected.json](expected.json) 检查 10 个网站文件。自行改动后请使用普通构建命令。
+本版在室外精修第五版 `7f89a14` 的基础上校正门向、立面、景观和展机。项目基于[原发布版 c50b1c7](https://github.com/JiaYang-BUAA/beihang-campus-v5/commit/c50b1c782acfa8896ac8080a7952bf3c5f182a2f)和[开源工程 ec45e0a](https://github.com/JiaYang-BUAA/beihang-campus-v5-source/commit/ec45e0a9068daa0add0db3c6d9c31627c7cfe1f2)。[公共导览](https://jiayang-buaa.github.io/beihang-campus-v5/)由独立仓库发布，近景和模型可能不同。在刚解压的本地版本中运行 `npm run verify`，可对照 [expected.json](expected.json) 检查 10 个网站文件。自行改动后请使用普通构建命令。
 
 如发现位置或外观有误，欢迎在 [Issues](https://github.com/JiaYang-BUAA/beihang-campus-v5-source/issues) 留下校区、楼名、视角链接和可公开的参考出处。请勿上传含个人隐私的照片。
 

@@ -1,0 +1,100 @@
+{
+  "campus": "shahe",
+  "title": "西区食堂西面玻璃和采光院之间的绿篱",
+  "ids": [
+    "ST202"
+  ],
+  "sources": {
+    "door": {
+      "title": "北航招生公开全景 · 西区食堂外景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "image": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "menu": "沙河校区 → 西区食堂 → 西区食堂外景",
+      "sha256": "43846bd0cfc30dbe712a23e6423120ca8b82449ae9cb5db5e4458e487da3eaaf",
+      "observation": "从西侧石路看入口。两边矮篱中间散布较高的花灌木。雨篷和上方横向浅边均分段，高处玻璃有浅色竖肋和深色细框，右端为圆角。左端浅色实墙旁接一条玻璃带。",
+      "limit": "摘要对应本次转向截图。公开链接指向该全景原始机位，转动视角能看到不同方向。全景未注明拍摄日期。"
+    },
+    "above": {
+      "title": "北航招生公开全景 · 西区食堂俯瞰",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110381",
+      "image": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110381",
+      "menu": "沙河校区 → 西区食堂 → 西区食堂俯瞰",
+      "sha256": "949ac3f6f34cb80645926aaabd1090c9ca3a7eaf45332f895e686d1c9aff9fd3",
+      "observation": "向下转可看到白色雨篷、两处采光院和入口步道。南侧绿篱靠门的一端收窄。细金属栏沿翼部屋面转弯。",
+      "limit": "摘要对应本次转向截图。公开链接指向该全景原始机位，转动视角能看到不同方向。全景未注明拍摄日期。"
+    }
+  },
+  "changes": [
+    "把两院之间的空白铺地分为两丛绿篱和中间的浅暖色石板路。保留既有六处院口和雨篷位置。",
+    "依托既有窗跨补西面浅色竖肋、上层玻璃分格、实墙与玻璃之间的竖带和屋沿栏杆。"
+  ],
+  "limits": "尺寸依据旧模型和画面比例近似。全景中玻璃会反射对面的建筑物，这里使用分色玻璃。绿篱品种、株距、伸出深度与构件断面均未实测。",
+  "comparisons": [
+    {
+      "code": "refine-obs-sightsh6-walk",
+      "title": "从绿篱间看西门",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "sourceTitle": "北航招生公开全景 · 西区食堂外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "direction": "打开外景，从两列黄绿矮篱之间向前看。若下方菜单盖住铺地，可先点菜单右上角的叉。",
+      "compare": "对照石路、雨篷、浅色竖肋和圆角实墙之间的关系。",
+      "limits": "全景的玻璃有强烈的天空与楼体倒影，模型采用几种蓝色表示。",
+      "menu": "沙河校区 → 西区食堂 → 西区食堂外景"
+    },
+    {
+      "code": "refine-obs-sightsh6-canopy",
+      "title": "雨篷下的玻璃门",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "sourceTitle": "北航招生公开全景 · 西区食堂外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "direction": "看入口中间，找到白色雨篷。沿右侧绿篱上缘看它和石板路的交界。",
+      "compare": "靠门一端路面放宽。檐口分段，下方排着多扇玻璃门。",
+      "limits": "全景热点遮住部分门框，扇数和把手沿用旧模型。",
+      "menu": "沙河校区 → 西区食堂 → 西区食堂外景"
+    },
+    {
+      "code": "refine-obs-sightsh6-ribs",
+      "title": "上层幕墙的竖肋",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "sourceTitle": "北航招生公开全景 · 西区食堂外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "direction": "把视线抬到玻璃幕墙上层，从右端圆角向左看。",
+      "compare": "上下挑檐之间的浅色竖肋前凸，间隔较密的深色框条在后方。",
+      "limits": "此视角升高查看竖肋，构件间距沿用模型窗跨，截面按可见厚度估算。",
+      "menu": "沙河校区 → 西区食堂 → 西区食堂外景"
+    },
+    {
+      "code": "refine-obs-sightsh6-join",
+      "title": "圆角墙和玻璃转接处",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "sourceTitle": "北航招生公开全景 · 西区食堂外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "direction": "转向左前方。找到浅色圆角高墙，沿它右侧寻找竖向玻璃和横向浅色窄边。",
+      "compare": "玻璃竖带接在高墙和突出挑檐之间，浅色横边从雨篷上方经过。",
+      "limits": "转折处的伸入深度与弧形半径为估计。",
+      "menu": "沙河校区 → 西区食堂 → 西区食堂外景"
+    },
+    {
+      "code": "refine-obs-sightsh6-above",
+      "title": "两座采光院之间的石路",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110381",
+      "sourceTitle": "北航招生公开全景 · 西区食堂俯瞰",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110381",
+      "direction": "从俯瞰画面正中往下看，在前景横栏上方找白色雨篷。",
+      "compare": "两座采光院之间有石路通往西门，画面右侧的绿篱到路口逐渐变窄。",
+      "limits": "机位按俯拍近似。前景横栏遮挡的部分参照地面全景补齐。",
+      "menu": "沙河校区 → 西区食堂 → 西区食堂俯瞰"
+    },
+    {
+      "code": "refine-obs-sightsh6-hedge",
+      "title": "路口的花灌木",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "sourceTitle": "北航招生公开全景 · 西区食堂外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110382",
+      "direction": "向左下方看，沿浅色石路寻找高出矮篱的枝叶和外侧玻璃栏杆。",
+      "compare": "矮篱沿路排列，其间有高度不一的枝叶。背后能看到栏杆上缘。",
+      "limits": "仅参考种植层次，品种和株数没有实测。",
+      "menu": "沙河校区 → 西区食堂 → 西区食堂外景"
+    }
+  ]
+}

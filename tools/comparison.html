@@ -113,13 +113,14 @@ aside{position:relative;min-width:0}
 @media(orientation:landscape) and (max-height:550px) and (min-width:540px) and (max-width:739px){
  .brand small,.open svg,.item small{display:none}.campuses button{min-width:58px}.mode button{font-size:12px;padding:8px 6px}.open{font-size:11px}main{column-gap:10px}.sub h1{font-size:15px}
 }
+/*__REVIEW_CSS__*/
 </style>
 </head>
 <body>
 <header><div class="bar">
   <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30V13l14-7 14 7v17M13 30V17l7-4 7 4v13M3 33h34M20 13v20"/></svg>北航三校区<small>室外模型对照</small></div>
   <nav class="campuses" aria-label="切换校区"><button data-campus="xueyuan">学院路</button><button data-campus="shahe">沙河</button><button data-campus="hangzhou">杭州</button></nav>
-  <div class="status"><b id="all"></b> 组同机位对照</div>
+  <div class="status"><b id="all"></b> 组细节对照</div>
 </div></header>
 <main>
 <div class="sub">
@@ -132,86 +133,76 @@ aside{position:relative;min-width:0}
     <img id="after" alt="精修模型" draggable="false">
     <img id="before" alt="上版模型" draggable="false">
     <span class="badge was">上版</span><span class="badge now">精修</span>
+    <button type="button" id="enlarge" class="large" aria-label="放大查看两版模型" title="放大查看"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 16l5 5M7 10h6m-3-3v6"/><circle cx="10" cy="10" r="7"/></svg></button>
     <input type="range" min="0" max="100" value="42" id="divider" aria-label="左右拖动比较上版与精修版" aria-describedby="note">
     <div class="line" aria-hidden="true"><i><svg viewBox="0 0 28 28"><path d="m10 8-6 6 6 6m8-12 6 6-6 6"/></svg></i></div>
   </div>
+  <div id="pair" class="pair" hidden>
+   <figure class="pane">
+    <img id="photo" draggable="false" alt="">
+    <span class="badge was" id="photoType">实景参考</span>
+    <p hidden id="photoMissing">没有找到本地图片，可从下方的出处查看。</p>
+    <button class="large" id="zoomSource" aria-label="放大参考图" title="放大参考图"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 16l5 5M7 10h6m-3-3v6"/><circle cx="10" cy="10" r="7"/></svg></button>
+   </figure>
+   <figure class="pane">
+    <img id="currentPhoto" draggable="false" alt="">
+    <span class="badge now">精修模型</span>
+    <button class="large" id="zoomModel" aria-label="放大本轮模型" title="放大本轮模型"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 16l5 5M7 10h6m-3-3v6"/><circle cx="10" cy="10" r="7"/></svg></button>
+   </figure>
+  </div>
   <div class="toolbar">
-    <div class="mode" aria-label="对照方式"><button data-split="100">上版</button><button data-split="42">拖动对比</button><button data-split="0">精修</button></div>
+    <div class="mode" aria-label="对照方式"><button id="local" hidden>实景</button><button data-split="100">上版</button><button data-split="42">拖动对比</button><button data-split="0">精修</button></div>
     <div class="steps"><button id="prev" aria-label="上一组" title="上一组"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><span id="serial"></span><button id="next" aria-label="下一组" title="下一组"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div>
   </div>
-  <div class="caption"><p id="note"></p><a id="source" target="_blank" rel="noopener noreferrer">看资料 ↗</a></div>
+  <div class="caption"><p id="note"></p><a id="source" target="_blank" rel="noopener noreferrer">看原图 ↗</a></div>
+  <details class="ref" id="evidence">
+    <summary><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7 6 6 6-6"/></svg>核对依据</summary>
+    <dl class="record">
+      <dt>来源</dt><dd><a id="origin" rel="noopener noreferrer" target="_blank"></a></dd>
+      <dt id="menuLabel">全景</dt><dd id="menu"></dd>
+      <dt>看哪里</dt><dd id="direction"></dd>
+      <dt>看什么</dt><dd id="compare"></dd>
+      <dt>待核实</dt><dd id="limits"></dd>
+    </dl>
+  </details>
 </section>
 <aside><div class="guide">
   <div class="pick"><h2>近景</h2><span id="title-count"></span></div>
+  <div class="search"><svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="m14 14 5 5"/></svg>
+   <input id="query" type="text" aria-label="在当前校区筛选地点和细节" placeholder="搜地点或细节" autocomplete="off" spellcheck="false">
+   <button id="clear" type="button" aria-label="清空搜索" hidden>×</button>
+  </div>
+  <div id="empty" role="status" hidden>本校区没有匹配的近景。<button id="clearAll">查看全部</button></div>
   <nav id="list" aria-label="选择对照机位"></nav>
 </div></aside>
 </div>
 </main>
-<footer class="proof"><span>北航三校区导览 · V5　模型渲染，非现场实拍</span><span>2026.12.30　<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a></span></footer>
+<footer class="proof"><span><span id="notice">V5 · 同机位模型对照</span></span><span>2026.12.30　<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a></span></footer>
+<dialog id="openView" aria-labelledby="bigTitle">
+  <header><span id="bigTitle"></span><button id="closeBig" class="symbol" aria-label="关闭放大图">×</button></header>
+  <div id="largeScene" aria-label="拖动平移，双击或双指缩放">
+    <img id="bigAfter" alt="" draggable="false">
+    <div id="mask" class="masked"><img id="bigBefore" alt="" draggable="false"></div>
+    <div class="line" id="bigLine" aria-hidden="true"></div>
+    <img id="bigReal" alt="实景参考" draggable="false" hidden>
+  </div>
+  <footer>
+    <div class="zoomNav">
+     <button data-big="photo" hidden>实景</button>
+     <button data-big="before">上版</button>
+     <button data-big="split">对照</button>
+     <button data-big="after">精修</button>
+    </div>
+    <label id="slideZone"><input id="bigSplit" type="range" min="0" max="100" value="50" aria-label="调整两版模型的分界"></label>
+    <div class="zoomActions"><button class="symbol" id="zoomOut" aria-label="缩小">−</button>
+     <button id="scaleNum" aria-label="恢复原始比例">100%</button><button class="symbol" id="zoomIn" aria-label="放大">＋</button>
+    </div>
+  </footer>
+</dialog>
+<script id="references" type="application/json">{}</script>
 <script id="data" type="application/json">__TWIN_DATA__</script>
 <script>
-'use strict';
-const el=id=>document.getElementById(id), dataNode=el('data');
-const data=JSON.parse(dataNode.textContent);
-dataNode.remove();
-const list=el('list'),div=el('divider'),frame=el('frame'),all=Object.values(data).flat();
-const names={xueyuan:'学院路',shahe:'沙河',hangzhou:'杭州'};
-const tabs=Array.from(document.querySelectorAll('[data-campus]'));
-const modes=Array.from(document.querySelectorAll('[data-split]'));
-const last={};let current,index=0;
-const pad=n=>String(n).padStart(2,'0');
-el('all').textContent=all.length;
-function split(x){
- div.value=x;const n=Number(div.value);
- frame.style.setProperty('--split',n+'%');
- frame.classList.toggle('start',n<=1);frame.classList.toggle('end',n>=99);
- div.setAttribute('aria-valuetext','上版 '+n+'%，精修 '+(100-n)+'%');
- modes.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.split)===(n===0||n===100?n:42))));
-}
-function button(v,i){
- const b=document.createElement('button'),img=document.createElement('img'),s=document.createElement('span'),sm=document.createElement('small');
- b.type='button';b.className='item';
- img.alt='';img.loading='lazy';img.decoding='async';img.src=v.thumb;img.draggable=false;
- sm.textContent=pad(i+1)+'　'+v.name;
- s.append(sm,v.title);
- b.append(img,s);b.addEventListener('click',()=>show(v));return b;
-}
-function show(v,fromHash=false) {
- const rows=data[v.campus],change=current!==v.campus;
- current=v.campus;index=rows.indexOf(v);last[current]=v;
- if(change){
-  tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.campus===current)));
-  list.replaceChildren(...rows.map(button));
-  el('title-count').textContent=names[current]+' · '+rows.length+' 组';
- }
- const b=list.children[index];
- for(const item of list.children)item.setAttribute('aria-current',String(item===b));
- if(change){list.scrollTop=0;list.scrollLeft=0}
- const lr=list.getBoundingClientRect(),br=b.getBoundingClientRect();
- if(br.top<lr.top||br.bottom>lr.bottom)list.scrollTop+=br.top-lr.top-9;
- if(br.left<lr.left||br.right>lr.right)list.scrollLeft+=br.left-lr.left-4;
- el('subject').textContent=v.title;
- el('building').textContent=v.name;el('place').textContent=names[current];
- el('note').textContent=v.description;
- el('source').href=v.url;el('source').title=v.sourceTitle;el('source').setAttribute('aria-label','参考资料 · '+v.sourceTitle);
- el('open').href='./北航三校区导览-V5楼名导航版.html#'+v.campus+'/'+encodeURIComponent(v.id)+'?view='+encodeURIComponent(v.code);
- el('after').src=v.after;el('before').src=v.before;
- el('after').alt=v.title+'，本轮精修模型';el('before').alt=v.title+'，上版模型';
- el('serial').textContent=pad(index+1)+' / '+pad(rows.length);
- if(!fromHash&&location.hash.slice(1)!==v.code)history.replaceState(null,'','#'+v.code);
-}
-function go(d){const rows=data[current];show(rows[(index+d+rows.length)%rows.length])}
-function initial(){show(all.find(v=>v.code===location.hash.slice(1))||data.xueyuan[0],true)}
-div.addEventListener('input',()=>split(div.value));
-modes.forEach(b=>b.onclick=()=>split(b.dataset.split));
-tabs.forEach(b=>b.onclick=()=>show(last[b.dataset.campus]||data[b.dataset.campus][0]));
-el('prev').onclick=()=>go(-1);el('next').onclick=()=>go(1);
-window.addEventListener('keydown',e=>{
- if(e.target===div||e.altKey||e.ctrlKey||e.metaKey)return;
- if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(e.key==='ArrowRight'?1:-1)}
-});
-window.addEventListener('hashchange',initial);
-split(42);initial();
+__REVIEW_JS__
 </script>
 </body>
 </html>

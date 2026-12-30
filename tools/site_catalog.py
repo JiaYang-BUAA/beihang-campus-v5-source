@@ -94,7 +94,7 @@ def extend(key,area,pack):
   if key=='xueyuan' and id in ('XY-BASKET','XY-SPORT','XY-DY-GARDEN') and code.startswith('refine-obs-groundlife'):
    continue
   # The later gates and sports areas have no record at this point.
-  if id not in byid and code.startswith('refine-obs-ground'):
+  if id not in byid and code.startswith(('refine-obs-ground','refine-obs-sight')):
    late_views.append(row)
    continue
   b=byid[id]
@@ -612,6 +612,12 @@ def extend(key,area,pack):
  if key=='hangzhou' and observed('walkhz4-'):
   import walk_hz4
   walk_hz4.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightislet-'):
+  import sight_islet
+  sight_islet.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightdepot-'):
+  import sight_depot
+  sight_depot.catalog(byid,add,ref,pose)
  for row in late_views:add_refinement(byid[row['id']],row)
  if key=='xueyuan' and observed('groundlife-'):
   import ground_life
@@ -655,4 +661,106 @@ def extend(key,area,pack):
  if key=='hangzhou' and observed('groundhz5-'):
   import ground_hz5
   ground_hz5.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightbridge-'):
+  import sight_bridge
+  sight_bridge.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightspring-'):
+  import sight_spring
+  sight_spring.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightshore-'):
+  import sight_shore
+  sight_shore.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightweishi-'):
+  import sight_weishi
+  sight_weishi.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sighthill-'):
+  import sight_hill
+  sight_hill.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightfan-'):
+  import sight_fan
+  sight_fan.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightcafe-'):
+  import sight_cafe
+  sight_cafe.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sighttea-'):
+  import sight_tea
+  sight_tea.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightoffice-'):
+  import sight_office
+  sight_office.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightportico-'):
+  import sight_portico
+  sight_portico.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightsquare-'):
+  import sight_square
+  sight_square.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightlife-'):
+  import sight_life
+  sight_life.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightlife2-'):
+  import sight_life2
+  sight_life2.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightlife3-'):
+  import sight_life3
+  sight_life3.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightlife4-'):
+  import sight_life4
+  sight_life4.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightlife5-'):
+  import sight_life5
+  sight_life5.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightlife6-'):
+  import sight_life6
+  sight_life6.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightlife7-'):
+  import sight_life7
+  sight_life7.catalog(byid,add,ref,pose)
+ if key=='xueyuan' and observed('sightlife8-'):
+  import sight_life8
+  sight_life8.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('sightsh-'):
+  import sight_sh
+  sight_sh.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('sightsh2-'):
+  import sight_sh2
+  sight_sh2.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('sightsh3-'):
+  import sight_sh3
+  sight_sh3.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('sightsh4-'):
+  import sight_sh4
+  sight_sh4.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('sightsh5-'):
+  import sight_sh5
+  sight_sh5.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('sightsh6-'):
+  import sight_sh6
+  sight_sh6.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('sightsh7-'):
+  import sight_sh7
+  sight_sh7.catalog(byid,add,ref,pose)
+ if key=='shahe' and observed('sightsh8-'):
+  import sight_sh8
+  sight_sh8.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('sighthz-'):
+  import sight_hz
+  sight_hz.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('sighthz2-'):
+  import sight_hz2
+  sight_hz2.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('sighthz3-'):
+  import sight_hz3
+  sight_hz3.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('sighthz4-'):
+  import sight_hz4
+  sight_hz4.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('sighthz5-'):
+  import sight_hz5
+  sight_hz5.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('sighthz6-'):
+  import sight_hz6
+  sight_hz6.catalog(byid,add,ref,pose)
+ if key=='hangzhou' and observed('sighthz7-'):
+  import sight_hz7
+  sight_hz7.catalog(byid,add,ref,pose)
  assert len({m['id']for m in area['landmarks']})==len(area['landmarks'])

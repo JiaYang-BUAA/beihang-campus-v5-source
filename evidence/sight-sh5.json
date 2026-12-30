@@ -1,0 +1,135 @@
+{
+  "campus": "shahe",
+  "title": "西侧蓝绿色展机、深绿直升机与路边展牌",
+  "ids": [
+    "SH-AIR04",
+    "SH-AIR05"
+  ],
+  "sources": {
+    "blue": {
+      "title": "北航新闻网 · 沙河馆室外展区",
+      "url": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "image": "https://news.buaa.edu.cn/__local/D/77/55/850D810A079D14F8954473B6350_5A970F91_5B95D.jpg",
+      "sha256": "2223c0767fd0bf8b739d7aebf843aa742a57946fbca702aefd5bb9bf5d9e7c1d",
+      "pixels": [
+        1269,
+        846
+      ],
+      "observation": "前端是蓝色粗框围成的多边形玻璃，上面一块略宽，下面成对。正面拍照的右边有向后倾斜的白色展牌，牌底是蓝色小三角。"
+    },
+    "heli": {
+      "title": "北航新闻网 · 沙河馆室外展区",
+      "url": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "image": "https://news.buaa.edu.cn/__local/D/9A/6E/E7DB63F879336AE7FAC6A4719F6_833DD15C_46B38.jpg",
+      "sha256": "44a0e92c043fbb0f9ac5441b89dd65e0443a27988c6b707405602cc9ecb6e899",
+      "pixels": [
+        1269,
+        846
+      ],
+      "observation": "从草坪看，深色长叶片垂向两侧。高起的玻璃下方是圆弧形深绿外缘，旁边的浅色路转过另一架展机前面。"
+    },
+    "visit": {
+      "title": "北航新闻网 · 沙河馆室外展区集体学习",
+      "url": "https://news.buaa.edu.cn/info/1005/64886.htm",
+      "image": "https://news.buaa.edu.cn/__local/E/FE/1C/ED8E1D344AC0B37AB249110E793_031EB018_29DF1.jpeg",
+      "sha256": "bbf277423a23db06547f5a1af444e77edd73149bb0cf74f0fcc5af4767675c37",
+      "size": [
+        660,
+        495
+      ],
+      "observation": "公开合照中，斜面玻璃下方有三枚侧窗，后方是带浅黄色边线的红色星形。只参考展品外观，未复现合照人员。"
+    }
+  },
+  "changes": [
+    "蓝绿色展机前面用成对窗格替换了通用球形玻璃。展牌挪出步道。",
+    "深绿色直升机的下排侧窗恢复弧形包边，原圆点图案改成侧面照片中可见的星形。按照片添加可辨的斜窗和暗色外缘。",
+    "场内展牌沿用原有白底蓝角造型，补斜面侧壁，把原来压住步道的两处展牌移到紧邻的草地上。低灯座随地面落齐。"
+  ],
+  "limits": [
+    "各展品沿用原有朝向和外轮廓范围。近景照为单一方向，不借此判断其他侧面的精确分格或外观尺寸。",
+    "仅参考静态外壳、展位关系和公开可辨的图形。小字、编号和标牌正文无法核实的部分从略。",
+    "仅按公开实拍调整校园室外静态展陈。沿用原模型的相对位置，比例、颜色和细部均为美术近似，未作现场测绘。图像仅用于对照，不打包原图。"
+  ],
+  "comparisons": [
+    {
+      "code": "refine-obs-sightsh5-frame",
+      "title": "蓝色窗框和成对的下窗",
+      "url": "https://news.buaa.edu.cn/__local/D/77/55/850D810A079D14F8954473B6350_5A970F91_5B95D.jpg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "direction": "放大整张照片中间的蓝色机头，先看最上面偏宽的一格玻璃。",
+      "compare": "成对排列的小窗被一道蓝色竖框隔开，下缘逐渐收窄。",
+      "limits": "反光和画面侧边的分格按正面照片估计。"
+    },
+    {
+      "code": "refine-obs-sightsh5-front",
+      "title": "从草坪看蓝绿色展机",
+      "url": "https://news.buaa.edu.cn/__local/D/77/55/850D810A079D14F8954473B6350_5A970F91_5B95D.jpg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "direction": "从图片中央向左右看，黄色桨尖和红色圆头两边都很清楚。",
+      "compare": "两组桨叶停在不同角度，下方的黑色轮子各压着一块方垫。",
+      "limits": "外廓按图中相对尺度建模，桨叶保持静止。"
+    },
+    {
+      "code": "refine-obs-sightsh5-label",
+      "title": "步道旁的折面展牌",
+      "url": "https://news.buaa.edu.cn/__local/D/77/55/850D810A079D14F8954473B6350_5A970F91_5B95D.jpg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "direction": "看照片右下方的白色展牌和背后浅色小路。",
+      "compare": "倾斜牌面、白色折边和下方的深蓝色三角位于草坪上。",
+      "limits": "展牌小字没有转录，标识只表现色块、线条和位置。"
+    },
+    {
+      "code": "refine-obs-sightsh5-square",
+      "title": "两块方垫和蓝色外缘",
+      "url": "https://news.buaa.edu.cn/__local/D/77/55/850D810A079D14F8954473B6350_5A970F91_5B95D.jpg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "direction": "向下看蓝色外缘下方靠草地的黑轮和方形垫板。",
+      "compare": "对照轮缘前方的浅色弧线、黑色外轮廓与草地上的小方垫。",
+      "limits": "只根据外侧能看见的外廓来表现，轮面背侧没有独立照片。"
+    },
+    {
+      "code": "refine-obs-sightsh5-face",
+      "title": "从草地望向高窗",
+      "url": "https://news.buaa.edu.cn/__local/D/9A/6E/E7DB63F879336AE7FAC6A4719F6_833DD15C_46B38.jpg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "direction": "找画面正中的深绿色直升机，正上方是下垂的长叶片。",
+      "compare": "对照高起的斜面玻璃、向前收圆的外形和两边的草地。",
+      "limits": "照片有透视变形，叶片长度和前窗分格使用比例近似。"
+    },
+    {
+      "code": "refine-obs-sightsh5-three",
+      "title": "三枚小圆窗",
+      "url": "https://news.buaa.edu.cn/__local/E/FE/1C/ED8E1D344AC0B37AB249110E793_031EB018_29DF1.jpeg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区集体学习",
+      "sourcePage": "https://news.buaa.edu.cn/info/1005/64886.htm",
+      "direction": "看合照中央人物头顶上方的深绿侧墙，寻找并排的三个圆窗。",
+      "compare": "外缘较亮，最右一扇圆窗靠近上方的成组斜窗。",
+      "limits": "只对照展品。下方被人物遮挡的部分保留原轮廓。"
+    },
+    {
+      "code": "refine-obs-sightsh5-star",
+      "title": "直升机侧面的星形标记",
+      "url": "https://news.buaa.edu.cn/__local/E/FE/1C/ED8E1D344AC0B37AB249110E793_031EB018_29DF1.jpeg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区集体学习",
+      "sourcePage": "https://news.buaa.edu.cn/info/1005/64886.htm",
+      "direction": "看合照上半部左侧，红色数字和三扇小圆窗之间有一处星形图案。",
+      "compare": "暗绿色外壳上有窄红带，中央红星外面包着细黄边。",
+      "limits": "仅按图作外观示意，没有复原模糊的编号或小字。"
+    },
+    {
+      "code": "refine-obs-sightsh5-curve",
+      "title": "两架展机间的弯路",
+      "url": "https://news.buaa.edu.cn/__local/D/9A/6E/E7DB63F879336AE7FAC6A4719F6_833DD15C_46B38.jpg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "direction": "照片中直升机在右，蓝绿色展机在左，浅灰色小路从中间穿过。",
+      "compare": "两片草坪旁有地灯和展牌。换到较高角度，可以追踪步道的折弯。",
+      "limits": "航拍与地面视角不同，弯道和临近植物的位置均为估计。"
+    }
+  ]
+}

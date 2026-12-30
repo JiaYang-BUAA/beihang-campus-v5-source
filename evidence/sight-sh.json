@@ -1,0 +1,123 @@
+{
+  "campus": "shahe",
+  "title": "运八展位的玻璃、罩布、尾部与环路",
+  "ids": [
+    "SH-AIR01"
+  ],
+  "sources": {
+    "front": {
+      "title": "北航新闻网 · 沙河馆室外展区",
+      "url": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "image": "https://news.buaa.edu.cn/__local/8/2B/F5/47737D05531BE78A99A2027E70C_251036B2_5068F.jpg",
+      "sha256": "a279c743e9bb86b640ad0fc6129663bb05c83edea1edeacb0f22a7e8c31a0a56",
+      "pixels": [
+        1269,
+        846
+      ],
+      "observation": "从北面的草坪边看，前端的深色窗分成几格，下缘斜向后收。绿色罩布接地，红褐色砖边绕草坪一周。近处有低位地灯和剑形叶片。"
+    },
+    "over": {
+      "title": "北航新闻网 · 沙河馆室外展区",
+      "url": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "image": "https://news.buaa.edu.cn/__local/7/01/87/DF6A3312F8BF367A5A557B36914_C74C9C69_67510.jpg",
+      "sha256": "cac0ee38d204664445f93be7e3686c3f9e54beecd3e6ddecaa74b4ac1e8706f8",
+      "pixels": [
+        1269,
+        760
+      ],
+      "observation": "由公寓望向球场。白色展机周围有环形步道，两片大草坪之间有树带，银灰色展机周围没有同样的环形步道。"
+    },
+    "tail": {
+      "title": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "url": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "image": "https://n.sinaimg.cn/spider20250509/307/w1230h677/20250509/a221-5128f3c878f7aaabe2f951dae0860067.jpg",
+      "sha256": "c07af7dbddaf893588b39532d551b6d14f7aee9666a6e0355eceebf4f5ddbdb7",
+      "pixels": [
+        1230,
+        677
+      ],
+      "observation": "从侧后面可以辨认圆形端面、上方短窗、垂直尾面蓝边和红色标志，靠近草坪可见收口的绿色罩布。"
+    }
+  },
+  "changes": [
+    "保留既有展位和大翼，替换原本成球状的前端玻璃、方块轮罩和收成尖点的后端。",
+    "校正原来均布的圆窗组和相接的蓝色线条，在环道添加内外两道红边并接平支路。"
+  ],
+  "limits": [
+    "校方全景照与展区近景的植被季节不同，保留原有常绿场景。照片中背向和近地遮挡处按对侧估计。",
+    "端窗的具体分格、铆接外观、罩布褶皱、植物和砖排数量只是近似。展牌不复写看不清的小字。",
+    "仅按公开实拍调整校园室外静态展陈。沿用原模型的相对位置，比例、颜色和细部均为美术近似，未作现场测绘。图像仅用于对照，不打包原图。"
+  ],
+  "comparisons": [
+    {
+      "code": "refine-obs-sightsh-glass",
+      "title": "运八前端的斜面玻璃",
+      "url": "https://news.buaa.edu.cn/__local/8/2B/F5/47737D05531BE78A99A2027E70C_251036B2_5068F.jpg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "direction": "看右侧机头。沿上缘深色带追到最前面，再看玻璃往下收的角度。",
+      "compare": "比对前窗的浅色分格、斜收下沿和蓝线末端。",
+      "limits": "玻璃曲率与分格宽度按斜视照片近似。"
+    },
+    {
+      "code": "refine-obs-sightsh-lawn",
+      "title": "从展牌旁看运八",
+      "url": "https://news.buaa.edu.cn/__local/8/2B/F5/47737D05531BE78A99A2027E70C_251036B2_5068F.jpg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "direction": "先看展牌上方的蓝色折线，再向左数两组舷窗。",
+      "compare": "机身中间留出一段空白，前一组圆窗靠近折线。草坪边有低位灯。",
+      "limits": "镜头焦距、展牌和灯位是估计值，牌上小字未复写。"
+    },
+    {
+      "code": "refine-obs-sightsh-cloth",
+      "title": "运八的绿色罩布",
+      "url": "https://n.sinaimg.cn/spider20250509/307/w1230h677/20250509/a221-5128f3c878f7aaabe2f951dae0860067.jpg",
+      "sourceTitle": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "sourcePage": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "direction": "看右半幅机身下方的绿色布罩。",
+      "compare": "看罩布下摆的起伏和向上收拢的褶皱。",
+      "limits": "布罩会随场地维护改变，褶皱没有逐条测量。"
+    },
+    {
+      "code": "refine-obs-sightsh-tail",
+      "title": "尾端圆面和三格侧窗",
+      "url": "https://n.sinaimg.cn/spider20250509/307/w1230h677/20250509/a221-5128f3c878f7aaabe2f951dae0860067.jpg",
+      "sourceTitle": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "sourcePage": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "direction": "放大图片左端，先找圆形端面，再看它上面的灰色窗。",
+      "compare": "后端以圆面收尾，斜边的梯形小窗在上方。",
+      "limits": "只按可见一侧估计末端曲率和窗面。"
+    },
+    {
+      "code": "refine-obs-sightsh-stripe",
+      "title": "运八机尾的蓝边与红色标志",
+      "url": "https://n.sinaimg.cn/spider20250509/307/w1230h677/20250509/a221-5128f3c878f7aaabe2f951dae0860067.jpg",
+      "sourceTitle": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "sourcePage": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "direction": "看画面左上的蓝色顶边、红色标志和下方编号。",
+      "compare": "把立起来的尾面与旁边横向的红色翼尖联系起来看。",
+      "limits": "尾面角度和标志尺寸取原模型比例。"
+    },
+    {
+      "code": "refine-obs-sightsh-ring",
+      "title": "红边环路与园内支路",
+      "url": "https://news.buaa.edu.cn/__local/8/2B/F5/47737D05531BE78A99A2027E70C_251036B2_5068F.jpg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "direction": "从照片最下面看红褐色窄边，向两侧追踪步道弧线。",
+      "compare": "浅色砖路两边有窄红边，环内散布着小灯。",
+      "limits": "支路接缝按模型地面找平，砖排数和坡度未测量。"
+    },
+    {
+      "code": "refine-obs-sightsh-circle",
+      "title": "两片草坪与环形步道",
+      "url": "https://news.buaa.edu.cn/__local/7/01/87/DF6A3312F8BF367A5A557B36914_C74C9C69_67510.jpg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "direction": "看照片下半幅。左边白色大飞机四周有一条完整的环道。",
+      "compare": "白色展机和右侧银灰展机之间有树带，两片草地铺路方式不同。",
+      "limits": "树木疏密和步道宽度参照照片与航片估计。"
+    }
+  ]
+}

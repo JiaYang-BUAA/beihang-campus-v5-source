@@ -1,0 +1,279 @@
+{
+  "scope": "艺文雅苑门外。旧照展示院子全貌，招生全景用来复核院内主径、弯道、竹林和木台。",
+  "sources": {
+    "wide": {
+      "title": "北航新闻网 · 海棠园全貌和西府海棠",
+      "url": "https://news.buaa.edu.cn/info/1002/18854.htm",
+      "photos": [
+        {
+          "image": "https://news.buaa.edu.cn/__local/2/E5/1D/5F5538C0CBAF806093012B8E3FF_0736D11D_39896.jpg?e=.jpg",
+          "pixel": [
+            570,
+            306
+          ],
+          "sha256": "acab65831245c0608d384fd44afb070493ad19faf43cceb59d827af94e4ab8f6"
+        }
+      ],
+      "note": "海棠园全貌和西府海棠。采用现有建筑外形和花园相对位置，不照搬旧店标。",
+      "direct": "https://news.buaa.edu.cn/__local/2/E5/1D/5F5538C0CBAF806093012B8E3FF_0736D11D_39896.jpg?e=.jpg"
+    },
+    "cafe": {
+      "title": "北航招生办 · （办公楼旁）海棠咖啡",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110290",
+      "menu": "学院路校区 / 办公楼 / （办公楼旁）海棠咖啡",
+      "note": "从白色两层楼向西看是办公楼。正面的红色雨篷写有海棠咖啡，墙上是方格花窗。灰砖小路与竹林、木台相接。"
+    },
+    "white": {
+      "title": "北航新闻网 · 院子里的白墙、红格栅和两处雨篷",
+      "url": "https://news.buaa.edu.cn/info/1002/18854.htm",
+      "photos": [
+        {
+          "image": "https://news.buaa.edu.cn/__local/C/43/3F/3241BCBCE64B401B6A5136D4840_1A464720_4A8DF.jpg?e=.jpg",
+          "pixel": [
+            570,
+            325
+          ],
+          "sha256": "ecaec97c2a07e310be0120a85ef480804ffc18a4f021c5e182492b386466ea80"
+        }
+      ],
+      "note": "院子里的白墙、红格栅和两处雨篷。采用现有建筑外形和花园相对位置，不照搬旧店标。",
+      "direct": "https://news.buaa.edu.cn/__local/C/43/3F/3241BCBCE64B401B6A5136D4840_1A464720_4A8DF.jpg?e=.jpg"
+    }
+  },
+  "views": [
+    {
+      "id": "东部附属建筑-05",
+      "key": "court",
+      "title": "海棠园全貌",
+      "target": [
+        233.855,
+        0.737,
+        -96.255
+      ],
+      "eye": [
+        209.916,
+        15.5,
+        -98.617
+      ],
+      "fov": 50,
+      "aspect": 1.59,
+      "source": "wide",
+      "description": "正门前直路通向办公楼，木台靠竹林，旁边的石板小路转向南头的另一处雨篷。"
+    },
+    {
+      "id": "东部附属建筑-05",
+      "key": "fork",
+      "title": "海棠树下的分岔",
+      "target": [
+        246.225,
+        1.656,
+        -98.874
+      ],
+      "eye": [
+        232.537,
+        1.981,
+        -102.967
+      ],
+      "fov": 48,
+      "aspect": 1.54,
+      "source": "cafe",
+      "description": "直走到有字的雨篷，右边的浅色石板路从海棠树前绕过去。"
+    },
+    {
+      "id": "东部附属建筑-05",
+      "key": "tree",
+      "title": "分杈的西府海棠",
+      "target": [
+        241.43,
+        2.067,
+        -99.051
+      ],
+      "eye": [
+        237.96,
+        1.001,
+        -96.304
+      ],
+      "fov": 51,
+      "aspect": 1.37,
+      "source": "wide",
+      "description": "主路和弯道间有一株低处分杈的海棠。"
+    },
+    {
+      "id": "东部附属建筑-05",
+      "key": "shade",
+      "title": "竹林前的折伞",
+      "target": [
+        233.711,
+        1.282,
+        -105.723
+      ],
+      "eye": [
+        237.419,
+        1.536,
+        -103.89
+      ],
+      "fov": 46,
+      "aspect": 1.41,
+      "source": "cafe",
+      "description": "靠竹林的木台上有红色折伞、圆桌和细腿座椅。"
+    },
+    {
+      "id": "东部附属建筑-05",
+      "key": "line",
+      "title": "竹林与长木台",
+      "target": [
+        229.841,
+        1.18,
+        -105.813
+      ],
+      "eye": [
+        240.129,
+        1.872,
+        -103.319
+      ],
+      "fov": 40,
+      "aspect": 1.5,
+      "source": "cafe",
+      "description": "并列的桌椅沿灰砖路排开，木台靠路一边几乎与路面齐平。"
+    },
+    {
+      "id": "东部附属建筑-05",
+      "key": "stone",
+      "title": "矮灯和石板支路",
+      "target": [
+        242.685,
+        0.697,
+        -96.552
+      ],
+      "eye": [
+        235.216,
+        1.244,
+        -99.735
+      ],
+      "fov": 42,
+      "aspect": 1.37,
+      "source": "cafe",
+      "description": "灯在浅色小路内弯，浅色石块贴着草地边。"
+    },
+    {
+      "id": "东部附属建筑-05",
+      "key": "arbor",
+      "title": "草地中的花架",
+      "target": [
+        227.184,
+        1.834,
+        -90.322
+      ],
+      "eye": [
+        221.425,
+        3.631,
+        -98.619
+      ],
+      "fov": 40,
+      "aspect": 1.43,
+      "source": "wide",
+      "description": "主路南侧一列踏步石通到低矮的紫藤架。"
+    },
+    {
+      "id": "东部附属建筑-05",
+      "key": "rest",
+      "title": "木台旁的休憩角",
+      "target": [
+        243.057,
+        1.518,
+        -81.309
+      ],
+      "eye": [
+        235.904,
+        2.243,
+        -82.271
+      ],
+      "fov": 40,
+      "aspect": 1.38,
+      "source": "white",
+      "description": "两片木台放在花园南面，靠近低楼红色端头。"
+    }
+  ],
+  "comparisons": [
+    {
+      "code": "refine-obs-sighttea-court",
+      "title": "海棠园全貌",
+      "url": "https://news.buaa.edu.cn/__local/2/E5/1D/5F5538C0CBAF806093012B8E3FF_0736D11D_39896.jpg?e=.jpg",
+      "sourceTitle": "北航新闻网 · 海棠园全貌和西府海棠",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/18854.htm",
+      "direction": "先看左边的俯拍全景",
+      "compare": "以灰色直路为中线，找左侧长平台、右边草地、花架和海棠树。",
+      "limits": "木台、树木和灯位按多张照片估算。桌椅可移动，模型只表现可见的布置关系。"
+    },
+    {
+      "code": "refine-obs-sighttea-fork",
+      "title": "海棠树下的分岔",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110290",
+      "sourceTitle": "北航招生办 · （办公楼旁）海棠咖啡",
+      "direction": "从主门向右转少许，直到两条路同时入画",
+      "compare": "看直路和侧路分开的地方，树、灯和石块在哪一边。",
+      "limits": "木台、树木和灯位按多张照片估算。桌椅可移动，模型只表现可见的布置关系。",
+      "menu": "学院路校区 / 办公楼 / （办公楼旁）海棠咖啡"
+    },
+    {
+      "code": "refine-obs-sighttea-tree",
+      "title": "分杈的西府海棠",
+      "url": "https://news.buaa.edu.cn/__local/2/E5/1D/5F5538C0CBAF806093012B8E3FF_0736D11D_39896.jpg?e=.jpg",
+      "sourceTitle": "北航新闻网 · 海棠园全貌和西府海棠",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/18854.htm",
+      "direction": "看小照片里的树干，再回看大图中向右分出的小路",
+      "compare": "观察树干分开的高度和背后窗格的位置。",
+      "limits": "树木外形按照片估计，未按树木调查测量树径，也未推算树龄。"
+    },
+    {
+      "code": "refine-obs-sighttea-shade",
+      "title": "竹林前的折伞",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110290",
+      "sourceTitle": "北航招生办 · （办公楼旁）海棠咖啡",
+      "direction": "从主门向左转到成排的竹子",
+      "compare": "看伞布的褶皱、外弯的椅背和木台板缝。",
+      "limits": "木台、树木和灯位按多张照片估算。桌椅可移动，模型只表现可见的布置关系。",
+      "menu": "学院路校区 / 办公楼 / （办公楼旁）海棠咖啡"
+    },
+    {
+      "code": "refine-obs-sighttea-line",
+      "title": "竹林与长木台",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110290",
+      "sourceTitle": "北航招生办 · （办公楼旁）海棠咖啡",
+      "direction": "背向雨篷，转向木台深处",
+      "compare": "对照木板方向、红伞、远处的木凳和竹林。",
+      "limits": "木台、树木和灯位按多张照片估算。桌椅可移动，模型只表现可见的布置关系。",
+      "menu": "学院路校区 / 办公楼 / （办公楼旁）海棠咖啡"
+    },
+    {
+      "code": "refine-obs-sighttea-stone",
+      "title": "矮灯和石板支路",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110290",
+      "sourceTitle": "北航招生办 · （办公楼旁）海棠咖啡",
+      "direction": "转向第二处入口，下看分岔处",
+      "compare": "比较右边小路的弯曲方向和内弯的石块。",
+      "limits": "木台、树木和灯位按多张照片估算。桌椅可移动，模型只表现可见的布置关系。",
+      "menu": "学院路校区 / 办公楼 / （办公楼旁）海棠咖啡"
+    },
+    {
+      "code": "refine-obs-sighttea-arbor",
+      "title": "草地中的花架",
+      "url": "https://news.buaa.edu.cn/__local/2/E5/1D/5F5538C0CBAF806093012B8E3FF_0736D11D_39896.jpg?e=.jpg",
+      "sourceTitle": "北航新闻网 · 海棠园全貌和西府海棠",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/18854.htm",
+      "direction": "旧照片左侧全景，向草坪深处看",
+      "compare": "踏步石与小径垂直，走到尽头能见到覆满藤叶的花架。",
+      "limits": "旧照片可辨花架和草地。柱数、横木、藤蔓与树下坐具为估算，现场可能已变化。"
+    },
+    {
+      "code": "refine-obs-sighttea-rest",
+      "title": "木台旁的休憩角",
+      "url": "https://news.buaa.edu.cn/__local/C/43/3F/3241BCBCE64B401B6A5136D4840_1A464720_4A8DF.jpg?e=.jpg",
+      "sourceTitle": "北航新闻网 · 院子里的白墙、红格栅和两处雨篷",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/18854.htm",
+      "direction": "看院子右侧的木台",
+      "compare": "低木台在树荫下，与建筑之间留有通道。",
+      "limits": "早年照片有展开的伞和木台，采用一处撑伞的示意。近期桌椅的数量、位置和颜色未核实。"
+    }
+  ]
+}

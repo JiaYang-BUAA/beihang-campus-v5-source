@@ -1,0 +1,212 @@
+{
+  "scope": "唯实园北缘，屋顶俯看能辨认的三排室外构件和南侧两块低顶。以可见轮廓为限。",
+  "sources": {
+    "roof": {
+      "title": "北航招生办 · 新主楼楼顶B",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110310",
+      "menu": "学院路校区 / 新主楼 / 新主楼楼顶B",
+      "note": "从新主楼屋顶向南俯看，西侧台阶、红色环座和快递站朝向清楚。右侧草坡绕一圈石墙，主路分岔。"
+    },
+    "sat": {
+      "title": "Esri Wayback · 唯实园",
+      "url": "https://livingatlas.arcgis.com/wayback/#active=49999&mapCenter=116.34484%2C39.97747%2C18",
+      "note": "利用三版影像辨认圆场、木台与红色环座的位置关系。",
+      "tiles": [
+        {
+          "name": "geo12718_18_99263_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99263/215791",
+          "sha256": "82d8797c714040aadef01cb1c75cdf4fdc4ad901eaa45bcf29ab59a78cc8e096"
+        },
+        {
+          "name": "geo12718_18_99264_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99264/215791",
+          "sha256": "accef62c0788664aa33aa9138db2da8bdf67842ec3e22c8bdba492fa8dcd7cb0"
+        },
+        {
+          "name": "geo12718_18_99263_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99263/215792",
+          "sha256": "5efe1eec8c6990dfd2da1bc70f2bfbf784dff6afd7893ae45f821653e3d08a84"
+        },
+        {
+          "name": "geo12718_18_99264_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99264/215792",
+          "sha256": "82d5529c298932987067bb7fdbc2ba35fd28b059335ac45e75efbd60dcebb90d"
+        },
+        {
+          "name": "geo49999_18_99263_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99263/215791",
+          "sha256": "a0b0c8f4949270f88d1258ffe16490958af0b31b134c220628ff8e77e1e460d8"
+        },
+        {
+          "name": "geo49999_18_99264_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99264/215791",
+          "sha256": "6407c467d57547a361bc6d181e98d2f34223ea71292ded6fdb03054f858de50a"
+        },
+        {
+          "name": "geo49999_18_99263_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99263/215792",
+          "sha256": "8c0625ba1a6e34d1bc470edb6ecb4eb58063f20a82f18a4e766e0b5a02e8dd74"
+        },
+        {
+          "name": "geo49999_18_99264_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99264/215792",
+          "sha256": "2c55fab41500b82a352da64948b58cb3c0a8aadec81b6a971d8b4850bb245ae2"
+        },
+        {
+          "name": "geo56102_18_99263_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99263/215791",
+          "sha256": "1ff49b0a93528bafdb98cbf345da462c2918e0a450c4e7e2b082d605658cf20e"
+        },
+        {
+          "name": "geo56102_18_99264_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99264/215791",
+          "sha256": "958e7f44c1c5ff8965c445d9a9812d5d4b34560c9990871122371b04e66d3dfb"
+        },
+        {
+          "name": "geo56102_18_99263_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99263/215792",
+          "sha256": "2b38628e68059563e48353428ab184f8481abeeaee4d4bc7842d0608679276fe"
+        },
+        {
+          "name": "geo56102_18_99264_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99264/215792",
+          "sha256": "f1b48d1ea5592a9c83c4d6753d973a936e989613315b606fa044734709c8a3cc"
+        }
+      ]
+    }
+  },
+  "views": [
+    {
+      "id": "XY-WEISHI",
+      "key": "roof",
+      "title": "楼顶俯看唯实园北缘",
+      "target": [
+        364,
+        1.5,
+        264
+      ],
+      "eye": [
+        364.45,
+        39.3,
+        231.435
+      ],
+      "fov": 39,
+      "aspect": 1.53,
+      "source": "roof",
+      "description": "俯视可见三排构件。最远一排中部断开，露出一灰一蓝两块低顶。"
+    },
+    {
+      "id": "XY-WEISHI",
+      "key": "grid",
+      "title": "三排圆口与横梁",
+      "target": [
+        373.91,
+        2.043,
+        260.75
+      ],
+      "eye": [
+        378.41,
+        9.38,
+        249.1
+      ],
+      "fov": 42,
+      "aspect": 1.48,
+      "source": "roof",
+      "description": "成组的圆形顶口上有斜向短梁，侧面窄金属条把深色长面竖向分格。"
+    },
+    {
+      "id": "XY-WEISHI",
+      "key": "blue",
+      "title": "灰顶与蓝顶的间隔",
+      "target": [
+        369.78,
+        1.87,
+        269.38
+      ],
+      "eye": [
+        369.51,
+        9.1,
+        258.839
+      ],
+      "fov": 38,
+      "aspect": 1.38,
+      "source": "roof",
+      "description": "南排中间有平顶和短蓝顶，蓝顶两边略低，中间有一条浅色屋脊。"
+    },
+    {
+      "id": "XY-WEISHI",
+      "key": "grove",
+      "title": "树篱后的双圆台",
+      "target": [
+        368.66,
+        3.5,
+        280.59
+      ],
+      "eye": [
+        363.55,
+        38.14,
+        228.331
+      ],
+      "fov": 44,
+      "aspect": 1.51,
+      "source": "roof",
+      "description": "站在高处看过去，三排构件、树带、红色弯路和两块圆形铺地依次排开。"
+    }
+  ],
+  "comparisons": [
+    {
+      "code": "refine-obs-sightfan-roof",
+      "title": "楼顶俯看唯实园北缘",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110310",
+      "sourceTitle": "北航招生办 · 新主楼楼顶B",
+      "direction": "从新主楼楼顶B朝下转，找出前景的三排圆孔",
+      "compare": "先找蓝色小顶，再核对两边圆孔的分布和外侧栏杆。",
+      "limits": "屋顶全景有局部遮挡。圆口数量、尺寸和百叶等按露出的轮廓估算，不判定具体用途。",
+      "menu": "学院路校区 / 新主楼 / 新主楼楼顶B"
+    },
+    {
+      "code": "refine-obs-sightfan-grid",
+      "title": "三排圆口与横梁",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110310",
+      "sourceTitle": "北航招生办 · 新主楼楼顶B",
+      "direction": "把前景的圆口放大",
+      "compare": "对照深色侧面、浅色竖边、圆圈和斜向短梁。",
+      "limits": "屋顶全景有局部遮挡。圆口数量、尺寸和百叶等按露出的轮廓估算，不判定具体用途。",
+      "menu": "学院路校区 / 新主楼 / 新主楼楼顶B"
+    },
+    {
+      "code": "refine-obs-sightfan-blue",
+      "title": "灰顶与蓝顶的间隔",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110310",
+      "sourceTitle": "北航招生办 · 新主楼楼顶B",
+      "direction": "向下转，放大最靠草坡的一排",
+      "compare": "看蓝顶和灰顶之间的窄缝，以及两侧圆口的位置。",
+      "limits": "屋顶全景有局部遮挡。圆口数量、尺寸和百叶等按露出的轮廓估算，不判定具体用途。",
+      "menu": "学院路校区 / 新主楼 / 新主楼楼顶B"
+    },
+    {
+      "code": "refine-obs-sightfan-grove",
+      "title": "树篱后的双圆台",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110310",
+      "sourceTitle": "北航招生办 · 新主楼楼顶B",
+      "direction": "楼顶俯视，取园内圆台和近景的蓝顶",
+      "compare": "对照南边两块圆台与北边三排构件的前后层次。",
+      "limits": "屋顶全景有局部遮挡。圆口数量、尺寸和百叶等按露出的轮廓估算，不判定具体用途。",
+      "menu": "学院路校区 / 新主楼 / 新主楼楼顶B"
+    }
+  ],
+  "estimated": {
+    "outline": [
+      346.181,
+      248.861,
+      382.722,
+      272.462
+    ],
+    "rows": [
+      14,
+      14,
+      9
+    ],
+    "basis": "平面影像对齐开口位置，屋顶全景识别深浅色及断开处，画面边缘遮挡的部分按重复单元估计。"
+  }
+}

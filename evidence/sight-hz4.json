@@ -1,0 +1,137 @@
+{
+  "campus": "hangzhou",
+  "subject": "运动场直道与西看台",
+  "module": "tools/sight_hz4.py",
+  "sources": {
+    "field": {
+      "title": "北航招生全景 · 杭州国际校园 · 南区-运动场",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110431",
+      "menu": "杭州国际校园 / 体育组团南区 / 南区-运动场",
+      "date": "未标拍摄日期，2026-12-30 核对",
+      "frames": [
+        {
+          "file": "direct-17-1.jpg",
+          "sha256": "e8e5e6ce8cba257319588f875f413f0a12883380c3a742ca43b4c6db79060a16",
+          "observation": "西看台与八道直道同框，上下层蓝白座椅色彩有别，北弯道外侧还留出一排道次。"
+        },
+        {
+          "file": "direct-17-1_3.jpg",
+          "sha256": "ccc0169dcddd0bf0fe2c8b3877dcdee78dfd345befd6a2c22e0a64b2fc41a4c4",
+          "observation": "从场地望南侧弯道，白色弧线靠近终点道次。"
+        },
+        {
+          "file": "direct-17-1_4.jpg",
+          "sha256": "df5c9ec69716b369bad9142f602155587ed878c3d5634cb5025c7daeec4cd971",
+          "observation": "看台下层亮青色搭配白色短组，上部深蓝。中央浅色墙保留双窗和低玻璃栏杆。"
+        }
+      ]
+    },
+    "opening": {
+      "title": "北航杭州国际校园 · 体育馆首次启用",
+      "url": "https://h3i.buaa.edu.cn/info/1253/1509.htm",
+      "date": "2023-07-15",
+      "frames": [
+        {
+          "file": "sport_2.jpg",
+          "sha256": "de4f0bb66a3a6d5a07e6fb73c71fc4b218e29c17e6cbee9c3beecdb787495a16",
+          "observation": "西南角航拍中看台两侧有紧邻红色跑道的楔形绿地。"
+        },
+        {
+          "file": "sport_7.jpg",
+          "sha256": "b8e471139b74c5d8929ee9a0fc84b42973b9c2cf09c94964dee633089ebb31d2",
+          "observation": "草坪望向看台的实景可见膜篷、中央双窗、蓝白座椅和边侧斜面。"
+        }
+      ]
+    }
+  },
+  "method": "将招生全景正对看台、朝两端转动和放大座席的画面，与校方启用报道中的西南角航拍及看台正面图比对。沿用原体育场位置、分道、看台阶梯与座位坐标，修订直道端部、贴地标线和看台细部。",
+  "observation": [
+    "直道经过北弯道后仍向前延伸，起点横排八个道次。直线和转弯的分道线在这里交会。",
+    "数字沿终点横向排开，前面两条白色弧线向弯道收拢。",
+    "八条分道在看台前拉直，短黄标落在白线附近，内场边缘留有一条红色窄边。",
+    "红色塑胶直道从两座灯杆间穿过。膜篷下有分块座席，小通道下探到跑道边。",
+    "下排是明亮青蓝色，白色座椅成对间隔，上排蓝色较深，座席被浅色台阶分开。",
+    "浅墙上有两扇深色窗，低墙上方是一段分格的薄栏板。两边的小台阶通向座席。",
+    "端部蓝白座席逐排收窄，靠外的绿植填在白色侧墙之间，前沿有低台阶。"
+  ],
+  "limits": "道次、弧线、台阶和配色按照片估计。看台模型里座椅数量沿用前版，不能当作实地精确席位数。无比赛认证或实际通行含义。",
+  "comparisons": [
+    {
+      "title": "北弯道旁的起点",
+      "source": "field",
+      "direction": "正对西看台后向右下方转，找红色直道在弯道旁伸出的一段。",
+      "compare": "直道经过北弯道后仍向前延伸，起点横排八个道次。直线和转弯的分道线在这里交会。",
+      "limits": "起点位置和辅助短线按照片比例安排，未核验比赛距离。",
+      "code": "refine-obs-sighthz4-start",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110431",
+      "sourceTitle": "北航招生全景 · 杭州国际校园 · 南区-运动场",
+      "menu": "杭州国际校园 / 体育组团南区 / 南区-运动场"
+    },
+    {
+      "title": "南弯道的弧线和道次",
+      "source": "field",
+      "direction": "正对看台向左下方看，放大直道与南弯道相接处。",
+      "compare": "数字沿终点横向排开，前面两条白色弧线向弯道收拢。",
+      "limits": "道次位置、曲线半径和短线间隔均为估计。",
+      "code": "refine-obs-sighthz4-finish",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110431",
+      "sourceTitle": "北航招生全景 · 杭州国际校园 · 南区-运动场",
+      "menu": "杭州国际校园 / 体育组团南区 / 南区-运动场"
+    },
+    {
+      "title": "八道直线跑道",
+      "source": "field",
+      "direction": "向西看台的右下方转，看从数字所在位置向南延伸的平行白线。",
+      "compare": "八条分道在看台前拉直，短黄标落在白线附近，内场边缘留有一条红色窄边。",
+      "limits": "这是沿直道的推定低视角，全景拍摄点在草场上空。",
+      "code": "refine-obs-sighthz4-lanes",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110431",
+      "sourceTitle": "北航招生全景 · 杭州国际校园 · 南区-运动场",
+      "menu": "杭州国际校园 / 体育组团南区 / 南区-运动场"
+    },
+    {
+      "title": "从内场看西看台",
+      "source": "field",
+      "direction": "在运动场正对蓝白看台，拉远到两端大灯同时入画。",
+      "compare": "红色塑胶直道从两座灯杆间穿过。膜篷下有分块座席，小通道下探到跑道边。",
+      "limits": "保留既有灯杆、膜篷和草坪。实景有季节色差，模型没有复刻草坪枯黄区域。",
+      "code": "refine-obs-sighthz4-home",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110431",
+      "sourceTitle": "北航招生全景 · 杭州国际校园 · 南区-运动场",
+      "menu": "杭州国际校园 / 体育组团南区 / 南区-运动场"
+    },
+    {
+      "title": "分层的蓝白座席",
+      "source": "field",
+      "direction": "放大中间横向通道两侧的上下排座椅。",
+      "compare": "下排是明亮青蓝色，白色座椅成对间隔，上排蓝色较深，座席被浅色台阶分开。",
+      "limits": "白色座椅的间隔按照片归纳，未逐席核验。",
+      "code": "refine-obs-sighthz4-rows",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110431",
+      "sourceTitle": "北航招生全景 · 杭州国际校园 · 南区-运动场",
+      "menu": "杭州国际校园 / 体育组团南区 / 南区-运动场"
+    },
+    {
+      "title": "看台中央的窗与栏杆",
+      "source": "field",
+      "direction": "把看台移到画面侧面，放大中央小室正面的两扇窗和下方护栏。",
+      "compare": "浅墙上有两扇深色窗，低墙上方是一段分格的薄栏板。两边的小台阶通向座席。",
+      "limits": "按可见窗洞和侧边估计框宽及栏板高度，室内未建。",
+      "code": "refine-obs-sighthz4-box",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110431",
+      "sourceTitle": "北航招生全景 · 杭州国际校园 · 南区-运动场",
+      "menu": "杭州国际校园 / 体育组团南区 / 南区-运动场"
+    },
+    {
+      "title": "西看台尽头的斜花坛",
+      "source": "field",
+      "direction": "看西看台最左边的白色灯杆，旁边是浅色台阶和向外倾斜的花坛。",
+      "compare": "端部蓝白座席逐排收窄，靠外的绿植填在白色侧墙之间，前沿有低台阶。",
+      "limits": "斜面取既有看台高程，绿植色带参考拍摄季节。",
+      "code": "refine-obs-sighthz4-side",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110431",
+      "sourceTitle": "北航招生全景 · 杭州国际校园 · 南区-运动场",
+      "menu": "杭州国际校园 / 体育组团南区 / 南区-运动场"
+    }
+  ]
+}

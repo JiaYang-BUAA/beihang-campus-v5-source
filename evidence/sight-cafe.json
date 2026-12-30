@@ -1,0 +1,266 @@
+{
+  "scope": "对照校方 2014 年书房照片、2019 年海棠咖啡春景和招生全景判断同一处建筑的外形、侧面和门面变化。",
+  "sources": {
+    "cafe": {
+      "title": "北航招生办 · （办公楼旁）海棠咖啡",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110290",
+      "menu": "学院路校区 / 办公楼 / （办公楼旁）海棠咖啡",
+      "note": "从白色两层楼向西看是办公楼。正面的红色雨篷写有海棠咖啡，墙上是方格花窗。灰砖小路与竹林、木台相接。"
+    },
+    "white": {
+      "title": "北航新闻网 · 院子里的白墙、红格栅和两处雨篷",
+      "url": "https://news.buaa.edu.cn/info/1002/18854.htm",
+      "photos": [
+        {
+          "image": "https://news.buaa.edu.cn/__local/C/43/3F/3241BCBCE64B401B6A5136D4840_1A464720_4A8DF.jpg?e=.jpg",
+          "pixel": [
+            570,
+            325
+          ],
+          "sha256": "ecaec97c2a07e310be0120a85ef480804ffc18a4f021c5e182492b386466ea80"
+        }
+      ],
+      "note": "院子里的白墙、红格栅和两处雨篷。采用现有建筑外形和花园相对位置，不照搬旧店标。",
+      "direct": "https://news.buaa.edu.cn/__local/C/43/3F/3241BCBCE64B401B6A5136D4840_1A464720_4A8DF.jpg?e=.jpg"
+    },
+    "wide": {
+      "title": "北航新闻网 · 海棠园全貌和西府海棠",
+      "url": "https://news.buaa.edu.cn/info/1002/18854.htm",
+      "photos": [
+        {
+          "image": "https://news.buaa.edu.cn/__local/2/E5/1D/5F5538C0CBAF806093012B8E3FF_0736D11D_39896.jpg?e=.jpg",
+          "pixel": [
+            570,
+            306
+          ],
+          "sha256": "acab65831245c0608d384fd44afb070493ad19faf43cceb59d827af94e4ab8f6"
+        }
+      ],
+      "note": "海棠园全貌和西府海棠。采用现有建筑外形和花园相对位置，不照搬旧店标。",
+      "direct": "https://news.buaa.edu.cn/__local/2/E5/1D/5F5538C0CBAF806093012B8E3FF_0736D11D_39896.jpg?e=.jpg"
+    },
+    "sign": {
+      "title": "北航新闻网 · 书房旧门和方格花窗",
+      "url": "https://news.buaa.edu.cn/info/1002/18854.htm",
+      "photos": [
+        {
+          "image": "https://news.buaa.edu.cn/__local/2/7D/07/E83C34E15DA6842A9FD9D6173EF_AA7AD141_46DC9.jpg?e=.jpg",
+          "pixel": [
+            570,
+            435
+          ],
+          "sha256": "1d08d7123da201364b68ebb7f3a7833fad227353beae865e72a998676d03b1f8"
+        }
+      ],
+      "note": "书房旧门和方格花窗。采用现有建筑外形和花园相对位置，不照搬旧店标。",
+      "direct": "https://news.buaa.edu.cn/__local/2/7D/07/E83C34E15DA6842A9FD9D6173EF_AA7AD141_46DC9.jpg?e=.jpg"
+    },
+    "spring": {
+      "title": "北航新闻网 · 海棠咖啡春景",
+      "url": "https://news.buaa.edu.cn/info/1007/48131.htm",
+      "photos": [
+        {
+          "image": "https://news.buaa.edu.cn/__local/3/AA/80/DCB3942829CF6C4934AB2BB2F86_EEF2CEEC_26A11.jpg",
+          "pixel": [
+            1024,
+            1025
+          ],
+          "sha256": "65e4ba73a066aa979600b69c7dc8c347c78a914fa92ef96694329fe4e6bc981a"
+        }
+      ],
+      "note": "海棠咖啡雨篷前的花枝。",
+      "direct": "https://news.buaa.edu.cn/__local/3/AA/80/DCB3942829CF6C4934AB2BB2F86_EEF2CEEC_26A11.jpg"
+    }
+  },
+  "views": [
+    {
+      "id": "东部附属建筑-05",
+      "key": "main",
+      "title": "雨篷下的海棠咖啡",
+      "target": [
+        251.45,
+        3.009,
+        -102.246
+      ],
+      "eye": [
+        239.597,
+        2.011,
+        -102.513
+      ],
+      "fov": 46,
+      "aspect": 1.46,
+      "source": "cafe",
+      "description": "正门面向灰砖路，登上三级台阶，红色雨篷下有双扇玻璃门和两只壁灯。"
+    },
+    {
+      "id": "东部附属建筑-05",
+      "key": "sign",
+      "title": "雨篷与玻璃双门",
+      "target": [
+        250.871,
+        2.72,
+        -102.24
+      ],
+      "eye": [
+        245.973,
+        1.875,
+        -103.88
+      ],
+      "fov": 43,
+      "aspect": 1.38,
+      "source": "spring",
+      "description": "白色汉字下面是一行窄英文，遮阳篷向外挑出。"
+    },
+    {
+      "id": "东部附属建筑-05",
+      "key": "screen",
+      "title": "艺文雅苑的竖格栅",
+      "target": [
+        250.934,
+        4.047,
+        -81.059
+      ],
+      "eye": [
+        239.723,
+        2.623,
+        -84.767
+      ],
+      "fov": 45,
+      "aspect": 1.29,
+      "source": "white",
+      "description": "南头除了另一处雨篷，还有一排通高的红色细格栅。"
+    },
+    {
+      "id": "东部附属建筑-05",
+      "key": "pair",
+      "title": "双入口与白墙",
+      "target": [
+        250.392,
+        3.535,
+        -95.166
+      ],
+      "eye": [
+        231.995,
+        2.142,
+        -100.644
+      ],
+      "fov": 48,
+      "aspect": 1.62,
+      "source": "cafe",
+      "description": "主入口和南入口分列白墙两端。竖条把白墙分成窄段，两层窗上下对齐。"
+    },
+    {
+      "id": "东部附属建筑-05",
+      "key": "sash",
+      "title": "方格花窗",
+      "target": [
+        251.37,
+        6.058,
+        -102.249
+      ],
+      "eye": [
+        247.664,
+        5.62,
+        -103.506
+      ],
+      "fov": 39,
+      "aspect": 1.27,
+      "source": "sign",
+      "description": "花格占据宽窗，旁边留出一列窄玻璃。有几道横条连续穿过竖线。"
+    },
+    {
+      "id": "东部附属建筑-05",
+      "key": "lantern",
+      "title": "门边壁灯和拉手",
+      "target": [
+        251.371,
+        2.214,
+        -103.088
+      ],
+      "eye": [
+        247.731,
+        1.628,
+        -104.736
+      ],
+      "fov": 42,
+      "aspect": 1.37,
+      "source": "sign",
+      "description": "门两侧各有小灯，左手边的墙上是横向小牌。"
+    }
+  ],
+  "comparisons": [
+    {
+      "code": "refine-obs-sightcafe-main",
+      "title": "雨篷下的海棠咖啡",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110290",
+      "sourceTitle": "北航招生办 · （办公楼旁）海棠咖啡",
+      "direction": "海棠咖啡全景打开后朝白楼看",
+      "compare": "确认雨篷、灰柱和门前台阶对着灰砖路，白墙上方的花窗与入口对齐。",
+      "limits": "图中标识按公开全景概括，未确认当前品牌或营业情况。窗距、檐高与雨篷出挑尺寸按比例估算。",
+      "menu": "学院路校区 / 办公楼 / （办公楼旁）海棠咖啡"
+    },
+    {
+      "code": "refine-obs-sightcafe-sign",
+      "title": "雨篷与玻璃双门",
+      "url": "https://news.buaa.edu.cn/__local/3/AA/80/DCB3942829CF6C4934AB2BB2F86_EEF2CEEC_26A11.jpg",
+      "sourceTitle": "北航新闻网 · 海棠咖啡春景",
+      "sourcePage": "https://news.buaa.edu.cn/info/1007/48131.htm",
+      "direction": "看花枝后的暗红色雨篷",
+      "compare": "近景可见红底白字。玻璃门样式另据招生办全景。",
+      "limits": "春景照片对焦在花枝。字形和颜色经概括，店招仅表示公开照片中的外观。"
+    },
+    {
+      "code": "refine-obs-sightcafe-screen",
+      "title": "艺文雅苑的竖格栅",
+      "url": "https://news.buaa.edu.cn/__local/C/43/3F/3241BCBCE64B401B6A5136D4840_1A464720_4A8DF.jpg?e=.jpg",
+      "sourceTitle": "北航新闻网 · 院子里的白墙、红格栅和两处雨篷",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/18854.htm",
+      "direction": "看画面右端，两株树之间",
+      "compare": "看白墙尽头的暗红格栅和四个竖排字。窗口上有浅色细格。",
+      "limits": "图中标识按公开全景概括，未确认当前品牌或营业情况。窗距、檐高与雨篷出挑尺寸按比例估算。"
+    },
+    {
+      "code": "refine-obs-sightcafe-pair",
+      "title": "双入口与白墙",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110290",
+      "sourceTitle": "北航招生办 · （办公楼旁）海棠咖啡",
+      "direction": "从入口略向右转，看树干两边的暗红色雨篷",
+      "compare": "比较两处雨篷的间隔和立面上深灰色竖线的连续性。",
+      "limits": "图中标识按公开全景概括，未确认当前品牌或营业情况。窗距、檐高与雨篷出挑尺寸按比例估算。",
+      "menu": "学院路校区 / 办公楼 / （办公楼旁）海棠咖啡"
+    },
+    {
+      "code": "refine-obs-sightcafe-sash",
+      "title": "方格花窗",
+      "url": "https://news.buaa.edu.cn/__local/2/7D/07/E83C34E15DA6842A9FD9D6173EF_AA7AD141_46DC9.jpg?e=.jpg",
+      "sourceTitle": "北航新闻网 · 书房旧门和方格花窗",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/18854.htm",
+      "direction": "看旧书房门楣正上方的窗子",
+      "compare": "比较浅色方格与旁边窄窗的宽度。门篷文字采用后来的全景。",
+      "limits": "格栅按原图可见的回折关系绘制，棂数和截面尺寸为估计。"
+    },
+    {
+      "code": "refine-obs-sightcafe-lantern",
+      "title": "门边壁灯和拉手",
+      "url": "https://news.buaa.edu.cn/__local/2/7D/07/E83C34E15DA6842A9FD9D6173EF_AA7AD141_46DC9.jpg?e=.jpg",
+      "sourceTitle": "北航新闻网 · 书房旧门和方格花窗",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/18854.htm",
+      "direction": "看图中左半张，旧书房门的两边",
+      "compare": "核对门边黑色灯座和玻璃门上方的窄窗，牌面按后期照片概括。",
+      "limits": "图中标识按公开全景概括，未确认当前品牌或营业情况。窗距、檐高与雨篷出挑尺寸按比例估算。"
+    }
+  ],
+  "registration": {
+    "anchor": [
+      251.5,
+      -102.25
+    ],
+    "outline": [
+      251.5,
+      -110,
+      260,
+      -79
+    ],
+    "method": "校方给出博物馆以西、逸夫馆以北和六号楼以东三个约束。结合西向门廊和背后的高楼确认低楼身份。沿用原轮廓，立面细节按两层窗与入口估算。"
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "scope": "科技园路东侧的唯实园快递站和广场，两条边分别用园西照片和园内全景核对。",
+  "sources": {
+    "plaza": {
+      "title": "北航招生办 · 唯实园1",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110286",
+      "menu": "学院路校区 / 唯实园 / 唯实园1",
+      "note": "西北广场，白色斜侧壁内嵌木质看台，附近有两处深色圆环和红色开口环形坐具。"
+    },
+    "roof": {
+      "title": "北航招生办 · 新主楼楼顶B",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110310",
+      "menu": "学院路校区 / 新主楼 / 新主楼楼顶B",
+      "note": "从新主楼屋顶向南俯看，西侧台阶、红色环座和快递站朝向清楚。右侧草坡绕一圈石墙，主路分岔。"
+    },
+    "sat": {
+      "title": "Esri Wayback · 唯实园",
+      "url": "https://livingatlas.arcgis.com/wayback/#active=49999&mapCenter=116.34484%2C39.97747%2C18",
+      "note": "利用三版影像辨认圆场、木台与红色环座的位置关系。",
+      "tiles": [
+        {
+          "name": "geo12718_18_99263_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99263/215791",
+          "sha256": "82d8797c714040aadef01cb1c75cdf4fdc4ad901eaa45bcf29ab59a78cc8e096"
+        },
+        {
+          "name": "geo12718_18_99264_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99264/215791",
+          "sha256": "accef62c0788664aa33aa9138db2da8bdf67842ec3e22c8bdba492fa8dcd7cb0"
+        },
+        {
+          "name": "geo12718_18_99263_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99263/215792",
+          "sha256": "5efe1eec8c6990dfd2da1bc70f2bfbf784dff6afd7893ae45f821653e3d08a84"
+        },
+        {
+          "name": "geo12718_18_99264_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/12718/18/99264/215792",
+          "sha256": "82d5529c298932987067bb7fdbc2ba35fd28b059335ac45e75efbd60dcebb90d"
+        },
+        {
+          "name": "geo49999_18_99263_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99263/215791",
+          "sha256": "a0b0c8f4949270f88d1258ffe16490958af0b31b134c220628ff8e77e1e460d8"
+        },
+        {
+          "name": "geo49999_18_99264_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99264/215791",
+          "sha256": "6407c467d57547a361bc6d181e98d2f34223ea71292ded6fdb03054f858de50a"
+        },
+        {
+          "name": "geo49999_18_99263_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99263/215792",
+          "sha256": "8c0625ba1a6e34d1bc470edb6ecb4eb58063f20a82f18a4e766e0b5a02e8dd74"
+        },
+        {
+          "name": "geo49999_18_99264_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/49999/18/99264/215792",
+          "sha256": "2c55fab41500b82a352da64948b58cb3c0a8aadec81b6a971d8b4850bb245ae2"
+        },
+        {
+          "name": "geo56102_18_99263_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99263/215791",
+          "sha256": "1ff49b0a93528bafdb98cbf345da462c2918e0a450c4e7e2b082d605658cf20e"
+        },
+        {
+          "name": "geo56102_18_99264_215791.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99264/215791",
+          "sha256": "958e7f44c1c5ff8965c445d9a9812d5d4b34560c9990871122371b04e66d3dfb"
+        },
+        {
+          "name": "geo56102_18_99263_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99263/215792",
+          "sha256": "2b38628e68059563e48353428ab184f8481abeeaee4d4bc7842d0608679276fe"
+        },
+        {
+          "name": "geo56102_18_99264_215792.jpg",
+          "url": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56102/18/99264/215792",
+          "sha256": "f1b48d1ea5592a9c83c4d6753d973a936e989613315b606fa044734709c8a3cc"
+        }
+      ]
+    },
+    "front": {
+      "title": "北航新闻网 · 图2 · 服务站沿街立面",
+      "url": "https://news.buaa.edu.cn/info/1010/39319.htm",
+      "photos": [
+        {
+          "image": "https://news.buaa.edu.cn/__local/0/53/86/9096D0C2A1CBD86795B03050D4E_A86D6C79_2FF15.jpg?e=.jpg",
+          "pixel": [
+            570,
+            293
+          ],
+          "sha256": "bcbf9e5fe52e5a7e29b0b771195e4d8904129d8f8a6adcbf4c6db57f89f02dfc"
+        }
+      ],
+      "note": "图2 · 服务站沿街立面。保留站房的外观关系，不引入运营商、营业时间和广告。",
+      "direct": "https://news.buaa.edu.cn/__local/0/53/86/9096D0C2A1CBD86795B03050D4E_A86D6C79_2FF15.jpg?e=.jpg"
+    },
+    "corner": {
+      "title": "北航新闻网 · 图3 · 取件区外檐与屋架",
+      "url": "https://news.buaa.edu.cn/info/1010/39319.htm",
+      "photos": [
+        {
+          "image": "https://news.buaa.edu.cn/__local/5/2D/92/7ECA1656A6B8FC59F4BB660C58E_4EC31470_34416.jpg?e=.jpg",
+          "pixel": [
+            570,
+            348
+          ],
+          "sha256": "f27c65f0eba0a913db562871e50b7eabea2e7503909e702ac3673e5292e46de2"
+        }
+      ],
+      "note": "图3 · 取件区外檐与屋架。保留站房的外观关系，不引入运营商、营业时间和广告。",
+      "direct": "https://news.buaa.edu.cn/__local/5/2D/92/7ECA1656A6B8FC59F4BB660C58E_4EC31470_34416.jpg?e=.jpg"
+    },
+    "bank": {
+      "title": "北航新闻网 · 图4 · 柜列与矮墙",
+      "url": "https://news.buaa.edu.cn/info/1010/39319.htm",
+      "photos": [
+        {
+          "image": "https://news.buaa.edu.cn/__local/A/7B/AB/41666362FB8256408487B3F0FF5_2EB328EF_1FFB4.jpg?e=.jpg",
+          "pixel": [
+            570,
+            351
+          ],
+          "sha256": "188667f7d37e4f70f918aaf6fc482dc36f4759b85c2fcd07b57928a896fc42ef"
+        }
+      ],
+      "note": "图4 · 柜列与矮墙。保留站房的外观关系，不引入运营商、营业时间和广告。",
+      "direct": "https://news.buaa.edu.cn/__local/A/7B/AB/41666362FB8256408487B3F0FF5_2EB328EF_1FFB4.jpg?e=.jpg"
+    }
+  },
+  "views": [
+    {
+      "id": "XY-PARCEL-S",
+      "key": "front",
+      "title": "蓝色檐牌与玻璃门",
+      "target": [
+        267.379,
+        1.99,
+        308.206
+      ],
+      "eye": [
+        257.47,
+        1.881,
+        307.836
+      ],
+      "fov": 47,
+      "aspect": 1.47,
+      "source": "front",
+      "description": "沿科技园路望向唯实园，正中的浅蓝墙裙和两侧敞棚在同一道檐牌下。"
+    },
+    {
+      "id": "XY-PARCEL-S",
+      "key": "corner",
+      "title": "敞棚转角与桁架",
+      "target": [
+        267.348,
+        2.273,
+        300.31
+      ],
+      "eye": [
+        261.2,
+        1.901,
+        296.229
+      ],
+      "fov": 47,
+      "aspect": 1.41,
+      "source": "corner",
+      "description": "蓝色横牌在西侧，转角处可以看到下弦和斜腹杆。"
+    },
+    {
+      "id": "XY-PARCEL-S",
+      "key": "bank",
+      "title": "取件柜与木压顶",
+      "target": [
+        271.4,
+        1.522,
+        297.57
+      ],
+      "eye": [
+        275.346,
+        1.92,
+        294.498
+      ],
+      "fov": 44,
+      "aspect": 1.47,
+      "source": "bank",
+      "description": "哑白柜门上分出窄色带。前面的浅色矮墙分两档，顶上压有木板。"
+    },
+    {
+      "id": "XY-PARCEL-S",
+      "key": "side",
+      "title": "广场南边的屋架",
+      "target": [
+        271.355,
+        2.082,
+        296.481
+      ],
+      "eye": [
+        287.194,
+        2.582,
+        284.385
+      ],
+      "fov": 38,
+      "aspect": 1.41,
+      "source": "plaza",
+      "description": "从木铺地回望，站房低檐落在绿篱后，左侧的红色小路绕向草坡。"
+    },
+    {
+      "id": "XY-PARCEL-S",
+      "key": "aerial",
+      "title": "站棚和圆场的位置",
+      "target": [
+        279.7,
+        1.927,
+        294.12
+      ],
+      "eye": [
+        324.72,
+        38.14,
+        245.516
+      ],
+      "fov": 32,
+      "aspect": 1.48,
+      "source": "roof",
+      "description": "主棚短边朝圆形广场，背面可见树间的一小块蓝顶。"
+    },
+    {
+      "id": "XY-WEISHI",
+      "key": "seat",
+      "title": "树下白栏与木长凳",
+      "target": [
+        269.532,
+        0.846,
+        278.38
+      ],
+      "eye": [
+        274.482,
+        1.767,
+        283.168
+      ],
+      "fov": 45,
+      "aspect": 1.38,
+      "source": "plaza",
+      "description": "沿西侧广场排列的长凳背靠白色管栏。外侧树篱将广场和人行道隔开。"
+    }
+  ],
+  "comparisons": [
+    {
+      "code": "refine-obs-sightdepot-front",
+      "title": "蓝色檐牌与玻璃门",
+      "url": "https://news.buaa.edu.cn/__local/0/53/86/9096D0C2A1CBD86795B03050D4E_A86D6C79_2FF15.jpg?e=.jpg",
+      "sourceTitle": "北航新闻网 · 图2 · 服务站沿街立面",
+      "sourcePage": "https://news.buaa.edu.cn/info/1010/39319.htm",
+      "direction": "在科技园路朝东看",
+      "compare": "对齐玻璃门两边的浅蓝墙裙。檐牌贯通两侧，柜列从两边向后延伸。",
+      "limits": "校方沿街照片拍摄于 2015 年。站房体量与屋架另据全景交叉核对，招牌和设备按旧照概括，未核实当前运营信息。"
+    },
+    {
+      "code": "refine-obs-sightdepot-corner",
+      "title": "敞棚转角与桁架",
+      "url": "https://news.buaa.edu.cn/__local/5/2D/92/7ECA1656A6B8FC59F4BB660C58E_4EC31470_34416.jpg?e=.jpg",
+      "sourceTitle": "北航新闻网 · 图3 · 取件区外檐与屋架",
+      "sourcePage": "https://news.buaa.edu.cn/info/1010/39319.htm",
+      "direction": "从站房北边沿路往南看",
+      "compare": "远端是玻璃门，近端能看到支柱、斜撑、白色柜体和金属网车。",
+      "limits": "校方沿街照片拍摄于 2015 年。站房体量与屋架另据全景交叉核对，招牌和设备按旧照概括，未核实当前运营信息。"
+    },
+    {
+      "code": "refine-obs-sightdepot-bank",
+      "title": "取件柜与木压顶",
+      "url": "https://news.buaa.edu.cn/__local/A/7B/AB/41666362FB8256408487B3F0FF5_2EB328EF_1FFB4.jpg?e=.jpg",
+      "sourceTitle": "北航新闻网 · 图4 · 柜列与矮墙",
+      "sourcePage": "https://news.buaa.edu.cn/info/1010/39319.htm",
+      "direction": "从广场一侧斜看敞棚",
+      "compare": "看柜门水平分格、柜顶色带和柜前的高低木边。",
+      "limits": "格口疏密、屏幕位置与柜列数量按旧照估算。没有复刻标号和操作信息。"
+    },
+    {
+      "code": "refine-obs-sightdepot-side",
+      "title": "广场南边的屋架",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110286",
+      "sourceTitle": "北航招生办 · 唯实园1",
+      "direction": "选唯实园1，向圆木铺地后方转",
+      "compare": "找浅灰色屋架和转角树篱。画面右侧是沿广场排开的白色栏杆。",
+      "limits": "校方沿街照片拍摄于 2015 年。站房体量与屋架另据全景交叉核对，招牌和设备按旧照概括，未核实当前运营信息。",
+      "menu": "学院路校区 / 唯实园 / 唯实园1"
+    },
+    {
+      "code": "refine-obs-sightdepot-aerial",
+      "title": "站棚和圆场的位置",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110310",
+      "sourceTitle": "北航招生办 · 新主楼楼顶B",
+      "direction": "新主楼楼顶B，朝唯实园西侧俯看",
+      "compare": "沿路找到长灰顶，核对北面的木铺地、红色环座和西侧一排树。",
+      "limits": "灰棚南侧的短蓝顶仅按可见轮廓表现。用途、长度和与主棚的连通关系未核实。",
+      "menu": "学院路校区 / 新主楼 / 新主楼楼顶B"
+    },
+    {
+      "code": "refine-obs-sightdepot-seat",
+      "title": "树下白栏与木长凳",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110286",
+      "sourceTitle": "北航招生办 · 唯实园1",
+      "direction": "转向木铺地和沿路树列",
+      "compare": "白栏中间有开口，木条座面向广场；树篱位于座背后面。",
+      "limits": "根据全景估计段数、立柱和座面做法，未量测尺度。",
+      "menu": "学院路校区 / 唯实园 / 唯实园1"
+    }
+  ],
+  "registration": {
+    "bounds": [
+      266.42,
+      296.38,
+      276.65,
+      320.06
+    ],
+    "datum": "科技园路中心和广场圆场西南侧",
+    "uncertainty": "原公告附有方位示意图。由平面影像判定长向，结合圆铺地比例与屋顶视角估算灰棚长宽，蓝顶轮廓受树冠遮挡。"
+  }
+}

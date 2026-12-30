@@ -331,7 +331,9 @@ def _old_office_letters(mat,t,lo,hi,mid):
 
 def _office(g):
     g.begin('xy-f-L106')
-    f=Face(g,143,-106,0,-1)
+    # The reverse panorama identifies the service hall at No. 8.
+    # This portal belongs on the south, facing the two small houses.
+    f=Face(g,143,-92,0,1)
     # The original three door groups are set behind the new stone reveal.
     # In the photo only the middle bay is a door; the others have high sills.
     f.box(0,3.019,1.506,14.635,4.735,.157,'#a49a8d')
@@ -354,12 +356,12 @@ def _office(g):
     for u in np.linspace(-7.356,7.356,9):
         f.pane(u,5.92,3.583,.024,1.117,'#b3aa97')
     for j,ch in enumerate('办公楼'):
-        td_signs.text(g,ch,f.p((j-1)*3.582,5.928,3.618),.948,'#86642f','north')
+        td_signs.text(g,ch,f.p((j-1)*3.582,5.928,3.618),.948,'#86642f','south')
     for side in (-1,1):
         for u in (3.364,6.049):
             f.box(side*u,12.751,1.377,.136,12.815,.362,'#5b636a')
-        for j in range(4):
-            f.box(side*4.651,7.48+3.692*j,1.431,3.043,.185,.524,'#d1cbbd')
+        for y in (7.891,10.993,13.902,17.595):
+            f.box(side*4.651,y-1.37,1.431,3.043,.185,.524,'#d1cbbd')
 
 
 def _seven(g):

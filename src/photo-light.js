@@ -399,7 +399,7 @@ export function createPhotoLighting(THREE,renderer,scene,camera,sun,hemi,fill,sk
  }
  function decorate(o){
   if(!current)return;
-  const mat=o.material,layer=({'site-road':'road','site-lawn':'grass','site-tile':'pavement','site-lining':'facadeTile','site-tilewall':'tileWall','site-pier':'stonewall'}[mat.userData?.layer])||mat.userData?.layer||(
+  const mat=o.material,layer=({'site-gravel':'basin','site-road':'road','site-lawn':'grass','site-tile':'pavement','site-lining':'facadeTile','site-tilewall':'tileWall','site-pier':'stonewall'}[mat.userData?.layer])||mat.userData?.layer||(
     /^(Tree bark|V2 bark)$/.test(mat.name)?'bark':
     /^(Lawn|Lighter formal lawn|V2 landscaped lawn|V2 rich grass)$/.test(mat.name)?'grass':
     mat.name==='Warm grey asphalt'?'road':
@@ -410,7 +410,26 @@ export function createPhotoLighting(THREE,renderer,scene,camera,sun,hemi,fill,sk
   if(layer==='winterrail'||layer==='winterdetail'||layer==='runoff')rails.push(o);
   if(layer==='pool')wet.push(o);
   if(layer==='waterglass'){mat.roughness=.84;mat.metalness=.09}
-  if(layer==='site-courtglass'){
+  if(layer==='site-rockface'){
+   mat.roughness=.92;
+   define(mat,layer,[
+    'vec2 st=vSite.xz+vSite.yy*vec2(.582,-.649);',
+    'float detail=1.-smoothstep(.026,.145,length(fwidth(st)));',
+    'float stone=grain(st*4.2)*.34+grain(st*18.4)*.4+grain(st*67.)*.26;',
+    'float line=grain(vec2(vSite.x+vSite.z*.87,vSite.y*12.+.61*stone)*2.79);',
+    'float base=smoothstep(.183,.52,vSite.y);',
+    'float color=grain(st*1.94);',
+    'diffuseColor.rgb*=(.64+.32*base)*(.78+.379*color+(.785*(stone-.5)+.42*(line-.5))*detail);'
+   ].join('\n'));
+  }else if(layer==='site-rapids'){
+   mat.roughness=.31;mat.metalness=.14;
+   define(mat,layer,[
+    'vec2 s=vec2(vSite.x+.38*vSite.z,vSite.y);',
+    'float detail=1.-smoothstep(.009,.057,length(fwidth(s)));',
+    'float ripple=grain(s*vec2(55.,7.))*.72+grain(s*vec2(95.,16.))*.28;',
+    'diffuseColor.rgb*=.93+1.17*detail*(ripple-.5);'
+   ].join('\n'),'outgoingLight+=diffuseColor.rgb*.122;');
+  }else if(layer==='site-courtglass'){
    // The C5 and C7 panels see the 4.12 m blades of the suspended roof.
    // Intersect a reflected ray with the measured curved underside and
    // filter the lines by their screen footprint. No additional camera.
@@ -510,7 +529,7 @@ export function createPhotoLighting(THREE,renderer,scene,camera,sun,hemi,fill,sk
     north?'float gloss=.266+.274*viewFres+.175*high;':'float gloss=.144+.288*viewFres+.045*high;',
     'outgoingLight=outgoingLight*.768+environment*gloss*(.788+.282*paneNoise);'
    ].join('\n'));
-  }else if(/^Green Garden lotus leaf \d+ \| skin$/.test(mat.name)){
+  }else if(/^(?:Green Garden lotus leaf|Peltate pad) \d+ \| skin$/.test(mat.name)){
    mat.metalness=0;mat.roughness=.79;
    define(mat,'lotus-leaf',[
     'vec2 local = vSite.xz+vSite.yy*vec2(.877,.617);',

@@ -1,0 +1,240 @@
+{
+  "scope": "绿园西南水湾白石桥。沿用上版桥轴和拱脚，按栏板近照替换原来光滑的横杆、球顶望柱和侧面露出的踏步。",
+  "sources": {
+    "front": {
+      "title": "北航新闻网 · 秋日荷花池",
+      "url": "https://news.buaa.edu.cn/info/1009/60241.htm",
+      "photos": [
+        {
+          "image": "https://news.buaa.edu.cn/__local/F/6A/97/6CCF97F77E6B761B9FF87ACAD41_2CC87D07_20D51.jpeg",
+          "pixel": [
+            1080,
+            516
+          ],
+          "sha256": "bec26d6bad4a33b23d1f5ddd213d51e9fb66c461bb3724e9ea34fa3f361b8fe4"
+        }
+      ],
+      "note": "正面可见石栏、望柱、桥台下部的深色砌块、桥后叠石和水边木凳。",
+      "direct": "https://news.buaa.edu.cn/__local/F/6A/97/6CCF97F77E6B761B9FF87ACAD41_2CC87D07_20D51.jpeg"
+    },
+    "far": {
+      "title": "北京日报 · 绿园荷花池",
+      "url": "https://xinwen.bjd.com.cn/content/s6aed3ea0e4b0e42f8f028a56.html",
+      "photos": [
+        {
+          "image": "https://static.bjd.com.cn/dams-res/editing/image/202611/06/emhcba0g6ot0afn3awrcqry6_m.jpg",
+          "pixel": [
+            1156,
+            710
+          ],
+          "sha256": "6f2f989085230605a25b489c456f325becd0fb34185e7d2249d1003c277b4a05"
+        }
+      ],
+      "note": "从水面对岸看桥身比例和假山方向。",
+      "direct": "https://static.bjd.com.cn/dams-res/editing/image/202611/06/emhcba0g6ot0afn3awrcqry6_m.jpg"
+    },
+    "top": {
+      "title": "北航招生办 · 绿园 夏 (3)",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110298",
+      "menu": "学院路校区 / 绿园 / 绿园 夏 (3)",
+      "note": "下视见竖纹柱头、石栏小柱和斜边栏板，向假山转身可见台阶与叠水。"
+    },
+    "from": {
+      "title": "北航招生办 · 绿园2（秋）",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110294",
+      "menu": "学院路校区 / 绿园 / 绿园2（秋）",
+      "note": "桥面朝北有一条碎石路。桥的西南侧堆石延伸到树脚，树下留木凳。"
+    },
+    "water": {
+      "title": "北航招生办 · 绿园 夏(5)",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110300",
+      "menu": "学院路校区 / 绿园 / 绿园 夏(5)",
+      "note": "桥上回望可从东侧池塘沿台阶转向西侧叠水，紧接石岸。"
+    },
+    "low": {
+      "title": "北航招生办 · 绿园 夏 (2)",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110297",
+      "menu": "学院路校区 / 绿园 / 绿园 夏 (2)",
+      "note": "南岸树旁朝西看桥，桥下留有通水口，假山位于桥南。"
+    }
+  },
+  "views": [
+    {
+      "id": "XY-GREEN",
+      "key": "lake",
+      "title": "隔水看白石桥",
+      "target": [
+        3.04,
+        1.86,
+        -231.5
+      ],
+      "eye": [
+        18.4,
+        1.72,
+        -234.44
+      ],
+      "fov": 39,
+      "aspect": 1.36,
+      "source": "front",
+      "description": "拱孔两侧是浅色石墙。桥栏沿坡逐节升高，桥心的一段是平的。"
+    },
+    {
+      "id": "XY-GREEN",
+      "key": "baluster",
+      "title": "栏板上的小石柱",
+      "target": [
+        2.445,
+        2.706,
+        -229.78
+      ],
+      "eye": [
+        4.4,
+        3.371,
+        -230.25
+      ],
+      "fov": 47,
+      "aspect": 1.26,
+      "source": "top",
+      "description": "横栏下有收腰小石柱。实心栏板和顶栏间留着透空的窄缝。"
+    },
+    {
+      "id": "XY-GREEN",
+      "key": "cap",
+      "title": "望柱顶的竖纹",
+      "target": [
+        4.315,
+        3.394,
+        -231.335
+      ],
+      "eye": [
+        3.382,
+        3.591,
+        -230.29
+      ],
+      "fov": 41,
+      "aspect": 1.25,
+      "source": "top",
+      "description": "方形石柱顶上接一圈带竖槽的圆柱，四周略有收口。"
+    },
+    {
+      "id": "XY-GREEN",
+      "key": "treads",
+      "title": "桥顶向北看石阶",
+      "target": [
+        1.42,
+        0.71,
+        -238.56
+      ],
+      "eye": [
+        3.25,
+        4.13,
+        -231.11
+      ],
+      "fov": 50,
+      "aspect": 1.26,
+      "source": "from",
+      "description": "桥顶有一小段平台，两侧石阶顺坡接到树下的碎拼步道。"
+    },
+    {
+      "id": "XY-GREEN",
+      "key": "arc",
+      "title": "临水看拱脚",
+      "target": [
+        3.704,
+        0.928,
+        -231.728
+      ],
+      "eye": [
+        8.545,
+        0.894,
+        -233.775
+      ],
+      "fov": 49,
+      "aspect": 1.3,
+      "source": "front",
+      "description": "斜砌的拱券围住单孔桥洞，近水处能看到较深的基石。"
+    },
+    {
+      "id": "XY-GREEN",
+      "key": "over",
+      "title": "从南岸望向桥心",
+      "target": [
+        3.14,
+        2.48,
+        -231.71
+      ],
+      "eye": [
+        10.86,
+        2.03,
+        -222.46
+      ],
+      "fov": 50,
+      "aspect": 1.33,
+      "source": "low",
+      "description": "从池边看，两侧栏杆沿斜坡升到桥顶，桥旁留着一小片水湾。"
+    }
+  ],
+  "comparisons": [
+    {
+      "code": "refine-obs-sightbridge-lake",
+      "title": "隔水看白石桥",
+      "url": "https://news.buaa.edu.cn/__local/F/6A/97/6CCF97F77E6B761B9FF87ACAD41_2CC87D07_20D51.jpeg",
+      "sourceTitle": "北航新闻网 · 秋日荷花池",
+      "sourcePage": "https://news.buaa.edu.cn/info/1009/60241.htm",
+      "direction": "看桥中央上缘、拱孔下缘和右岸的长凳。",
+      "compare": "沿斜边排布的栏板和桥脚的深色石带。",
+      "limits": "牌面能分辨出色块，字迹不清，未补刻文字。"
+    },
+    {
+      "code": "refine-obs-sightbridge-baluster",
+      "title": "栏板上的小石柱",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110298",
+      "sourceTitle": "北航招生办 · 绿园 夏 (3)",
+      "direction": "向下看桥两侧，放大栏板上方。",
+      "compare": "小柱、栏板内框和顶部两道石线。",
+      "limits": "桥位及石材细部按图估计。",
+      "menu": "学院路校区 / 绿园 / 绿园 夏 (3)"
+    },
+    {
+      "code": "refine-obs-sightbridge-cap",
+      "title": "望柱顶的竖纹",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110298",
+      "sourceTitle": "北航招生办 · 绿园 夏 (3)",
+      "direction": "转向桥侧，贴近看柱头。",
+      "compare": "圆柱竖槽与下方方柱的过渡。",
+      "limits": "槽数和收口尺寸按近照估计。",
+      "menu": "学院路校区 / 绿园 / 绿园 夏 (3)"
+    },
+    {
+      "code": "refine-obs-sightbridge-treads",
+      "title": "桥顶向北看石阶",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110294",
+      "sourceTitle": "北航招生办 · 绿园2（秋）",
+      "direction": "打开后看画面下部的踏步，再向前看树下铺装。",
+      "compare": "石阶两侧斜边、桥头收尾和岸边的长凳。",
+      "limits": "踏步数量沿用上版，台面宽度和弧形收头按比例修整。",
+      "menu": "学院路校区 / 绿园 / 绿园2（秋）"
+    },
+    {
+      "code": "refine-obs-sightbridge-arc",
+      "title": "临水看拱脚",
+      "url": "https://news.buaa.edu.cn/__local/F/6A/97/6CCF97F77E6B761B9FF87ACAD41_2CC87D07_20D51.jpeg",
+      "sourceTitle": "北航新闻网 · 秋日荷花池",
+      "sourcePage": "https://news.buaa.edu.cn/info/1009/60241.htm",
+      "direction": "放大桥孔和下方水线。",
+      "compare": "桥洞敞开，桥台和岸边叠石相接。",
+      "limits": "桥位及石材细部按图估计。"
+    },
+    {
+      "code": "refine-obs-sightbridge-over",
+      "title": "从南岸望向桥心",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110297",
+      "sourceTitle": "北航招生办 · 绿园 夏 (2)",
+      "direction": "朝桥转动，沿水岸看桥顶及坡脚。",
+      "compare": "桥身厚度、栏杆透空和假山之间的关系。",
+      "limits": "桥位及石材细部按图估计。",
+      "menu": "学院路校区 / 绿园 / 绿园 夏 (2)"
+    }
+  ],
+  "limits": "桥心、朝向按上版示意。雕刻轮廓和桥台比例按实景拟合，照片不能证明栏板尺寸或铭文。"
+}

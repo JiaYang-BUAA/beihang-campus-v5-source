@@ -2,7 +2,7 @@
 // the downloaded model. Rebuild the small shared plant prototypes for the web
 // view only, including woody forks and sprigs that do not turn with the camera.
 export function buildPlanting(T){
- const selected=/^(Broadleaf grove [0-9]+|(?:Shahe pair of evergreens|Courtyard cedar|South Lake willow|Braced sapling|Way tree|Privet|Tuft|New North flower spikes|Dwarf maple|Yellow privet|Spirea) \| paint)$/;
+ const selected=/^(Broadleaf grove [0-9]+|(?:Shahe pair of evergreens|Courtyard cedar|South Lake willow|Braced sapling|Way tree|Lü Yuan plane tree [0-2]|Crabapple in front of cafe|Garden clipped shrub [0-2]|Privet|Tuft|New North flower spikes|Dwarf maple|Yellow privet|Spirea) \| paint)$/;
  const tau=Math.PI*2,V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z);
  const rand=seed=>()=>((seed=Math.imul(1664525,seed)+1013904223>>>0)/4294967296);
  function broadleaf(){
@@ -59,8 +59,8 @@ export function buildPlanting(T){
  let atlas;
  function fromSurvey(o){
   const key=o.material.name,grass=key.startsWith('Tuft'),spikes=key.startsWith('New North'),braced=key.startsWith('Braced');
-  const cedar=key.startsWith('Courtyard cedar');
-  const spruce=cedar||key.startsWith('Shahe pair of evergreens'),willow=key.startsWith('South Lake'),tall=key.startsWith('Way'),low=key.startsWith('Privet')||key.startsWith('Yellow')||key.startsWith('Spirea');
+  const cedar=key.startsWith('Courtyard cedar'),plane=key.startsWith('Lü Yuan plane tree'),crab=key.startsWith('Crabapple');
+  const spruce=cedar||key.startsWith('Shahe pair of evergreens'),willow=key.startsWith('South Lake'),tall=key.startsWith('Way'),low=key.startsWith('Garden clipped')||key.startsWith('Privet')||key.startsWith('Yellow')||key.startsWith('Spirea');
   const autumn=key.startsWith('Dwarf'),grove=key.startsWith('Broadleaf');
   const seed=(key.match(/[0-9]+/)||[braced?53:tall?192:low?29:78])[0]*812873;
   const r=rand(seed),a=[],n=[],f=[],uv=[],co=[],base=o.geometry;
@@ -81,7 +81,7 @@ export function buildPlanting(T){
     const l=start+2*i,h=start+2*((i+1)%k);f.push(l,h,h+1,l,h+1,l+1)
    }
   }
-  if(braced||tall||willow||spruce){
+  if(plane||crab||braced||tall||willow||spruce){
    // Retain the precise braces, the fastening ring and the trunks. The original
    // brown and green faces belong to separate welded vertex sets.
    const {position,normal,color}=base.attributes,idx=base.index,cache=new Map();
@@ -190,6 +190,8 @@ export function buildPlanting(T){
   }else{
    if(braced){center.set(0,2.74,0);size.set(1.31,1.26,1.22)}
    if(willow){center.set(.09,5.03,.14);size.set(3.47,2.331,3.41)}
+   if(crab){center.set(.04,4.11,.17);size.set(3.28,2.051,2.91)}
+   if(plane){center.set(.27,7.75,.38);size.set(4.55,3.78,4.42)}
    if(tall){center.set(0,5.38,0);size.set(2.75,2.43,2.84)}
    if(low){center.set(0,.276,0);size.set(.486,.321,.448)}
    if(autumn){center.set(0,1.94,0);size.set(1.53,1.176,1.31)}
@@ -198,7 +200,7 @@ export function buildPlanting(T){
    const trunk=at(0,willow?-1.37:low?-.96:braced?-1.005:tall?-.81:-.87,0);
    if(autumn)limb(V(0,-.05,0),trunk,.058,.035,6);
    limb(trunk,at(.031,.55,-.015),area*(braced?.034:.057),area*.014,5);
-   const count=willow?23:low?8:braced?13:14;
+   const count=willow?23:plane?30:crab?26:low?8:braced?13:14;
    const colours=willow?[0x7e9d45,0x97b55a,0x92ad52,0x7e9e54]:autumn?[0x99422a,0xab4939,0xbe5d4a]:key.startsWith('Yellow')?[0x9daf44,0xa7b547,0x89ab39]:
     braced?[0x90b74e,0x7ca43d,0xaec85c]:low?[0x72983e,0x78a145,0x648c32]:[0x8bb150,0x87a844,0x7da04d,0x728e3c,0x9db956];
    for(let i=0;i<count;i++){
@@ -239,13 +241,13 @@ export function buildPlanting(T){
       }
      }
     }
-    const sprays=low?6:braced?9:10;
+    const sprays=low?6:plane?19:crab?18:braced?9:10;
     for(let j=0;j<sprays;j++){
      const u=angle+j*2.3999,tilt=j===0?-1.33:r()*2.31-.8;
      const d=V(Math.cos(u)*Math.cos(tilt),Math.sin(tilt),Math.sin(u)*Math.cos(tilt));
      const rootPos=tip.clone().lerp(mid,j%2?.08+r()*.62:.04);
      const right=V(-Math.sin(u),0,Math.cos(u)).applyAxisAngle(d,(r()-.5)*2.53);
-     const factor=(low?.803:braced?.487:.639)*(.72+.56*r())*(j===0?.697:1);
+     const factor=(low?.803:braced?.487:plane?.505:.639)*(.72+.56*r())*(j===0?.697:1);
      const w=factor*(.277+.244*r()),l=factor*.991;
      const n0=V(sx*.59,.41+.257*y,sz*.59).addScaledVector(d,.35).normalize();
      const col=shade.clone().multiplyScalar(.86+.34*r());

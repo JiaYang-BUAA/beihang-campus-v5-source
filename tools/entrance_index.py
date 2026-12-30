@@ -9,7 +9,7 @@ DEFAULT={'L101':'看北门','L102':'看北门','L103':'看南门','L104':'看南
          'JK204':'看角厅','JK205':'看西廊','JK206':'看东廊','C3':'看大厅','C4':'看北门',
          'C5':'看前庭','C7':'看入口','C9':'看前庭'}
 SINGLE={
- 'L106':('看北门','refine-xy-office-north'),
+ 'L106':('看正门','refine-xy-office-north'),
  'L108':('看门楣','refine-obs-extxy-ruxin-sign'),
  'PT102':('看三拱','refine-obs-extxy-music'),
  'PT108':('看南门','refine-obs-extxy-clinic-entry'),
@@ -244,6 +244,50 @@ GROUNDS={
  'A3':[('看弯道','refine-obs-groundhz5-turn')]
 }
 
+SIGHTS={
+ 'XY-GREEN':[('石拱桥','refine-obs-sightbridge-lake'),('看叠水','refine-obs-sightspring-falls'),('看荷塘','refine-obs-sightislet-summer'),('看石阶','refine-obs-sightshore-curve')],
+ 'XY-ISLET':[('野鸭岛','refine-obs-sightislet-reed'),('看水鸟','refine-obs-sightislet-pair')],
+ 'XY-WEISHI':[('看木台','refine-obs-sightweishi-steps'),('红色环座','refine-obs-sightweishi-seat'),('看双圆','refine-obs-sighthill-two'),('看坡顶','refine-obs-sighthill-letter'),('楼顶视角','refine-obs-sightfan-grove')],
+ 'XY-PARCEL-S':[('看正面','refine-obs-sightdepot-front'),('看取件区','refine-obs-sightdepot-corner')],
+ '东部附属建筑-05':[('咖啡入口','refine-obs-sightcafe-main'),('两处雨篷','refine-obs-sightcafe-pair'),('海棠园','refine-obs-sighttea-fork'),('看木台','refine-obs-sighttea-shade')],
+ 'L106':[('看东门','refine-obs-sightoffice-door'),('看南面','refine-obs-sightportico-front'),('看前庭','refine-obs-sightsquare-garden')],
+ 'XY-N-114':[('看立面','refine-obs-sightlife-bands'),('看东端','refine-obs-sightlife-lane')],
+ 'XY-N-WY':[('看门廊','refine-obs-sightlife2-porch'),('看坡道','refine-obs-sightlife2-ramp')],
+ 'SS131':[('看东面','refine-obs-sightlife3-east')],
+ 'SS132':[('看短翼','refine-obs-sightlife4-short')],
+ 'SS133':[('看遮阳板','refine-obs-sightlife4-shades'),('看转角','refine-obs-sightlife3-corner')],
+ 'SS134':[('看庭院','refine-obs-sightlife3-court')],
+ 'SS135':[('看西面','refine-obs-sightlife3-west'),('看树岛','refine-obs-sightlife4-island')],
+ 'SS136':[('看墙脚','refine-obs-sightlife3-plinth')],
+ '西北生活区-04':[('看两楼','refine-obs-sightlife5-pair'),('看拱门','refine-obs-sightlife6-arch')],
+ '西北生活区-03':[('玻璃转角','refine-obs-sightlife5-west')],
+ '西北生活区-01':[('看北面','refine-obs-sightlife6-north'),('看坐凳','refine-obs-sightlife6-gate')],
+ '西北生活区-09':[('看开口','refine-obs-sightlife6-open')],
+ '西北生活区-13':[('看车位','refine-obs-sightlife7-pad')],
+ '西北生活区-19':[('看拱棚','refine-obs-sightlife7-screen')],
+ '西北生活区-21':[('看坡棚','refine-obs-sightlife7-flat')],
+ 'G103':[('五座拱窗','refine-obs-sightlife8-facade'),('看金字','refine-obs-sightlife8-porch'),('看花格','refine-obs-sightlife8-lattice')],
+ 'SH-AIR01':[('看机头','refine-obs-sightsh-glass'),('看机尾','refine-obs-sightsh-tail'),('看环路','refine-obs-sightsh-ring'),('沿路看','refine-obs-sightsh2-lane')],
+ 'SH-AIR02':[('看座舱','refine-obs-sightsh3-glass'),('看车轮','refine-obs-sightsh3-pair')],
+ 'SH-AIR06':[('北京一号','refine-obs-sightsh4-one'),('看舷窗','refine-obs-sightsh4-windows')],
+ 'SH-AIR07':[('看机翼','refine-obs-sightsh4-wings'),('北京五号','refine-obs-sightsh4-five')],
+ 'SH-AIR04':[('看窗框','refine-obs-sightsh5-frame'),('看展牌','refine-obs-sightsh5-label')],
+ 'SH-AIR05':[('看涂装','refine-obs-sightsh5-star'),('看圆窗','refine-obs-sightsh5-three')],
+ 'ST202':[('看西门','refine-obs-sightsh6-walk'),('看窗肋','refine-obs-sightsh6-ribs')],
+ 'SH-WEST':[('看东广场','refine-obs-sightsh7-garden'),('看指引牌','refine-obs-sightsh7-directory')],
+ 'SS209':[('看北门','refine-obs-sightsh7-nine'),('看门廊','refine-obs-sightsh7-door')],
+ 'SS208':[('看转角','refine-obs-sightsh8-corner'),('看木座','refine-obs-sightsh8-seat'),('广场一侧','refine-obs-sightsh7-pass')],
+ 'HZ-WET':[('看湿地','refine-obs-sighthz-front'),('看圆台','refine-obs-sighthz-deck'),('看白桥','refine-obs-sighthz2-white'),('西岸花园','refine-obs-sighthz2-garden')],
+ 'HZ-W3':[('看桥头','refine-obs-sighthz2-arrive')],
+ 'HZ-W2':[('看回环','refine-obs-sighthz2-loop')],
+ 'C3':[('看入口','refine-obs-sighthz3-entry'),('看玻璃','refine-obs-sighthz3-pairs'),('看侧面','refine-obs-sighthz3-return')],
+ 'HZ-TRACK':[('看起点','refine-obs-sighthz4-start'),('南弯道','refine-obs-sighthz4-finish')],
+ 'HZ-STAND':[('看座席','refine-obs-sighthz4-rows'),('看全貌','refine-obs-sighthz4-home')],
+ 'S4':[('看转角','refine-obs-sighthz5-corner'),('看树池','refine-obs-sighthz5-strip')],
+ 'S3':[('看侧巷','refine-obs-sighthz5-lane')],
+ 'HZ-PLAZA':[('看西庭','refine-obs-sighthz6-bend'),('看东庭','refine-obs-sighthz7-court'),('看弧阶','refine-obs-sighthz7-seats'),('看中轴','refine-obs-sighthz7-axis')],
+}
+
 def options(n):
  bid=n['id'];block=n.get('short','')
  if bid=='JK112':
@@ -274,7 +318,7 @@ def options(n):
  out=[]
  if bid in SINGLE:out.append(SINGLE[bid])
  if bid in DEFAULT:out.append((DEFAULT[bid],'entrance'))
- return out+GROUPS.get(bid,[])+GROUNDS.get(bid,[])
+ return out+GROUPS.get(bid,[])+GROUNDS.get(bid,[])+SIGHTS.get(bid,[])
 
 TIPS={
  'XY-VOLLEY-ART':'仅定位到游泳馆广场，雕塑点位和朝向待现场核对。',

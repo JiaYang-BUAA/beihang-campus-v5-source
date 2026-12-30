@@ -1,0 +1,93 @@
+{
+  "campus": "shahe",
+  "title": "第四院东广场与九公寓北门",
+  "ids": [
+    "SH-WEST",
+    "SS208",
+    "SS209"
+  ],
+  "sources": {
+    "front": {
+      "title": "北航招生公开全景 · 西区学生生活区外景",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "image": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "menu": "沙河校区 → 生活区 → 西区学生生活区外景",
+      "sha256": "890e10de8a60bcf750522adb3207a212691fe457161d84c175051f6e4f3fc2c5",
+      "observation": "面向第四院可见白色立牌、三条深色铺装带、8 公寓架空过厅。向左转，靠左的九公寓门廊向外突出，顶上为短檐，浅色墙垛之间是分层玻璃。向后转，广场分到圆头草坪两侧，旁有低篱、圆环灯和矮灌木。",
+      "limit": "摘要对应本次转向截图。公开链接指向该全景原始机位，转动视角能看到不同方向。全景未注明拍摄日期。"
+    }
+  },
+  "changes": [
+    "原平台与九公寓北侧之间留有低 0.24 模型米的草面。按步行广场接至临街人行道，保留台阶口。补两侧矮篱、环形灯、草坪和白色立板。",
+    "沿用九公寓北侧原有竖窗轴线。新增凸出的浅色墙垛和门廊，去除本侧两组误用的橙色窗套。把误挡广场的五株原有大树移至邻近食堂南侧绿岛。"
+  ],
+  "limits": "三组转向来自同一场景。立板与栏杆边小标牌只用色块概括。原图中的内部示意、二维码和模糊文字没有复制。树种、落位、灯的数量、开口尺寸和地面高度按画面与相邻模型近似。",
+  "comparisons": [
+    {
+      "code": "refine-obs-sightsh7-directory",
+      "title": "第四院前的导览牌",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "sourceTitle": "北航招生公开全景 · 西区学生生活区外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "direction": "打开全景先看正中，白色导览牌靠近玻璃栏杆。向下看可找到石板路上的三道灰色宽带。",
+      "compare": "导览牌与中央灰带对齐，台阶口在左，右侧能看到两块小标牌和 8 公寓字样。",
+      "limits": "板上的字、地图和二维码没有复刻，只用色块表示。",
+      "menu": "沙河校区 → 生活区 → 西区学生生活区外景"
+    },
+    {
+      "code": "refine-obs-sightsh7-nine",
+      "title": "9 公寓朝向第四院的门廊",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "sourceTitle": "北航招生公开全景 · 西区学生生活区外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "direction": "向左转约半个画面。沿左侧楼面向下找靠近台阶的玻璃入口。",
+      "compare": "门上有一层短檐，浅色墙垛把中间的玻璃和两边的横向窗带分开。",
+      "limits": "楼层和主窗列沿用原模型。墙垛厚度按斜视比例近似。",
+      "menu": "沙河校区 → 生活区 → 西区学生生活区外景"
+    },
+    {
+      "code": "refine-obs-sightsh7-door",
+      "title": "窄窗下的玻璃门",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "sourceTitle": "北航招生公开全景 · 西区学生生活区外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "direction": "从白色立牌向左看。放大玻璃栏杆左边、两道浅色墙垛下方的小门。",
+      "compare": "浅色短檐从门顶伸出，深色玻璃前是通往广场的铺装。",
+      "limits": "只能辨认蓝色小标记和门廊外形，未据此抄录文字或确认出入口现状。",
+      "menu": "沙河校区 → 生活区 → 西区学生生活区外景"
+    },
+    {
+      "code": "refine-obs-sightsh7-pass",
+      "title": "从广场看架空过厅",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "sourceTitle": "北航招生公开全景 · 西区学生生活区外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "direction": "朝右转到蓝色 8 字旁的架空过厅，向下看浅色广场和右侧绿地。",
+      "compare": "深灰色铺装带通向过厅一侧，浅色墙面和绿篱沿门洞两端延伸。",
+      "limits": "保留既有过厅轮廓，铺装带宽和树木位置按画面近似。",
+      "menu": "沙河校区 → 生活区 → 西区学生生活区外景"
+    },
+    {
+      "code": "refine-obs-sightsh7-garden",
+      "title": "环形灯和弧形草坪",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "sourceTitle": "北航招生公开全景 · 西区学生生活区外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "direction": "背向导览牌，转到能看到西区食堂的方向。在草坪前找顶部镂空的圆灯。",
+      "compare": "两条步道绕开草坪，短篱沿弧线收边。环形灯在靠近导览牌的一端。",
+      "limits": "全景未给出绿岛长度、灯高和植物种类，按周围楼体比例估计。",
+      "menu": "沙河校区 → 生活区 → 西区学生生活区外景"
+    },
+    {
+      "code": "refine-obs-sightsh7-edge",
+      "title": "转角绿地与玻璃竖带",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "sourceTitle": "北航招生公开全景 · 西区学生生活区外景",
+      "sourcePage": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110386",
+      "direction": "向右转过 8 公寓的架空门洞，找到两列橙色凹框之间的竖向玻璃。",
+      "compare": "过厅与楼角玻璃之间有低篱、暖色支边和前方浅灰步道，右边能看到食堂。",
+      "limits": "楼前绿地和路面的转弯半径均为估计。",
+      "menu": "沙河校区 → 生活区 → 西区学生生活区外景"
+    }
+  ]
+}

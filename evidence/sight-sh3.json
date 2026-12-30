@@ -1,0 +1,92 @@
+{
+  "campus": "shahe",
+  "title": "两片草坪间的银灰色室外展机",
+  "ids": [
+    "SH-AIR02"
+  ],
+  "sources": {
+    "front": {
+      "title": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "url": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "image": "https://n.sinaimg.cn/spider20250509/307/w1290h617/20250509/bebe-72c7af4b90c652fb05da90b24ae06e89.jpg",
+      "sha256": "0018444028d5b01f5d62563c29821cb175e1f5f34d2ae17d8bb966ca674de061",
+      "pixels": [
+        1290,
+        617
+      ],
+      "observation": "低机位的冬季正面斜照。可辨展机最前面收斜的玻璃、上方长窗、双轮外侧、浅色垫板和草丛。"
+    },
+    "over": {
+      "title": "北航新闻网 · 沙河馆室外展区",
+      "url": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "image": "https://news.buaa.edu.cn/__local/7/01/87/DF6A3312F8BF367A5A557B36914_C74C9C69_67510.jpg",
+      "sha256": "cac0ee38d204664445f93be7e3686c3f9e54beecd3e6ddecaa74b4ac1e8706f8",
+      "pixels": [
+        1269,
+        760
+      ],
+      "observation": "夏季由北向南，银灰展机靠近环道，居中树带遮挡部分机身。没有用俯拍图中隐约的编号推断文字。"
+    }
+  },
+  "changes": [
+    "保留原展位和主要外形，清除重叠的旧车轮，按园内公开实拍校正双轮、圆窗、斜面玻璃和外缘包边。",
+    "补草坪零星剑形叶丛，保留其余既有树木。"
+  ],
+  "limits": [
+    "正面小窗的尺度和明暗与背侧分格按照片近似。仅表现静态展品的可见表面。",
+    "冬季和夏季的照片拍摄时间不同。草坪色泽沿用原模型的夏季配色。",
+    "仅按公开实拍调整校园室外静态展陈。沿用原模型的相对位置，比例、颜色和细部均为美术近似，未作现场测绘。图像仅用于对照，不打包原图。"
+  ],
+  "comparisons": [
+    {
+      "code": "refine-obs-sightsh3-lawn",
+      "title": "从草坪看银灰色展机",
+      "url": "https://n.sinaimg.cn/spider20250509/307/w1290h617/20250509/bebe-72c7af4b90c652fb05da90b24ae06e89.jpg",
+      "sourceTitle": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "sourcePage": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "direction": "图中从草地低处向上看，注意展机下方的浅色垫板、成对的轮子和草丛。",
+      "compare": "前端、左右翼面和展机下方有一段开敞草地，远处能看见运八。",
+      "limits": "季节和拍摄角度不同，草色照用模型的夏季颜色。"
+    },
+    {
+      "code": "refine-obs-sightsh3-glass",
+      "title": "前端的斜面和银色窗框",
+      "url": "https://n.sinaimg.cn/spider20250509/307/w1290h617/20250509/bebe-72c7af4b90c652fb05da90b24ae06e89.jpg",
+      "sourceTitle": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "sourcePage": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "direction": "放大照片右上方最靠近镜头的机头。",
+      "compare": "对照斜收的银色包边、侧面几道小窗和下方的浅色弧面。",
+      "limits": "反光和框线是从单一角度作的外观近似。"
+    },
+    {
+      "code": "refine-obs-sightsh3-pair",
+      "title": "矩形垫上的成对车轮",
+      "url": "https://n.sinaimg.cn/spider20250509/307/w1290h617/20250509/bebe-72c7af4b90c652fb05da90b24ae06e89.jpg",
+      "sourceTitle": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "sourcePage": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "direction": "在前端下方找两只黑色车轮和它们下面的浅色小方台。",
+      "compare": "垫板两端伸出轮缘，侧面有浅色的圆环。",
+      "limits": "底面、背面和挡住的轮缘宽度按照片估计。"
+    },
+    {
+      "code": "refine-obs-sightsh3-side",
+      "title": "从树带看展机侧面",
+      "url": "https://news.buaa.edu.cn/__local/7/01/87/DF6A3312F8BF367A5A557B36914_C74C9C69_67510.jpg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "direction": "放大照片右下角的银灰色展机，留意靠近头部的窄窗。",
+      "compare": "灰色外壳上有深色分格，近处的树冠遮住部分翼面。",
+      "limits": "色彩和树冠大小按照片近似，远景中模糊的字样从略。"
+    },
+    {
+      "code": "refine-obs-sightsh3-between",
+      "title": "两架展机之间的草坪",
+      "url": "https://news.buaa.edu.cn/__local/7/01/87/DF6A3312F8BF367A5A557B36914_C74C9C69_67510.jpg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "direction": "看照片下方白色飞机和右侧银灰色飞机之间。",
+      "compare": "中间的树木间留有空地。弯路顺着外沿转过去。",
+      "limits": "树位和草地边界均按俯视图比例与以往展位估计。"
+    }
+  ]
+}

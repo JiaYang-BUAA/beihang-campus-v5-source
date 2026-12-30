@@ -87,6 +87,9 @@ class Course:
     keys=np.ascontiguousarray(cycle).view(np.dtype((np.void,3*f.itemsize))).ravel()
     first=np.unique(keys,return_index=True)[1]
     if len(first)<len(f):f=f[np.sort(first)]
+    if layer=='paint' and (title=='Site' or 'volley' in title.lower()):
+     from sight_faces import opposite_caps
+     v,f,n,c=opposite_caps(v,f,n,c)
    pbr=dict(baseColorFactor=[1,1,1,1],roughnessFactor=.72,metallicFactor=.035)
    mat=dict(name=title+' | '+layer,extras={'layer':feature.lower()+'-'+layer},doubleSided=True,pbrMetallicRoughness=pbr)
    if layer=='stone':pbr.update(roughnessFactor=.96,metallicFactor=0)

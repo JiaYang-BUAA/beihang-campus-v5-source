@@ -1,0 +1,151 @@
+{
+  "campus": "hangzhou",
+  "subject": "湿地园东岸圆台与北岸分色步道",
+  "module": "tools/sight_hz.py",
+  "sources": {
+    "wet": {
+      "title": "北航招生全景 · 杭州国际校园 · 湿地园",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110446",
+      "menu": "杭州国际校园 / 湿地园 / 湿地园",
+      "date": "未标拍摄日期，2026-12-30 核对",
+      "frames": [
+        {
+          "file": "direct-21-0.jpg",
+          "sha256": "de4ca1482da4a9bc385f3a4379d49323a58fc1a0652fe893affd65424e35c8ba",
+          "observation": "朝西看湖边浅色铺地、深色条带和黄色路缘"
+        },
+        {
+          "file": "direct-21-0_2.jpg",
+          "sha256": "cc307d90c027aa396ef683e65cc9c949a1db788916bb7bfcca5530d36221c939",
+          "observation": "朝中心组团看步道分界与黄花"
+        },
+        {
+          "file": "direct-21-0_3.jpg",
+          "sha256": "670d2f78cb1149397b3d6ebbbe46d80807f714b457258c7459eae8f315fe1756",
+          "observation": "岸线种植、弧边红褐圆台和成片浮叶"
+        },
+        {
+          "file": "direct-21-0_4.jpg",
+          "sha256": "9bac1fc73b48f4d076163ed86676ce7b4e267a5469786694d3600bccd623fabe",
+          "observation": "从步道向水面看弧边高差及其靠岸开口"
+        }
+      ]
+    },
+    "designer": {
+      "title": "HENN · 杭州国际校园项目纵剖、总图与实景",
+      "url": "https://www.henn.com/en/project/hangzhou-international-innovation-institute",
+      "date": "页面未标拍摄日",
+      "frames": [
+        {
+          "file": "henn_10.jpg",
+          "sha256": "52a5a396b857e6ed74bc70ee686eab2976ff93f55eaa6f20e0113f5ae2656091",
+          "observation": "湿地园水面向中央庭院望，圆台的红褐色竖面高出水面。"
+        },
+        {
+          "file": "henn_00.jpg",
+          "sha256": "15d0f4bbb65ca4d49177803484890c40fd67b4343380f62ce0c1e14defa7f00f",
+          "observation": "从西河对岸俯看湿地园两岸及三座白桥。"
+        }
+      ]
+    },
+    "oblique": {
+      "title": "杭州国际校园 · 设计实景",
+      "url": "https://www.gooood.cn/hangzhou-international-innovation-institute-of-beihang-university-by-henn.htm",
+      "date": "2026-12-25 核对",
+      "frames": [
+        {
+          "file": "good_02.jpg",
+          "sha256": "80a34aeeb83b9db1cfd1d9fd6745d3ae891ed5d984ff1b64d30a224a3b169ad4",
+          "observation": "向东斜俯，圆台与岸上弧形步道相贴，西侧缘抬起，草地包绕台后的开口。"
+        }
+      ]
+    },
+    "top": {
+      "title": "Esri World Imagery · 校园东西两园",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.96947817%2C30.36193894%2C119.97593309%2C30.36356056&bboxSR=4326&imageSR=3857&size=1610%2C468&format=jpg&f=image",
+      "date": "2025 年影像，2026-12-30 复核",
+      "frames": [
+        {
+          "file": "hzpark.jpg",
+          "sha256": "7e1ddce08b217fbab0232460dcc9cfdd9853a1f3c57f932c5b53717bac26bcd4",
+          "observation": "以现有桥位和环岛为控制，圆台分别位于北侧沿岸和东部内弯。"
+        }
+      ]
+    },
+    "work": {
+      "title": "杭州北航中法航空学院景观 · 湿地园白桥",
+      "url": "https://www.lgwu.net/hangzhoubeiai.html",
+      "date": "2023 年项目资料",
+      "frames": [
+        {
+          "file": "hzland-4.jpg",
+          "sha256": "fb0f36684e6b6747e714d3c7f442b32a49f7b1497538d0b355e2a40e4705b382",
+          "observation": "水面、远处白桥及旁边的弧形岸线。"
+        }
+      ]
+    }
+  },
+  "method": "在同一坐标系比对现有三座白桥、树岛与水面俯视关系，校核两处临水台的相对位置，再用湿地园全景和建成后的斜俯图核对弧边朝向、双色路面及湖岸。原照片不嵌入模型。",
+  "observation": [
+    "靠水的一侧是带灰色细条的浅色铺地，另一侧为窄幅深色路面，黄线沿着两边转弯。",
+    "圆台从岸边挑入水面，靠水的一侧抬成一道红褐色弧边。靠岸一面留出上台的开口。",
+    "成片浮叶后面是圆台的红褐色外缘，再往后能看见教学组团之间的长屋盖。",
+    "小台从水边向岸上接回步道，沿路行走时不必穿过台面。",
+    "黄花和水边草丛沿小路展开。两种铺地在转弯处并排通向中央组团。"
+  ],
+  "limits": "平台位置及高度、铺装宽度、植物分布和灯间距均为估计。东侧实景清楚，北侧小台由俯视图辅助定位，未核实设备、通行要求或精确水位。",
+  "comparisons": [
+    {
+      "title": "湿地园的双线步道",
+      "source": "wet",
+      "direction": "在湿地园全景向西回看。水在左，科研楼在右。",
+      "compare": "靠水的一侧是带灰色细条的浅色铺地，另一侧为窄幅深色路面，黄线沿着两边转弯。",
+      "limits": "铺装材质和分带宽度按照片估计。",
+      "code": "refine-obs-sighthz-front",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110446",
+      "sourceTitle": "北航招生全景 · 杭州国际校园 · 湿地园",
+      "menu": "杭州国际校园 / 湿地园 / 湿地园"
+    },
+    {
+      "title": "圆台贴着东岸的弯道",
+      "source": "oblique",
+      "direction": "看向中央组团的斜俯图，留意画面下方水岸与弯道交界。",
+      "compare": "圆台从岸边挑入水面，靠水的一侧抬成一道红褐色弧边。靠岸一面留出上台的开口。",
+      "limits": "平台半径和弧边高度按图估计，保留原模型主体水面。",
+      "code": "refine-obs-sighthz-deck",
+      "url": "https://www.gooood.cn/hangzhou-international-innovation-institute-of-beihang-university-by-henn.htm",
+      "sourceTitle": "杭州国际校园 · 设计实景"
+    },
+    {
+      "title": "隔着浮叶看圆台",
+      "source": "designer",
+      "direction": "在设计方实景图中找到水面朝中央屋盖的低视角。",
+      "compare": "成片浮叶后面是圆台的红褐色外缘，再往后能看见教学组团之间的长屋盖。",
+      "limits": "水面范围沿用早前校图配准结果，植物位置是近似表达。",
+      "code": "refine-obs-sighthz-reeds",
+      "url": "https://www.henn.com/en/project/hangzhou-international-innovation-institute",
+      "sourceTitle": "HENN · 杭州国际校园项目纵剖、总图与实景"
+    },
+    {
+      "title": "北岸小台与白桥",
+      "source": "top",
+      "direction": "俯视湿地园北岸，留意白桥东侧紧靠岸线的小圆台。",
+      "compare": "小台从水边向岸上接回步道，沿路行走时不必穿过台面。",
+      "limits": "北台轮廓按影像比例缩放，颜色与边缘沿用东侧圆台可见做法。",
+      "code": "refine-obs-sighthz-north",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=119.96947817%2C30.36193894%2C119.97593309%2C30.36356056&bboxSR=4326&imageSR=3857&size=1610%2C468&format=jpg&f=image",
+      "sourceTitle": "Esri World Imagery · 校园东西两园"
+    },
+    {
+      "title": "沿黄花水岸看中央屋盖",
+      "source": "wet",
+      "direction": "从湿地园向东转到美育中心，深色铺地在左。",
+      "compare": "黄花和水边草丛沿小路展开。两种铺地在转弯处并排通向中央组团。",
+      "limits": "花色和密度取自全景当时的季节，花期、树种和植株数量未核实。",
+      "code": "refine-obs-sighthz-back",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110446",
+      "sourceTitle": "北航招生全景 · 杭州国际校园 · 湿地园",
+      "menu": "杭州国际校园 / 湿地园 / 湿地园"
+    }
+  ]
+}

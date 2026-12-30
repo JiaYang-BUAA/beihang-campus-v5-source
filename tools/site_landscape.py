@@ -192,18 +192,18 @@ def xueyuan(s):
   if p%14<5:
    a=math.atan2(v.y-z,v.x-x)
    for k in [1,2,3]:s.place('Tuft',x+.32*k*cos(a),.158,z+.32*k*sin(a),p+k,1.2+.24*k)
- for a0,a1 in [(2.5,19),(70,87),(127,144),(188,211)]:
-  if a1>lake.exterior.length:continue
-  pts=[lake.exterior.interpolate(t) for t in np.arange(a0,a1,1.78)]
-  for i,(a,b)in enumerate(zip(pts,pts[1:])):
-   g.post(a.x,a.y,.026,1.067,.058,'#6d6453')
-   for y in [.68,1.018]:g.beam((a.x,y,a.y),(b.x,y,b.y),.061,.059,'#7a634b')
+ # The summer and autumn shore panoramas show continuous open ledges.
+ # The low wood rails at the pond had been an estimate.
  from ground_pavilion import paths as pavilion_paths
  dawn=d['dawn'];garden_rows,garden_features=pavilion_paths(dawn)
  walks(s,'Reading Garden',garden_rows,.348,dawn['color'],garden_features)
  south=d['south'];small=Polygon(south['features'][1]['polygon']).buffer(0)
  small=small.difference(s.buildings.buffer(.5));s.protect(small,'Weishi pond',.21)
- walks(s,'Weishi Garden',south['paths'],.228,south['color'],south['features'],small.buffer(.4))
+ from sight_depot import reserve as reserve_depot
+ reserve_depot(s)
+ from sight_weishi import paths as weishi_paths
+ south_rows,south_features=weishi_paths(south['paths'],south['features'])
+ walks(s,'Weishi Garden',south_rows,.228,south['color'],south_features,small.buffer(.4))
  g.poly(small,.175,'water:#567e79')
  g.poly(small.buffer(.303,join_style=2).difference(small),.286,'#c3b9a5',.248)
  from court_halls import approaches

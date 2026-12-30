@@ -104,8 +104,6 @@ def _shelf(g, variant, rockery=False):
 def _shore(site, y, shore):
     for k in range(3):
         site.kit(SHORE+str(k), lambda g, v=k: _shelf(g,v))
-    for k in range(2):
-        site.kit(SHORE+'crag'+str(k), lambda g, v=k: _shelf(g,v,True))
     g = site.static
     g.begin('Green Garden | wet stone edge')
     rng = np.random.default_rng(694)
@@ -132,20 +130,7 @@ def _shore(site, y, shore):
                 # A second, inset shelf above a wet shadow gap.
                 site.place(SHORE+str((i+j+1)%3),x-.181*n[0],h+.273*r,z-.181*n[1],
                            angle+.15,.785*r)
-    # The high outcrop in the bridge photograph rises behind its south end.
-    # The direction of the cascade in the separate detail photo is uncertain.
-    for tier, stations in enumerate([
-        [-225.8,-224.2,-222.69,-221.3,-219.85],[-225.3,-223.8,-222.08,-220.48],
-        [-224.75,-223.33,-221.96,-220.68],[-224.0,-222.52,-221.27],[-223.33,-221.89],[-222.61]
-    ]):
-        for i,z in enumerate(stations):
-            x = .38-.183*tier + rng.uniform(-.18,.25)
-            site.place(SHORE+'crag'+str((tier+i)%2),x,.112+tier*.642,z,
-                       1.57+rng.uniform(-.27,.27),rng.uniform(.95,1.126))
-    # Small buttresses on the return side break the vertical silhouette.
-    for i,z in enumerate((-224.75,-223.22,-221.74)):
-        site.place(SHORE+'crag'+str(i%2),-1.19,.165,z,1.2+.33*i,1.06)
-        site.place(SHORE+str(i%3),1.39,.126,z,1.57+.13*i,.92)
+    # The layered, branching rockery is now built with the falls in sight_spring.
 
 
 def _leaf(g, variant):

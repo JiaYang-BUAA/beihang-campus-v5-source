@@ -1,0 +1,207 @@
+{
+  "scope": "由桥、岛、宿舍相对位置推定东南岸的亲水弧阶范围。现有水岸不移动。补阶石和卵石衔接、白灯及沿岸树荫。",
+  "sources": {
+    "east": {
+      "title": "北航招生办 · 绿园1（秋）",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110293",
+      "menu": "学院路校区 / 绿园 / 绿园1（秋）",
+      "note": "秋季可以清楚看见一团芦苇，下部露出低矮的护岸。右侧是直向展开的水边路。"
+    },
+    "early": {
+      "title": "北航招生办 · 绿园池塘",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110292",
+      "menu": "学院路校区 / 绿园 / 绿园池塘",
+      "note": "盛夏，临水几级石阶和大片荷叶。"
+    },
+    "summer": {
+      "title": "北航招生办 · 绿园 夏 (1)",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110296",
+      "menu": "学院路校区 / 绿园 / 绿园 夏 (1)",
+      "note": "东南一组弧阶退向铺装，座椅、护树坑、灯与道路的横向关系。"
+    },
+    "low": {
+      "title": "北航招生办 · 绿园 夏 (2)",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110297",
+      "menu": "学院路校区 / 绿园 / 绿园 夏 (2)",
+      "note": "南岸树旁朝西看桥，桥下留有通水口，假山位于桥南。"
+    }
+  },
+  "views": [
+    {
+      "id": "XY-GREEN",
+      "key": "curve",
+      "title": "荷花池的弧形石阶",
+      "target": [
+        41.175,
+        1.018,
+        -215.48
+      ],
+      "eye": [
+        46.765,
+        2.166,
+        -222.473
+      ],
+      "fov": 51,
+      "aspect": 1.38,
+      "source": "east",
+      "description": "石阶沿水边逐级退后，靠外一圈是浅色卵石，树长在石阶和步道之间。"
+    },
+    {
+      "id": "XY-GREEN",
+      "key": "lamp",
+      "title": "石阶旁的圆盘路灯",
+      "target": [
+        44.537,
+        2.476,
+        -216.113
+      ],
+      "eye": [
+        48.886,
+        2.196,
+        -216.299
+      ],
+      "fov": 54,
+      "aspect": 1.29,
+      "source": "east",
+      "description": "灯杆为浅色，顶端的圆盘盖下面有细支架和一圈圈横纹。"
+    },
+    {
+      "id": "XY-GREEN",
+      "key": "tiers",
+      "title": "水边几级退台",
+      "target": [
+        40.09,
+        0.518,
+        -214.643
+      ],
+      "eye": [
+        38.693,
+        2.342,
+        -219.664
+      ],
+      "fov": 47,
+      "aspect": 1.35,
+      "source": "summer",
+      "description": "临水的第一层石块靠近水线。石级向上接树下铺地。"
+    },
+    {
+      "id": "XY-GREEN",
+      "key": "walk",
+      "title": "沿着树荫看水岸",
+      "target": [
+        48.14,
+        0.713,
+        -220.814
+      ],
+      "eye": [
+        41.761,
+        2.016,
+        -212.375
+      ],
+      "fov": 53,
+      "aspect": 1.4,
+      "source": "summer",
+      "description": "临水一侧是树荫和石阶，另一侧的步行带用浅色卵石收边。"
+    },
+    {
+      "id": "XY-GREEN",
+      "key": "bend",
+      "title": "从水上看石岸弯道",
+      "target": [
+        41.896,
+        0.839,
+        -216.661
+      ],
+      "eye": [
+        35.882,
+        7.604,
+        -229.747
+      ],
+      "fov": 51,
+      "aspect": 1.41,
+      "source": "early",
+      "description": "从水面上方看，石阶沿水湾转弯，两端接回原来的环湖步道。"
+    },
+    {
+      "id": "XY-GREEN",
+      "key": "forest",
+      "title": "梧桐树下的水边步道",
+      "target": [
+        10.347,
+        1.573,
+        -222.43
+      ],
+      "eye": [
+        22.51,
+        2.037,
+        -214.98
+      ],
+      "fov": 55,
+      "aspect": 1.34,
+      "source": "low",
+      "description": "从南岸沿着树荫走到桥头，靠水的一面是开敞的低石岸。"
+    }
+  ],
+  "comparisons": [
+    {
+      "code": "refine-obs-sightshore-curve",
+      "title": "荷花池的弧形石阶",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110293",
+      "sourceTitle": "北航招生办 · 绿园1（秋）",
+      "direction": "先向左看弧形石阶，向右转能看到园灯。",
+      "compare": "亲水台阶的弧度、转角和树旁的卵石。",
+      "limits": "石阶和园灯按模型水线定位，尺寸及间隔按全景估计。",
+      "menu": "学院路校区 / 绿园 / 绿园1（秋）"
+    },
+    {
+      "code": "refine-obs-sightshore-lamp",
+      "title": "石阶旁的圆盘路灯",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110293",
+      "sourceTitle": "北航招生办 · 绿园1（秋）",
+      "direction": "把灯杆转到正前方，再抬高视角看灯罩。",
+      "compare": "圆盘灯盖、灯罩和加粗的底座。",
+      "limits": "石阶和园灯按模型水线定位，尺寸及间隔按全景估计。",
+      "menu": "学院路校区 / 绿园 / 绿园1（秋）"
+    },
+    {
+      "code": "refine-obs-sightshore-tiers",
+      "title": "水边几级退台",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110296",
+      "sourceTitle": "北航招生办 · 绿园 夏 (1)",
+      "direction": "向下看岸边几层石阶，再向左看最上一级的树池。",
+      "compare": "踏步、低岸和上侧铺地的关系。",
+      "limits": "以四层石面表示临水高差，踏面宽度和局部高差为估计。",
+      "menu": "学院路校区 / 绿园 / 绿园 夏 (1)"
+    },
+    {
+      "code": "refine-obs-sightshore-walk",
+      "title": "沿着树荫看水岸",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110296",
+      "sourceTitle": "北航招生办 · 绿园 夏 (1)",
+      "direction": "向右转，看与石阶相邻的一段路。",
+      "compare": "近水的卵石带、树根和外侧铺路。",
+      "limits": "石阶和园灯按模型水线定位，尺寸及间隔按全景估计。",
+      "menu": "学院路校区 / 绿园 / 绿园 夏 (1)"
+    },
+    {
+      "code": "refine-obs-sightshore-bend",
+      "title": "从水上看石岸弯道",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110292",
+      "sourceTitle": "北航招生办 · 绿园池塘",
+      "direction": "对照全景底部石级转弯的方向。",
+      "compare": "转弯半径和护岸接缝。",
+      "limits": "全景只显示地面视角，俯视范围按弯道估计。",
+      "menu": "学院路校区 / 绿园 / 绿园池塘"
+    },
+    {
+      "code": "refine-obs-sightshore-forest",
+      "title": "梧桐树下的水边步道",
+      "url": "https://www.720yun.com/vr/b9ejzgwnvv6?s=15110297",
+      "sourceTitle": "北航招生办 · 绿园 夏 (2)",
+      "direction": "从荷塘边向桥转动，观察树干与路面的关系。",
+      "compare": "沿岸树荫、低石和通往石桥的步道。",
+      "limits": "树木外形、树距和树种仅作近似表达。",
+      "menu": "学院路校区 / 绿园 / 绿园 夏 (2)"
+    }
+  ]
+}

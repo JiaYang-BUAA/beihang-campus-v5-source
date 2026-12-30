@@ -119,6 +119,10 @@ def extract(key,blob,areas):
  for kind,arrays in layers.items():
   faces=sh.polygons(np.concatenate(arrays))
   geom=sh.union_all(faces,grid_size=.03)
+  if key=='xueyuan' and kind=='water':
+   # The raised reed bed sits above an uninterrupted reflection plane.
+   from sight_islet import island
+   geom=geom.difference(island())
   if kind!='water':
    geom=geom.buffer(.096,quad_segs=1,join_style='mitre',mitre_limit=1.7).buffer(-.096,quad_segs=1,join_style='mitre',mitre_limit=1.7)
   result[kind],size=outline(geom,{'walk':.26,'road':.21,'water':.16,'bed':.14}[kind])

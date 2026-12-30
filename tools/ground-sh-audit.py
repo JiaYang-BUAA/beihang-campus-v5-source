@@ -319,7 +319,7 @@ def catalog(g):
             assert any(campus['sources'][key]['url']==row['url']for key in b['sourceIds'])
     # Canonical records exported from bbf5cd5, excluding only our new views.
     prior=sorted([[q['id'],v]for q in campus['items']for v in q.get('near')or[]
-        if len(v)<4 or not (v[3]or{}).get('code','').startswith(prefix)],key=lambda a:a[0])
+        if len(v)<4 or not (v[3]or{}).get('code','').startswith((prefix,'refine-obs-sightsh'))],key=lambda a:a[0])
     def digest(data):
         canonical=json.dumps(data,sort_keys=True,ensure_ascii=False,separators=(',',':'))
         return hashlib.sha256(canonical.encode('utf8')).hexdigest()

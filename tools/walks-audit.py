@@ -5,6 +5,7 @@ Dimensions refer to this model only. No asserted route or door availability.
 """
 from collections import Counter
 import hashlib
+from sight_compat import original_view
 import json
 import runpy
 import sys
@@ -40,9 +41,9 @@ def catalog(k,c):
             code=(view[3]or{}).get('code','') if len(view)>3 else ''
             # Verify the earlier two sets against their original digests.
             # The newer ground views are checked in grounds-audit.py.
-            if code.startswith('refine-obs-ground'):continue
+            if code.startswith(('refine-obs-ground','refine-obs-sight')):continue
             if not code.startswith(PREFIX):
-                prior.append([b['id'],view])
+                prior.append([b['id'],original_view(b['id'],view)])
                 continue
             m=new[code]
             assert m['id']==b['id'] and list(view[:3])==[m['title'],m['target'],m['eye']]

@@ -7,7 +7,7 @@
 | 修改前端、尝试导览 | 当前网页源码和已打包的场景快照 | `npm run build` | `dist/` |
 | 修改模型、资料或入口 | 三个底模、标注、建模脚本、字体 | `python -X utf8 tools/rebuild.py` | `site-rebuild/` 和离线 ZIP |
 
-两条路径都从 [rebuild.py](../tools/rebuild.py) 进入。前端路径使用 [snapshot](../snapshot) 的模型和楼栋信息。完整重建不读取这份快照。修改了模型后，请预览 `site-rebuild/` 里的结果。前端路径保留 12 月 30 日第五版的室外场景快照。可查阅[本轮资料与模型核验](grounds.md)和[上轮记录](walks.md)。
+两条路径都从 [rebuild.py](../tools/rebuild.py) 进入。前端路径使用 [snapshot](../snapshot) 的模型和楼栋信息。完整重建不读取这份快照。修改了模型后，请预览 `site-rebuild/` 里的结果。前端路径保留 12 月 30 日第六版的室外场景快照。可查阅[本轮资料与模型核验](sights.md)和[上轮记录](grounds.md)。
 
 ## 完整重建
 
@@ -67,3 +67,10 @@ npm ci --ignore-scripts
 [grounds-audit.py](../tools/grounds-audit.py) 按原顺序核对上版的 963 个近景、362 个快捷入口和 57 个重点地标，再从导出的 GLB 读取顶点、面和实例，检查各区的石阶、雕塑支承、窗组、过水桥和路面。执行完整构建后可查看 `qa/grounds-audit.json`。尺寸检查仅用于发现模型内部矛盾。
 
 压缩器现在也比较向量的 16 位分组和折叠差值的 32 位排列。大数组按校区分块，学院路和沙河每块 12,288 行，杭州每块 49,152 行，末块可少于这个数。小数组保持整块。选择压缩方式不改动几何。构建时核对原生与纯 JavaScript 两条解码路径，还原的 GLB 必须与压缩前逐字节相同。
+
+
+## 室外精修第六版
+
+最新建模模块为 `tools/sight_*.py`。按 [核对记录](sights.md) 可定位 210 个新增机位的现场依据。使用 [sights-audit.py](../tools/sights-audit.py) 验证实际模型、地点、机位、楼名入口和旧链接。对六号楼的两个旧链接先检查新的南向门廊坐标，再用 [sight_compat.py](../tools/sight_compat.py) 的对应表核对历史摘要。其余 1,083 个历史机位不经过变换。
+
+完整重建结束后，可用已安装的 Playwright 和 Chrome 生成新旧两版的独立对照页。执行 `node tools/compare.mjs "第五版离线导览的路径.html"` 时将参数换成可信的旧文件。旧文件须支持 inspect 机位回放。程序禁用网络并校验两个模型的相机，对照结果写入 `qa/compare-poses.json`。源码不包含私人路径、上一版网页和实拍副本。

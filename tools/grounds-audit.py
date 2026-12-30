@@ -14,6 +14,7 @@ from scipy.sparse.csgraph import connected_components
 from shapely.geometry import LineString,Point
 
 from sitekit import ROOT,read,array
+from sight_compat import original_view,original_link
 from ground_pavilion import CX,CZ,HALF,DECK,centre
 from ground_pod import BYPASS
 from ground_terrace import ROWS,centres
@@ -65,8 +66,9 @@ def catalogue(key,c):
     for b in c['items']:
         for p in b.get('near')or[]:
             code=(p[3]or{}).get('code','')if len(p)>3 else ''
+            if code.startswith('refine-obs-sight'):continue
             if not code.startswith(PREFIX):
-                prior.append([b['id'],p])
+                prior.append([b['id'],original_view(b['id'],p)])
                 continue
             row=expected[code]
             assert code not in observed and row['id']==b['id']
@@ -82,10 +84,11 @@ def catalogue(key,c):
     for name in c['names']:
         for link in name.get('doors',[]):
             _,code,title=link
+            if code.startswith('refine-obs-sight'):continue
             if code.startswith(PREFIX):
                 assert code not in chosen and observed[code]==(name['id'],title)
                 chosen[code]=name['id']
-            else:out.append([name['key'],link])
+            else:out.append([name['key'],original_link(name['key'],link)])
     assert len(out)==m and digest(out)==links
     assert len(chosen)==CURRENT[key][1] and set(chosen.values())=={p[0] for p in observed.values()}
     if key=='xueyuan':

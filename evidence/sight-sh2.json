@@ -1,0 +1,118 @@
+{
+  "campus": "shahe",
+  "title": "航空馆东侧道路、北面步道和体能锻炼走廊东端",
+  "ids": [
+    "SH-AIR01"
+  ],
+  "sources": {
+    "aerial": {
+      "title": "Esri World Imagery / Vantor · 展区和运动区",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26701185%2C40.15133207%2C116.26973852%2C40.15341616&bboxSR=4326&imageSR=3857&size=773%2C773&format=jpg&f=image",
+      "image": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26701185%2C40.15133207%2C116.26973852%2C40.15341616&bboxSR=4326&imageSR=3857&size=773%2C773&format=jpg&f=image",
+      "sha256": "5bb01f582f144e8d77ad231cc513d33d7ecc5f8c23ab505550345784f43a7186",
+      "metadata": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/10/query?geometry=116.26701185%2C40.15133207%2C116.26973852%2C40.15341616&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "acquisition": "2026-01-12",
+      "observation": "图中右上角可见自北向南的路、白色车辆、三岔路口、东西步道与灰色小道。原影像有旋转，不按图片竖向直接作图。"
+    },
+    "coach": {
+      "title": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "url": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "image": "https://n.sinaimg.cn/spider20250509/307/w1290h617/20250509/bebe-72c7af4b90c652fb05da90b24ae06e89.jpg",
+      "sha256": "0018444028d5b01f5d62563c29821cb175e1f5f34d2ae17d8bb966ca674de061",
+      "pixels": [
+        1290,
+        617
+      ],
+      "observation": "冬季实拍里大型银灰展机和白色展机后方可见一辆白底蓝色条纹的客车，附近是草地、树和低矮庭院灯。"
+    },
+    "over": {
+      "title": "北航新闻网 · 沙河馆室外展区",
+      "url": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "image": "https://news.buaa.edu.cn/__local/7/01/87/DF6A3312F8BF367A5A557B36914_C74C9C69_67510.jpg",
+      "sha256": "cac0ee38d204664445f93be7e3686c3f9e54beecd3e6ddecaa74b4ac1e8706f8",
+      "pixels": [
+        1269,
+        760
+      ],
+      "observation": "北侧是植被与人行道，运八的圆形步道旁有白色灯和支撑树。"
+    },
+    "map": {
+      "title": "北京航空航天大学 · 沙河校区地图",
+      "url": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "image": "https://www.buaa.edu.cn/images/sh20261013.jpg",
+      "sha256": "950dfaa23c7fe1ef69e84b13c3f305932a6007b0c919f0774ddeaf4f36be9412",
+      "observation": "展区东面和规划区之间是一条南北向支路，南端接体能锻炼走廊旁的东西路。校图与卫星影像一并用于定位。"
+    }
+  },
+  "changes": [
+    "沿用原路和展位的坐标，补回原模型缺失的东侧南北路，对齐原有横路，移开一组树干树冠。截断穿越路口的三段路缘。",
+    "环路北面的路径接到公寓前人行道，东南侧支路接至道路。东侧规划区原先有悬置的孤立石板，按俯拍小径原轴落到地面。"
+  ],
+  "limits": [
+    "道路宽度、过街线、路缘转角、灯与植物位置按照片和现有相邻铺地衔接。规划区暂不补建筑。",
+    "客车只取历史影像里可见的白蓝涂色和外形，不能据此判断是否随时停靠或提供乘车服务。",
+    "仅按公开实拍调整校园室外静态展陈。沿用原模型的相对位置，比例、颜色和细部均为美术近似，未作现场测绘。图像仅用于对照，不打包原图。"
+  ],
+  "comparisons": [
+    {
+      "code": "refine-obs-sightsh2-lane",
+      "title": "展机草坪东侧的南北路",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26701185%2C40.15133207%2C116.26973852%2C40.15341616&bboxSR=4326&imageSR=3857&size=773%2C773&format=jpg&f=image",
+      "sourceTitle": "Esri World Imagery / Vantor · 展区和运动区",
+      "sourcePage": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26701185%2C40.15133207%2C116.26973852%2C40.15341616&bboxSR=4326&imageSR=3857&size=773%2C773&format=jpg&f=image",
+      "direction": "看右上角的白色飞机，再沿它右边的灰色车道向下看。",
+      "compare": "车道从公寓前的横路延伸到运动区北侧，经过环路东边。",
+      "limits": "影像方向与模型北向有夹角。对照相邻关系，车道宽度为估计。"
+    },
+    {
+      "code": "refine-obs-sightsh2-corner",
+      "title": "从东侧路口回望校园",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26701185%2C40.15133207%2C116.26973852%2C40.15341616&bboxSR=4326&imageSR=3857&size=773%2C773&format=jpg&f=image",
+      "sourceTitle": "Esri World Imagery / Vantor · 展区和运动区",
+      "sourcePage": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26701185%2C40.15133207%2C116.26973852%2C40.15341616&bboxSR=4326&imageSR=3857&size=773%2C773&format=jpg&f=image",
+      "direction": "在右上角白色飞机的上方找十字路口，放大路口周围的白色短线。",
+      "compare": "公寓和食堂间的车道穿过横路，贴着展区继续向南。",
+      "limits": "斑马线条数、中心虚线和转角半径按画面估计。"
+    },
+    {
+      "code": "refine-obs-sightsh2-north",
+      "title": "从运八环路走向公寓",
+      "url": "https://news.buaa.edu.cn/__local/7/01/87/DF6A3312F8BF367A5A557B36914_C74C9C69_67510.jpg",
+      "sourceTitle": "北航新闻网 · 沙河馆室外展区",
+      "sourcePage": "https://news.buaa.edu.cn/info/1002/64648.htm",
+      "direction": "看图片下边缘的树丛、白色庭院灯和环道入口。",
+      "compare": "转过环道可见矮树、分支小路和较高的树带。",
+      "limits": "小路与人行道交接藏在树冠后，根据旧走向衔接。"
+    },
+    {
+      "code": "refine-obs-sightsh2-walk",
+      "title": "东侧园路与绿地",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26701185%2C40.15133207%2C116.26973852%2C40.15341616&bboxSR=4326&imageSR=3857&size=773%2C773&format=jpg&f=image",
+      "sourceTitle": "Esri World Imagery / Vantor · 展区和运动区",
+      "sourcePage": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=116.26701185%2C40.15133207%2C116.26973852%2C40.15341616&bboxSR=4326&imageSR=3857&size=773%2C773&format=jpg&f=image",
+      "direction": "在白色大飞机右下方看浅色小路和大树，旁边是灰色车道。",
+      "compare": "小路由环道引出，靠近道路一端转向南侧。",
+      "limits": "树下遮挡处按相邻轨迹延续，不能据此确认实际通行情况。"
+    },
+    {
+      "code": "refine-obs-sightsh2-bus",
+      "title": "从展机尾侧看白蓝客车",
+      "url": "https://n.sinaimg.cn/spider20250509/307/w1290h617/20250509/bebe-72c7af4b90c652fb05da90b24ae06e89.jpg",
+      "sourceTitle": "新浪转载 · 走进北京航空航天博物馆沙河馆",
+      "sourcePage": "https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevxvrw7630006.shtml",
+      "direction": "看照片中间偏左的远处。白色展机后、地平线下有一辆白蓝色客车。",
+      "compare": "客车上部偏白，中间是深色车窗，下部有蓝色带。",
+      "limits": "停放位置只表示照片所示环境，不代表校车站或当前班次。"
+    },
+    {
+      "code": "refine-obs-sightsh2-south",
+      "title": "园路南端与锻炼走廊",
+      "url": "https://www.buaa.edu.cn/images/sh20261013.jpg",
+      "sourceTitle": "北京航空航天大学 · 沙河校区地图",
+      "sourcePage": "https://www.buaa.edu.cn/xygk/xydt1/shxq.htm",
+      "direction": "找到校训石附近的黄色飞机图标，沿展区右边的路往下看。",
+      "compare": "体能锻炼走廊在展机与室外球场之间，东面有一段南北向的路。",
+      "limits": "校图为示意，转角宽度和路牙以原有道路衔接。"
+    }
+  ]
+}

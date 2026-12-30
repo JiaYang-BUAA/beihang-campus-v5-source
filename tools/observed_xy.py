@@ -397,99 +397,23 @@ def _inlet(site):
     outline = LineString([edge[-1], *bank, edge[0]])
     for i, dist in enumerate(np.arange(.18,outline.length,.84)):
         a = outline.interpolate(dist)
-        if 1.0 < a.x < 5.0:
+        if 1.0 < a.x < 5.0 or (-2.45 < a.x < 1.08 and a.y > -231.):
+            # Clear the rock lip at the foot of the cascade as well as the main arch.
             continue
         b = outline.interpolate(dist+.1)
         angle = math.atan2(b.y-a.y, b.x-a.x)
         for tier in range(1+(i%4 != 1)):
             slab(a.x+.18*tier, -.04+.29*tier, a.y, .74+.06*(i%3),
                  .39+.073*(i%2), .48+.064*tier, angle, colors[(i*3+tier)%5])
-    # The taller bank-side rockery is built with the other weathered stones in
-    # observed_lotus, south of the abutment and clear of the bridge approach.
+    # The fall and its tiered lip are formed in sight_spring from the bridge panorama.
     site.notes.append(dict(section='Green Garden side pool', pathFacesCut=trimmed,
                            area=round(inlet.area,2), bridgeCenter=list(GARDEN),
                            source='evidence/observed-xy.json'))
 
 
 def _arch(site):
-    g = site.static
-    g.begin('Green Garden | one-span white stone footbridge')
-    x, z = GARDEN
-    ux, uz = math.sin(.27), math.cos(.27)
-
-    def pt(t, h, w):
-        return (x+t*ux+w*uz, h, z+t*uz-w*ux)
-
-    def panel(points, c):
-        # At both spring lines the outer and inner radii meet at one vertex.
-        vertices = list(dict.fromkeys(pt(*p) for p in points))
-        if len(vertices) == 3:
-            g.raw(vertices, [(0,1,2)], 'stone:'+c)
-        else:
-            g.quad(*vertices, 'stone:'+c)
-
-    def deck(t):
-        return 2.57-.36*max(0., abs(t)-.64)
-
-    def soffit(t):
-        return .05+1.87*math.sqrt(max(0., 1-(t/1.98)**2))
-
-    def ring(t):
-        return .05+2.058*math.sqrt(max(0., 1-(t/2.176)**2))
-
-    path = LineString([pt(t,0,0)[::2] for t in (-7.08, 7.08)])
-    site.protect(path, 'Green Garden bridge deck', 1.48)
-    # Separate, radially jointed voussoirs around an open arch. Both sides are
-    # modelled, so an oblique view sees the inner vault rather than a dark disk.
-    knots = np.unique(np.round(np.r_[np.linspace(-5.54,5.54,17), -.64, .64,
-                                     -7.08,7.08,1.98*np.sin(np.linspace(-math.pi/2,math.pi/2,25)),
-                                     -2.176,2.176], 6))
-    for n, (a,b) in enumerate(zip(knots,knots[1:])):
-        h, k = soffit(a), soffit(b)
-        r, s = ring(a), ring(b)
-        A, B = deck(a)-.152, deck(b)-.152
-        if abs((a+b)/2) < 1.98:
-            panel([(a,h,-1.19),(a,h,1.19),(b,k,1.19),(b,k,-1.19)], '#8f897d')
-        for side in (-1, 1):
-            w = side*1.19
-            if abs((a+b)/2) < 2.176:
-                panel([(a,h,w),(b,k,w),(b,s,w),(a,r,w)], ['#d6cebc','#e5dfce','#dcd6c7'][n%3])
-            if A > r and B > s:
-                panel([(a,r,w),(b,s,w),(b,B,w),(a,A,w)], '#d7d2c7')
-            panel([(a,A,w),(b,B,w),(b,B+.124,w),(a,A+.124,w)], '#a79e91')
-    # A level keystone landing, fine stone steps and projecting tread edges.
-    g.beam(pt(-.64,2.486,0), pt(.64,2.486,0), 2.49, .168, 'stone:#ddd6c8')
-    for direction in (-1,1):
-        for i in range(16):
-            a = direction*(.64+.4025*i)
-            b = a+direction*.4025
-            h = deck(a)-.085
-            g.beam(pt(a,h-.136,0), pt(b,h-.136,0), 2.483, .272, 'stone:#d3cec2')
-            g.beam(pt(b-direction*.06,h-.012,0), pt(b,h-.012,0), 2.501, .04, 'stone:#eee5d5')
-        g.beam(pt(direction*7.08,.129,0), pt(direction*7.77,.129,0), 2.583,.283,'stone:#cec9bd')
-    # Short parapet panels, open slots, a continuous rail and square posts.
-    posts = [-6.28,-4.87,-3.46,-2.05,-.64,.64,2.05,3.46,4.87,6.28]
-    for side in (-1,1):
-        w = side*1.134
-        for a,b in zip(posts,posts[1:]):
-            for dz, height, width, col in [(.173,.443,.165,'#dbd5c7'),(.405,.079,.206,'#e7e3d6'),(.715,.108,.142,'#ddd9cf')]:
-                g.beam(pt(a,deck(a)+dz,w),pt(b,deck(b)+dz,w),width,height,'stone:'+col)
-            if a < 0 < b:
-                # The plaque is visible, its inscription cannot be resolved.
-                g.beam(pt(-.426,2.797,side*1.229),pt(.426,2.797,side*1.229),.036,.295,'stone:#776f65')
-        for t in posts:
-            h = deck(t)
-            a,b,c = pt(t,h,w)
-            g.beam((a,b-.13,c),(a,b+.888,c),.188,.188,'stone:#e1dccc')
-            g.beam(pt(t-.12,h+.879,w),pt(t+.12,h+.879,w), .247,.075,'stone:#efebdf')
-            g.orb(a,b+.969,c,.093,.105,.093,'stone:#e1dccf',7,3)
-        for sign in (-1,1):
-            for i in range(5):
-                y = .302+.249*i
-                start = math.sqrt(max(0,1-((y-.05)/2.058)**2))*2.176+.018
-                end = min(5.44,.64+(2.40-y)/.36)
-                if start < end:
-                    g.beam(pt(sign*start,y,side*1.195),pt(sign*end,y,side*1.195),.011,.012,'#b5af9f')
+    from sight_bridge import masonry
+    masonry(site)
 
 
 def build(site):
