@@ -778,7 +778,7 @@ function start(THREE,OrbitControls,GLTFLoader,data){
   function chooseNear(button){
     const strip=$('near');
     for(const other of strip.children)other.removeAttribute('aria-current');
-    button.setAttribute('aria-current','true');
+    button?.setAttribute('aria-current','true');
     const selector=$('near-choice');
     if(selector){
       selector.value='';
@@ -787,6 +787,7 @@ function start(THREE,OrbitControls,GLTFLoader,data){
         selector.options[i].text=(b===button?'当前 · ':'')+b.textContent
       }
     }
+    if(!button)return;
     const show=()=>{
       if(!button.isConnected||!button.hasAttribute('aria-current')||strip.scrollWidth<=strip.clientWidth+1)return;
       const frame=strip.getBoundingClientRect(),rect=button.getBoundingClientRect();
@@ -1149,7 +1150,7 @@ function start(THREE,OrbitControls,GLTFLoader,data){
   $('expand').onclick=setExpanded;
   $('go').onclick=()=>{
     if(panel.classList.contains('expanded'))setExpanded();
-    for(const button of $('near').children)button.removeAttribute('aria-current');
+    chooseNear(null);
     photo.setSpray(false);closeLens=null;composeView();markHash();clearOutline();locate(current);
   };
   $('refs').onclick=()=>{
